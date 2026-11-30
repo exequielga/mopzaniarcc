@@ -1,0 +1,2234 @@
+{
+  "frames": [
+    {
+      "key": "hero-idle-00",
+      "basket": {
+        "x": 189.5,
+        "y": 288.0,
+        "width": 61,
+        "height": 14
+      },
+      "old": {
+        "x": 191.5,
+        "y": 275,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        283,
+        293
+      ]
+    },
+    {
+      "key": "hero-idle-01",
+      "basket": {
+        "x": 191.0,
+        "y": 288.0,
+        "width": 66,
+        "height": 14
+      },
+      "old": {
+        "x": 189.5,
+        "y": 275,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        283,
+        293
+      ]
+    },
+    {
+      "key": "hero-idle-02",
+      "basket": {
+        "x": 190.0,
+        "y": 288.0,
+        "width": 50,
+        "height": 14
+      },
+      "old": {
+        "x": 191.0,
+        "y": 275,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        283,
+        293
+      ]
+    },
+    {
+      "key": "hero-idle-03",
+      "basket": {
+        "x": 189.5,
+        "y": 288.5,
+        "width": 73,
+        "height": 15
+      },
+      "old": {
+        "x": 189.5,
+        "y": 278,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        283,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-04",
+      "basket": {
+        "x": 189.0,
+        "y": 289.0,
+        "width": 54,
+        "height": 14
+      },
+      "old": {
+        "x": 190.0,
+        "y": 278,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        284,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-05",
+      "basket": {
+        "x": 190.5,
+        "y": 288.5,
+        "width": 63,
+        "height": 15
+      },
+      "old": {
+        "x": 189.0,
+        "y": 275,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        283,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-06",
+      "basket": {
+        "x": 190.0,
+        "y": 289.0,
+        "width": 58,
+        "height": 14
+      },
+      "old": {
+        "x": 188.5,
+        "y": 278,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        284,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-07",
+      "basket": {
+        "x": 190.5,
+        "y": 289.0,
+        "width": 59,
+        "height": 14
+      },
+      "old": {
+        "x": 189.0,
+        "y": 278,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        284,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-08",
+      "basket": {
+        "x": 190.0,
+        "y": 289.5,
+        "width": 60,
+        "height": 15
+      },
+      "old": {
+        "x": 189.5,
+        "y": 278,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        284,
+        295
+      ]
+    },
+    {
+      "key": "hero-idle-09",
+      "basket": {
+        "x": 189.5,
+        "y": 289.5,
+        "width": 59,
+        "height": 15
+      },
+      "old": {
+        "x": 189.5,
+        "y": 275,
+        "width": 105,
+        "height": 15
+      },
+      "band": [
+        284,
+        295
+      ]
+    },
+    {
+      "key": "hero-idle-10",
+      "basket": {
+        "x": 190.5,
+        "y": 288.5,
+        "width": 61,
+        "height": 15
+      },
+      "old": {
+        "x": 189.5,
+        "y": 275,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        283,
+        294
+      ]
+    },
+    {
+      "key": "hero-idle-11",
+      "basket": {
+        "x": 183.0,
+        "y": 289.0,
+        "width": 72,
+        "height": 14
+      },
+      "old": {
+        "x": 186.5,
+        "y": 275,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        284,
+        294
+      ]
+    },
+    {
+      "key": "hero-run-right-00",
+      "basket": {
+        "x": 195.0,
+        "y": 262.0,
+        "width": 76,
+        "height": 10
+      },
+      "old": {
+        "x": 195.0,
+        "y": 263,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        260,
+        264
+      ]
+    },
+    {
+      "key": "hero-run-right-01",
+      "basket": {
+        "x": 202.0,
+        "y": 270.5,
+        "width": 66,
+        "height": 13
+      },
+      "old": {
+        "x": 195.5,
+        "y": 261,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        266,
+        275
+      ]
+    },
+    {
+      "key": "hero-run-right-02",
+      "basket": {
+        "x": 199.5,
+        "y": 270.5,
+        "width": 67,
+        "height": 13
+      },
+      "old": {
+        "x": 195.0,
+        "y": 262,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        266,
+        275
+      ]
+    },
+    {
+      "key": "hero-run-right-03",
+      "basket": {
+        "x": 200.0,
+        "y": 282.0,
+        "width": 64,
+        "height": 14
+      },
+      "old": {
+        "x": 196.0,
+        "y": 272,
+        "width": 100,
+        "height": 15
+      },
+      "band": [
+        277,
+        287
+      ]
+    },
+    {
+      "key": "hero-run-right-04",
+      "basket": {
+        "x": 201.5,
+        "y": 278.0,
+        "width": 65,
+        "height": 14
+      },
+      "old": {
+        "x": 196.5,
+        "y": 269,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        273,
+        283
+      ]
+    },
+    {
+      "key": "hero-run-right-05",
+      "basket": {
+        "x": 202.0,
+        "y": 273.0,
+        "width": 66,
+        "height": 14
+      },
+      "old": {
+        "x": 196.0,
+        "y": 269,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        268,
+        278
+      ]
+    },
+    {
+      "key": "hero-run-right-06",
+      "basket": {
+        "x": 201.5,
+        "y": 273.0,
+        "width": 65,
+        "height": 14
+      },
+      "old": {
+        "x": 195.5,
+        "y": 263,
+        "width": 97,
+        "height": 15
+      },
+      "band": [
+        268,
+        278
+      ]
+    },
+    {
+      "key": "hero-run-right-07",
+      "basket": {
+        "x": 198.5,
+        "y": 273.0,
+        "width": 63,
+        "height": 14
+      },
+      "old": {
+        "x": 195.0,
+        "y": 264,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        268,
+        278
+      ]
+    },
+    {
+      "key": "hero-run-right-08",
+      "basket": {
+        "x": 198.5,
+        "y": 273.5,
+        "width": 61,
+        "height": 13
+      },
+      "old": {
+        "x": 195.5,
+        "y": 264,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        269,
+        278
+      ]
+    },
+    {
+      "key": "hero-run-right-09",
+      "basket": {
+        "x": 200.5,
+        "y": 272.5,
+        "width": 61,
+        "height": 13
+      },
+      "old": {
+        "x": 195.5,
+        "y": 263,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        268,
+        277
+      ]
+    },
+    {
+      "key": "hero-run-right-10",
+      "basket": {
+        "x": 199.5,
+        "y": 273.5,
+        "width": 59,
+        "height": 13
+      },
+      "old": {
+        "x": 195.5,
+        "y": 264,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        269,
+        278
+      ]
+    },
+    {
+      "key": "hero-run-right-11",
+      "basket": {
+        "x": 199.5,
+        "y": 272.5,
+        "width": 59,
+        "height": 13
+      },
+      "old": {
+        "x": 196.5,
+        "y": 263,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        268,
+        277
+      ]
+    },
+    {
+      "key": "hero-run-left-00",
+      "basket": {
+        "x": 180.5,
+        "y": 269.5,
+        "width": 75,
+        "height": 13
+      },
+      "old": {
+        "x": 179.0,
+        "y": 259,
+        "width": 88,
+        "height": 15
+      },
+      "band": [
+        265,
+        274
+      ]
+    },
+    {
+      "key": "hero-run-left-01",
+      "basket": {
+        "x": 181.0,
+        "y": 268.0,
+        "width": 72,
+        "height": 12
+      },
+      "old": {
+        "x": 178.5,
+        "y": 265,
+        "width": 97,
+        "height": 15
+      },
+      "band": [
+        264,
+        272
+      ]
+    },
+    {
+      "key": "hero-run-left-02",
+      "basket": {
+        "x": 181.5,
+        "y": 267.5,
+        "width": 71,
+        "height": 13
+      },
+      "old": {
+        "x": 177.5,
+        "y": 264,
+        "width": 95,
+        "height": 15
+      },
+      "band": [
+        263,
+        272
+      ]
+    },
+    {
+      "key": "hero-run-left-03",
+      "basket": {
+        "x": 178.5,
+        "y": 286.5,
+        "width": 73,
+        "height": 13
+      },
+      "old": {
+        "x": 177.5,
+        "y": 283,
+        "width": 95,
+        "height": 15
+      },
+      "band": [
+        282,
+        291
+      ]
+    },
+    {
+      "key": "hero-run-left-04",
+      "basket": {
+        "x": 179.0,
+        "y": 266.5,
+        "width": 70,
+        "height": 13
+      },
+      "old": {
+        "x": 177.5,
+        "y": 271,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        262,
+        271
+      ]
+    },
+    {
+      "key": "hero-run-left-05",
+      "basket": {
+        "x": 180.5,
+        "y": 267.5,
+        "width": 73,
+        "height": 13
+      },
+      "old": {
+        "x": 177.5,
+        "y": 272,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        263,
+        272
+      ]
+    },
+    {
+      "key": "hero-run-left-06",
+      "basket": {
+        "x": 180.5,
+        "y": 266.0,
+        "width": 71,
+        "height": 14
+      },
+      "old": {
+        "x": 177.5,
+        "y": 267,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        261,
+        271
+      ]
+    },
+    {
+      "key": "hero-run-left-07",
+      "basket": {
+        "x": 179.5,
+        "y": 285.0,
+        "width": 69,
+        "height": 14
+      },
+      "old": {
+        "x": 177.5,
+        "y": 289,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        280,
+        290
+      ]
+    },
+    {
+      "key": "hero-run-left-08",
+      "basket": {
+        "x": 173.5,
+        "y": 269.0,
+        "width": 57,
+        "height": 12
+      },
+      "old": {
+        "x": 177.0,
+        "y": 273,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        265,
+        273
+      ]
+    },
+    {
+      "key": "hero-run-left-09",
+      "basket": {
+        "x": 179.5,
+        "y": 266.5,
+        "width": 73,
+        "height": 13
+      },
+      "old": {
+        "x": 177.0,
+        "y": 271,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        262,
+        271
+      ]
+    },
+    {
+      "key": "hero-run-left-10",
+      "basket": {
+        "x": 179.5,
+        "y": 267.5,
+        "width": 73,
+        "height": 13
+      },
+      "old": {
+        "x": 177.5,
+        "y": 264,
+        "width": 95,
+        "height": 15
+      },
+      "band": [
+        263,
+        272
+      ]
+    },
+    {
+      "key": "hero-run-left-11",
+      "basket": {
+        "x": 181.5,
+        "y": 288.5,
+        "width": 71,
+        "height": 13
+      },
+      "old": {
+        "x": 179.0,
+        "y": 284,
+        "width": 94,
+        "height": 15
+      },
+      "band": [
+        284,
+        293
+      ]
+    },
+    {
+      "key": "hero-catch-00",
+      "basket": {
+        "x": 182.0,
+        "y": 293.0,
+        "width": 64,
+        "height": 10
+      },
+      "old": {
+        "x": 189.5,
+        "y": 292,
+        "width": 105,
+        "height": 15
+      },
+      "band": [
+        291,
+        295
+      ]
+    },
+    {
+      "key": "hero-catch-01",
+      "basket": {
+        "x": 188.0,
+        "y": 291.0,
+        "width": 58,
+        "height": 12
+      },
+      "old": {
+        "x": 189.0,
+        "y": 278,
+        "width": 100,
+        "height": 15
+      },
+      "band": [
+        287,
+        295
+      ]
+    },
+    {
+      "key": "hero-catch-02",
+      "basket": {
+        "x": 189.0,
+        "y": 281.0,
+        "width": 54,
+        "height": 12
+      },
+      "old": {
+        "x": 189.0,
+        "y": 272,
+        "width": 110,
+        "height": 15
+      },
+      "band": [
+        277,
+        285
+      ]
+    },
+    {
+      "key": "hero-catch-03",
+      "basket": {
+        "x": 186.5,
+        "y": 269.5,
+        "width": 77,
+        "height": 10
+      },
+      "old": {
+        "x": 187.5,
+        "y": 279,
+        "width": 89,
+        "height": 15
+      },
+      "band": [
+        267,
+        272
+      ]
+    },
+    {
+      "key": "hero-catch-04",
+      "basket": {
+        "x": 188.5,
+        "y": 280.5,
+        "width": 59,
+        "height": 11
+      },
+      "old": {
+        "x": 188.0,
+        "y": 271,
+        "width": 110,
+        "height": 15
+      },
+      "band": [
+        277,
+        284
+      ]
+    },
+    {
+      "key": "hero-catch-05",
+      "basket": {
+        "x": 186.0,
+        "y": 288.5,
+        "width": 62,
+        "height": 11
+      },
+      "old": {
+        "x": 188.5,
+        "y": 279,
+        "width": 111,
+        "height": 15
+      },
+      "band": [
+        285,
+        292
+      ]
+    },
+    {
+      "key": "hero-catch-06",
+      "basket": {
+        "x": 190.0,
+        "y": 292.5,
+        "width": 56,
+        "height": 13
+      },
+      "old": {
+        "x": 189.0,
+        "y": 289,
+        "width": 110,
+        "height": 15
+      },
+      "band": [
+        288,
+        297
+      ]
+    },
+    {
+      "key": "hero-catch-07",
+      "basket": {
+        "x": 190.0,
+        "y": 289.0,
+        "width": 56,
+        "height": 12
+      },
+      "old": {
+        "x": 189.0,
+        "y": 286,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        285,
+        293
+      ]
+    },
+    {
+      "key": "hero-catch-08",
+      "basket": {
+        "x": 189.0,
+        "y": 288.0,
+        "width": 62,
+        "height": 10
+      },
+      "old": {
+        "x": 189.0,
+        "y": 281,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        286,
+        290
+      ]
+    },
+    {
+      "key": "hero-catch-09",
+      "basket": {
+        "x": 190.0,
+        "y": 291.0,
+        "width": 56,
+        "height": 14
+      },
+      "old": {
+        "x": 190.0,
+        "y": 277,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        286,
+        296
+      ]
+    },
+    {
+      "key": "hero-catch-10",
+      "basket": {
+        "x": 189.5,
+        "y": 293.0,
+        "width": 57,
+        "height": 14
+      },
+      "old": {
+        "x": 189.5,
+        "y": 289,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        288,
+        298
+      ]
+    },
+    {
+      "key": "hero-catch-11",
+      "basket": {
+        "x": 189.5,
+        "y": 292.5,
+        "width": 59,
+        "height": 13
+      },
+      "old": {
+        "x": 189.5,
+        "y": 288,
+        "width": 89,
+        "height": 15
+      },
+      "band": [
+        288,
+        297
+      ]
+    },
+    {
+      "key": "hero-special-00",
+      "basket": {
+        "x": 198.0,
+        "y": 293.0,
+        "width": 64,
+        "height": 10
+      },
+      "old": {
+        "x": 191.0,
+        "y": 292,
+        "width": 110,
+        "height": 15
+      },
+      "band": [
+        291,
+        295
+      ]
+    },
+    {
+      "key": "hero-special-01",
+      "basket": {
+        "x": 190.5,
+        "y": 290.0,
+        "width": 61,
+        "height": 12
+      },
+      "old": {
+        "x": 190.5,
+        "y": 287,
+        "width": 113,
+        "height": 15
+      },
+      "band": [
+        286,
+        294
+      ]
+    },
+    {
+      "key": "hero-special-02",
+      "basket": {
+        "x": 190.5,
+        "y": 279.5,
+        "width": 51,
+        "height": 11
+      },
+      "old": {
+        "x": 189.5,
+        "y": 277,
+        "width": 111,
+        "height": 15
+      },
+      "band": [
+        276,
+        283
+      ]
+    },
+    {
+      "key": "hero-special-03",
+      "basket": {
+        "x": 195.5,
+        "y": 278.0,
+        "width": 67,
+        "height": 12
+      },
+      "old": {
+        "x": 192.5,
+        "y": 269,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        274,
+        282
+      ]
+    },
+    {
+      "key": "hero-special-04",
+      "basket": {
+        "x": 189.0,
+        "y": 281.5,
+        "width": 56,
+        "height": 11
+      },
+      "old": {
+        "x": 189.5,
+        "y": 279,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        278,
+        285
+      ]
+    },
+    {
+      "key": "hero-special-05",
+      "basket": {
+        "x": 191.5,
+        "y": 281.5,
+        "width": 63,
+        "height": 11
+      },
+      "old": {
+        "x": 191.0,
+        "y": 273,
+        "width": 112,
+        "height": 15
+      },
+      "band": [
+        278,
+        285
+      ]
+    },
+    {
+      "key": "hero-special-06",
+      "basket": {
+        "x": 191.5,
+        "y": 282.5,
+        "width": 53,
+        "height": 11
+      },
+      "old": {
+        "x": 189.5,
+        "y": 280,
+        "width": 111,
+        "height": 15
+      },
+      "band": [
+        279,
+        286
+      ]
+    },
+    {
+      "key": "hero-special-07",
+      "basket": {
+        "x": 193.0,
+        "y": 281.0,
+        "width": 58,
+        "height": 10
+      },
+      "old": {
+        "x": 191.0,
+        "y": 273,
+        "width": 114,
+        "height": 15
+      },
+      "band": [
+        278,
+        284
+      ]
+    },
+    {
+      "key": "hero-special-08",
+      "basket": {
+        "x": 189.0,
+        "y": 285.5,
+        "width": 52,
+        "height": 13
+      },
+      "old": {
+        "x": 188.5,
+        "y": 281,
+        "width": 111,
+        "height": 15
+      },
+      "band": [
+        281,
+        290
+      ]
+    },
+    {
+      "key": "hero-special-09",
+      "basket": {
+        "x": 190.5,
+        "y": 288.5,
+        "width": 57,
+        "height": 11
+      },
+      "old": {
+        "x": 190.0,
+        "y": 285,
+        "width": 112,
+        "height": 15
+      },
+      "band": [
+        285,
+        292
+      ]
+    },
+    {
+      "key": "hero-special-10",
+      "basket": {
+        "x": 188.5,
+        "y": 292.0,
+        "width": 59,
+        "height": 10
+      },
+      "old": {
+        "x": 189.5,
+        "y": 285,
+        "width": 113,
+        "height": 15
+      },
+      "band": [
+        290,
+        294
+      ]
+    },
+    {
+      "key": "hero-special-11",
+      "basket": {
+        "x": 191.5,
+        "y": 295.0,
+        "width": 55,
+        "height": 12
+      },
+      "old": {
+        "x": 189.5,
+        "y": 285,
+        "width": 113,
+        "height": 15
+      },
+      "band": [
+        291,
+        299
+      ]
+    },
+    {
+      "key": "hero-transitions-00",
+      "basket": {
+        "x": 191.0,
+        "y": 282.5,
+        "width": 78,
+        "height": 13
+      },
+      "old": {
+        "x": 191.0,
+        "y": 272,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        278,
+        287
+      ]
+    },
+    {
+      "key": "hero-transitions-01",
+      "basket": {
+        "x": 190.0,
+        "y": 272.0,
+        "width": 74,
+        "height": 10
+      },
+      "old": {
+        "x": 188.0,
+        "y": 270,
+        "width": 100,
+        "height": 15
+      },
+      "band": [
+        270,
+        274
+      ]
+    },
+    {
+      "key": "hero-transitions-02",
+      "basket": {
+        "x": 187.5,
+        "y": 273.5,
+        "width": 73,
+        "height": 10
+      },
+      "old": {
+        "x": 185.0,
+        "y": 272,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        271,
+        276
+      ]
+    },
+    {
+      "key": "hero-transitions-03",
+      "basket": {
+        "x": 184.0,
+        "y": 272.0,
+        "width": 78,
+        "height": 10
+      },
+      "old": {
+        "x": 184.0,
+        "y": 274,
+        "width": 96,
+        "height": 15
+      },
+      "band": [
+        269,
+        275
+      ]
+    },
+    {
+      "key": "hero-transitions-04",
+      "basket": {
+        "x": 190.5,
+        "y": 274.5,
+        "width": 65,
+        "height": 11
+      },
+      "old": {
+        "x": 185.5,
+        "y": 282,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        271,
+        278
+      ]
+    },
+    {
+      "key": "hero-transitions-05",
+      "basket": {
+        "x": 183.5,
+        "y": 269.0,
+        "width": 77,
+        "height": 10
+      },
+      "old": {
+        "x": 184.0,
+        "y": 267,
+        "width": 96,
+        "height": 15
+      },
+      "band": [
+        266,
+        272
+      ]
+    },
+    {
+      "key": "hero-transitions-06",
+      "basket": {
+        "x": 191.0,
+        "y": 280.0,
+        "width": 66,
+        "height": 12
+      },
+      "old": {
+        "x": 184.5,
+        "y": 277,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        276,
+        284
+      ]
+    },
+    {
+      "key": "hero-transitions-07",
+      "basket": {
+        "x": 187.0,
+        "y": 268.0,
+        "width": 76,
+        "height": 10
+      },
+      "old": {
+        "x": 188.0,
+        "y": 268,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        265,
+        271
+      ]
+    },
+    {
+      "key": "hero-transitions-08",
+      "basket": {
+        "x": 195.0,
+        "y": 277.0,
+        "width": 62,
+        "height": 12
+      },
+      "old": {
+        "x": 192.0,
+        "y": 274,
+        "width": 100,
+        "height": 15
+      },
+      "band": [
+        273,
+        281
+      ]
+    },
+    {
+      "key": "hero-transitions-09",
+      "basket": {
+        "x": 191.5,
+        "y": 266.5,
+        "width": 77,
+        "height": 11
+      },
+      "old": {
+        "x": 191.5,
+        "y": 274,
+        "width": 99,
+        "height": 15
+      },
+      "band": [
+        263,
+        270
+      ]
+    },
+    {
+      "key": "hero-transitions-10",
+      "basket": {
+        "x": 189.0,
+        "y": 264.5,
+        "width": 76,
+        "height": 10
+      },
+      "old": {
+        "x": 188.0,
+        "y": 264,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        262,
+        267
+      ]
+    },
+    {
+      "key": "hero-transitions-11",
+      "basket": {
+        "x": 188.0,
+        "y": 278.0,
+        "width": 70,
+        "height": 14
+      },
+      "old": {
+        "x": 192.0,
+        "y": 268,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        273,
+        283
+      ]
+    },
+    {
+      "key": "hero-transitions-12",
+      "basket": {
+        "x": 198.5,
+        "y": 265.5,
+        "width": 75,
+        "height": 10
+      },
+      "old": {
+        "x": 197.0,
+        "y": 260,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        263,
+        268
+      ]
+    },
+    {
+      "key": "hero-transitions-13",
+      "basket": {
+        "x": 195.5,
+        "y": 268.5,
+        "width": 77,
+        "height": 10
+      },
+      "old": {
+        "x": 195.5,
+        "y": 269,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        266,
+        271
+      ]
+    },
+    {
+      "key": "hero-transitions-14",
+      "basket": {
+        "x": 194.0,
+        "y": 279.5,
+        "width": 56,
+        "height": 13
+      },
+      "old": {
+        "x": 193.0,
+        "y": 270,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        275,
+        284
+      ]
+    },
+    {
+      "key": "hero-transitions-15",
+      "basket": {
+        "x": 184.5,
+        "y": 270.0,
+        "width": 75,
+        "height": 12
+      },
+      "old": {
+        "x": 185.0,
+        "y": 266,
+        "width": 100,
+        "height": 15
+      },
+      "band": [
+        266,
+        274
+      ]
+    },
+    {
+      "key": "hero-transitions-16",
+      "basket": {
+        "x": 177.5,
+        "y": 269.0,
+        "width": 69,
+        "height": 10
+      },
+      "old": {
+        "x": 179.5,
+        "y": 270,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        267,
+        271
+      ]
+    },
+    {
+      "key": "hero-transitions-17",
+      "basket": {
+        "x": 179.0,
+        "y": 274.5,
+        "width": 62,
+        "height": 13
+      },
+      "old": {
+        "x": 180.5,
+        "y": 265,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        270,
+        279
+      ]
+    },
+    {
+      "key": "hero-left-transitions-00",
+      "basket": {
+        "x": 189.5,
+        "y": 280.5,
+        "width": 53,
+        "height": 13
+      },
+      "old": {
+        "x": 188.0,
+        "y": 268,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        276,
+        285
+      ]
+    },
+    {
+      "key": "hero-left-transitions-01",
+      "basket": {
+        "x": 179.0,
+        "y": 279.5,
+        "width": 56,
+        "height": 10
+      },
+      "old": {
+        "x": 183.0,
+        "y": 267,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        277,
+        282
+      ]
+    },
+    {
+      "key": "hero-left-transitions-02",
+      "basket": {
+        "x": 173.0,
+        "y": 276.0,
+        "width": 56,
+        "height": 14
+      },
+      "old": {
+        "x": 181.0,
+        "y": 272,
+        "width": 98,
+        "height": 15
+      },
+      "band": [
+        271,
+        281
+      ]
+    },
+    {
+      "key": "hero-left-transitions-03",
+      "basket": {
+        "x": 171.0,
+        "y": 276.5,
+        "width": 56,
+        "height": 13
+      },
+      "old": {
+        "x": 182.0,
+        "y": 267,
+        "width": 96,
+        "height": 15
+      },
+      "band": [
+        272,
+        281
+      ]
+    },
+    {
+      "key": "hero-left-transitions-04",
+      "basket": {
+        "x": 179.0,
+        "y": 277.5,
+        "width": 78,
+        "height": 13
+      },
+      "old": {
+        "x": 179.5,
+        "y": 269,
+        "width": 97,
+        "height": 15
+      },
+      "band": [
+        273,
+        282
+      ]
+    },
+    {
+      "key": "hero-left-transitions-05",
+      "basket": {
+        "x": 173.0,
+        "y": 271.0,
+        "width": 62,
+        "height": 10
+      },
+      "old": {
+        "x": 178.0,
+        "y": 264,
+        "width": 90,
+        "height": 15
+      },
+      "band": [
+        269,
+        273
+      ]
+    },
+    {
+      "key": "hero-left-transitions-07",
+      "basket": {
+        "x": 182.0,
+        "y": 276.0,
+        "width": 76,
+        "height": 12
+      },
+      "old": {
+        "x": 182.5,
+        "y": 267,
+        "width": 97,
+        "height": 15
+      },
+      "band": [
+        272,
+        280
+      ]
+    },
+    {
+      "key": "hero-left-transitions-09",
+      "basket": {
+        "x": 181.0,
+        "y": 278.5,
+        "width": 50,
+        "height": 13
+      },
+      "old": {
+        "x": 183.0,
+        "y": 268,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        274,
+        283
+      ]
+    },
+    {
+      "key": "hero-left-transitions-10",
+      "basket": {
+        "x": 188.0,
+        "y": 279.5,
+        "width": 64,
+        "height": 13
+      },
+      "old": {
+        "x": 185.0,
+        "y": 267,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        275,
+        284
+      ]
+    },
+    {
+      "key": "hero-left-transitions-11",
+      "basket": {
+        "x": 186.5,
+        "y": 282.0,
+        "width": 51,
+        "height": 14
+      },
+      "old": {
+        "x": 187.0,
+        "y": 269,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        277,
+        287
+      ]
+    },
+    {
+      "key": "hero-hit-recover-00",
+      "basket": {
+        "x": 192.0,
+        "y": 297.0,
+        "width": 78,
+        "height": 10
+      },
+      "old": {
+        "x": 191.5,
+        "y": 288,
+        "width": 101,
+        "height": 15
+      },
+      "band": [
+        295,
+        299
+      ]
+    },
+    {
+      "key": "hero-hit-recover-01",
+      "basket": {
+        "x": 188.5,
+        "y": 294.0,
+        "width": 79,
+        "height": 12
+      },
+      "old": {
+        "x": 188.5,
+        "y": 290,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        290,
+        298
+      ]
+    },
+    {
+      "key": "hero-hit-recover-02",
+      "basket": {
+        "x": 195.0,
+        "y": 292.5,
+        "width": 64,
+        "height": 13
+      },
+      "old": {
+        "x": 189.0,
+        "y": 289,
+        "width": 102,
+        "height": 15
+      },
+      "band": [
+        288,
+        297
+      ]
+    },
+    {
+      "key": "hero-hit-recover-03",
+      "basket": {
+        "x": 187.5,
+        "y": 289.0,
+        "width": 65,
+        "height": 10
+      },
+      "old": {
+        "x": 189.0,
+        "y": 282,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        287,
+        291
+      ]
+    },
+    {
+      "key": "hero-hit-recover-04",
+      "basket": {
+        "x": 187.5,
+        "y": 295.5,
+        "width": 57,
+        "height": 13
+      },
+      "old": {
+        "x": 189.0,
+        "y": 292,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        291,
+        300
+      ]
+    },
+    {
+      "key": "hero-hit-recover-05",
+      "basket": {
+        "x": 180.5,
+        "y": 295.5,
+        "width": 67,
+        "height": 13
+      },
+      "old": {
+        "x": 184.5,
+        "y": 287,
+        "width": 97,
+        "height": 15
+      },
+      "band": [
+        291,
+        300
+      ]
+    },
+    {
+      "key": "hero-hit-recover-06",
+      "basket": {
+        "x": 188.0,
+        "y": 295.0,
+        "width": 50,
+        "height": 12
+      },
+      "old": {
+        "x": 188.0,
+        "y": 292,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        291,
+        299
+      ]
+    },
+    {
+      "key": "hero-hit-recover-07",
+      "basket": {
+        "x": 188.5,
+        "y": 294.0,
+        "width": 61,
+        "height": 12
+      },
+      "old": {
+        "x": 188.5,
+        "y": 291,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        290,
+        298
+      ]
+    },
+    {
+      "key": "hero-recover-00",
+      "basket": {
+        "x": 188.0,
+        "y": 294.0,
+        "width": 52,
+        "height": 10
+      },
+      "old": {
+        "x": 188.5,
+        "y": 287,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        292,
+        296
+      ]
+    },
+    {
+      "key": "hero-recover-01",
+      "basket": {
+        "x": 190.0,
+        "y": 291.5,
+        "width": 46,
+        "height": 13
+      },
+      "old": {
+        "x": 190.5,
+        "y": 278,
+        "width": 103,
+        "height": 15
+      },
+      "band": [
+        287,
+        296
+      ]
+    },
+    {
+      "key": "hero-recover-02",
+      "basket": {
+        "x": 191.0,
+        "y": 282.5,
+        "width": 50,
+        "height": 11
+      },
+      "old": {
+        "x": 188.5,
+        "y": 279,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        279,
+        286
+      ]
+    },
+    {
+      "key": "hero-recover-03",
+      "basket": {
+        "x": 191.0,
+        "y": 281.0,
+        "width": 60,
+        "height": 12
+      },
+      "old": {
+        "x": 189.0,
+        "y": 272,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        277,
+        285
+      ]
+    },
+    {
+      "key": "hero-recover-04",
+      "basket": {
+        "x": 189.0,
+        "y": 289.0,
+        "width": 52,
+        "height": 10
+      },
+      "old": {
+        "x": 189.5,
+        "y": 277,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        287,
+        291
+      ]
+    },
+    {
+      "key": "hero-recover-05",
+      "basket": {
+        "x": 189.0,
+        "y": 285.0,
+        "width": 60,
+        "height": 12
+      },
+      "old": {
+        "x": 189.5,
+        "y": 276,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        281,
+        289
+      ]
+    },
+    {
+      "key": "hero-recover-06",
+      "basket": {
+        "x": 188.0,
+        "y": 284.5,
+        "width": 56,
+        "height": 13
+      },
+      "old": {
+        "x": 188.5,
+        "y": 275,
+        "width": 109,
+        "height": 15
+      },
+      "band": [
+        280,
+        289
+      ]
+    },
+    {
+      "key": "hero-recover-07",
+      "basket": {
+        "x": 190.0,
+        "y": 286.0,
+        "width": 54,
+        "height": 12
+      },
+      "old": {
+        "x": 189.0,
+        "y": 283,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        282,
+        290
+      ]
+    },
+    {
+      "key": "hero-celebrate-00",
+      "basket": {
+        "x": 189.5,
+        "y": 292.0,
+        "width": 77,
+        "height": 10
+      },
+      "old": {
+        "x": 189.5,
+        "y": 298,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        290,
+        294
+      ]
+    },
+    {
+      "key": "hero-celebrate-01",
+      "basket": {
+        "x": 190.0,
+        "y": 297.5,
+        "width": 78,
+        "height": 11
+      },
+      "old": {
+        "x": 190.0,
+        "y": 295,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        294,
+        301
+      ]
+    },
+    {
+      "key": "hero-celebrate-02",
+      "basket": {
+        "x": 188.0,
+        "y": 294.0,
+        "width": 56,
+        "height": 10
+      },
+      "old": {
+        "x": 188.0,
+        "y": 291,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        291,
+        297
+      ]
+    },
+    {
+      "key": "hero-celebrate-04",
+      "basket": {
+        "x": 190.0,
+        "y": 290.5,
+        "width": 62,
+        "height": 10
+      },
+      "old": {
+        "x": 189.0,
+        "y": 288,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        288,
+        293
+      ]
+    },
+    {
+      "key": "hero-celebrate-05",
+      "basket": {
+        "x": 196.0,
+        "y": 286.5,
+        "width": 66,
+        "height": 11
+      },
+      "old": {
+        "x": 189.5,
+        "y": 284,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        283,
+        290
+      ]
+    },
+    {
+      "key": "hero-celebrate-07",
+      "basket": {
+        "x": 180.0,
+        "y": 295.5,
+        "width": 62,
+        "height": 11
+      },
+      "old": {
+        "x": 188.0,
+        "y": 292,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        292,
+        299
+      ]
+    },
+    {
+      "key": "hero-celebrate-08",
+      "basket": {
+        "x": 184.0,
+        "y": 296.0,
+        "width": 68,
+        "height": 10
+      },
+      "old": {
+        "x": 189.0,
+        "y": 295,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        294,
+        298
+      ]
+    },
+    {
+      "key": "hero-celebrate-10",
+      "basket": {
+        "x": 195.0,
+        "y": 296.0,
+        "width": 68,
+        "height": 12
+      },
+      "old": {
+        "x": 189.5,
+        "y": 293,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        292,
+        300
+      ]
+    },
+    {
+      "key": "hero-celebrate-11",
+      "basket": {
+        "x": 187.0,
+        "y": 298.0,
+        "width": 64,
+        "height": 12
+      },
+      "old": {
+        "x": 194.0,
+        "y": 294,
+        "width": 104,
+        "height": 15
+      },
+      "band": [
+        294,
+        302
+      ]
+    },
+    {
+      "key": "hero-celebrate-12",
+      "basket": {
+        "x": 191.0,
+        "y": 289.0,
+        "width": 78,
+        "height": 10
+      },
+      "old": {
+        "x": 191.0,
+        "y": 295,
+        "width": 106,
+        "height": 15
+      },
+      "band": [
+        287,
+        291
+      ]
+    },
+    {
+      "key": "hero-celebrate-13",
+      "basket": {
+        "x": 191.0,
+        "y": 298.5,
+        "width": 78,
+        "height": 13
+      },
+      "old": {
+        "x": 191.5,
+        "y": 290,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        294,
+        303
+      ]
+    },
+    {
+      "key": "hero-celebrate-14",
+      "basket": {
+        "x": 196.5,
+        "y": 297.5,
+        "width": 67,
+        "height": 13
+      },
+      "old": {
+        "x": 192.0,
+        "y": 294,
+        "width": 108,
+        "height": 15
+      },
+      "band": [
+        293,
+        302
+      ]
+    },
+    {
+      "key": "hero-celebrate-15",
+      "basket": {
+        "x": 190.5,
+        "y": 298.5,
+        "width": 65,
+        "height": 13
+      },
+      "old": {
+        "x": 191.5,
+        "y": 290,
+        "width": 107,
+        "height": 15
+      },
+      "band": [
+        294,
+        303
+      ]
+    }
+  ],
+  "failed": [
+    "hero-left-transitions-06",
+    "hero-left-transitions-08",
+    "hero-celebrate-03",
+    "hero-celebrate-06",
+    "hero-celebrate-09"
+  ]
+}

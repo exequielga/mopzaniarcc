@@ -1,0 +1,17 @@
+{
+  "archive": "RCC.Mopzania_Fase_04_1_Estabilizacion.zip",
+  "archiveSHA256": "d8c362ce673b0e6adc7624b1a88d12116984dc75b0555803311546fe3489a907",
+  "directory": "test-results/zip-check-d8c362ce673b",
+  "crc": "all entries passed",
+  "entries": 1432,
+  "extractedBytes": "every entry compared",
+  "executableTreeSHA256": "5a7d1099a6a14b3b4e939a31e2916619ea5bc0f371f027c3ce0c7ce7c89adace",
+  "installation": "npm ci: 39 packages installed, 40 audited, 0 vulnerabilities",
+  "build": "npm run build: passed; rebuilt dist byte-identical to packaged dist",
+  "browserSmoke": {
+    "passed": 2,
+    "failed": 0
+  },
+  "distributionDifferences": [],
+  "scope": "Candidato extra\u00eddo y ejecutado. El empaque final a\u00f1ade \u00fanicamente documentaci\u00f3n de verificaci\u00f3n; su contenido ejecutable se contrasta contra executableTreeSHA256."
+}

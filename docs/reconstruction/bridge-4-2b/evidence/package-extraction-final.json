@@ -1,0 +1,16 @@
+{
+  "archive": "RCC.Mopzania_Fase_04_2B_Partida.zip",
+  "archiveSHA256": "c2583b9a070a4a91723144bad409470f000c0446e21cb9eae5a3b74ab6fa3098",
+  "directory": "test-results/zip-check-c2583b9a070a",
+  "crc": "all entries passed",
+  "entries": 2020,
+  "extractedBytes": "every entry compared",
+  "executableTreeSHA256": "7cd93b311f9387e6aeda9c73466f2a9751d8a124afa1f81d97072a9349c73a77",
+  "installation": "Validated on byte-identical executable tree of extracted candidate; npm ci exit 0. Not reinstalled a second time in final extraction.",
+  "build": "Validated on byte-identical executable tree of extracted candidate; typecheck/build exit 0; 215 dist files reproduced byte-for-byte.",
+  "browserSmoke": "Validated on byte-identical extracted candidate build under /revision/: 194 local responses; errors []; keyboard/pause/music passed.",
+  "executableTreeMatchesTestedCandidate": true,
+  "testedCandidateArchiveSHA256": "5f6c4a22a84875405d01097c4099857a3df90ad991cd6913301b478426f4ebcb",
+  "previousApprovedZipPreserved": true,
+  "runtimeMatchesRecordedFreeze": true
+}

@@ -1,0 +1,267 @@
+import Phaser from 'phaser';
+import { HormigonAnimationController } from '../animation/HormigonAnimationController';
+import { GameHUD } from '../components/GameHUD';
+import { FallingItem } from '../entities/FallingItem';
+import { gameplayConfig } from '../gameplay/config';
+import { crossesBasket } from '../gameplay/CollisionSystem';
+import { MovementSystem } from '../gameplay/MovementSystem';
+import { ScoreSystem } from '../gameplay/ScoreSystem';
+import { SessionSystem } from '../gameplay/SessionSystem';
+import { SpawnSystem } from '../gameplay/SpawnSystem';
+import { isRequirement } from '../gameplay/types';
+import type { Basket, GameplayConfig } from '../gameplay/types';
+import { AudioSystem } from '../systems/AudioSystem';
+import { EffectsSystem } from '../systems/EffectsSystem';
+import { InputSystem } from '../systems/InputSystem';
+import type { MissionWorld } from '../world/MissionWorld';
+import {createMissionWorld}from'../world/MissionWorldFactory';
+import { ui } from '../ui';
+import { preferences } from '../settings';
+import { MissionSystem } from '../missions/MissionSystem';
+import type { MissionConfig } from '../missions/MissionSystem';
+import { MissionFlow,freezeResult } from '../missions/MissionFlow';
+import type { MissionState } from '../missions/MissionFlow';
+import { ConstructionSystem } from '../construction/ConstructionSystem';
+import { flyRequirement,missionIntro,missionCountdown,phaseBanner,planning,results } from '../components/MissionPresentation';
+import { CATEGORIES } from '../gameplay/types';
+import { emitMission } from '../missions/events';
+import{PowerUpSystem,isPower}from'../gameplay/PowerUpSystem';
+import{RoundEventSystem}from'../gameplay/RoundEventSystem';
+import{difficultyConfig,difficultyId}from'../gameplay/DifficultySystem';
+import type{DifficultyId}from'../gameplay/DifficultySystem';
+import{PowerUpHUD}from'../components/PowerUpHUD';
+import{progression}from'../progression/ProgressionSystem';
+import{worldSnapshot}from'../diagnostics/worldSnapshot';
+import{WorldPauseSystem}from'../systems/WorldPauseSystem';
+import{BridgePlayer}from'../bridge42b/BridgePlayer';
+import{BridgeHUD}from'../bridge42b/BridgeHUD';
+import{BridgePowerHUD}from'../bridge42b/BridgePowerHUD';
+import{ReceiptSystem}from'../bridge42b/ReceiptSystem';
+import{bridgeSpawnPlan}from'../bridge42b/spawn';
+import{bridgeUrl}from'../bridge42b/assets';
+import{CollectionLearning}from'../education/CollectionLearning';
+import{objectDefinition}from'../education/ObjectCatalog';
+
+export class GameScene extends Phaser.Scene {
+  private config!: GameplayConfig;
+  private world!: MissionWorld;
+  private player!: HormigonAnimationController|BridgePlayer;
+  private hud!: GameHUD|BridgeHUD;
+  private bridge42=false;
+  private receipts:ReceiptSystem|undefined;
+  private requirementsCompletedAt:number|null=null;
+  private inputSystem!: InputSystem;
+  private audioSystem!: AudioSystem;
+  private effects!: EffectsSystem;
+  private learning!:CollectionLearning;
+  private movement!: MovementSystem;
+  private score!: ScoreSystem;
+  private clock!: SessionSystem;
+  private spawn!: SpawnSystem;
+  private powers=new PowerUpSystem();private roundEvents=new RoundEventSystem();private powerHUD!:PowerUpHUD|BridgePowerHUD;
+  private fallClock=0;private difficulty:DifficultyId='constructor';
+  private pool: FallingItem[]=[];
+  private lastNow=0;
+  private countdown=3000;
+  private lastCountdown=4;
+  private lastSecond=60;
+  private pauseSystem!:WorldPauseSystem;
+  private get paused():boolean{return this.pauseSystem?.paused??false;}
+  private ended=false;
+  private requirementsEmitted=false;
+  private collected=new Set<number>();
+  private collectionLog:{id:number;kind:string;points:number;score:number}[]=[];
+  private seed=0;
+  private flow=new MissionFlow();
+  private mission!:MissionConfig;
+  private intro=1500;
+  private phaseElapsed=0;
+  private build:ConstructionSystem|undefined;
+  private stampStarted=false;
+  private stampContact=false;
+  private priorState:MissionState='COUNTDOWN';
+  private lastBasket!: Basket;
+  private readonly onBlur=():void=>{if(!this.paused&&this.flow.state!=='RESULTS')this.setPaused(true);};
+  private readonly onVisibility=():void=>{if(document.hidden)this.onBlur();};
+  constructor(){super('Game');}
+  create(data:{missionId?:string;difficulty?:string}={}): void {
+    this.difficulty=difficultyId(data.difficulty);const params=new URLSearchParams(window.location.search),id=data.missionId??'MISSION_BRIDGE';
+    this.mission=params.get('qa')==='1'?MissionSystem.preview(id):MissionSystem.get(id);
+    this.bridge42=id==='MISSION_BRIDGE';this.receipts=undefined;this.requirementsCompletedAt=null;
+    this.config=difficultyConfig({...gameplayConfig(this.cache.json.get('gameplay')),targets:{...this.mission.targets}},this.difficulty);
+    this.powers=new PowerUpSystem();this.roundEvents=new RoundEventSystem();this.fallClock=0;
+    this.flow=new MissionFlow();this.flow.advance('MISSION_INTRO');this.intro=1500;this.phaseElapsed=0;this.build=undefined;this.stampStarted=false;this.stampContact=false;
+    const seedParam=new URLSearchParams(window.location.search).get('seed');
+    this.seed=seedParam!==null&&Number.isFinite(Number(seedParam))?Number(seedParam):crypto.getRandomValues(new Uint32Array(1))[0]!;
+    this.movement=new MovementSystem(this.config);this.score=new ScoreSystem(this.config);
+    this.clock=new SessionSystem(this.config.duration*1000);this.spawn=new SpawnSystem(this.config,this.seed,{powerUps:true,...(this.bridge42?{plan:bridgeSpawnPlan(this.config,this.seed)}:{})});
+    this.lastNow=performance.now();this.countdown=3000;this.lastCountdown=4;this.lastSecond=60;this.ended=false;this.requirementsEmitted=false;this.collected=new Set();
+    this.collectionLog=[];
+    this.world=createMissionWorld(this,this.mission);this.world.view.setStage(0);
+    this.player=this.bridge42?new BridgePlayer(this,960):new HormigonAnimationController(this,960);
+    this.lastBasket=this.player.basket;
+    this.hud=this.bridge42?new BridgeHUD(this,()=>this.setPaused(!this.paused)):new GameHUD(this,()=>this.setPaused(!this.paused));
+    ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${progression().recordFor(this.mission.id,this.difficulty)}`;
+    if(!this.bridge42){missionIntro(this.mission);planning(0,this.mission.name);}this.player.request('wave',true);this.powerHUD=this.bridge42?new BridgePowerHUD(this):new PowerUpHUD(this);
+    this.audioSystem=new AudioSystem(this,this.mission.environment==='bridge'||this.mission.environment==='water'?'water':'wind',this.bridge42);this.audioSystem.start();
+    this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui,()=>this.setPaused(false));
+    this.effects=new EffectsSystem(this,this.bridge42);
+    this.learning=new CollectionLearning(this,ui);
+    if(this.bridge42)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
+    this.pool=Array.from({length:28},()=>new FallingItem(this,this.bridge42));
+    this.inputSystem=new InputSystem(this,()=>this.movement.x,()=>this.setPaused(!this.paused));
+    window.addEventListener('blur',this.onBlur);document.addEventListener('visibilitychange',this.onVisibility);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.cleanup());
+    if(new URLSearchParams(window.location.search).get('qa')==='1'){
+      (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__=()=>({...this.snapshot() as object,player:this.player.diagnostics(),requirementsCompletedAt:this.requirementsCompletedAt,contacts:this.receipts?.contacts??[],...(params.get('audit')==='1'?{worldState:worldSnapshot(this),audio:this.audioSystem.diagnostics()}:{}),timing:{intro:this.intro,countdown:this.countdown,lastNow:this.lastNow,now:performance.now(),phaseElapsed:this.phaseElapsed}});
+    }
+    this.hud.update(this.score,this.clock.remaining,this.config);
+  }
+  update(): void {
+    const now=performance.now(),wallDelta=Math.max(0,now-this.lastNow);this.lastNow=now;
+    if(this.paused)return;
+    this.world.update(wallDelta);
+    this.world.shadow.x=this.player.sprite.x;
+    if(this.ended){this.postRound(wallDelta);this.player.update(wallDelta,0);return;}
+    if(this.intro>0){this.intro=Math.max(0,this.intro-wallDelta);this.player.update(wallDelta,0);if(this.intro===0){this.flow.advance('COUNTDOWN');this.showCountdown('3');}return;}
+    if(this.countdown>0){
+      this.countdown=Math.max(0,this.countdown-wallDelta);
+      const number=Math.ceil(this.countdown/1000);
+      if(number!==this.lastCountdown){this.lastCountdown=number;this.showCountdown(number===0?'¡VAMOS!':String(number));this.audioSystem.play(number===0?'go':'countdown');}
+      this.player.update(wallDelta,0);
+      if(this.countdown===0){this.flow.advance('PLAYING');this.hud.start();this.clock.start(now);this.audioSystem.transition(`game-${this.mission.environment}`);}
+      return;
+    }
+    const previousElapsed=this.clock.elapsed,delta=this.clock.tick(now);
+    this.fallClock+=this.powers.fallDelta(previousElapsed,this.clock.elapsed);this.powers.update(this.clock.elapsed);
+    this.inputSystem.update();
+    this.movement.update(delta,this.inputSystem.direction,this.inputSystem.target);
+    const previousBasket=this.lastBasket;
+    this.player.sprite.x=this.movement.x;
+    if(this.player instanceof BridgePlayer){const b=this.player.basket;if(this.pool.some(item=>item.active&&item.physicalY+item.radius>b.y-110&&item.physicalY+item.radius<b.y-20&&Math.abs(item.x-b.x)<b.width/2))this.player.prepareCatch();}
+    this.player.update(delta,this.movement.velocity);
+    this.world.shadow.x=this.player.sprite.x;
+    const roundEvent=this.roundEvents.update(this.clock.elapsed,this.score.requirements,this.config.targets);
+    if(roundEvent){this.spawn.event(roundEvent,this.fallClock);this.audioSystem.play(roundEvent.id==='star-rain'?'star-rain':'go');}
+    for(const event of this.spawn.due(this.fallClock)){
+      if(event.arrivalAt>this.fallClock+this.powers.projectedFall(this.clock.remaining)-100)continue;
+      const item=this.pool.find(value=>!value.active);
+      if(item)item.spawn(event);
+    }
+    const basket=this.player.basket;
+    for(const item of this.pool){
+      if(!item.active||!item.event)continue;
+      item.step(this.fallClock);
+      const attraction=this.powers.attraction(item.x,item.physicalY,basket,delta,isRequirement(item.event.kind));item.attract(attraction.x,attraction.y);
+      if(crossesBasket(item.previousY,item.physicalY,item.x,item.radius,basket,previousBasket.x,previousBasket.y)){
+        const event=item.event;
+        const contactX=this.bridge42?Phaser.Math.Clamp(item.x,basket.x-basket.width/2,basket.x+basket.width/2):basket.x;
+        this.receipts?.receive(item,basket,String(this.player.sprite.frame.name));
+        item.release();
+        if(this.collected.has(event.id))continue;
+        this.collected.add(event.id);
+        const power=isPower(event.kind),bad=!isRequirement(event.kind)&&event.kind!=='estrella'&&!power,protectedHit=bad&&this.powers.absorb();
+        const priorRequirement=isRequirement(event.kind)?this.score.requirements[event.kind]:0;
+        const points=this.score.collect(event.kind,this.powers.multiplier,protectedHit);
+        if(isRequirement(event.kind)){
+          this.learning.collected(event.kind);
+          flyRequirement(CATEGORIES.indexOf(event.kind),contactX,basket.y,this.bridge42?bridgeUrl(event.kind):undefined);
+          if(priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind])this.audioSystem.play('stamp');
+        }
+        this.collectionLog.push({id:event.id,kind:event.kind,points,score:this.score.score});
+        if(isPower(event.kind)){this.powers.activate(event.kind,this.clock.elapsed,event.id);this.player.request('powerup-activate');this.audioSystem.play(objectDefinition(event.kind).sound);this.effects.collect(contactX,basket.y,objectDefinition(event.kind).collectMessage);}
+        else if(protectedHit){this.player.request('shield-impact',true);this.powerHUD.shieldImpact(contactX,basket.y-60);this.audioSystem.play('shield-impact');this.effects.collect(contactX,basket.y,'¡ESCUDO PROTECTOR!');}
+        else{
+          const combo=isRequirement(event.kind)&&this.config.comboThresholds.includes(this.score.streak);
+          this.player.request(bad?'hit':event.kind==='estrella'?'star-catch':combo&&this.score.streak>=10?'super-combo':this.powers.active==='power-magnet'?'magnet-catch':'catch');
+          this.audioSystem.play(combo?(this.score.streak>=10?'super-combo':'combo'):objectDefinition(event.kind).sound);
+          const comboText=['¡BUEN TRABAJO!','¡GRAN COMBO!','¡INCREÍBLE!','¡HORMIGÓN IMPARABLE!'][this.config.comboThresholds.indexOf(this.score.streak)];
+          const bonus=isRequirement(event.kind)&&priorRequirement>=this.config.targets[event.kind];
+          this.effects.collect(contactX,basket.y,bonus?`¡BONIFICACIÓN! +${points}`:isRequirement(event.kind)?`${objectDefinition(event.kind).collectMessage} +${points}`:combo?comboText!:`${points>=0?'+':''}${points}${bad?' · ¡OTRO OBJETO!':''}`,bad);
+          if(bad&&!preferences.reducedMotion)this.cameras.main.shake(70,.0008);
+        }
+        if(this.score.complete&&!this.requirementsEmitted){this.requirementsEmitted=true;this.requirementsCompletedAt=this.clock.elapsed;this.events.emit('requirements-complete',{...this.score.requirements});}
+      }else if(item.physicalY>1080){this.score.miss(item.event.kind);item.release();}
+    }
+    const second=Math.ceil(this.clock.remaining/1000);
+    this.lastBasket=basket;
+    if(second!==this.lastSecond){this.lastSecond=second;if(second<=10&&second>0)this.audioSystem.play('tick');this.audioSystem.tension(second<=10);}
+    this.hud.update(this.score,this.clock.remaining,this.config);
+    if(!this.bridge42)planning(CATEGORIES.reduce((sum,key)=>sum+this.score.requirements[key]/this.config.targets[key],0)/4,this.mission.name);
+    this.powerHUD.update(this.powers,this.roundEvents,basket,this.player.sprite.x);
+    if(this.clock.state==='finished')this.finish();
+  }
+  private showCountdown(value:string):void{if(this.hud instanceof BridgeHUD)this.hud.countdown(value);else missionCountdown(value);}
+  private setPaused(value: boolean): void {
+    if(this.flow.state==='RESULTS'||value===this.paused)return;
+    this.inputSystem.clear();
+    if(!this.ended){if(value){this.priorState=this.flow.state;this.flow.advance('PAUSED');}else this.flow.advance(this.priorState);}
+    this.inputSystem.capture(!value);
+    ui.querySelector('#pause-preview')?.setAttribute('aria-label',value?'Reanudar partida':'Pausar partida');
+    ui.querySelector('#pause-preview')?.setAttribute('aria-pressed',String(value));
+    if(value){this.clock.pause(this.lastNow);this.pauseSystem.set(true);this.hud.paused(()=>this.setPaused(false),()=>this.scene.start('Menu'),(music,effects)=>this.audioSystem.volume(music,effects));}
+    else{this.lastNow=performance.now();this.clock.resume(this.lastNow);this.pauseSystem.set(false);this.audioSystem.play('resume');this.hud.clearOverlay();ui.querySelector<HTMLButtonElement>('#pause-preview')?.focus();}
+  }
+  private finish(): void {
+    if(this.ended)return;this.ended=true;
+    this.flow.finish(freezeResult(this.score,this.mission,this.clock.elapsed,this.seed,{powerUpsUsed:this.powers.used,protectedHits:this.powers.protectedHits,events:this.roundEvents.history}));this.phaseElapsed=0;
+    this.powers.clear();this.roundEvents.clear();this.powerHUD.clear();this.movement.velocity=0;
+    this.inputSystem.capture(false);
+    ui.querySelectorAll<HTMLButtonElement>('.touch-controls button').forEach(button=>{button.disabled=true;});
+    this.inputSystem.clear();this.pool.forEach(item=>item.release());this.audioSystem.finishRound();this.audioSystem.play('finish');
+    this.learning.clear();
+    phaseBanner('¡Tiempo!','Cada requisito cuenta. Revisemos tu expediente.',this.mission.name);
+    const home=document.createElement('button');home.id='post-home';home.className='secondary-arcade post-home';home.textContent='SALIR DE LA MISIÓN';home.addEventListener('click',()=>this.scene.start('Menu'));ui.append(home);
+    this.tweens.add({targets:this.player.sprite,x:430,duration:preferences.reducedMotion?0:240});
+    this.player.request('tired-idle',true);
+  }
+  private enter(state:MissionState,title:string,message:string,animation?:Parameters<HormigonAnimationController['request']>[0]):void{
+    if(!this.flow.advance(state))return;this.phaseElapsed=0;phaseBanner(title,message,this.mission.name);
+    emitMission(this,{type:'transition',state});
+    if(animation)this.player.request(animation,true);
+  }
+  private postRound(delta:number):void{
+    this.phaseElapsed+=delta;
+    switch(this.flow.state){
+      case 'ROUND_FINISHED':if(this.phaseElapsed>=900){if(this.flow.result!.complete){this.enter('REQUIREMENT_VALIDATION','Revisamos los antecedentes','Profesionales, experiencia, capacidad económica y documentación.','review-documents');this.audioSystem.play('review');}else this.enter('INCOMPLETE_RESULT','¡Vamos por los requisitos que faltan!','Cada intento te acerca a la próxima gran obra.','encourage');}break;
+      case 'REQUIREMENT_VALIDATION':
+        if(this.phaseElapsed>=1000&&!this.stampStarted){this.stampStarted=true;this.player.request('approval-stamp',true);}
+        if(this.phaseElapsed>=1500&&!this.stampContact){this.stampContact=true;this.audioSystem.play('stamp');emitMission(this,{type:'stamp-contact',x:430,y:880});this.effects.collect(430,880,'¡EXPEDIENTE COMPLETO!');}
+        if(this.phaseElapsed>=2000)this.enter('REGISTRATION_APPROVED','¡Inscripción simulada aprobada!','El Registro verificó los antecedentes. Esto permite participar; no adjudica contratos.');break;
+      case 'REGISTRATION_APPROVED':if(this.phaseElapsed>=800)this.enter('SIMULATED_AWARD','Ahora, una adjudicación independiente','En esta misión simulamos otro proceso que selecciona al equipo para ejecutar la obra.');break;
+      case 'SIMULATED_AWARD':if(this.phaseElapsed>=900){
+        this.enter('CONSTRUCTION','¡Manos a la obra!','Preparamos el terreno.','start-construction');
+        this.build=new ConstructionSystem(this.flow,this.mission,stage=>{
+          this.world.view.stage=stage;const final=stage===this.mission.timeline.at(-1)!.stage;this.audioSystem.play(final?'inauguration':'install');
+          this.audioSystem.play(stage===1?'dig':stage<5?'hoist':'engine');
+          emitMission(this,{type:'component-contact',stage,x:1180,y:this.world.view.roadY});
+          this.effects.construct(1180,this.world.view.roadY);this.effects.collect(1180,this.world.view.roadY,final?'¡CONEXIÓN COMPLETA!':'¡EN SU LUGAR!');
+        });this.audioSystem.transition('construction');this.audioSystem.play('engine');
+      }break;
+      case 'CONSTRUCTION':
+        this.build!.update(delta);this.world.construction(this.build!.elapsed);phaseBanner(this.build!.label,'Construcción acelerada de la misión · simulación educativa',this.mission.name);
+        if(this.build!.elapsed>1000&&this.build!.elapsed<this.mission.timeline.at(-1)!.at)this.player.request('watch-construction',true);
+        if(this.build!.elapsed>=this.mission.timeline.at(-1)!.at)this.player.request('clap',true);
+        if(this.build!.done){this.enter('VICTORY',`¡${this.mission.name}!`,'¡Lo logramos gracias al trabajo en equipo!','mission-complete');this.audioSystem.transition('victory');this.audioSystem.play('inauguration');this.effects.inaugurate();this.effects.collect(1180,600,'¡LO LOGRAMOS!');}break;
+      case 'VICTORY':this.world.construction(this.mission.constructionDuration+this.phaseElapsed);if(this.phaseElapsed>=this.mission.celebrationDuration)this.showResults();break;
+      case 'INCOMPLETE_RESULT':if(this.phaseElapsed>=1100)this.showResults();break;
+      case 'RESULTS':if(this.flow.result!.complete)this.world.construction(this.mission.constructionDuration+this.mission.celebrationDuration+this.phaseElapsed);break;
+    }
+  }
+  private showResults():void{
+    if(!this.flow.advance('RESULTS'))return;this.phaseElapsed=0;
+    const progress=progression().record(this.flow.result!,this.difficulty);if(progress.newRecord)this.audioSystem.play('record');
+    results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked});
+    this.player.request(this.flow.result!.complete?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);this.audioSystem.transition('results');
+  }
+  private snapshot(): unknown {
+    return {shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
+  }
+  private cleanup(): void {
+    this.receipts?.destroy();this.receipts=undefined;ui.classList.remove('bridge42-playing');
+    this.flow.cancel();this.build?.cancel();this.tweens.killAll();ui.querySelectorAll('.requirement-flight').forEach(node=>{node.getAnimations().forEach(animation=>animation.cancel());node.remove();});
+    window.removeEventListener('blur',this.onBlur);document.removeEventListener('visibilitychange',this.onVisibility);
+    this.learning.clear();this.pauseSystem.destroy();this.inputSystem.destroy();this.audioSystem.destroy();this.effects.destroy();this.player.destroy();this.powerHUD.destroy();this.powers.clear();this.roundEvents.clear();
+    delete (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__;
+  }
+}

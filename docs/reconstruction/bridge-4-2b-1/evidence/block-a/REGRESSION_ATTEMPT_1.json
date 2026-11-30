@@ -1,0 +1,559 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\playwright.config.ts",
+    "rootDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node tests/server.mjs",
+      "url": "http://127.0.0.1:4173/mopzania/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "education42b1.spec.ts",
+      "file": "education42b1.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "first play teaches the same objects and uses actual controls and capture in practice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20723,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:07.319Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b91cbfad33fbed0350a2-fd43e67f5f6868f57231",
+          "file": "education42b1.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "skip starts the game, Escape returns to menu, and manual instructions remain accessible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7823,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:28.223Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b91cbfad33fbed0350a2-36a75224f76547d812f5",
+          "file": "education42b1.spec.ts",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "menu42a.spec.ts",
+      "file": "menu42a.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "menú de producción con recursos independientes, sin red externa ni música antigua",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4554,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:36.099Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-568166810d43aa6143c6",
+          "file": "menu42a.spec.ts",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "FIT, escala y capturas reales en tres resoluciones y otras proporciones",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6383,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:40.676Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-0ad1b9e9a3bd800fd80f",
+          "file": "menu42a.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "teclado, instrucciones, selección de obras, foco y créditos de la pista",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5742,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:47.070Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-08458badf32cee45c2a6",
+          "file": "menu42a.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "audio real desbloqueado por gesto; encendido, apagado y persistencia",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7343,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:54:52.827Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-3f3680ffa863c106ccee",
+          "file": "menu42a.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "secuencias completas, escala fija, entrada breve y movimiento reducido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 40000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19176,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:55:00.184Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-c529a6deffb8dd28762e",
+          "file": "menu42a.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "veinte regresos al menú sin acumulación de texturas, animaciones o música",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 48496,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:55:19.383Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-cb4a137cd46aed46f66b",
+          "file": "menu42a.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "Jugar, controles y pausa de la partida conservados; regreso al nuevo menú",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14366,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:56:07.888Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-c155a7448cbd310358a1",
+          "file": "menu42a.spec.ts",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "entrada táctil real sobre botones y sonido",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30001,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\menu42a.spec.ts",
+                        "column": 395,
+                        "line": 72
+                      },
+                      "message": "Error: locator.tap: Test ended.\nCall log:\n\u001b[2m  - waiting for locator('#understood')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"understood\" class=\"tutorial-skip\">CERRAR</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <header>…</header> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <header>…</header> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    53 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <header>…</header> intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n  70 |\n  71 | test('entrada táctil real sobre botones y sonido',async({browser})=>{\n> 72 |  const context=await browser.newContext({viewport:{width:1280,height:720},hasTouch:true,isMobile:true});const page=await context.newPage();try{await open(page);await page.locator('#sound').tap();await expect(page.locator('#sound')).toHaveAttribute('aria-pressed','true');await page.locator('#how-to').tap();await expect(page.getByRole('dialog')).toBeVisible();await page.locator('#understood').tap();await page.locator('#choose-work').tap();await expect(page.locator('#ui')).toHaveAttribute('data-screen','mission-selection');await page.locator('#selection-home').tap();await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');}finally{await context.close();}\n     |                                                                                                                                                                                                                                                                                                                                                                                                           ^\n  73 | });\n  74 |\n  75 | test('pista ausente permite seguir jugando con efectos; no bloquea el menú',async({page})=>{\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\menu42a.spec.ts:72:395"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:56:22.267Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\test-results\\menu42a-entrada-táctil-real-sobre-botones-y-sonido\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\test-results\\menu42a-entrada-táctil-real-sobre-botones-y-sonido\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-964baf6bcb6b0a5cc072",
+          "file": "menu42a.spec.ts",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "pista ausente permite seguir jugando con efectos; no bloquea el menú",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5980,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:57:01.184Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-9c509d5b73b10711aaa6",
+          "file": "menu42a.spec.ts",
+          "line": 75,
+          "column": 1
+        },
+        {
+          "title": "arte obligatorio ausente muestra error y permite reintentar la carga",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7672,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:57:07.359Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-82419277bfbc183fa085",
+          "file": "menu42a.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "el espacio de música acepta un OGG local desde la configuración editable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T23:57:15.042Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7fc210051b6a83c2c83f-57f87e5604dce351e252",
+          "file": "menu42a.spec.ts",
+          "line": 85,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T23:54:05.290Z",
+    "duration": 193364.18999999997,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

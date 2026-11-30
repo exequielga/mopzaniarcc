@@ -1,0 +1,17 @@
+{
+  "prompts": [
+    {
+      "key": "b1DFoundationAnchor",
+      "prompt": "FIRST IMAGE is the edit target and EXACT geometric authority: the final master bridge in its original1672x941 landscape. SECOND IMAGE is ONLY a reference for the same parked truck and full excavator on the right soil. Preserve camera, original approach endpoints, trees, mountains, riverbanks and landscape. Return ONE COMPLETE full scene, no panels, labels, people, mascot, HUD or objects. Add the same complete grounded yellow excavator and parked yellow truck from reference2 at their same positions/scale, no traffic. Represent ONLY completed foundations, before piers. Carefully REMOVE the roadway bridge span, asphalt/deck/girders/guardrails, pier caps and vertical pier SHAFTS, restoring the original river visible behind those removed structures. KEEP THE TWO LOW RECTANGULAR FOOTING BASES from image1 EXACTLY where they are, same shapes, width, depth and projected perspective. Do not move, widen, rotate or replace those existing two concrete footing bases. Keep the two original bank abutment walls/road ends in place. No timber cofferdams, stakes, circular foundations or new big pits. Only the SAME two low concrete bases sit in the water, in the precise original master locations. Machine arm has finished its soil scoop. Bright professional cartoon, coherent shadows/reflections. This is the foundation milestone of the same bridge, NOT a different new bridge design."
+    },
+    {
+      "key": "b1DPierAnchor",
+      "prompt": "FIRST IMAGE is the edit target and EXACT geometric authority: the final master bridge in its original1672x941 landscape. SECOND IMAGE is ONLY a reference for the same parked truck and full excavator on the right soil. Preserve camera, original approach endpoints, trees, mountains, riverbanks and landscape. Return ONE COMPLETE full scene, no panels, labels, people, mascot, HUD or objects. Add the same complete grounded yellow excavator and parked yellow truck from reference2 at their same positions/scale, no traffic. Represent the milestone with TWO COMPLETE CONCRETE PIERS and their footing bases and pier caps, before girders/deck. Carefully REMOVE ONLY the horizontal girder/deck/asphalt span and all bridge railings from image1, restoring river/landscape visible in the gaps. KEEP the two full vertical pier shafts, their caps and their bottom footing bases EXACTLY AS DRAWN in image1: identical positions, widths, heights, perspective and connections. Keep bank abutment walls/original road ends in place. No new pier, no shifting/resizing of existing supports, no girders bridging the gaps, no deck or final asphalt over the river. Add only subtle construction dust on right soil and the complete same excavator/truck. This must clearly be the very same master bridge in an earlier state, fixed structural geometry."
+    }
+  ],
+  "sources": [
+    "art-source/bridge42b1/cinema/key-01-foundations.png",
+    "art-source/bridge42b1/cinema/key-02-piers.png"
+  ],
+  "review": "Native full-scene reverse edits from final master preserve two actual concrete base/pier locations and bank endpoints. Inspect in contact/sequence before integrating. Earlier pair02 remains rejected; do not assemble old sprites."
+}

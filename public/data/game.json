@@ -1,0 +1,20 @@
+{
+  "duration": 60,
+  "spawnStartMs": 950,
+  "spawnEndMs": 480,
+  "fallSpeedStart": 170,
+  "fallSpeedEnd": 330,
+  "playerSpeed": 620,
+  "targets": {
+    "profesionales": 2,
+    "documentos": 2,
+    "experiencia": 2,
+    "recursos": 2
+  },
+  "points": 100,
+  "bonusPoints": 200,
+  "comboMax": 5,
+  "badProbability": 0.23,
+  "bonusProbability": 0.07,
+  "idleResetSeconds": 25
+}

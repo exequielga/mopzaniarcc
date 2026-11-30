@@ -1,0 +1,16 @@
+{
+  "existingRuntimeFilesChanged": [
+    "src/scenes/Menu.ts",
+    "src/scenes/Preload.ts"
+  ],
+  "protectedRuntimeFilesUnchanged": 508,
+  "gameSceneUnchanged": true,
+  "pauseUnchanged": true,
+  "gameplayPublicAssetsUnchanged": true,
+  "newMenuFrames": 92,
+  "uniqueFramePixelHashes": 92,
+  "menuAtlasBytes": 6148192,
+  "menuAtlasDecodedRGBABytes": 60030976,
+  "musicSha256": "a5bb345c23849ad0786aa0bc5157a9f2d4039660fe00282e55754d475f36dc14",
+  "originalMusicSourceMatches": true
+}

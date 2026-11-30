@@ -1,0 +1,142 @@
+[
+  {
+    "path": "PROMPT_CODEX.md",
+    "sha256": "1cfd51674e8a87efc4d09d6ef2e919ad0d37d0bb030b9024ad8d77c8e50b5cc1"
+  },
+  {
+    "path": "PROMPT_MAESTRO_REFERENCIA.md",
+    "sha256": "d75525636d94053c24c1021b0acf1cbe379cbeff6a0081cf635256ddfc5f6a85"
+  },
+  {
+    "path": "referencias/interfaz.png",
+    "sha256": "71eaa493a7935c1f084e6a34300ac0835e80954730248fe5412eb01579eb4fba"
+  },
+  {
+    "path": "referencias/tablero_conceptual.png",
+    "sha256": "eb68cdfa26784e731ecb47e106b992437b9ce76955876d801c1482b79e67d9c0"
+  },
+  {
+    "path": "referencias/hormigon_frontal.png",
+    "sha256": "97e73296e299a8168dc8c8359a0979d0ad1191c01e42e69f1b89807c70493f3c"
+  },
+  {
+    "path": "referencias/hormigon_pala.png",
+    "sha256": "ccd073f53c20a442910342f721730c91658accbfdff132731a7dc8511e58fcd6"
+  },
+  {
+    "path": "referencias/lamina_recursos.png",
+    "sha256": "5866c9aa5714f73d95f7910e3a98ace21b736a6c56b24543406abd309bf20c41"
+  },
+  {
+    "path": "docs/GDD.md",
+    "sha256": "030ea9ed173b66bd547ada24691435cebdb16b40d48f5cd2361db13df4272530"
+  },
+  {
+    "path": "docs/PLAN_FASES.md",
+    "sha256": "f303482be50f70a655decabaef68c9bc0e7868c0fccdc360b1287916184a9448"
+  },
+  {
+    "path": "docs/ACEPTACION.md",
+    "sha256": "93577d463989562e05ade0bc828c9e3c82b130f57026ddcac4230af241a95bfd"
+  },
+  {
+    "path": "public/data/game.json",
+    "sha256": "5dda2b7f6cd3fca51ae8cace31dc633ac89dccad96f23bb6d166a410e77f00d9"
+  },
+  {
+    "path": "public/assets/escenario/fondo.svg",
+    "sha256": "f5981dac0d0ef39207b7a7a07680e1013d60249c85e374111e89a2755c31c9c5"
+  },
+  {
+    "path": "public/assets/escenario/puente_2.svg",
+    "sha256": "a1be2d3d2a69a6d2aaff8ee0204ea5541da6222d48c3272672d78aa4136881b9"
+  },
+  {
+    "path": "public/assets/escenario/puente_4.svg",
+    "sha256": "5eee631232158b9dcfd6cc6d0bfe4b90f799806687aa47ee152ad083fe9c6718"
+  },
+  {
+    "path": "public/assets/escenario/puente_0.svg",
+    "sha256": "73dfb672c6a50f9f0f7dbcb12b84c2e96c113adbab86bc3bfefbd3044d777847"
+  },
+  {
+    "path": "public/assets/escenario/puente_1.svg",
+    "sha256": "2020ba0060f1cdfd893100087d7a0743bac75bd45bf1a8709bef661b7ca9e223"
+  },
+  {
+    "path": "public/assets/escenario/puente_5.svg",
+    "sha256": "d005169ff9c17bbdf47626e245c4296ce77cf7f8e88bbec1c0d48a0a8f6f5d36"
+  },
+  {
+    "path": "public/assets/escenario/puente_3.svg",
+    "sha256": "c432c00de7338bbc8abe521bfc87a725009fdf9757fdd23ce7aa4be27d366280"
+  },
+  {
+    "path": "public/assets/audio/error.wav",
+    "sha256": "9f6fe5a5766772ee1a5d09ff3a7a68f8e18e0325eb358fb8f2aa52cad4cf929e"
+  },
+  {
+    "path": "public/assets/audio/victoria.wav",
+    "sha256": "0e915c014cb017e9f8c9ed6142bc2912ae37154f0f7693040ede63321e40e346"
+  },
+  {
+    "path": "public/assets/audio/acierto.wav",
+    "sha256": "e6d9e1fec42fbc9a2fcf22e001e842f2e66092023a4ce2eeea1c4b43773b8117"
+  },
+  {
+    "path": "public/assets/audio/inicio.wav",
+    "sha256": "7d574476c059c4228a080b0f0f8d11122a7f9f74a66e87e5c0935991bc5e8037"
+  },
+  {
+    "path": "public/assets/audio/combo.wav",
+    "sha256": "06725d96f3766d303e0a9756829870ac325e4da165c481a019654ad26a4bb102"
+  },
+  {
+    "path": "public/assets/audio/sello.wav",
+    "sha256": "581a031f16e7d417538b26aca5ac4d2d4634732de241d65d0b8485f6ddfc9add"
+  },
+  {
+    "path": "public/assets/objetos/bonus.svg",
+    "sha256": "873977f8b5b182b1fb2ae37b53a99089cb1ff2e55fc566a48fc466f3a7f10607"
+  },
+  {
+    "path": "public/assets/objetos/banana.svg",
+    "sha256": "d7d0d253ef26fef95055b8ff486f6c6e83f8a91bd7d672e8b8163f97888f5cca"
+  },
+  {
+    "path": "public/assets/objetos/pez.svg",
+    "sha256": "794f5897c5bf56d14fa5a0c001831319d349e5501f871d050240b746749ea89f"
+  },
+  {
+    "path": "public/assets/objetos/experiencia.svg",
+    "sha256": "fdf1027eac594e20f001507f78ef4b44260cd277bacc7f6c19433fc1e657f903"
+  },
+  {
+    "path": "public/assets/objetos/calcetin.svg",
+    "sha256": "9e8fa808a61dd17ac3c04b02de0c7a1dc02caea53dd0b2784022764d8c1fab3f"
+  },
+  {
+    "path": "public/assets/objetos/profesionales.svg",
+    "sha256": "775a728d91fffddf5ec9ec8875b40662d0615c6bf5bec079828418aad450e5ee"
+  },
+  {
+    "path": "public/assets/objetos/documentos.svg",
+    "sha256": "dd43a3ac9a89536cc0389a60b570b665cd38b16b1752e388d66ca8bb0f05e30d"
+  },
+  {
+    "path": "public/assets/objetos/recursos.svg",
+    "sha256": "3efeabb207da9afc9e6d9376d85b072947728cbd290ff0d5c2422abdd63c6cec"
+  },
+  {
+    "path": "public/assets/personaje/hormigon_frontal.png",
+    "sha256": "0fd858f6c9bcba2ce662f95a9d8bec9360d7c456787401f41cd18c22ba565a13"
+  },
+  {
+    "path": "public/assets/personaje/hormigon_pala.png",
+    "sha256": "7502da3cef866f86c2449df63a2dcfa666ffad98921378641b19d54f4034c28a"
+  },
+  {
+    "path": "public/assets/ui/canasto.svg",
+    "sha256": "958e7f078fee306bf293853f58e5a5701cd91edb9f527ca15efcc20d3a453d3c"
+  }
+]

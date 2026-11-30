@@ -1,0 +1,266 @@
+[
+  {
+    "kind": "profesionales",
+    "source": "art-source/bridge42b1/requirements.png",
+    "nativeSheetSize": [
+      1312,
+      1199
+    ],
+    "sourceCrop": [
+      74,
+      111,
+      623,
+      507
+    ],
+    "sourcePaintedBounds": [
+      75,
+      112,
+      619,
+      506
+    ],
+    "path": "assets/bridge42b1/items/profesionales.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      10,
+      52,
+      310,
+      268
+    ],
+    "sha256": "3db155da454e9912d6960198a46d432524cd818b6d3fbd6677e88a9e9f928ce8",
+    "sourceSHA256": "340df0369197519dd98f19ee0dacaacc3f3aefa0e2693e5bf3a1eaf739e8fcbc"
+  },
+  {
+    "kind": "experiencia",
+    "source": "art-source/bridge42b1/requirements.png",
+    "nativeSheetSize": [
+      1312,
+      1199
+    ],
+    "sourceCrop": [
+      709,
+      69,
+      1264,
+      539
+    ],
+    "sourcePaintedBounds": [
+      710,
+      70,
+      1262,
+      539
+    ],
+    "path": "assets/bridge42b1/items/experiencia.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      10,
+      33,
+      310,
+      287
+    ],
+    "sha256": "ffee69cedd2b60184bab7dc792b6557ecdafc82a04770597860f63a6401c85ed",
+    "sourceSHA256": "340df0369197519dd98f19ee0dacaacc3f3aefa0e2693e5bf3a1eaf739e8fcbc"
+  },
+  {
+    "kind": "recursos",
+    "source": "art-source/bridge42b1/requirements.png",
+    "nativeSheetSize": [
+      1312,
+      1199
+    ],
+    "sourceCrop": [
+      63,
+      672,
+      641,
+      1126
+    ],
+    "sourcePaintedBounds": [
+      63,
+      673,
+      639,
+      1125
+    ],
+    "path": "assets/bridge42b1/items/recursos.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      10,
+      42,
+      310,
+      278
+    ],
+    "sha256": "a3d68b2c2441d505b78b7dd305a91d16c8617e630e1b379e42b0a6a0743b62f4",
+    "sourceSHA256": "340df0369197519dd98f19ee0dacaacc3f3aefa0e2693e5bf3a1eaf739e8fcbc"
+  },
+  {
+    "kind": "documentos",
+    "source": "art-source/bridge42b1/requirements.png",
+    "nativeSheetSize": [
+      1312,
+      1199
+    ],
+    "sourceCrop": [
+      726,
+      623,
+      1231,
+      1132
+    ],
+    "sourcePaintedBounds": [
+      727,
+      624,
+      1229,
+      1131
+    ],
+    "path": "assets/bridge42b1/items/documentos.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      11,
+      10,
+      309,
+      310
+    ],
+    "sha256": "48501320c832ae453993669fe1e62fc3ffca2f6518948678cee6f85220f2d90b",
+    "sourceSHA256": "340df0369197519dd98f19ee0dacaacc3f3aefa0e2693e5bf3a1eaf739e8fcbc"
+  },
+  {
+    "kind": "banana",
+    "source": "art-source/bridge42b1/distractors.png",
+    "nativeSheetSize": [
+      1262,
+      1246
+    ],
+    "sourceCrop": [
+      42,
+      77,
+      620,
+      586
+    ],
+    "sourcePaintedBounds": [
+      43,
+      78,
+      619,
+      585
+    ],
+    "path": "assets/bridge42b1/items/banana.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      10,
+      28,
+      310,
+      292
+    ],
+    "sha256": "4222ed9ab098dc3717d8d1bc10f9f0f769eeffcff92896a95a6fc789779622db",
+    "sourceSHA256": "a07ec927999e147225452e133c7e8ffc96e2223c6f067171d2cfc24e0b6630f3"
+  },
+  {
+    "kind": "calcetin",
+    "source": "art-source/bridge42b1/distractors.png",
+    "nativeSheetSize": [
+      1262,
+      1246
+    ],
+    "sourceCrop": [
+      702,
+      81,
+      1199,
+      590
+    ],
+    "sourcePaintedBounds": [
+      703,
+      82,
+      1198,
+      590
+    ],
+    "path": "assets/bridge42b1/items/calcetin.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      13,
+      10,
+      306,
+      310
+    ],
+    "sha256": "bf5dc573cbfe515d9086aa4b53a0df8cf44578861fbe9c0e935038d51718f232",
+    "sourceSHA256": "a07ec927999e147225452e133c7e8ffc96e2223c6f067171d2cfc24e0b6630f3"
+  },
+  {
+    "kind": "lata",
+    "source": "art-source/bridge42b1/distractors.png",
+    "nativeSheetSize": [
+      1262,
+      1246
+    ],
+    "sourceCrop": [
+      135,
+      658,
+      524,
+      1197
+    ],
+    "sourcePaintedBounds": [
+      136,
+      659,
+      523,
+      1196
+    ],
+    "path": "assets/bridge42b1/items/lata.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      51,
+      10,
+      268,
+      310
+    ],
+    "sha256": "3def9329e80353323ef7a2e4fc90d0af5e4f7f1ccfcae1807b36b8effcb7a39d",
+    "sourceSHA256": "a07ec927999e147225452e133c7e8ffc96e2223c6f067171d2cfc24e0b6630f3"
+  },
+  {
+    "kind": "pez",
+    "source": "art-source/bridge42b1/distractors.png",
+    "nativeSheetSize": [
+      1262,
+      1246
+    ],
+    "sourceCrop": [
+      632,
+      714,
+      1218,
+      1152
+    ],
+    "sourcePaintedBounds": [
+      633,
+      715,
+      1217,
+      1152
+    ],
+    "path": "assets/bridge42b1/items/pez.webp",
+    "encodedSize": [
+      320,
+      320
+    ],
+    "visibleBounds": [
+      10,
+      48,
+      310,
+      272
+    ],
+    "sha256": "e17e7a66f5ce5f583f84924e2dfe7beefa6eaedd04b39a582b6c5a5bb2eb90b7",
+    "sourceSHA256": "a07ec927999e147225452e133c7e8ffc96e2223c6f067171d2cfc24e0b6630f3"
+  }
+]

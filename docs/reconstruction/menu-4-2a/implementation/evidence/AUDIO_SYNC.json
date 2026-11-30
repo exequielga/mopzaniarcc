@@ -1,0 +1,57 @@
+{
+  "method": "First visible golden SONIDO-on frame aligned to the contemporaneous audio-playing event and recorder start. Stream copy, no video cuts or speed changes; audio outside the visual capture interval is omitted. Complete raw streams retained.",
+  "firstOn": {
+    "lower": 3.6724160156249996,
+    "upper": 3.6802275390625,
+    "samples": [
+      {
+        "time": 8,
+        "redMinusBlue": 228.0125
+      },
+      {
+        "time": 4.0005,
+        "redMinusBlue": 225.275
+      },
+      {
+        "time": 2.00075,
+        "redMinusBlue": -142.95
+      },
+      {
+        "time": 3.000625,
+        "redMinusBlue": -142.95
+      },
+      {
+        "time": 3.5005625,
+        "redMinusBlue": 43.6
+      },
+      {
+        "time": 3.75053125,
+        "redMinusBlue": 226.8875
+      },
+      {
+        "time": 3.625546875,
+        "redMinusBlue": 43.825
+      },
+      {
+        "time": 3.6880390624999997,
+        "redMinusBlue": 218.45
+      },
+      {
+        "time": 3.6567929687499996,
+        "redMinusBlue": 44.05
+      },
+      {
+        "time": 3.6724160156249996,
+        "redMinusBlue": 44.05
+      },
+      {
+        "time": 3.6802275390625,
+        "redMinusBlue": 218.45
+      }
+    ],
+    "precisionSeconds": 0.04
+  },
+  "originalOffsetSeconds": 3.375,
+  "correctedOffsetSeconds": 3.6702275390625,
+  "uncertainty": "Start marker precision: one 25 fps video frame plus event scheduling. Independent captures may drift; not hardware sample timecode."
+}

@@ -1,0 +1,7107 @@
+{
+  "method": "Width of the largest connected orange face envelope in the upper 67% of drawn alpha bounds, measured in logical pixels; not anatomical or artistic approval.",
+  "frames": [
+    {
+      "key": "idle-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        44,
+        284,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        181.0,
+        263
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8624aa5f788c2cd54a6804b0f4057eeb435c33b6884bde64023787462d49c6b0"
+    },
+    {
+      "key": "idle-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        58,
+        282,
+        492
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        183.5,
+        267
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "9673e83c17fd11b11a7d855b2ad64ded9488eb82795a7c7ab8203415461c6808"
+    },
+    {
+      "key": "idle-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        58,
+        279,
+        492
+      ],
+      "faceSpan": 169,
+      "faceAnchor": [
+        184.5,
+        266
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "10e98998c32aab2db2d5bcafaaed1bffaaea23732644519a72bc95dcc3ff7a24"
+    },
+    {
+      "key": "idle-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        44,
+        70,
+        276,
+        492
+      ],
+      "faceSpan": 161,
+      "faceAnchor": [
+        185.5,
+        269
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ed0ce30da746e71e22d8b17df8ebe49c704b72b205c69c9c8f59bb165232e5ba"
+    },
+    {
+      "key": "idle-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        43,
+        69,
+        277,
+        492
+      ],
+      "faceSpan": 167,
+      "faceAnchor": [
+        183.5,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "962d440c0de0c4a86e30a2e712687ed830f4cea7401866f4b94148437fb81662"
+    },
+    {
+      "key": "idle-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        66,
+        281,
+        492
+      ],
+      "faceSpan": 174,
+      "faceAnchor": [
+        184.0,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "afe384aad5ef9758425a5a9f27e05aed7ccd4e7c30b2163e4c7526b97f46541b"
+    },
+    {
+      "key": "idle-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        51,
+        286,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        183.5,
+        265
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2b547151cb0f1c6c07ade08f0033fce3f756b2e7c58c4c5839edf13e74809b2d"
+    },
+    {
+      "key": "idle-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        45,
+        284,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        266
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "fd6fbb533a2fbf38da1f5930588ea91763babf2b306a10def511fc6f82b2951f"
+    },
+    {
+      "key": "blink-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        89,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        296
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f532294b6de886755f866d0128d49fb5df7b96422df8800b1e6fe3d71c11b70c"
+    },
+    {
+      "key": "blink-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        90,
+        281,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        181.0,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f672d89a4742907a0bdcbfc4170f82f6d910108f8ca79008c1c1832ca4b13fc8"
+    },
+    {
+      "key": "blink-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        91,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7779bfc7dc168181e39f3358dbc43ce620ae3cdfa7a2e57f6b0862220007c089"
+    },
+    {
+      "key": "blink-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        88,
+        280,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        180.0,
+        296
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e755e9f70f05777f0ed01a9e0fa9c774051bb0054fc423a0cef0abc7facbba9a"
+    },
+    {
+      "key": "run-start-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        67,
+        287,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        293
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ade02b60494b4b6a5ab8918a196098f5ca42b8518a903b07843f0c706d57c6d1"
+    },
+    {
+      "key": "run-start-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        81,
+        286,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        302
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6fefe298f15eefdad8bc70eaf94d8b99c85c2970ed4b31008b615922ca3e25b1"
+    },
+    {
+      "key": "run-start-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        82,
+        285,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        180.0,
+        303
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3e3a148d6deac2921a4a9dc02e308f6dfc7197cd803e787e1fc97fb563b033d9"
+    },
+    {
+      "key": "run-start-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        73,
+        285,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        179.5,
+        296
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "cb1da69c50ca5b70c9ac8086a89bffc7f92953f7e623ef02527a480f3077892a"
+    },
+    {
+      "key": "run-start-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        83,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        305
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "86cd0df6579c1de47fc4a85e31d0c7dc700b7c795220fd34d51c4b295015a417"
+    },
+    {
+      "key": "run-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        30,
+        279,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        175.0,
+        269
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c9687964dfda4b2288835fe48eaf607cd36088a8b634a905cc1c9c86f12486fe"
+    },
+    {
+      "key": "run-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        41,
+        281,
+        492
+      ],
+      "faceSpan": 181,
+      "faceAnchor": [
+        178.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4257fdcf89624284f85596208abd029030ff9e6b565a9cf3e426d5386a3807a7"
+    },
+    {
+      "key": "run-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        47,
+        79,
+        273,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        176.0,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "866419fdfa1f4eed157bd46eb2835ae2aa17306098b6acbc546a425fe044b58c"
+    },
+    {
+      "key": "run-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        52,
+        93,
+        268,
+        492
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        171.0,
+        300
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f9334ea86c83aa30f20511c8ecd1d9f899852bbde04dc886091f3a2472379125"
+    },
+    {
+      "key": "run-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        49,
+        82,
+        271,
+        492
+      ],
+      "faceSpan": 173,
+      "faceAnchor": [
+        170.5,
+        285
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "47bf6ac9ddf11bd6b09431b59203e80d0f488ffdae3095478c000a7a027faf5f"
+    },
+    {
+      "key": "run-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        43,
+        63,
+        277,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        174.0,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1e7fe05ae4bb6f8d20a5a429cd19c230a153d89851a4ea4ab1113fdabd83f264"
+    },
+    {
+      "key": "run-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        53,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        176.5,
+        273
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b0a628d22a631adaa146afaf7e582efba5c6008a351620280756650d6db1babb"
+    },
+    {
+      "key": "run-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        44,
+        282,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        175.5,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ae279642ebd4638d0c26cc7ced2ed80eca88f6b077fd01a9d3bb62400d5b044c"
+    },
+    {
+      "key": "run-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        35,
+        279,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4f5e454ab58cde6bb49a2bc73b51fe9851fc5a90bcb63532945e271d6b97e26e"
+    },
+    {
+      "key": "run-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        44,
+        285,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5e9bb45295e5a0b1f86e5e51fb3a883d25a92cd443a6a7cce82bacb8145f6123"
+    },
+    {
+      "key": "run-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        41,
+        286,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6a450154a2336e2f75c797da345626deb31f09ca56f8753df80ba8ae37abeba2"
+    },
+    {
+      "key": "run-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        44,
+        279,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "99a0872222aa15e8fd32e408ef02af944d858abd451938dac8d2daf9289be3cc"
+    },
+    {
+      "key": "run-stop-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        84,
+        287,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        184.0,
+        298
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0b7edf1f074b18db0b819f46817d390f332b94680bd41b6b194ae69055ae299c"
+    },
+    {
+      "key": "run-stop-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        80,
+        288,
+        492
+      ],
+      "faceSpan": 180,
+      "faceAnchor": [
+        184.0,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "20d4afad9ce13993864886df7b48054167206b22037e3700ab020b3fe1dfa983"
+    },
+    {
+      "key": "run-stop-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        75,
+        289,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        183.5,
+        293
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7558f367da0f5b9b5b0b4e0cd18680123827207a5643791688944aed961c55f5"
+    },
+    {
+      "key": "run-stop-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        77,
+        287,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        296
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8b781f47eca6354f3a97bdd9b8b31a6ae7c1368ee414ae18ca0e6278f975bda5"
+    },
+    {
+      "key": "run-stop-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        73,
+        287,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        290
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a00acd1757dfbcfe458996404763cdbb67af21e7e4b099028d97551f0a3e3db7"
+    },
+    {
+      "key": "turn-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        74,
+        286,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5a429fa95f95a13696ce2b63f21bdd841a6fd2add0724d02a4485888e0515552"
+    },
+    {
+      "key": "turn-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        64,
+        283,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        176.0,
+        284
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8161ff7d8e4d93bc912ea46d5ad99e99a3b231592b5019c34458920fda600409"
+    },
+    {
+      "key": "turn-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        71,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "91cd3779544485baabc93f01a3b177c0bb3a677e50be60e60ce028453bda2e44"
+    },
+    {
+      "key": "turn-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        72,
+        283,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        177.5,
+        289
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e8928e717d1a0447ec65fce1b9a0b88f2d6b06a53308db8b3d06a361033a50a7"
+    },
+    {
+      "key": "turn-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        76,
+        279,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        171.5,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4c8df431ee83d486c04a7909bc042d3dc8cd0222a8331d66493b9aa5fe833930"
+    },
+    {
+      "key": "turn-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        75,
+        280,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        172.5,
+        297
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f99ea3c8900ccc56d8b5dbf552929097405005ac16cbcb386f06567efa52d917"
+    },
+    {
+      "key": "catch-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        56,
+        278,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        171.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "92f47e451216929b3567e244c8f2252c3afc577be234686eed79f67e05d74158"
+    },
+    {
+      "key": "catch-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        52,
+        279,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        172.0,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "861dfd3abc81cf052e0ba7db0543eb0f7054939eb312e6644ec63cd23ddbe186"
+    },
+    {
+      "key": "catch-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        51,
+        279,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        172.0,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4386b33a9e54cdf533e7bf30735178d6810bba1911153b5ca26344b7ecb5ed06"
+    },
+    {
+      "key": "catch-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        62,
+        279,
+        492
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        171.5,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4a0b10863962819314eb7fcd154bf24aa6f743ca3e5bae11c2a67dacdbe13e5b"
+    },
+    {
+      "key": "catch-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        54,
+        278,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        171.5,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "32e21446e772967ea382df9a6860496c7b2b3fdeb6eeef2f249b015ab9941bad"
+    },
+    {
+      "key": "catch-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        59,
+        280,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        172.0,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "84756984dbdb6eac2df0c32eff141127c40ede43c20982aa32787af90bb63fe8"
+    },
+    {
+      "key": "catch-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        66,
+        280,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        174.0,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c47606bd9e1ed4e38db3172268c9c3c483731611f2573179557a143b076b8563"
+    },
+    {
+      "key": "catch-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        70,
+        280,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        174.0,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "cc6541b0d62543aca8719ce1be37755fafb1b9cb54a405148ef93e02ea7dd92c"
+    },
+    {
+      "key": "bonus-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        67,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1ff2813feb917b12af67ee0693955609f42115cd6052d8728fc1cb448e915e05"
+    },
+    {
+      "key": "bonus-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        40,
+        74,
+        280,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        173.0,
+        289
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5c22d6c5898c69906f3037afbe00024c9352b723b004ba31012d795abcf90d3a"
+    },
+    {
+      "key": "bonus-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        61,
+        284,
+        492
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        176.5,
+        266
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e6edf539b1b3887358806c000fda64da552c9d3087e1dcc1c47bb5e66a601ef9"
+    },
+    {
+      "key": "bonus-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        54,
+        282,
+        488
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        176.0,
+        252
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7847cb9d8d7e0da230d78a70c1a5df68be1af1f46e15726270be7352de51be1b"
+    },
+    {
+      "key": "bonus-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        73,
+        282,
+        477
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        176.0,
+        265
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "052dbc3e1d6a66a6165e352af436f44dc47da459e005b6f4e2afd0309a8dcfc9"
+    },
+    {
+      "key": "bonus-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        68,
+        283,
+        487
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        175.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4e39ae226ba622beeaba8305eaa67b50536d93758d3e8adbe861ef4b4e917c6e"
+    },
+    {
+      "key": "bonus-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        74,
+        282,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        174.5,
+        268
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "40c4f5e729edb9d43d48f7e76cb0778214eea1c30fd07750bd8fde679732aca2"
+    },
+    {
+      "key": "bonus-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        76,
+        280,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        174.0,
+        282
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "517c2a0f2a46590b990e75ab473ab8dfd7ef451db880919bd86d421394ead27f"
+    },
+    {
+      "key": "bonus-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        81,
+        280,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        174.0,
+        282
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ed7fba2b251c372669aad1a5562318d730fabe79b4dc2062acf2611b9a056f3a"
+    },
+    {
+      "key": "bonus-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        82,
+        279,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        172.5,
+        282
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c170af2902c888a27293388c23be7e4e51898a55419cd4be8e8113d6aaab7c88"
+    },
+    {
+      "key": "hit-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        75,
+        282,
+        492
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        182.5,
+        289
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a5b8b7e95fd6addb4f052182d943881b5f44fc9eb91f3383c20780fb13323125"
+    },
+    {
+      "key": "hit-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        76,
+        281,
+        492
+      ],
+      "faceSpan": 174,
+      "faceAnchor": [
+        182.0,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5de7e42b88ba3b6f0426d5fdd841e9a75c3a43852e1b4cc1b27781d4f99ae7c5"
+    },
+    {
+      "key": "hit-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        44,
+        97,
+        275,
+        492
+      ],
+      "faceSpan": 169,
+      "faceAnchor": [
+        177.5,
+        309
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e50cd9e6e3b180a78e377d4f700015020ba7975cc9f27d9a8565214b8bcd89cc"
+    },
+    {
+      "key": "hit-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        92,
+        277,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        180.0,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a181ead3332c5f4087960d44eb549ddf40f77497d1508c7d09374febbc60a881"
+    },
+    {
+      "key": "hit-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        47,
+        96,
+        273,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        175.0,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6f66eb3f833e9a112a4d3cd665cf6e4779eb5c84dbf2ac4c8be9104a180395e4"
+    },
+    {
+      "key": "hit-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        45,
+        95,
+        275,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        178.0,
+        306
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b749e978bb3812fb6b3f84590555ba9196b8dcc869b4375aaaf1a807bf7e0426"
+    },
+    {
+      "key": "hit-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        90,
+        279,
+        492
+      ],
+      "faceSpan": 172,
+      "faceAnchor": [
+        181.0,
+        306
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b4996a1a638eb84223bf294b55783df32546b330272a8e441f9cf333a9c318d0"
+    },
+    {
+      "key": "hit-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        82,
+        284,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        183.0,
+        299
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3d427698a5babab80f260bccc01610c5b69ff2cee6b1b89e9667b08a1660430e"
+    },
+    {
+      "key": "hit-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        91,
+        282,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        182.0,
+        299
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2ebfb8ebeb9b4ac5c65eb2d71e4b67c4f424d647b0d7a9b4777cb30698b5f786"
+    },
+    {
+      "key": "hit-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        83,
+        284,
+        492
+      ],
+      "faceSpan": 177,
+      "faceAnchor": [
+        182.5,
+        290
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "827fd2b3a9bf3a930c62700196fee445777e1bf62bf19e48be1d3481135e4763"
+    },
+    {
+      "key": "recover-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        86,
+        284,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        183.0,
+        294
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8fbecb0bc8366d285d067490fb2c453b7e5d5ab6c84dfaac2acce38cd18364a2"
+    },
+    {
+      "key": "recover-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        86,
+        282,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        182.0,
+        293
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "af3e77ef6040eb7663656b560e5a58b89488dfaf7802ab9638dd3d473e3882ad"
+    },
+    {
+      "key": "recover-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        86,
+        282,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        182.0,
+        290
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c5b6598d6a8b99db0e64f513dfdb8b3a6655d6051caa77173c6b4733714ac3b1"
+    },
+    {
+      "key": "recover-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        85,
+        282,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        182.0,
+        289
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "443f30e9dc97fb27007e3be703f257f91214de9ea84e8dfe39f3ab9fd2c062d2"
+    },
+    {
+      "key": "recover-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        88,
+        281,
+        492
+      ],
+      "faceSpan": 174,
+      "faceAnchor": [
+        183.0,
+        290
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4010dcc28e5ca4dc79c03fa7aafc2be686e5a3f88c062c8a4089c393aafb93ea"
+    },
+    {
+      "key": "recover-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        88,
+        280,
+        492
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        181.5,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c5c75b45b27fd800b2ee762c9fa60ed90c6e6f4a078ebf9c2cd59f35d342f9e3"
+    },
+    {
+      "key": "celebrate-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        66,
+        285,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        177.0,
+        284
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c89c670f21a7c2cf382678c661abcdf61eea28e43b5680d17556522a4440e4b8"
+    },
+    {
+      "key": "celebrate-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        87,
+        286,
+        492
+      ],
+      "faceSpan": 180,
+      "faceAnchor": [
+        181.0,
+        305
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f8f36d42e6920d476699ba01d2e152ad3b8b87816266c535e6e55b924ebb1eb5"
+    },
+    {
+      "key": "celebrate-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        97,
+        285,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        178.5,
+        318
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "03c3eb096314afaa69c12f11222f7ff5ec0a260b922f7342e9e02bdda37ccb59"
+    },
+    {
+      "key": "celebrate-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        90,
+        283,
+        484
+      ],
+      "faceSpan": 181,
+      "faceAnchor": [
+        178.5,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "08e8c4f68c3fa46d52b66295c46855e930f6fca14ac0005fab2cde0b98b304c7"
+    },
+    {
+      "key": "celebrate-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        41,
+        286,
+        468
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        178.5,
+        260
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "33b6ff040a17e0d60c7e82ad38779b5020dc177fe209e0de25021230dba8bfc7"
+    },
+    {
+      "key": "celebrate-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        60,
+        285,
+        460
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        178.0,
+        266
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "438cde817e961bbf04fbe73ef7a594c8060e1ae4a9c4866763a594be551b57ec"
+    },
+    {
+      "key": "celebrate-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        31,
+        76,
+        288,
+        467
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "badd7df9a4a5b1c483249e0a67fade366f97b4306ab5c7cb07a268ef60067204"
+    },
+    {
+      "key": "celebrate-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        77,
+        285,
+        480
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        178.0,
+        282
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e1c479f1700b3e148144dec38dfb0a71daa1929e19de70d2b807da9e8765c0b3"
+    },
+    {
+      "key": "celebrate-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        79,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        293
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d747deca3cbe21373af5c7fc78b450a702e7f09157100535765a9fd7145467a7"
+    },
+    {
+      "key": "celebrate-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        99,
+        285,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        178.0,
+        311
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c516a9bdbea12f484cdbdad1e4fd3bc2c4cf7f061cf51fa6d5a503e68055d952"
+    },
+    {
+      "key": "celebrate-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        104,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        310
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "11138c9369a5462f0d2882461bf6fe22505431781ef902e3a5e1f3290e4560e0"
+    },
+    {
+      "key": "celebrate-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        80,
+        287,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        288
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "43ee5127eef1fbc4c5ffc69c08841f496aa61a66cf9d0fc10088a6b0c77366b0"
+    },
+    {
+      "key": "wave-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        59,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        268
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5b097f2ec17d45b73993ddd75f70b5d80480863068e297b493906ca6d6d04ac8"
+    },
+    {
+      "key": "wave-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        65,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4b911c98e7c042b551fb5ab794055d557b8ae5b6c1253da7fa445d71161a1e67"
+    },
+    {
+      "key": "wave-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        62,
+        288,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "50520924bacf8498cf7f6b8f5c48f175e407bd7a80ccbd444478701ce5e27b29"
+    },
+    {
+      "key": "wave-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        66,
+        288,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        182.0,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f8ef73b45b34ed5cbb167dc539674d9309b1a421f5f449224c7cb6d690658eb2"
+    },
+    {
+      "key": "wave-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        31,
+        62,
+        289,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        182.5,
+        270
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "48c6406f48ab80c13832e24213c87c7cd43dcc349634fa202cec75f506a0fb8f"
+    },
+    {
+      "key": "wave-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        65,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        180.0,
+        273
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f710b3fd0b4d11e6307ce2f4010005394fcaaa20da9477c28697832e38b7b7fe"
+    },
+    {
+      "key": "wave-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        68,
+        288,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        274
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "efe8efe19b41049b358ad5f6b44e91ee4b339779c9a853c681aa5ef9d2b00162"
+    },
+    {
+      "key": "wave-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        68,
+        288,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        181.0,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f939c365e442cc43b80e9cf8ec74262f0c9a6abadee42504a0998bd6777cb4ca"
+    },
+    {
+      "key": "victory-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        89,
+        282,
+        492
+      ],
+      "faceSpan": 172,
+      "faceAnchor": [
+        181.0,
+        297
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "854652c1ecd0f1b10bb435cbf9b3e174379febdf468962812909baef8e846d04"
+    },
+    {
+      "key": "victory-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        93,
+        281,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        180.0,
+        299
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7189cacbaaff076c7e441a9e6dd60d637a2097208374fe8d68f8d593ee3a816f"
+    },
+    {
+      "key": "victory-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        99,
+        279,
+        492
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        179.0,
+        299
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4fbcef9a5105b3f0ae38c807144877a911e6a21fff01e0f9d819462584713725"
+    },
+    {
+      "key": "victory-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        53,
+        139,
+        266,
+        492
+      ],
+      "faceSpan": 150,
+      "faceAnchor": [
+        176.0,
+        317
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f071ff65edf57bf23026caf8004273515fc37bb9dd474571419060a7ff168779"
+    },
+    {
+      "key": "victory-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        55,
+        142,
+        264,
+        492
+      ],
+      "faceSpan": 149,
+      "faceAnchor": [
+        174.5,
+        317
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6630d1e7675fde41c80a0634f1cddd35e3593cc5c4cefcdf4b4e9b23539a731d"
+    },
+    {
+      "key": "victory-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        46,
+        107,
+        273,
+        492
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        174.0,
+        302
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0d3f8786a22136e6ea3f4b51338ad7970d5ddf3eb4b73cb9913c747613932742"
+    },
+    {
+      "key": "victory-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        46,
+        107,
+        274,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        174.0,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4dc9489a1c2d720268dd6572e6f22682c281f8dd38ae3e9593016fdf605b62f8"
+    },
+    {
+      "key": "victory-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        45,
+        103,
+        275,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        174.0,
+        299
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1d6549c4dd5962f7038165788cef75a2a11c063f520032c24bfdb6f95cf561c0"
+    },
+    {
+      "key": "victory-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        110,
+        277,
+        492
+      ],
+      "faceSpan": 171,
+      "faceAnchor": [
+        173.5,
+        297
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3a7cc0918761c60112c527749761802126a4a5f94f8325abc28a70446497e7cc"
+    },
+    {
+      "key": "victory-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        50,
+        149,
+        269,
+        492
+      ],
+      "faceSpan": 161,
+      "faceAnchor": [
+        170.5,
+        318
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "76fb868e15f94f4f42fc727d3e0aa6cc55344de2a027eeaddd6682c1a6f2f330"
+    },
+    {
+      "key": "victory-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        44,
+        99,
+        276,
+        492
+      ],
+      "faceSpan": 173,
+      "faceAnchor": [
+        172.5,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ecfb80204ef7ed71dd97a1c4151071547dbf914d3e19e713e3272a540ca14024"
+    },
+    {
+      "key": "victory-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        98,
+        280,
+        492
+      ],
+      "faceSpan": 173,
+      "faceAnchor": [
+        175.5,
+        298
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "9db9b5eda3dc523a03c8cb40e2f19c658d650b62aec5c4d2adc8fd3951849cc9"
+    },
+    {
+      "key": "victory-012",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        105,
+        278,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        177.0,
+        303
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f634bc0ed5cbe3d5693484d02541dbde7b5f78016bf1c59e6fb1be690768a254"
+    },
+    {
+      "key": "victory-013",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        111,
+        278,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        176.0,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6016cf7eee9f9237ba657d2815380a55972db057caf0d47d3e9738d8216a1b23"
+    },
+    {
+      "key": "victory-014",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        111,
+        277,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        176.0,
+        304
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "dadb4c595c9423f2e5e7321ebfce67b1c8fc6ae818f74ea264655fe92ab5c302"
+    },
+    {
+      "key": "victory-015",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        55,
+        145,
+        265,
+        492
+      ],
+      "faceSpan": 149,
+      "faceAnchor": [
+        174.5,
+        315
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c764c3cf3a35036835fdbcfe45a29eaef36cf58cd500f832b2abbef292b70e4f"
+    },
+    {
+      "key": "encourage-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        55,
+        282,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        179.5,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "531c6e2d5b841ad447808f96f801bbac6690dabcc99bb4c26de301b504a0b4b4"
+    },
+    {
+      "key": "encourage-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        59,
+        286,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        181.0,
+        276
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "860a972664ef74cae3507ad1622dbe720cc4861a88d360b94af09233c48db1fe"
+    },
+    {
+      "key": "encourage-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        59,
+        281,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        175.0,
+        274
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f8f8652c38afae36638906186cad769d4a370654f00d4ef4a22b92c3a2273f50"
+    },
+    {
+      "key": "encourage-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        60,
+        283,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        175.0,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "96de8c4bd07e6aef5507925c9a3fe4720b83f3dc402c443f271b05d96a4fb58f"
+    },
+    {
+      "key": "encourage-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        68,
+        281,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        176.5,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6dcf3b9e79cfe6214230b938fa58b35b630e6562c64af9058b0c1a7869ec5226"
+    },
+    {
+      "key": "encourage-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        55,
+        284,
+        492
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        179.5,
+        273
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "015e71b91519ab95f05d6e8dcae8ca7f0f51060f6a7c0494cbd6469fb5a5def4"
+    },
+    {
+      "key": "encourage-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        56,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        181.0,
+        274
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0d50ba1b2c866b285fefc5bf59e9d1c34356e15f5c742213960918565516cb5a"
+    },
+    {
+      "key": "encourage-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        59,
+        285,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        178.5,
+        276
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d4b0c2b7800e0969674c52fa54404e00b555e5e171ccc2dde339db3cb1fdb768"
+    },
+    {
+      "key": "review-documents-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        54,
+        283,
+        492
+      ],
+      "faceSpan": 179,
+      "faceAnchor": [
+        180.5,
+        269
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c48efd2993522419ec2a22cf950c78263a216c5574819f565e803a9eaf65eaec"
+    },
+    {
+      "key": "review-documents-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        53,
+        286,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        182.5,
+        264
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c262e4e27008e4e97a72c6ee90acefa29eb83036965fac5f56631ed21128e9e0"
+    },
+    {
+      "key": "review-documents-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        44,
+        286,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        264
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5181d38d439fa83c7021a1be486a53c29dbec6063daf653425389df69174f9e3"
+    },
+    {
+      "key": "review-documents-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        42,
+        285,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        179.5,
+        267
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "55f813cb844e3f43fcb2053a7a85220105174f4c77265096edb769afe2958cb6"
+    },
+    {
+      "key": "review-documents-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        41,
+        282,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        177.5,
+        266
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d3b15e7f15267957a3944f79b185c65ac75d2f72637502ef08cd09906865483f"
+    },
+    {
+      "key": "review-documents-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        53,
+        281,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        180.0,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0ae1f7b43b77ac83cbcdfd6f96328b12727b2efe5b6d187c160eaa918f00ba41"
+    },
+    {
+      "key": "review-documents-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        44,
+        286,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        182.0,
+        270
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "172f7e01cf2648bd7eb2f1f219e9d49bf53ab9c63342a5fe6cd3ad15489fc0cb"
+    },
+    {
+      "key": "review-documents-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        67,
+        281,
+        492
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        180.5,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "de35b25d83d551569624a219cadfa3c7ff5133543c5eceb5253374962da7562a"
+    },
+    {
+      "key": "review-documents-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        72,
+        286,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        185.0,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "9e98e6a5cbcb26b1b5ce9af5eb8a89f70aabffbdb5bd1498deea2ed910bf4a7b"
+    },
+    {
+      "key": "review-documents-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        48,
+        283,
+        492
+      ],
+      "faceSpan": 179,
+      "faceAnchor": [
+        179.5,
+        261
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "91a66d9ac4703b1b2ed56df0bc001d9cfcd4f8034693dd7f74d31bbb04389ec4"
+    },
+    {
+      "key": "review-documents-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        55,
+        282,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        177.5,
+        264
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e483a8782673b0c6ca58f1d5163f438a1d29be166573acbfe923406f090664d1"
+    },
+    {
+      "key": "review-documents-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        65,
+        281,
+        492
+      ],
+      "faceSpan": 177,
+      "faceAnchor": [
+        180.5,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0e8dc923dc4602f260f65761815bfa4e212e2f5eeff925e65c221d86700a6df7"
+    },
+    {
+      "key": "approval-stamp-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        51,
+        284,
+        492
+      ],
+      "faceSpan": 173,
+      "faceAnchor": [
+        183.5,
+        269
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2e461745c971495fe0723f989420b7eaada15001ddbecc4b32e875cfb7da7a24"
+    },
+    {
+      "key": "approval-stamp-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        47,
+        284,
+        492
+      ],
+      "faceSpan": 174,
+      "faceAnchor": [
+        183.0,
+        264
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "03cecaba1c27cf8430c27282b9429c30e1c8ab1e357787cf0b31f5c2b76a5052"
+    },
+    {
+      "key": "approval-stamp-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        43,
+        65,
+        276,
+        492
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        179.0,
+        274
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "eeedb7703f75ef2cc8e5959205def5521819f9e96f91eefeffcb607a9ffd147c"
+    },
+    {
+      "key": "approval-stamp-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        47,
+        70,
+        272,
+        492
+      ],
+      "faceSpan": 161,
+      "faceAnchor": [
+        177.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "94121330a7aa4daf7800eab1839cde8b79c6ad2ff09b626467624ae54e378b38"
+    },
+    {
+      "key": "approval-stamp-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        74,
+        279,
+        492
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        181.0,
+        273
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3035ecbda14e0ecbe216ddd58b2e49d949e528216cf39054dbcaf620a9edc5a2"
+    },
+    {
+      "key": "approval-stamp-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        57,
+        286,
+        492
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        183.5,
+        265
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ded0629a2310bb04eabe4c197e079c36b69775fc5c19b15baa2cd132e0613fe1"
+    },
+    {
+      "key": "approval-stamp-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        75,
+        288,
+        492
+      ],
+      "faceSpan": 176,
+      "faceAnchor": [
+        184.0,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ad2d15711911af2f92163b7507df064e0b49b1024782861f9fd06f1c42aabbf6"
+    },
+    {
+      "key": "approval-stamp-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        38,
+        68,
+        281,
+        492
+      ],
+      "faceSpan": 167,
+      "faceAnchor": [
+        183.5,
+        270
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "eb5bf842ad50f7f1c96c584e3fafd733ae99cb67347600ed070156bf4622cf21"
+    },
+    {
+      "key": "approval-stamp-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        32,
+        47,
+        287,
+        492
+      ],
+      "faceSpan": 177,
+      "faceAnchor": [
+        182.5,
+        255
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "16ff0108c01104605698a548aaa991e3d5d448f5aa1bf8a65429475949177109"
+    },
+    {
+      "key": "approval-stamp-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        60,
+        285,
+        492
+      ],
+      "faceSpan": 172,
+      "faceAnchor": [
+        184.0,
+        257
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a020482260d4ddc3356f3194127d5a86e119830596569a2a4108a44fd782f528"
+    },
+    {
+      "key": "approval-stamp-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        67,
+        285,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        186.0,
+        264
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "50803e3984b1e0fa395cf0ce0b45e78c6f396c96a52aebb58ad5c4382e10bf29"
+    },
+    {
+      "key": "approval-stamp-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        64,
+        284,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        184.0,
+        262
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e4cd885f4c80d6b04c7ce245da7722a3b90b7ef130987ca51097df153524d664"
+    },
+    {
+      "key": "start-construction-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        74,
+        289,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        183.5,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "03eb5efa3afc36d0768bbd6a2b152f4c1ffc65664505863baf377df0dee3e088"
+    },
+    {
+      "key": "start-construction-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        29,
+        80,
+        291,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        185.5,
+        279
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f0605894494e132a4800772e155009e9f94daf820ce1c3188c1746348a389e98"
+    },
+    {
+      "key": "start-construction-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        79,
+        290,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        183.0,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5ee7c2a9962013f09469e20f711a7effd31375bf62faa3eea44e2486f0dae3fa"
+    },
+    {
+      "key": "start-construction-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        49,
+        124,
+        271,
+        492
+      ],
+      "faceSpan": 162,
+      "faceAnchor": [
+        177.0,
+        302
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e48f2c66bb3a2bb40fb22a722b56eae4f0deaf2c52796e36f4f24308dc8826d5"
+    },
+    {
+      "key": "start-construction-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        57,
+        166,
+        263,
+        492
+      ],
+      "faceSpan": 141,
+      "faceAnchor": [
+        164.5,
+        320
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ee797583ab98b84ad9cb97b45487c9a93d06e5403fafc54f5bfaa6556c45bf92"
+    },
+    {
+      "key": "start-construction-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        118,
+        277,
+        492
+      ],
+      "faceSpan": 161,
+      "faceAnchor": [
+        154.5,
+        294
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "bb6416b19059474c77fbc3e8e0b2c76543f467c8f28e34b1f707f0654d4a578d"
+    },
+    {
+      "key": "start-construction-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        43,
+        145,
+        276,
+        492
+      ],
+      "faceSpan": 159,
+      "faceAnchor": [
+        169.5,
+        298
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "69afc68833e0dc390c79db26db7cab7bed2d3a3bac08fbfb60710261d7c1c14c"
+    },
+    {
+      "key": "start-construction-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        100,
+        284,
+        492
+      ],
+      "faceSpan": 172,
+      "faceAnchor": [
+        184.0,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "be55930a825e16fad8a13eac2628cff446d9ce85bbaf055d5c48a02981ced918"
+    },
+    {
+      "key": "start-construction-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        28,
+        75,
+        291,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        186.0,
+        268
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "02c139b5861c31b4a00022b39b84ec354f92e51b21c649f85741436f47d4b2ed"
+    },
+    {
+      "key": "start-construction-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        31,
+        90,
+        289,
+        492
+      ],
+      "faceSpan": 177,
+      "faceAnchor": [
+        187.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "fd5506e4b91702e65fb4c60a6988b800c3b0a191c61ce6e60ba6234ffaadc383"
+    },
+    {
+      "key": "watch-construction-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        39,
+        286,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        180.0,
+        271
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7d76ce2fe107b69d5cdd4e9fd06708d773fe75dac1daf4fd41f188d9cf995dd5"
+    },
+    {
+      "key": "watch-construction-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        46,
+        81,
+        273,
+        492
+      ],
+      "faceSpan": 168,
+      "faceAnchor": [
+        174.0,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "035d0e6714670fa0ceb5a8faa884aa37c6d65d30cefbe405d3797c41a3b2dd44"
+    },
+    {
+      "key": "watch-construction-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        52,
+        286,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        178.0,
+        272
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a601276007358187283569a89d9475742da10d9b35588854bb875aa48cddd092"
+    },
+    {
+      "key": "watch-construction-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        41,
+        100,
+        278,
+        492
+      ],
+      "faceSpan": 157,
+      "faceAnchor": [
+        167.5,
+        294
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8e2671d8e28ecf1dd36b15c4489277c58fcba0e6236bd98846429f2b2d24205e"
+    },
+    {
+      "key": "watch-construction-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        56,
+        285,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        181.0,
+        283
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0bf2eddd655efc6608043cd1b6c75253de840b38b4657827202ac4be360d9890"
+    },
+    {
+      "key": "watch-construction-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        31,
+        57,
+        288,
+        492
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        186.0,
+        261
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c09dcbb3db7dcb09b4f88fdf28ffed2c3774458d402fe07699dbd44fc0b0bafb"
+    },
+    {
+      "key": "watch-construction-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        92,
+        281,
+        492
+      ],
+      "faceSpan": 170,
+      "faceAnchor": [
+        187.0,
+        282
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "59b97ff02731d64ba539c0bcc2dd87594f1cb2dacca530d0a3ef4c65414eb7ae"
+    },
+    {
+      "key": "watch-construction-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        58,
+        283,
+        492
+      ],
+      "faceSpan": 177,
+      "faceAnchor": [
+        180.5,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "01dcba5b7f98fc030ea5d1e1d847feb98c5ed056c598bc07ff21fab9127d2006"
+    },
+    {
+      "key": "clap-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        34,
+        59,
+        285,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        182.0,
+        276
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4feac3d4839eb62c96b3f6fd5fa0a1e1900a9e6c72001b62af90788ccd24d22a"
+    },
+    {
+      "key": "clap-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        67,
+        282,
+        492
+      ],
+      "faceSpan": 179,
+      "faceAnchor": [
+        180.5,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "717694f77ad1dfcccf611b8e32e2295c95e49334194146fcc8bac185d2f5994c"
+    },
+    {
+      "key": "clap-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        51,
+        69,
+        268,
+        492
+      ],
+      "faceSpan": 160,
+      "faceAnchor": [
+        177.0,
+        263
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3ad113d8cf76c5389efb03cef7bd72388460f88418e9ba85d5839b6ff56427ca"
+    },
+    {
+      "key": "clap-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        60,
+        96,
+        259,
+        492
+      ],
+      "faceSpan": 149,
+      "faceAnchor": [
+        173.5,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "051663a2a7cfb03e9e1f285407e9159284f6573db52daf480a52897f836a439c"
+    },
+    {
+      "key": "clap-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        48,
+        66,
+        271,
+        492
+      ],
+      "faceSpan": 160,
+      "faceAnchor": [
+        180.0,
+        257
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d2cb59210bfa70ff5b08deb5b10033653048a7857e1ec8d65c8d07223a15841e"
+    },
+    {
+      "key": "clap-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        50,
+        66,
+        269,
+        492
+      ],
+      "faceSpan": 161,
+      "faceAnchor": [
+        177.5,
+        257
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "97f3fc1edc5398c1a2ff5b8e3e7b2b2f3b00cae01f2cb5476e44e38a1eae3b79"
+    },
+    {
+      "key": "clap-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        53,
+        70,
+        266,
+        492
+      ],
+      "faceSpan": 160,
+      "faceAnchor": [
+        175.0,
+        259
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4e020adf466f69db4d9396c5cf8954a9d2465d64c69917c5c0fbb8c10be98a88"
+    },
+    {
+      "key": "clap-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        61,
+        96,
+        258,
+        492
+      ],
+      "faceSpan": 151,
+      "faceAnchor": [
+        171.5,
+        274
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "744d233ca7654ff4e1508d3cd498be32ef1cad39e302a2a5d228c5866357f684"
+    },
+    {
+      "key": "clap-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        57,
+        133,
+        262,
+        492
+      ],
+      "faceSpan": 157,
+      "faceAnchor": [
+        172.5,
+        310
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "cdea6fca5d94a83c9873a0525006a4296bccbd9cc434994564f99ac04bb66a54"
+    },
+    {
+      "key": "clap-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        52,
+        115,
+        267,
+        492
+      ],
+      "faceSpan": 160,
+      "faceAnchor": [
+        176.0,
+        302
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b4ab1a5eb3830aeeb5ccbbbd28e178fe7eef76dd5737aa7da23489772147a686"
+    },
+    {
+      "key": "clap-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        45,
+        93,
+        275,
+        492
+      ],
+      "faceSpan": 173,
+      "faceAnchor": [
+        175.5,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "0a336257d11d295ada849f38e759d5fc58bf992118ce4c248cd6f7be344dfa6a"
+    },
+    {
+      "key": "clap-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        36,
+        64,
+        284,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        179.5,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8791ab5bdfa00a6325b13f2e7735a44f40c8ebb43ae1df82af31e3e8279d3b46"
+    },
+    {
+      "key": "victory-jump-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        59,
+        285,
+        492
+      ],
+      "faceSpan": 179,
+      "faceAnchor": [
+        184.5,
+        280
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "89c7d2a395f422dbb17b3736b1f7b629edf2f89200a33b62334c82d106a9b27c"
+    },
+    {
+      "key": "victory-jump-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        28,
+        287,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        184.0,
+        248
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1c1e65e2105f304c2adc686368bb22d5963e093d39196830fbf309fb2e268b92"
+    },
+    {
+      "key": "victory-jump-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        24,
+        137,
+        296,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        172.5,
+        337
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "362086d4602dac7fb6d6e7c18ccb5fb2f93a61276e2af22738ccdf11add8731d"
+    },
+    {
+      "key": "victory-jump-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        37,
+        69,
+        283,
+        484
+      ],
+      "faceSpan": 171,
+      "faceAnchor": [
+        186.5,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "df36e8ffe9b46064313f876e867c32255fcb32450d6d0d5ed0cd9a1619306c19"
+    },
+    {
+      "key": "victory-jump-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        42,
+        73,
+        277,
+        464
+      ],
+      "faceSpan": 166,
+      "faceAnchor": [
+        181.0,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ecdb8285a7125046b749be98bf5e806a63c61e8624f312fcda3373f37ba583b7"
+    },
+    {
+      "key": "victory-jump-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        51,
+        118,
+        268,
+        444
+      ],
+      "faceSpan": 140,
+      "faceAnchor": [
+        176.0,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "9017f34aac16803a6a3cd4edec89b802f3854362d1e162a962758f9a48d75f18"
+    },
+    {
+      "key": "victory-jump-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        61,
+        285,
+        458
+      ],
+      "faceSpan": 175,
+      "faceAnchor": [
+        184.5,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f6e4521a213b1e9515da574e58f44150cfb3eff25f506106c0d7d705a689e8af"
+    },
+    {
+      "key": "victory-jump-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        53,
+        129,
+        266,
+        474
+      ],
+      "faceSpan": 140,
+      "faceAnchor": [
+        175.0,
+        309
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "89e313c1eac9af111cc2c3f180f59aea673c2e1ad9b9983a6aae92e41159675e"
+    },
+    {
+      "key": "victory-jump-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        25,
+        91,
+        294,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        314
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1dee739b60273c5122bda1debbd9798d421373ce41e442760b9a422012ed36d4"
+    },
+    {
+      "key": "victory-jump-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        148,
+        290,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        180.5,
+        340
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a8017be4ca1e28b5c5c937f543e383409fe0f473b50bbe2dd111f9464fab3d86"
+    },
+    {
+      "key": "victory-jump-010",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        53,
+        151,
+        266,
+        492
+      ],
+      "faceSpan": 139,
+      "faceAnchor": [
+        173.5,
+        318
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1ecbe30d862f5f06604c95e98ea8c42c948fdbc47cfe4a98b04a4dbdfad14d15"
+    },
+    {
+      "key": "victory-jump-011",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        63,
+        286,
+        492
+      ],
+      "faceSpan": 178,
+      "faceAnchor": [
+        185.0,
+        278
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8858b3273a5326529cb1506835666709899b8cd2ba2061babbe287631e763c97"
+    },
+    {
+      "key": "trophy-000",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        68,
+        287,
+        492
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        181.5,
+        281
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c3b6df101b7d21a23966705673986374a7ae5e73afe3df484bbb59d4ad76a6d7"
+    },
+    {
+      "key": "trophy-001",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        59,
+        290,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        185.0,
+        291
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6f41643427e575bc5a82eb534bc89e9512b68b945718188ac8aab33edc894ab4"
+    },
+    {
+      "key": "trophy-002",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        35,
+        73,
+        285,
+        492
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        179.0,
+        277
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "9f854816a686f69d666e218a74ce7c224c82c23998c78368e9a1bf14bcc558bc"
+    },
+    {
+      "key": "trophy-003",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        39,
+        101,
+        280,
+        492
+      ],
+      "faceSpan": 167,
+      "faceAnchor": [
+        180.5,
+        295
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7b5a55e317f833bdf248f0c47e454d29137c9cbe5f2c39da1bc548af73923d5e"
+    },
+    {
+      "key": "trophy-004",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        60,
+        191,
+        260,
+        492
+      ],
+      "faceSpan": 126,
+      "faceAnchor": [
+        185.0,
+        338
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "db9d11d8e001726f0664587f05961deb3d70423835afbee8291711d7971b6a3f"
+    },
+    {
+      "key": "trophy-005",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        65,
+        200,
+        255,
+        492
+      ],
+      "faceSpan": 117,
+      "faceAnchor": [
+        171.5,
+        340
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a3e8bb92d2f0c601969cae554adf8c5a7aa4f695be66dace403280092e7fde3d"
+    },
+    {
+      "key": "trophy-006",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        59,
+        214,
+        260,
+        492
+      ],
+      "faceSpan": 113,
+      "faceAnchor": [
+        171.5,
+        345
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7ee741944f15c6521c72a00f766da1ec3be37d340ebc8aa11f651ca082fb386d"
+    },
+    {
+      "key": "trophy-007",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        60,
+        193,
+        259,
+        492
+      ],
+      "faceSpan": 126,
+      "faceAnchor": [
+        184.0,
+        338
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2cfcddcbb97d2dc8f47ab0039fff767da724713d2afe1a8e01d4d0f4b13a4154"
+    },
+    {
+      "key": "trophy-008",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        30,
+        71,
+        290,
+        492
+      ],
+      "faceSpan": 180,
+      "faceAnchor": [
+        184.0,
+        275
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1d39a4ef8f4991689adc8924a812716ace122d5cc0d8b26c955b43e074abd93e"
+    },
+    {
+      "key": "trophy-009",
+      "logical": [
+        320,
+        512
+      ],
+      "bbox": [
+        33,
+        91,
+        286,
+        492
+      ],
+      "faceSpan": 174,
+      "faceAnchor": [
+        184.0,
+        283
+      ],
+      "ground": 492,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c7d0e10c772bdf49081f9d32cb3e6a36b9dca5c889fb156ad74b133fb14685ed"
+    },
+    {
+      "key": "powerup-activate-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        114,
+        137,
+        366,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        262.5,
+        345
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b0669be9f7c1292a2b1fb8249d603b21d792844f3a9e6bf3e8144273262179ca"
+    },
+    {
+      "key": "powerup-activate-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        117,
+        136,
+        362,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        242.0,
+        347
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b56e81506d0303bcbdc188e7978105c19cd29e31a35185e63bc333822b2feb74"
+    },
+    {
+      "key": "powerup-activate-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        119,
+        128,
+        360,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        227.0,
+        345
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "656f579ff4e9dcc185aa95152929991b92a637fab55b3ce31aa226cefc344ad1"
+    },
+    {
+      "key": "powerup-activate-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        108,
+        158,
+        371,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        266.5,
+        365
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "db8a5ad875683968c1f637aa4afe130b601e9aeaaf68289f47a6611c6a7204db"
+    },
+    {
+      "key": "powerup-activate-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        120,
+        154,
+        360,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        255.0,
+        345
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2716b5c3a18eab32f8de1099cd6188a3e0948dd364fedbc8af826d18a24e8967"
+    },
+    {
+      "key": "powerup-activate-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        105,
+        145,
+        375,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        274.5,
+        336
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d1a175d481e3affd6c030e3d4c896ed3eb0f4b42fa7b875405274c4b16b5675c"
+    },
+    {
+      "key": "powerup-activate-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        112,
+        137,
+        367,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        263.0,
+        340
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "31ea5f28767586cc753a4b86300ca125942e4211318fa46196eab7a5654dd9f8"
+    },
+    {
+      "key": "powerup-activate-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        112,
+        143,
+        367,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        264.5,
+        345
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "36fe612a783f04ee38667922bc475aab9798aa5c823b29c6a1956dd0e1995c7e"
+    },
+    {
+      "key": "magnet-catch-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        113,
+        118,
+        366,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        263.0,
+        345
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f263fde30f082235bc2698f5a76e8a180bc81569ad066989e62d196274185c85"
+    },
+    {
+      "key": "magnet-catch-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        103,
+        105,
+        376,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        271.0,
+        346
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "94f074f704933fa9d21db5a6af96b687bc0204331100189c496aac23c520256a"
+    },
+    {
+      "key": "magnet-catch-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        87,
+        120,
+        393,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        283.5,
+        360
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "12174514e9046110a1e50ac6e32c565a1cab2a673badc515136ca8fd76d16bc9"
+    },
+    {
+      "key": "magnet-catch-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        123,
+        369,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        262.0,
+        352
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "eb106aada43c3828d40c6701dc6f81cd732323d3f54b123d074b0b5c12207628"
+    },
+    {
+      "key": "magnet-catch-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        119,
+        132,
+        361,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        254.5,
+        363
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "16357638c49dcddcb7299b9c6aed8dcc0e342069d1759f66bc170e2068aa2183"
+    },
+    {
+      "key": "magnet-catch-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        117,
+        116,
+        363,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        256.5,
+        342
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "75175b89324a693bb1011ce604613cb7f0e65e4ded440057c44fe4c107d3e7b2"
+    },
+    {
+      "key": "magnet-catch-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        82,
+        105,
+        397,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        237.5,
+        341
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "fbd0f2cd7c00a1956da0d478a7057ea5f3042f6c37315257bae7a11c9283783f"
+    },
+    {
+      "key": "magnet-catch-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        113,
+        102,
+        367,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        259.5,
+        330
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "aa28c1e417b01ef4cd369900790705f9a25a17f0bc07f1625361e6b2da316720"
+    },
+    {
+      "key": "magnet-catch-008",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        114,
+        108,
+        366,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        261.5,
+        337
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3537fce2c78fbd9cf1b8369f0e95f3a0a160651319ada4c3c14db5a0926015ef"
+    },
+    {
+      "key": "magnet-catch-009",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        112,
+        122,
+        368,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        263.5,
+        339
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7fb64481e1b8e5678ba438e592d4516972fd6befc8146157735ae35ee0d1f060"
+    },
+    {
+      "key": "shield-impact-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        114,
+        142,
+        366,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        259.0,
+        352
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "06d5cd6746de53d97752dcca7f4d7bc5cef01138031ffbc3edbace5897d3dc6f"
+    },
+    {
+      "key": "shield-impact-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        161,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        258.5,
+        364
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d4cae1f5fef1aaa61f257d9aae0ecfe0f169c17766068084fb3774f36c26e024"
+    },
+    {
+      "key": "shield-impact-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        228,
+        376,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        268.5,
+        417
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "34b6004de4b1fd0a702dd9bf452d84c7b43c3b421e8e650e92c6ff840584775b"
+    },
+    {
+      "key": "shield-impact-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        105,
+        160,
+        374,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        266.0,
+        366
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "378a3370d53bb3063eed4b1991509537072c8161655aad904c91ee09e40b9086"
+    },
+    {
+      "key": "shield-impact-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        101,
+        140,
+        379,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        269.0,
+        351
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b5d94ed7cec5d4c2a34065bacde8dfad8c508c58d5484c97e6a1755484f27621"
+    },
+    {
+      "key": "shield-impact-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        113,
+        140,
+        367,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        259.5,
+        349
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "514d8d568aeb7322dbd5c72272c0f0ec1e93757f3fd95ee43fc0994a5a198811"
+    },
+    {
+      "key": "shield-impact-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        150,
+        369,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        261.0,
+        353
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e543c4a2ea63c053655c882cd6586b12cc2e45d68e5a9a9c80690470eab55b75"
+    },
+    {
+      "key": "shield-impact-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        115,
+        152,
+        365,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        256.5,
+        355
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6423cad3ac445bf14224f544eb389c80ee1fa0b8aa40f8349593061c9d8b76c5"
+    },
+    {
+      "key": "super-combo-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        113,
+        142,
+        367,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        260.5,
+        354
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7ec339c2d87d7010d85010d69bd5ee6cd6c0665f36d6903fe574f11c1797e456"
+    },
+    {
+      "key": "super-combo-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        168,
+        375,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        269.0,
+        383
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e6cc58f6a893459ad755264bcfa26c2fc42036e487e36b9f979c6b604578f551"
+    },
+    {
+      "key": "super-combo-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        114,
+        140,
+        366,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        259.5,
+        352
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "62e8dac95100862f2b2b7a1aa3e1a20f996db88cf0a1f5b963e15856d11bddc8"
+    },
+    {
+      "key": "super-combo-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        108,
+        118,
+        371,
+        568
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        264.0,
+        316
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "4904a6a0c3b7171a514471491b61803c636ecb8cd37509b16858013743322849"
+    },
+    {
+      "key": "super-combo-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        103,
+        131,
+        376,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        268.5,
+        336
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "51524e69e8ac48ea38dddefd5f5c80c1976263e6fcf2031c21058207c56b20f6"
+    },
+    {
+      "key": "super-combo-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        139,
+        375,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        269.0,
+        342
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "596632a6a07beb421f2f28853f72994e3209fb199d0a728f6427ce0c3b1544a0"
+    },
+    {
+      "key": "super-combo-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        111,
+        369,
+        568
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        261.5,
+        314
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c940379d55aef4365d6704df5d81ff3d317c05792c4bf0c0e20b905006dca591"
+    },
+    {
+      "key": "super-combo-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        106,
+        177,
+        373,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        267.5,
+        379
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "1667057f0726e9899d6399efe27bdcb74c1ca25ad60b5ce49b86c90f628bf619"
+    },
+    {
+      "key": "super-combo-008",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        147,
+        376,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        268.5,
+        360
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c2c2eb89f3901c8fb01bc168b13569d2fbd136cee1f843b12231cb865b98aae7"
+    },
+    {
+      "key": "super-combo-009",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        106,
+        138,
+        374,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        268.0,
+        351
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6d14dc603129730217a0cda365ec13141dc2ba71d3b92dd3b9bee439442dc208"
+    },
+    {
+      "key": "star-catch-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        102,
+        115,
+        377,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        268.5,
+        336
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7cddfb9666808533d22b51fd5e3b1f56d946d6dc2dd0eeddfcef5f1bcfe4c945"
+    },
+    {
+      "key": "star-catch-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        100,
+        108,
+        379,
+        580
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        278.5,
+        328
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "c72771a1a008b9b5e4bc8ada71e535e19c1c420188535bdf3b28e8c8d54ca788"
+    },
+    {
+      "key": "star-catch-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        107,
+        114,
+        372,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        271.5,
+        340
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8a9c9ce96324ef365c553a19b738d3c511da4d5a1fc94163c1ff3ad8ba303bce"
+    },
+    {
+      "key": "star-catch-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        40,
+        82,
+        440,
+        580
+      ],
+      "faceSpan": 189,
+      "faceAnchor": [
+        238.5,
+        328
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "38a42214147ca625916dcef86eddbfd1a620c6170b32a34cfe5827dd0813211a"
+    },
+    {
+      "key": "star-catch-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        43,
+        67,
+        437,
+        580
+      ],
+      "faceSpan": 197,
+      "faceAnchor": [
+        242.5,
+        310
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "196f91b76309e742bc540b30bc460d09609cca438773ee11f322fee2fc5b8143"
+    },
+    {
+      "key": "star-catch-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        115,
+        375,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        274.5,
+        329
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e210871d4f27939657cd24a35db37f4d427b9500de935a457de60466d59f7c98"
+    },
+    {
+      "key": "star-catch-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        107,
+        132,
+        372,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        266.5,
+        340
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a59266829b310e67dd279aa08ca36ca6136dea344bd92700257ad615bb8c1be9"
+    },
+    {
+      "key": "star-catch-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        103,
+        126,
+        377,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        268.5,
+        340
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "98f2a10f7d6c5086063656cb04cfcf136d64b2254ddab089bd8caeddaa6e3607"
+    },
+    {
+      "key": "record-celebration-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        118,
+        142,
+        362,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        254.5,
+        364
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "b8f62266e0a92da822baebd978e36d4c2c8e4bb8241cbb271c82d1f6912b5112"
+    },
+    {
+      "key": "record-celebration-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        121,
+        180,
+        359,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        252.5,
+        398
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2c144d4ba8105ab42ae94db54ae8fdd49c6097e36c369e48df41c412eb80ff99"
+    },
+    {
+      "key": "record-celebration-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        186,
+        369,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        245.0,
+        405
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a1ed5de90ceaca60963ffa0d6159fdeb7ec398eb057f75ade704322725d79c12"
+    },
+    {
+      "key": "record-celebration-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        118,
+        131,
+        361,
+        572
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        253.5,
+        348
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7fde4b8f45c9274f6501abbc5c787d77cb11da454b9f4998ee4f77da2e27640a"
+    },
+    {
+      "key": "record-celebration-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        117,
+        109,
+        362,
+        552
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        253.5,
+        321
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ddb26329c5b6a66db21482b24a673125adda253e0fa3038d9141d806d0b80983"
+    },
+    {
+      "key": "record-celebration-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        136,
+        370,
+        536
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        250.5,
+        338
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "87013b24d976187e36819a74225ac715bdb68886546c21da5dae20681661c317"
+    },
+    {
+      "key": "record-celebration-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        120,
+        139,
+        360,
+        556
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        251.0,
+        361
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "73f5a7240c1e3d521a66c0ec11c8139d6d165cca3d173991a2596c1e168a6c1c"
+    },
+    {
+      "key": "record-celebration-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        115,
+        197,
+        365,
+        580
+      ],
+      "faceSpan": 185,
+      "faceAnchor": [
+        258.5,
+        408
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f05b988943e18339d969cabcdc2d6df094f9f3ecc75eda13cfeaf1fe51c54a48"
+    },
+    {
+      "key": "record-celebration-008",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        116,
+        148,
+        364,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        259.0,
+        362
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7edadc251a90be1b27333bd75bcae769a8d72f4a0eeb5f25a28b2df2f051b209"
+    },
+    {
+      "key": "record-celebration-009",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        116,
+        151,
+        363,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        258.0,
+        364
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "7999b75845ec45a9933ed207d240cabb82126acdaad642de7e89268d11023e1d"
+    },
+    {
+      "key": "record-celebration-010",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        112,
+        149,
+        368,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        262.0,
+        366
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "53841d5064f12a02979f43a2769faeee3b5319840e95bd3af1e6f9ccf55c0b37"
+    },
+    {
+      "key": "record-celebration-011",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        119,
+        155,
+        361,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        255.5,
+        367
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6bdb112216949f80529486263e80e6848f9b26f66bbdb7f8de95bce1260fb47d"
+    },
+    {
+      "key": "mission-complete-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        116,
+        148,
+        363,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        256.5,
+        370
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "3ff3f1e56a447b01394ddc83ec9485eee5125b970e65028f37d059e3d3bcdaf1"
+    },
+    {
+      "key": "mission-complete-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        124,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        269.5,
+        352
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f0af0ec286b91e28f920aee08af9ef09b8deaa473fbd3328a89d974184f7aa2e"
+    },
+    {
+      "key": "mission-complete-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        95,
+        127,
+        384,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        237.5,
+        354
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "cc5100e15e28966a5e297709a1681019c2c6e5e7683426c8eb765092037d2e64"
+    },
+    {
+      "key": "mission-complete-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        101,
+        139,
+        379,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        228.5,
+        361
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a5810bf3cb9948599427811d81a23019e9ad0990d1c2445cc406f82fe8c09678"
+    },
+    {
+      "key": "mission-complete-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        104,
+        144,
+        376,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        238.5,
+        359
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "a54a53436052a19ffb0b5511cebe3d6e0826cc041b2bff98b65cc1bebcddf0bb"
+    },
+    {
+      "key": "mission-complete-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        102,
+        142,
+        377,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        271.5,
+        356
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "337ba84401452f44e33be4592190f0d6984aea80afe5fe43f758e47b8784b61d"
+    },
+    {
+      "key": "mission-complete-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        120,
+        149,
+        359,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        258.0,
+        359
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "13c0b628d4c9cde65b2aebfb1ad244b8f24a0a63b6beb2e1b9a1d233fa54f2ff"
+    },
+    {
+      "key": "mission-complete-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        112,
+        142,
+        367,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        253.5,
+        364
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "d882cc1afa0a9b53bfc1ac7b6ab3b78916b23c13081f9e80184086af5b94c1f4"
+    },
+    {
+      "key": "mission-complete-008",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        105,
+        138,
+        374,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        265.0,
+        352
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "2450b19fe2190a87a120dd97d79945848c2fcaa3362a634bac702411af9e74e6"
+    },
+    {
+      "key": "mission-complete-009",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        108,
+        142,
+        372,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        266.0,
+        355
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "db0c4cbc1313090162ce27ef5b3438ce7723ee5d1597fbc42c34bc7dc793d53a"
+    },
+    {
+      "key": "mission-complete-010",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        150,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        264.5,
+        359
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8f4429ab71f1c968964f151575be84224f8c7cfd3d1f9ffe63c5b9ebf9b7e21a"
+    },
+    {
+      "key": "mission-complete-011",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        114,
+        151,
+        366,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        257.5,
+        359
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "762b2e0d3acbf609e8080fb149400301a776c188860d1689a93634375db4a4f3"
+    },
+    {
+      "key": "tired-idle-000",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        161,
+        368,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        263.5,
+        372
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "6ea3112d209f3f64906b5c70e3f27c9b6ede240545bee88860cd83877cc42987"
+    },
+    {
+      "key": "tired-idle-001",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        153,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        263.5,
+        363
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "8e3a44ccfa711276bfe238eefdda85ae41c19e5c73fe1a2ed9fba24952e8271e"
+    },
+    {
+      "key": "tired-idle-002",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        106,
+        138,
+        373,
+        580
+      ],
+      "faceSpan": 182,
+      "faceAnchor": [
+        267.0,
+        346
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "e414a7deb69fd9453eda34f34207785a339c78c4aee7a8ae1df2f731ac5fbf52"
+    },
+    {
+      "key": "tired-idle-003",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        166,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        264.5,
+        377
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "cc8f9485c88fdf971bb8dc76d22282b63c66e896f6a5cd463f15315cfc793e60"
+    },
+    {
+      "key": "tired-idle-004",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        179,
+        369,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        265.5,
+        389
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "ce08d0b7ec853839e580d87c969e46fcea57ee02f05047dacdb341b8a8a81aa7"
+    },
+    {
+      "key": "tired-idle-005",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        111,
+        159,
+        368,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        262.0,
+        366
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "61dba81a5df83ec8b9b864d42e3ef3cd2ee9639fa0abe1ebad73e42effa5fd29"
+    },
+    {
+      "key": "tired-idle-006",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        109,
+        155,
+        371,
+        580
+      ],
+      "faceSpan": 183,
+      "faceAnchor": [
+        265.5,
+        363
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "f3a1874d5aab8eeb8f1b8cde20020ae4a32669f8d6ccf4d04ea819e44b482448"
+    },
+    {
+      "key": "tired-idle-007",
+      "logical": [
+        480,
+        600
+      ],
+      "bbox": [
+        110,
+        165,
+        369,
+        580
+      ],
+      "faceSpan": 184,
+      "faceAnchor": [
+        264.0,
+        371
+      ],
+      "ground": 580,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "trim": null,
+      "hash": "5073691a1435c5eecfd344268459a83975e529485f7154300c1b723986a150b4"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": 8,
+      "minFaceSpan": 161,
+      "maxFaceSpan": 184,
+      "ratio": 1.1428571428571428,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "blink": {
+      "frames": 4,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 183,
+      "ratio": 1.0054945054945055,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "run-start": {
+      "frames": 5,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "run": {
+      "frames": 12,
+      "minFaceSpan": 166,
+      "maxFaceSpan": 183,
+      "ratio": 1.1024096385542168,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "run-stop": {
+      "frames": 5,
+      "minFaceSpan": 178,
+      "maxFaceSpan": 183,
+      "ratio": 1.0280898876404494,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "turn": {
+      "frames": 6,
+      "minFaceSpan": 183,
+      "maxFaceSpan": 184,
+      "ratio": 1.005464480874317,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "catch": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 185,
+      "ratio": 1.0164835164835164,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "bonus": {
+      "frames": 10,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 185,
+      "ratio": 1.0164835164835164,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "hit": {
+      "frames": 10,
+      "minFaceSpan": 168,
+      "maxFaceSpan": 178,
+      "ratio": 1.0595238095238095,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "recover": {
+      "frames": 6,
+      "minFaceSpan": 174,
+      "maxFaceSpan": 178,
+      "ratio": 1.0229885057471264,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "celebrate": {
+      "frames": 12,
+      "minFaceSpan": 180,
+      "maxFaceSpan": 185,
+      "ratio": 1.0277777777777777,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "wave": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "victory": {
+      "frames": 16,
+      "minFaceSpan": 149,
+      "maxFaceSpan": 173,
+      "ratio": 1.1610738255033557,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "encourage": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 185,
+      "ratio": 1.0164835164835164,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "review-documents": {
+      "frames": 12,
+      "minFaceSpan": 175,
+      "maxFaceSpan": 183,
+      "ratio": 1.0457142857142858,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "approval-stamp": {
+      "frames": 12,
+      "minFaceSpan": 161,
+      "maxFaceSpan": 177,
+      "ratio": 1.0993788819875776,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "start-construction": {
+      "frames": 10,
+      "minFaceSpan": 141,
+      "maxFaceSpan": 184,
+      "ratio": 1.3049645390070923,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "watch-construction": {
+      "frames": 8,
+      "minFaceSpan": 157,
+      "maxFaceSpan": 184,
+      "ratio": 1.1719745222929936,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "clap": {
+      "frames": 12,
+      "minFaceSpan": 149,
+      "maxFaceSpan": 184,
+      "ratio": 1.2348993288590604,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "victory-jump": {
+      "frames": 12,
+      "minFaceSpan": 139,
+      "maxFaceSpan": 184,
+      "ratio": 1.3237410071942446,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "trophy": {
+      "frames": 10,
+      "minFaceSpan": 113,
+      "maxFaceSpan": 184,
+      "ratio": 1.6283185840707965,
+      "logicalSizes": [
+        [
+          320,
+          512
+        ]
+      ]
+    },
+    "powerup-activate": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "magnet-catch": {
+      "frames": 10,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "shield-impact": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "super-combo": {
+      "frames": 10,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "star-catch": {
+      "frames": 8,
+      "minFaceSpan": 183,
+      "maxFaceSpan": 197,
+      "ratio": 1.0765027322404372,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "record-celebration": {
+      "frames": 12,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 185,
+      "ratio": 1.0164835164835164,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "mission-complete": {
+      "frames": 12,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    },
+    "tired-idle": {
+      "frames": 8,
+      "minFaceSpan": 182,
+      "maxFaceSpan": 184,
+      "ratio": 1.010989010989011,
+      "logicalSizes": [
+        [
+          480,
+          600
+        ]
+      ]
+    }
+  },
+  "atlasBytes": 25604286,
+  "decodedBytes": 136762048
+}

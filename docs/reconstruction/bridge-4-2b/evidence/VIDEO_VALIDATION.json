@@ -1,0 +1,324 @@
+{
+  "method": "Actual Chrome decoding of continuous recordings; contact frames sampled at 40ms intervals. No conceptual images. Audio captured from browser master output and stream-copy muxed. Alignment uses the actual VAMOS pixels in the original video (VIDEO_SYNC.json).",
+  "syncLimit": "Visual marker alignment, approximately one captured frame plus callback latency; not hardware sample-accurate.",
+  "videos": [
+    {
+      "name": "idle",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/idle-with-audio.webm",
+      "duration": 21.48,
+      "samples": [
+        {
+          "time": 8,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 80
+        },
+        {
+          "time": 10.74,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 96
+        },
+        {
+          "time": 20.48,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 228
+        }
+      ],
+      "audioDecodedBytes": 155358,
+      "actualAudioSamples": 82,
+      "maxMeasuredPeak": 0.19459845125675201,
+      "streamMetadata": "[libvpx @ 00000165c9c82540] v1.14.1\r\n[aist#0:1/opus @ 00000165c9c88bc0] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/idle-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:21.48, start: 0.000000, bitrate: 1368 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:21.480000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:00:20.554000000\r\nAt least one output file must be specified\r\n"
+    },
+    {
+      "name": "run",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/run-with-audio.webm",
+      "duration": 18.849,
+      "samples": [
+        {
+          "time": 8,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 80
+        },
+        {
+          "time": 9.4245,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 191
+        },
+        {
+          "time": 17.849,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 257
+        }
+      ],
+      "audioDecodedBytes": 175828,
+      "actualAudioSamples": 81,
+      "maxMeasuredPeak": 0.2176327407360077,
+      "streamMetadata": "[libvpx @ 0000026d4f0d2540] v1.14.1\r\n[aist#0:1/opus @ 0000026d4f0d8bc0] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/run-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:18.85, start: 0.000000, bitrate: 1477 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:18.680000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:00:18.849000000\r\nAt least one output file must be specified\r\n"
+    },
+    {
+      "name": "catch",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/catch-with-audio.webm",
+      "duration": 33,
+      "samples": [
+        {
+          "time": 13.8832,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 99
+        },
+        {
+          "time": 13.9232,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 195
+        },
+        {
+          "time": 13.9632,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 292
+        },
+        {
+          "time": 14.0032,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 390
+        },
+        {
+          "time": 14.0432,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 489
+        },
+        {
+          "time": 14.0832,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 589
+        },
+        {
+          "time": 14.1232,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 690
+        },
+        {
+          "time": 14.1632,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 792
+        },
+        {
+          "time": 14.2032,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 895
+        },
+        {
+          "time": 14.2432,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 999
+        },
+        {
+          "time": 14.2832,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1104
+        },
+        {
+          "time": 14.3232,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1210
+        },
+        {
+          "time": 14.3632,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1317
+        },
+        {
+          "time": 14.4032,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1425
+        },
+        {
+          "time": 14.4432,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1534
+        },
+        {
+          "time": 14.4832,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1644
+        },
+        {
+          "time": 14.5232,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1755
+        },
+        {
+          "time": 14.5632,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1867
+        },
+        {
+          "time": 14.6032,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 1980
+        },
+        {
+          "time": 14.6432,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 2094
+        },
+        {
+          "time": 14.6832,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 2209
+        },
+        {
+          "time": 14.7232,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 2325
+        },
+        {
+          "time": 14.7632,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 2442
+        },
+        {
+          "time": 14.8032,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 2560
+        }
+      ],
+      "audioDecodedBytes": 1681458,
+      "actualAudioSamples": 196,
+      "maxMeasuredPeak": 0.32867133617401123,
+      "streamMetadata": "[libvpx @ 000001a2501a2540] v1.14.1\r\n[aist#0:1/opus @ 000001a2501a8a00] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/catch-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:33.00, start: 0.000000, bitrate: 1425 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:33.000000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:00:32.236000000\r\nAt least one output file must be specified\r\n"
+    },
+    {
+      "name": "world",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/world-with-audio.webm",
+      "duration": 21.516,
+      "samples": [
+        {
+          "time": 8,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 80
+        },
+        {
+          "time": 10.758,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 96
+        },
+        {
+          "time": 20.516,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 228
+        }
+      ],
+      "audioDecodedBytes": 158235,
+      "actualAudioSamples": 97,
+      "maxMeasuredPeak": 0.220248281955719,
+      "streamMetadata": "[libvpx @ 0000024d1ec92540] v1.14.1\r\n[aist#0:1/opus @ 0000024d1ec98bc0] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/world-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:21.52, start: 0.000000, bitrate: 1448 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:21.360000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:00:21.516000000\r\nAt least one output file must be specified\r\n"
+    },
+    {
+      "name": "full-round",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/full-round-with-audio.webm",
+      "duration": 87.44,
+      "samples": [
+        {
+          "time": 8,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 80
+        },
+        {
+          "time": 18,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 150
+        },
+        {
+          "time": 35,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 261
+        },
+        {
+          "time": 55,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 360
+        },
+        {
+          "time": 71.44,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 486
+        },
+        {
+          "time": 82.44,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 503
+        }
+      ],
+      "audioDecodedBytes": 322995,
+      "actualAudioSamples": 658,
+      "maxMeasuredPeak": 0.35976362228393555,
+      "streamMetadata": "[libvpx @ 0000019155f12580] v1.14.1\r\n[aist#0:1/opus @ 0000019155f18bc0] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/full-round-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:01:27.44, start: 0.000000, bitrate: 1297 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:01:27.440000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:01:26.440000000\r\nAt least one output file must be specified\r\n"
+    },
+    {
+      "name": "pause",
+      "file": "docs/reconstruction/bridge-4-2b/evidence/pause-with-audio.webm",
+      "duration": 24,
+      "samples": [
+        {
+          "time": 8,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 80
+        },
+        {
+          "time": 12,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 128
+        },
+        {
+          "time": 23,
+          "width": 1920,
+          "height": 1080,
+          "decodedFrames": 195
+        }
+      ],
+      "audioDecodedBytes": 135550,
+      "actualAudioSamples": 31,
+      "maxMeasuredPeak": 0.15596966445446014,
+      "streamMetadata": "[libvpx @ 00000202a7a22540] v1.14.1\r\n[aist#0:1/opus @ 00000202a7a28bc0] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/pause-with-audio.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:24.00, start: 0.000000, bitrate: 1269 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:24.000000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:00:23.811000000\r\nAt least one output file must be specified\r\n"
+    }
+  ]
+}

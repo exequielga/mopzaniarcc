@@ -1,0 +1,7 @@
+# Puntuación y reconocimientos
+
+Requisito: 100 puntos por multiplicador de combo, +1 en su categoría hasta 3/3. Combo x2 desde 3 aciertos, x3 desde 6, x4 desde 10 y x5 desde 15. La captura que alcanza el umbral usa el multiplicador nuevo. Distractor: -50, mínimo cero, rompe racha; perder un requisito rompe racha. Estrella: +300, sin categoría ni modificación de racha. Puntos dobles multiplica positivos por dos después del combo. Escudo evita el siguiente distractor, no una pérdida de requisito. El log usa la diferencia efectiva para que su suma sea exactamente la puntuación.
+
+LocalProgress v2 guarda récord general, récords misión.dificultad, combo máximo, obras completadas y símbolos desbloqueados. Se valida rango entero seguro, claves y listas. El récord antiguo v1 migra solo como general; no se atribuye a una obra desconocida. Corrupción o denegación de localStorage permite jugar en memoria. Una WeakSet evita registrar dos veces el mismo resultado.
+
+Reconocimientos: Explorador (primer resultado), Constructor de puentes, Conector de caminos, Agua para todos, Chile desde el aire (respectiva obra completa), Combo imparable (15), Experto en requisitos (ronda completa), Guardián de las obras públicas (las cuatro), más Maestro del Registro heredado (completa con ≥6000). Son símbolos de juego; no son certificados ni acreditaciones. QA usa mopzania.progress.qa.v2 y no lee/migra/escribe progreso de producción.

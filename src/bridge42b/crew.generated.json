@@ -1,0 +1,992 @@
+{
+  "pages": [
+    {
+      "key": "crew-c-idle",
+      "image": "assets/bridge42b1/crew-c-idle.webp",
+      "data": "assets/bridge42b1/crew-c-idle.json",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "sourceSHA256": "e066b1ed050b082800fedf80db713e292a8b2cbd6fd2104d3b5849fffbe7f380"
+    },
+    {
+      "key": "crew-c-walk-right",
+      "image": "assets/bridge42b1/crew-c-walk-right.webp",
+      "data": "assets/bridge42b1/crew-c-walk-right.json",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceSHA256": "e46e7e1e371bd028287ab29488369bae0399f7d9fd1c527d48eaac75d7f2dc9f"
+    },
+    {
+      "key": "crew-c-walk-left",
+      "image": "assets/bridge42b1/crew-c-walk-left.webp",
+      "data": "assets/bridge42b1/crew-c-walk-left.json",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceSHA256": "8e55f744a031c0f189ac3c88c94503ca7d60498132c8b7bb98d4524cf771c172"
+    },
+    {
+      "key": "crew-c-turn",
+      "image": "assets/bridge42b1/crew-c-turn.webp",
+      "data": "assets/bridge42b1/crew-c-turn.json",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceSHA256": "77294d8487fac03fc151f655734d359d3bb26dee99173e93bf2f224939218229"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "page": "crew-c-idle",
+      "frames": [
+        "crew-c-idle-00",
+        "crew-c-idle-01",
+        "crew-c-idle-02",
+        "crew-c-idle-03"
+      ],
+      "fps": 4
+    },
+    "walk-right": {
+      "page": "crew-c-walk-right",
+      "frames": [
+        "crew-c-walk-right-00",
+        "crew-c-walk-right-01",
+        "crew-c-walk-right-02",
+        "crew-c-walk-right-03",
+        "crew-c-walk-right-04",
+        "crew-c-walk-right-05",
+        "crew-c-walk-right-06",
+        "crew-c-walk-right-07",
+        "crew-c-walk-right-08",
+        "crew-c-walk-right-09",
+        "crew-c-walk-right-10",
+        "crew-c-walk-right-11"
+      ],
+      "fps": 12
+    },
+    "walk-left": {
+      "page": "crew-c-walk-left",
+      "frames": [
+        "crew-c-walk-left-00",
+        "crew-c-walk-left-01",
+        "crew-c-walk-left-02",
+        "crew-c-walk-left-03",
+        "crew-c-walk-left-04",
+        "crew-c-walk-left-05",
+        "crew-c-walk-left-06",
+        "crew-c-walk-left-07",
+        "crew-c-walk-left-08",
+        "crew-c-walk-left-09",
+        "crew-c-walk-left-10",
+        "crew-c-walk-left-11"
+      ],
+      "fps": 12
+    },
+    "turn": {
+      "page": "crew-c-turn",
+      "frames": [
+        "crew-c-turn-00",
+        "crew-c-turn-01",
+        "crew-c-turn-02",
+        "crew-c-turn-03",
+        "crew-c-turn-04",
+        "crew-c-turn-05"
+      ],
+      "fps": 10
+    }
+  },
+  "frames": [
+    {
+      "key": "crew-c-idle-00",
+      "clip": "idle",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "sourceCell": [
+        0,
+        0,
+        632,
+        623
+      ],
+      "scale": 0.5546218487394958,
+      "visibleBounds": [
+        110,
+        37,
+        263,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 5709,
+        "vestPixels": 15882,
+        "bootPixels": 6772
+      },
+      "sha256RGBA": "0dae993e4edc877a8759dd8de70fe924464e1d4f33e69911f820236ba1036b6b"
+    },
+    {
+      "key": "crew-c-idle-01",
+      "clip": "idle",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "sourceCell": [
+        632,
+        0,
+        1263,
+        623
+      ],
+      "scale": 0.5546218487394958,
+      "visibleBounds": [
+        111,
+        37,
+        266,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 5346,
+        "vestPixels": 16053,
+        "bootPixels": 6682
+      },
+      "sha256RGBA": "5b3da76f3f0cf40072216a3b13d4dd7284515ae6886ca37de0bd8aa3f359f45d"
+    },
+    {
+      "key": "crew-c-idle-02",
+      "clip": "idle",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "sourceCell": [
+        0,
+        623,
+        632,
+        1246
+      ],
+      "scale": 0.5546218487394958,
+      "visibleBounds": [
+        102,
+        33,
+        267,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 6212,
+        "vestPixels": 15950,
+        "bootPixels": 6717
+      },
+      "sha256RGBA": "9c05190f47e23f10c2d3717afe97f0b310a0c71377892e58051fee22c6fb96f3"
+    },
+    {
+      "key": "crew-c-idle-03",
+      "clip": "idle",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "sourceCell": [
+        632,
+        623,
+        1263,
+        1246
+      ],
+      "scale": 0.5546218487394958,
+      "visibleBounds": [
+        113,
+        33,
+        278,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 5733,
+        "vestPixels": 16975,
+        "bootPixels": 6686
+      },
+      "sha256RGBA": "16666ee4636b16483e008798ad040b98c9e6fac3417c8acf803f8f3b3670ca43"
+    },
+    {
+      "key": "crew-c-walk-right-00",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        110,
+        36,
+        299,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1973,
+        "vestPixels": 4136,
+        "bootPixels": 2646
+      },
+      "sha256RGBA": "d17e10c7225a88c5a19142a05dda1e575fc2f433474ee18a1c7a34a4d7a304a9"
+    },
+    {
+      "key": "crew-c-walk-right-01",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        109,
+        35,
+        284,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1991,
+        "vestPixels": 4000,
+        "bootPixels": 2435
+      },
+      "sha256RGBA": "97413d8ee19d0bb5543f9288457d1c9ddc4860ba100dcbb1b131163886ee800d"
+    },
+    {
+      "key": "crew-c-walk-right-02",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        116,
+        34,
+        255,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1931,
+        "vestPixels": 3127,
+        "bootPixels": 1907
+      },
+      "sha256RGBA": "c793980ac91aa84832fd80a6439154cd96c5a39db2f4a4c9bda2af1efd75507d"
+    },
+    {
+      "key": "crew-c-walk-right-03",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        123,
+        34,
+        276,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1996,
+        "vestPixels": 2644,
+        "bootPixels": 2263
+      },
+      "sha256RGBA": "5bd1030a11c72565503d1b4087efbb0ef160d362b854e65c573ee6f05b4c6df3"
+    },
+    {
+      "key": "crew-c-walk-right-04",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        108,
+        35,
+        306,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1900,
+        "vestPixels": 2854,
+        "bootPixels": 2522
+      },
+      "sha256RGBA": "c4a5de75cfac5709b49866895ef5e9957773f4ab231e1df9d7cff5a8145ab594"
+    },
+    {
+      "key": "crew-c-walk-right-05",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        106,
+        35,
+        309,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1908,
+        "vestPixels": 2799,
+        "bootPixels": 2691
+      },
+      "sha256RGBA": "8e67e14359b3dcc0496076a548844da266cf5478998138bdc311db8fb9302518"
+    },
+    {
+      "key": "crew-c-walk-right-06",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        119,
+        35,
+        285,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1849,
+        "vestPixels": 2805,
+        "bootPixels": 2501
+      },
+      "sha256RGBA": "c0a42ca166eae9510be0b7a349ba8ca2a3978a1be530de9ae49a68eb16b900b0"
+    },
+    {
+      "key": "crew-c-walk-right-07",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        128,
+        34,
+        267,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1871,
+        "vestPixels": 2282,
+        "bootPixels": 2265
+      },
+      "sha256RGBA": "2b154bc01c79c9f7629755471ab0375cc322da425e06def520e78128285fdb4f"
+    },
+    {
+      "key": "crew-c-walk-right-08",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        133,
+        35,
+        264,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1910,
+        "vestPixels": 2259,
+        "bootPixels": 1967
+      },
+      "sha256RGBA": "6dab6a39588d5d3e62298ded2e0f1cd2f1ed40a91923e5367e7979b5df5e5d7f"
+    },
+    {
+      "key": "crew-c-walk-right-09",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        122,
+        35,
+        284,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1915,
+        "vestPixels": 3558,
+        "bootPixels": 2191
+      },
+      "sha256RGBA": "c5dca51ca3847f39004d3e00fe254813f4992624087777681a2a0ceb131b1cc5"
+    },
+    {
+      "key": "crew-c-walk-right-10",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        109,
+        35,
+        294,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1843,
+        "vestPixels": 3745,
+        "bootPixels": 2720
+      },
+      "sha256RGBA": "6a40cda3ac8f802473034a7bd8215c957ecbd8ef7310bcc89d117e72b3bec291"
+    },
+    {
+      "key": "crew-c-walk-right-11",
+      "clip": "walk-right",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "sourceCell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "scale": 0.9850746268656716,
+      "visibleBounds": [
+        106,
+        34,
+        294,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 1926,
+        "vestPixels": 3983,
+        "bootPixels": 2746
+      },
+      "sha256RGBA": "cd41d963c99f4804b4baff4dd44ef91e4154fc65997d2fe25f517a41ce06f218"
+    },
+    {
+      "key": "crew-c-walk-left-00",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        73,
+        36,
+        274,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2134,
+        "vestPixels": 4280,
+        "bootPixels": 2826
+      },
+      "sha256RGBA": "7e4a39f6723a9df9fc6387db897df8f94fb43b5112d6f0dec339b441080c4099"
+    },
+    {
+      "key": "crew-c-walk-left-01",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        108,
+        35,
+        269,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2167,
+        "vestPixels": 3930,
+        "bootPixels": 2526
+      },
+      "sha256RGBA": "e37911211deacf7425c0c50728b24f8a8782ba75c5ec65e934b69b580588933f"
+    },
+    {
+      "key": "crew-c-walk-left-02",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        114,
+        36,
+        260,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2143,
+        "vestPixels": 3648,
+        "bootPixels": 1916
+      },
+      "sha256RGBA": "754f4a6242e36f1922885e48155b0ec0b2f113cd7b13c97debb80995fff56ef7"
+    },
+    {
+      "key": "crew-c-walk-left-03",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        117,
+        40,
+        282,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2160,
+        "vestPixels": 3612,
+        "bootPixels": 2106
+      },
+      "sha256RGBA": "bd6ef128cf969417df6bcbb18dc7fe9bdc38432a4bb2bfc241cc10b361d6b0e9"
+    },
+    {
+      "key": "crew-c-walk-left-04",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        90,
+        37,
+        280,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2122,
+        "vestPixels": 3567,
+        "bootPixels": 2432
+      },
+      "sha256RGBA": "2f9980b029c5fca4fabee06225de86e281fb23e97c3df6d1ef702980595d8152"
+    },
+    {
+      "key": "crew-c-walk-left-05",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        67,
+        37,
+        281,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2105,
+        "vestPixels": 2881,
+        "bootPixels": 2563
+      },
+      "sha256RGBA": "9873f1132a4343e1419f26c5adfbd956af32a147a14c5fc975981bf2fb8bf6ae"
+    },
+    {
+      "key": "crew-c-walk-left-06",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        91,
+        35,
+        274,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2130,
+        "vestPixels": 3143,
+        "bootPixels": 2648
+      },
+      "sha256RGBA": "5ca071cb4b786e648124481bbdb878bb40fbffb5be0c7c68bf627bfd57fa44e0"
+    },
+    {
+      "key": "crew-c-walk-left-07",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        101,
+        33,
+        283,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2103,
+        "vestPixels": 3318,
+        "bootPixels": 2299
+      },
+      "sha256RGBA": "13dde2f95c6c2eba82a7b6068faf1a80a8593b1296d4249cf7c3900cfd184432"
+    },
+    {
+      "key": "crew-c-walk-left-08",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        103,
+        31,
+        283,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2100,
+        "vestPixels": 3642,
+        "bootPixels": 1951
+      },
+      "sha256RGBA": "a570f42af5578e2aaabe4ae36f80f1e7d2750e107b7451b8f8664a0a16645d02"
+    },
+    {
+      "key": "crew-c-walk-left-09",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        117,
+        30,
+        288,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2132,
+        "vestPixels": 3661,
+        "bootPixels": 2211
+      },
+      "sha256RGBA": "78b575cf352b3209e68f3acb6c3af8f68d01a43369237763d9b402703882e44c"
+    },
+    {
+      "key": "crew-c-walk-left-10",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        68,
+        30,
+        273,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2103,
+        "vestPixels": 3454,
+        "bootPixels": 2556
+      },
+      "sha256RGBA": "cef2245eb28c69c9d009bcb24d4a48775a3a3949a926fe7775ff7c7df1299780"
+    },
+    {
+      "key": "crew-c-walk-left-11",
+      "clip": "walk-left",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "sourceCell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "scale": 0.967741935483871,
+      "visibleBounds": [
+        82,
+        32,
+        265,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 2123,
+        "vestPixels": 3601,
+        "bootPixels": 2671
+      },
+      "sha256RGBA": "17dfbab2bd32891fdd50c456544da5700384a6f655ad9005c6494788481f4f75"
+    },
+    {
+      "key": "crew-c-turn-00",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        149,
+        37,
+        242,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 4396,
+        "vestPixels": 4930,
+        "bootPixels": 3206
+      },
+      "sha256RGBA": "0be1151612b4227fd1eeaa9395a08d97ac71d8e5fcb5539f35b0552ecf76447a"
+    },
+    {
+      "key": "crew-c-turn-01",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        116,
+        37,
+        245,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 3469,
+        "vestPixels": 7089,
+        "bootPixels": 4955
+      },
+      "sha256RGBA": "f88a6fcf895a422e5a3f5175cd8aef5ee770f6109734f7b89dd51065378f0c1a"
+    },
+    {
+      "key": "crew-c-turn-02",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        112,
+        37,
+        270,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 3169,
+        "vestPixels": 9968,
+        "bootPixels": 4301
+      },
+      "sha256RGBA": "7f7d8cb43ad588b40bce50b2aaa8852c72d0f173476ff717c7a992ba839dcf13"
+    },
+    {
+      "key": "crew-c-turn-03",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        116,
+        33,
+        262,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 3439,
+        "vestPixels": 7369,
+        "bootPixels": 4118
+      },
+      "sha256RGBA": "29d9a5a484af7b07b463a78244ab473b20da0a2148b3c9820db918ad19c6f68b"
+    },
+    {
+      "key": "crew-c-turn-04",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        123,
+        33,
+        249,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 4038,
+        "vestPixels": 5061,
+        "bootPixels": 4635
+      },
+      "sha256RGBA": "abe16994320d90e8cb34376ab8e07c978794dca9dc6edeb358d22e21926a8dfb"
+    },
+    {
+      "key": "crew-c-turn-05",
+      "clip": "turn",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "sourceCell": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "scale": 0.6867845993756504,
+      "visibleBounds": [
+        136,
+        33,
+        226,
+        365
+      ],
+      "baseline": 365,
+      "registration": "Complete pose; hip-centered, boot-grounded; one uniform scale per sequence",
+      "ppe": {
+        "helmetPixels": 4570,
+        "vestPixels": 4986,
+        "bootPixels": 3423
+      },
+      "sha256RGBA": "aa67c8d74a79d475f9d9a0a379bfc42464c392712a2ee4be11ae476b91d2cb52"
+    }
+  ],
+  "identities": {
+    "A": "White helmet, slim male, pale blue shirt, orange vest; reviewing plans",
+    "B": "White helmet, female, long dark ponytail, purple shirt, orange vest; planning/pointing",
+    "C": "Cyan helmet, stocky male, medium-brown skin, dark beard, navy outfit, lime/silver vest; walking/turning"
+  },
+  "background": {
+    "path": "assets/bridge42b1/worksite.webp",
+    "source": "art-source/bridge42b1/worksite.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "f139834da69fe405407a7cbaf9e9c39643f33e9aea30c259b8a1661bea858726"
+  }
+}

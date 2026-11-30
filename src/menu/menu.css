@@ -1,0 +1,28 @@
+/* These illustrated controls belong only to the reconstructed menu. */
+#ui[data-screen="menu"] .menu42-title { inset: 0; width: 0; height: 0; margin: 0; }
+.menu42-actions { position: absolute; left: 425px; top: 728px; width: 460px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.menu42-button { display: block; padding: 0; border: 0; border-radius: 999px; background: transparent; line-height: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: transform .12s ease, filter .12s ease; }
+.menu42-button img { display: block; width: 100%; height: auto; pointer-events: none; user-select: none; }
+.menu42-play { width: 460px; }
+.menu42-how, .menu42-choose { width: 365px; }
+.menu42-button:hover { filter: brightness(1.1) drop-shadow(0 0 8px #fff2a899); transform: translateY(-4px); }
+.menu42-button:active { transform: translateY(4px) scale(.985); filter: brightness(.95); }
+.menu42-button:focus-visible { outline: 5px solid #fffbd7; outline-offset: 5px; filter: drop-shadow(0 0 4px #05376b) brightness(1.08); }
+.menu42-button:disabled { opacity: .58; filter: saturate(.5); transform: none; }
+.menu42-actions .menu42-button { animation: menu42-arrive .55s both cubic-bezier(.18,.8,.3,1); }
+.menu42-actions .menu42-how { animation-delay: .08s; }
+.menu42-actions .menu42-choose { animation-delay: .16s; }
+.menu42-sound { position: absolute; right: 42px; top: 24px; width: 112px; text-align: center; }
+.menu42-sound button { width: 112px; }
+.menu42-sound span { display: block; margin-top: 5px; color: #073b82; font: 19px Lilita, sans-serif; text-shadow: 0 1px 0 #fff; }
+.menu42-sound [aria-pressed="false"] img { filter: saturate(.45); opacity: .8; }
+.menu42-tools { position: absolute; right: 32px; bottom: 25px; display: flex; gap: 10px; }
+.menu42-tools .icon-button { width: 54px; height: 54px; border-radius: 16px; opacity: .88; }
+.menu42-tools svg { width: 26px; height: 26px; }
+.menu42-footer { position: absolute; bottom: 7px; left: 28px; display: flex; align-items: center; gap: 22px; font-size: 12px; font-weight: 1000; letter-spacing: .55px; text-shadow: 0 1px 3px #073b82, 0 0 5px #073b82; }
+.menu42-footer button { border: 0; background: transparent; padding: 4px; color: #fffbd7; text-decoration: underline; text-underline-offset: 3px; font-size: 12px; font-weight: 1000; text-shadow: inherit; }
+.menu42-credit-source { font-size: 14px !important; overflow-wrap: anywhere; }
+.menu42-credit-source a { color: #fff0a8; text-underline-offset: 4px; }
+#ui.menu42-leaving[data-screen="menu"] > * { opacity: 0; transition: opacity .14s; }
+@keyframes menu42-arrive { from { opacity: 0; translate: 0 22px; } to { opacity: 1; translate: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .menu42-actions .menu42-button { animation: none; } }

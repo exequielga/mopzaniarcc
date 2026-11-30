@@ -1,0 +1,7413 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "key": "bridge42-hero-idle",
+      "image": "assets/bridge42b/hero-idle.webp",
+      "data": "assets/bridge42b/hero-idle.json"
+    },
+    {
+      "key": "bridge42-hero-run-right",
+      "image": "assets/bridge42b/hero-run-right.webp",
+      "data": "assets/bridge42b/hero-run-right.json"
+    },
+    {
+      "key": "bridge42-hero-run-left",
+      "image": "assets/bridge42b/hero-run-left.webp",
+      "data": "assets/bridge42b/hero-run-left.json"
+    },
+    {
+      "key": "bridge42-hero-catch",
+      "image": "assets/bridge42b/hero-catch.webp",
+      "data": "assets/bridge42b/hero-catch.json"
+    },
+    {
+      "key": "bridge42-hero-special",
+      "image": "assets/bridge42b/hero-special.webp",
+      "data": "assets/bridge42b/hero-special.json"
+    },
+    {
+      "key": "bridge42-hero-transitions",
+      "image": "assets/bridge42b/hero-transitions.webp",
+      "data": "assets/bridge42b/hero-transitions.json"
+    },
+    {
+      "key": "bridge42-hero-left-transitions",
+      "image": "assets/bridge42b/hero-left-transitions.webp",
+      "data": "assets/bridge42b/hero-left-transitions.json"
+    },
+    {
+      "key": "bridge42-hero-hit-recover",
+      "image": "assets/bridge42b/hero-hit-recover.webp",
+      "data": "assets/bridge42b/hero-hit-recover.json"
+    },
+    {
+      "key": "bridge42-hero-recover",
+      "image": "assets/bridge42b/hero-recover.webp",
+      "data": "assets/bridge42b/hero-recover.json"
+    },
+    {
+      "key": "bridge42-hero-celebrate",
+      "image": "assets/bridge42b/hero-celebrate.webp",
+      "data": "assets/bridge42b/hero-celebrate.json"
+    },
+    {
+      "key": "bridge42-objects",
+      "image": "assets/bridge42b/objects.webp",
+      "data": "assets/bridge42b/objects.json"
+    },
+    {
+      "key": "bridge42-worker-walk",
+      "image": "assets/bridge42b/worker-walk.webp",
+      "data": "assets/bridge42b/worker-walk.json"
+    },
+    {
+      "key": "bridge42-excavator",
+      "image": "assets/bridge42b/excavator.webp",
+      "data": "assets/bridge42b/excavator.json"
+    },
+    {
+      "key": "bridge42-truck",
+      "image": "assets/bridge42b/truck.webp",
+      "data": "assets/bridge42b/truck.json"
+    },
+    {
+      "key": "bridge42-workers",
+      "image": "assets/bridge42b/workers.webp",
+      "data": "assets/bridge42b/workers.json"
+    },
+    {
+      "key": "bridge42-environment",
+      "image": "assets/bridge42b/environment.webp",
+      "data": "assets/bridge42b/environment.json"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "page": "bridge42-hero-idle",
+      "frames": [
+        "hero-idle-00",
+        "hero-idle-01",
+        "hero-idle-02",
+        "hero-idle-03",
+        "hero-idle-04",
+        "hero-idle-05",
+        "hero-idle-06",
+        "hero-idle-07",
+        "hero-idle-08",
+        "hero-idle-09",
+        "hero-idle-10",
+        "hero-idle-11"
+      ],
+      "fps": 7,
+      "repeat": -1
+    },
+    "blink": {
+      "page": "bridge42-hero-idle",
+      "frames": [
+        "hero-idle-03",
+        "hero-idle-04",
+        "hero-idle-05",
+        "hero-idle-06",
+        "hero-idle-07"
+      ],
+      "fps": 12,
+      "repeat": 0
+    },
+    "run-right": {
+      "page": "bridge42-hero-run-right",
+      "frames": [
+        "hero-run-right-00",
+        "hero-run-right-01",
+        "hero-run-right-02",
+        "hero-run-right-03",
+        "hero-run-right-04",
+        "hero-run-right-05",
+        "hero-run-right-06",
+        "hero-run-right-07",
+        "hero-run-right-08",
+        "hero-run-right-09",
+        "hero-run-right-10",
+        "hero-run-right-11"
+      ],
+      "fps": 16,
+      "repeat": -1
+    },
+    "run-left": {
+      "page": "bridge42-hero-run-left",
+      "frames": [
+        "hero-run-left-00",
+        "hero-run-left-01",
+        "hero-run-left-02",
+        "hero-run-left-03",
+        "hero-run-left-04",
+        "hero-run-left-05",
+        "hero-run-left-06",
+        "hero-run-left-07",
+        "hero-run-left-08",
+        "hero-run-left-09",
+        "hero-run-left-10",
+        "hero-run-left-11"
+      ],
+      "fps": 16,
+      "repeat": -1
+    },
+    "catch": {
+      "page": "bridge42-hero-catch",
+      "frames": [
+        "hero-catch-00",
+        "hero-catch-01",
+        "hero-catch-02",
+        "hero-catch-03",
+        "hero-catch-04",
+        "hero-catch-05",
+        "hero-catch-06",
+        "hero-catch-07",
+        "hero-catch-08",
+        "hero-catch-09",
+        "hero-catch-10",
+        "hero-catch-11"
+      ],
+      "fps": 30,
+      "repeat": 0
+    },
+    "special": {
+      "page": "bridge42-hero-special",
+      "frames": [
+        "hero-special-00",
+        "hero-special-01",
+        "hero-special-02",
+        "hero-special-03",
+        "hero-special-04",
+        "hero-special-05",
+        "hero-special-06",
+        "hero-special-07",
+        "hero-special-08",
+        "hero-special-09",
+        "hero-special-10",
+        "hero-special-11"
+      ],
+      "fps": 30,
+      "repeat": 0
+    },
+    "start": {
+      "page": "bridge42-hero-transitions",
+      "frames": [
+        "hero-transitions-00",
+        "hero-transitions-01",
+        "hero-transitions-02",
+        "hero-transitions-03",
+        "hero-transitions-04",
+        "hero-transitions-05"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "stop": {
+      "page": "bridge42-hero-transitions",
+      "frames": [
+        "hero-transitions-06",
+        "hero-transitions-07",
+        "hero-transitions-08",
+        "hero-transitions-09",
+        "hero-transitions-10",
+        "hero-transitions-11"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "turn": {
+      "page": "bridge42-hero-transitions",
+      "frames": [
+        "hero-transitions-12",
+        "hero-transitions-13",
+        "hero-transitions-14",
+        "hero-transitions-15",
+        "hero-transitions-16",
+        "hero-transitions-17"
+      ],
+      "fps": 28,
+      "repeat": 0
+    },
+    "turn-right": {
+      "page": "bridge42-hero-transitions",
+      "frames": [
+        "hero-transitions-17",
+        "hero-transitions-16",
+        "hero-transitions-15",
+        "hero-transitions-14",
+        "hero-transitions-13",
+        "hero-transitions-12"
+      ],
+      "fps": 28,
+      "repeat": 0
+    },
+    "start-left": {
+      "page": "bridge42-hero-left-transitions",
+      "frames": [
+        "hero-left-transitions-00",
+        "hero-left-transitions-01",
+        "hero-left-transitions-02",
+        "hero-left-transitions-03",
+        "hero-left-transitions-04",
+        "hero-left-transitions-05"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "stop-left": {
+      "page": "bridge42-hero-left-transitions",
+      "frames": [
+        "hero-left-transitions-06",
+        "hero-left-transitions-07",
+        "hero-left-transitions-08",
+        "hero-left-transitions-09",
+        "hero-left-transitions-10",
+        "hero-left-transitions-11"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "hit": {
+      "page": "bridge42-hero-hit-recover",
+      "frames": [
+        "hero-hit-recover-00",
+        "hero-hit-recover-01",
+        "hero-hit-recover-02",
+        "hero-hit-recover-03",
+        "hero-hit-recover-04",
+        "hero-hit-recover-05",
+        "hero-hit-recover-06",
+        "hero-hit-recover-07"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "recover": {
+      "page": "bridge42-hero-recover",
+      "frames": [
+        "hero-recover-00",
+        "hero-recover-01",
+        "hero-recover-02",
+        "hero-recover-03",
+        "hero-recover-04",
+        "hero-recover-05",
+        "hero-recover-06",
+        "hero-recover-07"
+      ],
+      "fps": 24,
+      "repeat": 0
+    },
+    "celebrate": {
+      "page": "bridge42-hero-celebrate",
+      "frames": [
+        "hero-celebrate-00",
+        "hero-celebrate-01",
+        "hero-celebrate-02",
+        "hero-celebrate-03",
+        "hero-celebrate-04",
+        "hero-celebrate-05",
+        "hero-celebrate-06",
+        "hero-celebrate-07",
+        "hero-celebrate-08",
+        "hero-celebrate-09",
+        "hero-celebrate-10",
+        "hero-celebrate-11",
+        "hero-celebrate-12",
+        "hero-celebrate-13",
+        "hero-celebrate-14",
+        "hero-celebrate-15"
+      ],
+      "fps": 16,
+      "repeat": 0
+    },
+    "worker-walk": {
+      "page": "bridge42-worker-walk",
+      "frames": [
+        "worker-walk-00",
+        "worker-walk-01",
+        "worker-walk-02",
+        "worker-walk-03",
+        "worker-walk-04",
+        "worker-walk-05",
+        "worker-walk-06",
+        "worker-walk-07",
+        "worker-walk-08",
+        "worker-walk-09",
+        "worker-walk-10",
+        "worker-walk-11"
+      ],
+      "fps": 6,
+      "repeat": -1
+    },
+    "dig": {
+      "page": "bridge42-excavator",
+      "frames": [
+        "excavator-00",
+        "excavator-01",
+        "excavator-02",
+        "excavator-03",
+        "excavator-04",
+        "excavator-05",
+        "excavator-06",
+        "excavator-07",
+        "excavator-08",
+        "excavator-09",
+        "excavator-10",
+        "excavator-11"
+      ],
+      "fps": 4,
+      "repeat": 0
+    },
+    "drive": {
+      "page": "bridge42-truck",
+      "frames": [
+        "truck-00",
+        "truck-01",
+        "truck-02",
+        "truck-03"
+      ],
+      "fps": 8,
+      "repeat": -1
+    },
+    "worker-man": {
+      "page": "bridge42-workers",
+      "frames": [
+        "workers-00",
+        "workers-01",
+        "workers-02",
+        "workers-03",
+        "workers-04",
+        "workers-05"
+      ],
+      "fps": 2.4,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "worker-woman": {
+      "page": "bridge42-workers",
+      "frames": [
+        "workers-06",
+        "workers-07",
+        "workers-08",
+        "workers-09",
+        "workers-10",
+        "workers-11"
+      ],
+      "fps": 2,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "butterfly": {
+      "page": "bridge42-environment",
+      "frames": [
+        "environment-00",
+        "environment-01",
+        "environment-02",
+        "environment-03"
+      ],
+      "fps": 10,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "river": {
+      "page": "bridge42-environment",
+      "frames": [
+        "environment-04",
+        "environment-05",
+        "environment-06",
+        "environment-07"
+      ],
+      "fps": 5,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    }
+  },
+  "images": {
+    "profesionales": {
+      "path": "assets/bridge42b/profesionales.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 0
+    },
+    "experiencia": {
+      "path": "assets/bridge42b/experiencia.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 1
+    },
+    "recursos": {
+      "path": "assets/bridge42b/recursos.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 2
+    },
+    "documentos": {
+      "path": "assets/bridge42b/documentos.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 3
+    },
+    "banana": {
+      "path": "assets/bridge42b/banana.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 4
+    },
+    "calcetin": {
+      "path": "assets/bridge42b/calcetin.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 5
+    },
+    "lata": {
+      "path": "assets/bridge42b/lata.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 6
+    },
+    "pez": {
+      "path": "assets/bridge42b/pez.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 7
+    },
+    "power-magnet": {
+      "path": "assets/bridge42b/power-magnet.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 8
+    },
+    "power-shield": {
+      "path": "assets/bridge42b/power-shield.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 9
+    },
+    "estrella": {
+      "path": "assets/bridge42b/estrella.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 10
+    },
+    "power-slow": {
+      "path": "assets/bridge42b/power-slow.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 11
+    },
+    "power-double": {
+      "path": "assets/bridge42b/power-double.webp",
+      "encodedSize": [
+        128,
+        128
+      ],
+      "source": "objects-spanish.png",
+      "cell": 12
+    },
+    "count3": {
+      "path": "assets/bridge42b/count3.webp",
+      "encodedSize": [
+        296,
+        373
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0,
+        0,
+        0.24,
+        0.52
+      ]
+    },
+    "count2": {
+      "path": "assets/bridge42b/count2.webp",
+      "encodedSize": [
+        292,
+        369
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.24,
+        0,
+        0.48,
+        0.52
+      ]
+    },
+    "count1": {
+      "path": "assets/bridge42b/count1.webp",
+      "encodedSize": [
+        253,
+        368
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.48,
+        0,
+        0.705,
+        0.52
+      ]
+    },
+    "vamos": {
+      "path": "assets/bridge42b/vamos.webp",
+      "encodedSize": [
+        487,
+        213
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.705,
+        0,
+        1,
+        0.52
+      ]
+    },
+    "pause": {
+      "path": "assets/bridge42b/pause.webp",
+      "encodedSize": [
+        312,
+        320
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0,
+        0.52,
+        0.205,
+        1
+      ]
+    },
+    "gold": {
+      "path": "assets/bridge42b/gold.webp",
+      "encodedSize": [
+        473,
+        217
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.205,
+        0.52,
+        0.485,
+        1
+      ]
+    },
+    "blue": {
+      "path": "assets/bridge42b/blue.webp",
+      "encodedSize": [
+        466,
+        221
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.485,
+        0.52,
+        0.755,
+        1
+      ]
+    },
+    "board": {
+      "path": "assets/bridge42b/board.webp",
+      "encodedSize": [
+        385,
+        374
+      ],
+      "source": "ui.png",
+      "sourceCropFractions": [
+        0.755,
+        0.52,
+        1,
+        1
+      ]
+    },
+    "background": {
+      "path": "assets/bridge42b/background.webp",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "upscaled": false
+    }
+  },
+  "frames": [
+    {
+      "key": "hero-idle-00",
+      "page": "bridge42-hero-idle",
+      "sha256": "29efa0401132ae119b6cfc9f66a127dffa07509f29941173ab84e977ea5b90d7",
+      "sourceBounds": [
+        115,
+        7,
+        287,
+        336
+      ],
+      "helmetBounds": [
+        145,
+        54,
+        277,
+        123
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        38,
+        119
+      ],
+      "basket": {
+        "x": 191.5,
+        "y": 288.0,
+        "width": 79,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        124,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-01",
+      "page": "bridge42-hero-idle",
+      "sha256": "d14afea7905c2c3fb73be9a344fb6c9b74a7bd01d198ab9443919cb2a036b2f0",
+      "sourceBounds": [
+        106,
+        4,
+        278,
+        337
+      ],
+      "helmetBounds": [
+        136,
+        54,
+        269,
+        123
+      ],
+      "registrationScale": 0.7255639097744361,
+      "registrationOffset": [
+        45,
+        120
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 288.0,
+        "width": 79,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        123,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-02",
+      "page": "bridge42-hero-idle",
+      "sha256": "5b4ffcffbf3f1fbf2e227badd1720c5493cfaf59a1a37540976dc8291e8fe570",
+      "sourceBounds": [
+        97,
+        5,
+        269,
+        337
+      ],
+      "helmetBounds": [
+        127,
+        54,
+        260,
+        123
+      ],
+      "registrationScale": 0.7255639097744361,
+      "registrationOffset": [
+        52,
+        120
+      ],
+      "basket": {
+        "x": 192.0,
+        "y": 288.0,
+        "width": 76,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        123,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-03",
+      "page": "bridge42-hero-idle",
+      "sha256": "7840b95c8af140f417370f84c0ba2a30d72327c7fa1c5123da360aa627821b83",
+      "sourceBounds": [
+        89,
+        8,
+        260,
+        337
+      ],
+      "helmetBounds": [
+        119,
+        54,
+        251,
+        123
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        57,
+        119
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 288.5,
+        "width": 79,
+        "height": 15
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        124,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-04",
+      "page": "bridge42-hero-idle",
+      "sha256": "f1b5bc660b60b6cd71469d6741c71251fee4b09ecba775f4ad684485a56c0e47",
+      "sourceBounds": [
+        115,
+        7,
+        286,
+        337
+      ],
+      "helmetBounds": [
+        145,
+        55,
+        277,
+        124
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        38,
+        119
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 289.0,
+        "width": 74,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        124,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-idle-05",
+      "page": "bridge42-hero-idle",
+      "sha256": "c00647060e080189b9c51cebbf1e7f3788ef66ea5ea5f0ca4869f587e2e2bf73",
+      "sourceBounds": [
+        106,
+        7,
+        277,
+        337
+      ],
+      "helmetBounds": [
+        136,
+        55,
+        269,
+        124
+      ],
+      "registrationScale": 0.7255639097744361,
+      "registrationOffset": [
+        45,
+        120
+      ],
+      "basket": {
+        "x": 188.0,
+        "y": 288.5,
+        "width": 74,
+        "height": 15
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        125,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-06",
+      "page": "bridge42-hero-idle",
+      "sha256": "c6884728916cb832409132134d521c9916cac8236b755b2bcb3d9b118919c83d",
+      "sourceBounds": [
+        98,
+        8,
+        269,
+        337
+      ],
+      "helmetBounds": [
+        128,
+        55,
+        260,
+        124
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        50,
+        119
+      ],
+      "basket": {
+        "x": 187.0,
+        "y": 289.0,
+        "width": 76,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        124,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-idle-07",
+      "page": "bridge42-hero-idle",
+      "sha256": "9ebe2c6f83b33906f7e2f37851bdc69d7b2a24b52e207358b836e761042e5cb8",
+      "sourceBounds": [
+        89,
+        7,
+        260,
+        337
+      ],
+      "helmetBounds": [
+        120,
+        55,
+        252,
+        124
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        56,
+        119
+      ],
+      "basket": {
+        "x": 187.5,
+        "y": 289.0,
+        "width": 75,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        121,
+        124,
+        246,
+        366
+      ]
+    },
+    {
+      "key": "hero-idle-08",
+      "page": "bridge42-hero-idle",
+      "sha256": "560cefd92a1e194076d457a52dfba44a71b81503b9aa231957843a8a24018996",
+      "sourceBounds": [
+        115,
+        9,
+        286,
+        337
+      ],
+      "helmetBounds": [
+        145,
+        55,
+        277,
+        124
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        38,
+        119
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 289.5,
+        "width": 79,
+        "height": 15
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          295
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        125,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-idle-09",
+      "page": "bridge42-hero-idle",
+      "sha256": "aa9a35ffbd4f3e6767c01e690dd2db993a17a52eddd179803b35ff2ce024ce84",
+      "sourceBounds": [
+        106,
+        6,
+        277,
+        337
+      ],
+      "helmetBounds": [
+        136,
+        55,
+        268,
+        124
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        44,
+        119
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 289.5,
+        "width": 79,
+        "height": 15
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          295
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        121,
+        123,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-idle-10",
+      "page": "bridge42-hero-idle",
+      "sha256": "071c4017bb367947ca147a8f487fd07cff7a998838d4cf173810b902b2043105",
+      "sourceBounds": [
+        97,
+        5,
+        269,
+        337
+      ],
+      "helmetBounds": [
+        127,
+        55,
+        260,
+        123
+      ],
+      "registrationScale": 0.7255639097744361,
+      "registrationOffset": [
+        52,
+        120
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 288.5,
+        "width": 79,
+        "height": 15
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        124,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-idle-11",
+      "page": "bridge42-hero-idle",
+      "sha256": "60f8a82e4717186bf52bc71ea140ea20254fb62af38e7d10823e3ea9e778a3b9",
+      "sourceBounds": [
+        90,
+        8,
+        260,
+        337
+      ],
+      "helmetBounds": [
+        120,
+        55,
+        252,
+        123
+      ],
+      "registrationScale": 0.7310606060606061,
+      "registrationOffset": [
+        56,
+        119
+      ],
+      "basket": {
+        "x": 186.0,
+        "y": 289.0,
+        "width": 78,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        125,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-00",
+      "page": "bridge42-hero-run-right",
+      "sha256": "1a7f398fc6499f1b388580bf727933e142f40de9e7bc192c498ba6730b357cd3",
+      "sourceBounds": [
+        89,
+        10,
+        281,
+        346
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        271,
+        134
+      ],
+      "registrationScale": 0.7423076923076923,
+      "registrationOffset": [
+        39,
+        108
+      ],
+      "basket": {
+        "x": 201.0,
+        "y": 272.5,
+        "width": 66,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          277
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        105,
+        115,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-right-01",
+      "page": "bridge42-hero-run-right",
+      "sha256": "c7162ef463ca5c29208b646e4b1f3bab33e98c8ae17a46d87af2481761dfe7f6",
+      "sourceBounds": [
+        109,
+        10,
+        281,
+        347
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        270,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        105
+      ],
+      "basket": {
+        "x": 206.0,
+        "y": 270.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          266,
+          275
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        120,
+        112,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-right-02",
+      "page": "bridge42-hero-run-right",
+      "sha256": "6a6bfd6a9cc8102c674ca15822e9375b09a71881e14e5fae9d929df8583a4cb1",
+      "sourceBounds": [
+        110,
+        10,
+        282,
+        348
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        271,
+        135
+      ],
+      "registrationScale": 0.7423076923076923,
+      "registrationOffset": [
+        39,
+        107
+      ],
+      "basket": {
+        "x": 201.0,
+        "y": 270.5,
+        "width": 66,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          266,
+          275
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        121,
+        114,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-03",
+      "page": "bridge42-hero-run-right",
+      "sha256": "4e130cd5f723d03292f692ac82c9052f9e74387f20b030f0cf48b9fb13787b19",
+      "sourceBounds": [
+        100,
+        10,
+        282,
+        331
+      ],
+      "helmetBounds": [
+        142,
+        57,
+        271,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        117
+      ],
+      "basket": {
+        "x": 206.5,
+        "y": 282.0,
+        "width": 57,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          287
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        113,
+        124,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-right-04",
+      "page": "bridge42-hero-run-right",
+      "sha256": "5b9e62716ceeb4b42d4aafce396d3d4424e48967064ad2c1b186ee52ebb8d094",
+      "sourceBounds": [
+        95,
+        10,
+        282,
+        338
+      ],
+      "helmetBounds": [
+        141,
+        56,
+        271,
+        134
+      ],
+      "registrationScale": 0.7423076923076923,
+      "registrationOffset": [
+        39,
+        114
+      ],
+      "basket": {
+        "x": 205.5,
+        "y": 278.0,
+        "width": 59,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          283
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        109,
+        121,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-right-05",
+      "page": "bridge42-hero-run-right",
+      "sha256": "830a25b6732e55b350cd347446adef7be298edf1005c5796f070a8658a9b07b2",
+      "sourceBounds": [
+        102,
+        10,
+        281,
+        344
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        270,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        108
+      ],
+      "basket": {
+        "x": 205.5,
+        "y": 273.0,
+        "width": 59,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          278
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        114,
+        115,
+        249,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-06",
+      "page": "bridge42-hero-run-right",
+      "sha256": "3d5436df95646d5e8b9663017c9f9df987ef1f427df0e4608d34f70f01225049",
+      "sourceBounds": [
+        110,
+        10,
+        282,
+        345
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        271,
+        134
+      ],
+      "registrationScale": 0.7423076923076923,
+      "registrationOffset": [
+        39,
+        109
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 273.0,
+        "width": 67,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          278
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        121,
+        116,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-07",
+      "page": "bridge42-hero-run-right",
+      "sha256": "175ba53f449fae9c18b675cb56212505a8e21306792ab5ba56bbdbc3d660e67a",
+      "sourceBounds": [
+        110,
+        10,
+        282,
+        344
+      ],
+      "helmetBounds": [
+        142,
+        57,
+        271,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        108
+      ],
+      "basket": {
+        "x": 201.0,
+        "y": 273.0,
+        "width": 66,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          278
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        120,
+        115,
+        249,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-08",
+      "page": "bridge42-hero-run-right",
+      "sha256": "eec69125973a31de92680d19ebf31bca2f4641ca5ff9d34d6c3097bef4585a2b",
+      "sourceBounds": [
+        102,
+        9,
+        281,
+        344
+      ],
+      "helmetBounds": [
+        141,
+        56,
+        270,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        108
+      ],
+      "basket": {
+        "x": 206.0,
+        "y": 273.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          269,
+          278
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        114,
+        115,
+        249,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-09",
+      "page": "bridge42-hero-run-right",
+      "sha256": "4effa3f42ca006c1110d0c1f6e6c28ddfdb2d91e3b4619b6de83d687466038e3",
+      "sourceBounds": [
+        110,
+        10,
+        281,
+        345
+      ],
+      "helmetBounds": [
+        141,
+        57,
+        270,
+        134
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        107
+      ],
+      "basket": {
+        "x": 206.0,
+        "y": 272.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          277
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        120,
+        114,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-right-10",
+      "page": "bridge42-hero-run-right",
+      "sha256": "54f2f5e71f43acc8c8ea5c7b5d923e29c082f8b922ec48e330c699616d35549c",
+      "sourceBounds": [
+        110,
+        10,
+        281,
+        345
+      ],
+      "helmetBounds": [
+        141,
+        56,
+        271,
+        134
+      ],
+      "registrationScale": 0.7423076923076923,
+      "registrationOffset": [
+        39,
+        109
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 273.5,
+        "width": 67,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          269,
+          278
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        121,
+        116,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-right-11",
+      "page": "bridge42-hero-run-right",
+      "sha256": "11401c9832c9b429e4e4737b1d1605f0521f0a2333bc9b5fafadc10545a34558",
+      "sourceBounds": [
+        87,
+        10,
+        281,
+        345
+      ],
+      "helmetBounds": [
+        142,
+        57,
+        271,
+        135
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        38,
+        107
+      ],
+      "basket": {
+        "x": 206.0,
+        "y": 272.5,
+        "width": 60,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          268,
+          277
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        103,
+        114,
+        249,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-00",
+      "page": "bridge42-hero-run-left",
+      "sha256": "d07779e55af86321de49ff0fed70e1bb814429f173a52ebd699c897bec547338",
+      "sourceBounds": [
+        87,
+        7,
+        285,
+        349
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        96
+      ],
+      "basket": {
+        "x": 172.5,
+        "y": 269.5,
+        "width": 59,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          265,
+          274
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        101,
+        260,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-01",
+      "page": "bridge42-hero-run-left",
+      "sha256": "6ad6d2ff2697dcd58c61146549c472c74c70a966e199cf9d6eb9565888ef37e5",
+      "sourceBounds": [
+        87,
+        7,
+        268,
+        350
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        39,
+        93
+      ],
+      "basket": {
+        "x": 172.0,
+        "y": 268.0,
+        "width": 58,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          264,
+          272
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        98,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-02",
+      "page": "bridge42-hero-run-left",
+      "sha256": "a0366111b1a23753e0d4b51ad8e16cd371bbac67d6bafb368711e85d3bdea72b",
+      "sourceBounds": [
+        87,
+        7,
+        268,
+        350
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        95
+      ],
+      "basket": {
+        "x": 172.0,
+        "y": 267.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          263,
+          272
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        100,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-03",
+      "page": "bridge42-hero-run-left",
+      "sha256": "b259b23002b494ea1384d2a4fcb9346a593d861f561897dc81bdeae09637df3d",
+      "sourceBounds": [
+        87,
+        7,
+        278,
+        322
+      ],
+      "helmetBounds": [
+        136,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        37,
+        112
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 286.5,
+        "width": 63,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          282,
+          291
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        106,
+        117,
+        255,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-04",
+      "page": "bridge42-hero-run-left",
+      "sha256": "0daf28d4004d7f56f68e45a59928d59c1f58987ff1df7fcc455b778d4f59a203",
+      "sourceBounds": [
+        87,
+        8,
+        281,
+        351
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        39,
+        92
+      ],
+      "basket": {
+        "x": 172.0,
+        "y": 266.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          262,
+          271
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        98,
+        258,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-05",
+      "page": "bridge42-hero-run-left",
+      "sha256": "640495b6d174c57762367fa7a51bb33a78e9bfb09c2976385b764cf8b6e780f6",
+      "sourceBounds": [
+        88,
+        8,
+        272,
+        350
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        39,
+        93
+      ],
+      "basket": {
+        "x": 172.0,
+        "y": 267.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          263,
+          272
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        99,
+        251,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-06",
+      "page": "bridge42-hero-run-left",
+      "sha256": "d352a49a6ef4fa5924607004be13d3837d4699c0f763aa9d1f264b0bc6a7a1b5",
+      "sourceBounds": [
+        87,
+        8,
+        268,
+        351
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        39,
+        92
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 266.0,
+        "width": 63,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          261,
+          271
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        98,
+        248,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-07",
+      "page": "bridge42-hero-run-left",
+      "sha256": "b70fb61d810c752660508e8c8db898a3d856e89ea82bcd3d677888dbf4c38964",
+      "sourceBounds": [
+        88,
+        8,
+        279,
+        327
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        259,
+        116
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        39,
+        111
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 285.0,
+        "width": 63,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          280,
+          290
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        117,
+        256,
+        366
+      ]
+    },
+    {
+      "key": "hero-run-left-08",
+      "page": "bridge42-hero-run-left",
+      "sha256": "ecbff711379a191819108136e7330c279cd8ac3917c94513937452ac0d98e064",
+      "sourceBounds": [
+        87,
+        7,
+        285,
+        349
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        96
+      ],
+      "basket": {
+        "x": 171.5,
+        "y": 269.0,
+        "width": 57,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          265,
+          273
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        102,
+        260,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-09",
+      "page": "bridge42-hero-run-left",
+      "sha256": "80bf79a338d551661f27b417700fe59976c6de32ad1b7e0d92d0e7334bc6758e",
+      "sourceBounds": [
+        88,
+        7,
+        268,
+        351
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        94
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 266.5,
+        "width": 61,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          262,
+          271
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        108,
+        100,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-10",
+      "page": "bridge42-hero-run-left",
+      "sha256": "79e145f74ed4748c877c01f5ee69496bcb5e4e6a334fb121e0da5e7cbf1ed4c8",
+      "sourceBounds": [
+        87,
+        7,
+        268,
+        350
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        95
+      ],
+      "basket": {
+        "x": 172.0,
+        "y": 267.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          263,
+          272
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        107,
+        101,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-run-left-11",
+      "page": "bridge42-hero-run-left",
+      "sha256": "f3967f7e2f71e5ad790c91beff1ea7183cbf2fbc735b2407dd5490a4e1444a9b",
+      "sourceBounds": [
+        88,
+        7,
+        279,
+        322
+      ],
+      "helmetBounds": [
+        135,
+        54,
+        260,
+        116
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        40,
+        116
+      ],
+      "basket": {
+        "x": 172.5,
+        "y": 288.5,
+        "width": 59,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          284,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        108,
+        121,
+        255,
+        364
+      ]
+    },
+    {
+      "key": "hero-catch-00",
+      "page": "bridge42-hero-catch",
+      "sha256": "c10c1b6dc01ff8947e866f1f8e60aa6536cffc78059eaa889f1bb096493a8877",
+      "sourceBounds": [
+        107,
+        3,
+        286,
+        338
+      ],
+      "helmetBounds": [
+        140,
+        51,
+        279,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        47,
+        130
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 293.0,
+        "width": 79,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          295
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        121,
+        132,
+        245,
+        364
+      ]
+    },
+    {
+      "key": "hero-catch-01",
+      "page": "bridge42-hero-catch",
+      "sha256": "21217c2c77f98b46343c928a4b5f6370075836c54c33576c060baf3ba22260e6",
+      "sourceBounds": [
+        88,
+        3,
+        270,
+        338
+      ],
+      "helmetBounds": [
+        124,
+        51,
+        262,
+        123
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        57,
+        129
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 291.0,
+        "width": 68,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          287,
+          295
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        131,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-02",
+      "page": "bridge42-hero-catch",
+      "sha256": "b249be07603a18481a13c8863d768260de9449e7fd7e8d390b5c4fad33c2aeae",
+      "sourceBounds": [
+        72,
+        3,
+        255,
+        338
+      ],
+      "helmetBounds": [
+        107,
+        50,
+        245,
+        122
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        69,
+        129
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 281.0,
+        "width": 70,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          285
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        131,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-03",
+      "page": "bridge42-hero-catch",
+      "sha256": "421faeb2367649c1121e4e913f7dabc0ba78c5f8c2aa575e51c856189e3791ab",
+      "sourceBounds": [
+        54,
+        3,
+        241,
+        338
+      ],
+      "helmetBounds": [
+        90,
+        50,
+        228,
+        121
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        81,
+        129
+      ],
+      "basket": {
+        "x": 186.5,
+        "y": 269.5,
+        "width": 77,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          267,
+          272
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        131,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-04",
+      "page": "bridge42-hero-catch",
+      "sha256": "6b66d9b67f580143f5d3d80e7d4e506f293dad00be53eb6d50b2687ee532efaf",
+      "sourceBounds": [
+        104,
+        8,
+        288,
+        337
+      ],
+      "helmetBounds": [
+        140,
+        51,
+        278,
+        122
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        46,
+        129
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 280.5,
+        "width": 68,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          284
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        135,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-05",
+      "page": "bridge42-hero-catch",
+      "sha256": "dcee706a20d3060b4d62d075f700e9e654e16d59270cafa8353c4579a1e650ae",
+      "sourceBounds": [
+        84,
+        8,
+        274,
+        337
+      ],
+      "helmetBounds": [
+        124,
+        51,
+        262,
+        123
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        57,
+        129
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 288.5,
+        "width": 70,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          285,
+          292
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        116,
+        135,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-06",
+      "page": "bridge42-hero-catch",
+      "sha256": "8ae515385963140a0a37496b44b9b0fa5c1334a997a855a8592fa06f83591c2d",
+      "sourceBounds": [
+        67,
+        8,
+        257,
+        337
+      ],
+      "helmetBounds": [
+        108,
+        51,
+        247,
+        125
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        69,
+        131
+      ],
+      "basket": {
+        "x": 188.0,
+        "y": 292.5,
+        "width": 74,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          288,
+          297
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        116,
+        137,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-07",
+      "page": "bridge42-hero-catch",
+      "sha256": "260400538340f468ceec59152b8ae6099d3d563f6a4d83275b65a6395092f74d",
+      "sourceBounds": [
+        52,
+        8,
+        239,
+        337
+      ],
+      "helmetBounds": [
+        91,
+        51,
+        230,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        81,
+        131
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 289.0,
+        "width": 69,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          285,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        117,
+        136,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-08",
+      "page": "bridge42-hero-catch",
+      "sha256": "cb6d90d85d24dad26e487fabb745e1aa3af56fb4fad585fcd455f6ef7165f6a0",
+      "sourceBounds": [
+        100,
+        8,
+        286,
+        339
+      ],
+      "helmetBounds": [
+        139,
+        51,
+        278,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        47,
+        130
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 288.0,
+        "width": 69,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          286,
+          290
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        116,
+        136,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-09",
+      "page": "bridge42-hero-catch",
+      "sha256": "cdfdf6ffa92c17824d5bf5a07ff274f316c0e6bc2dedb6dd07a0d6a9cd315a52",
+      "sourceBounds": [
+        82,
+        9,
+        271,
+        339
+      ],
+      "helmetBounds": [
+        123,
+        51,
+        261,
+        123
+      ],
+      "registrationScale": 0.6992753623188406,
+      "registrationOffset": [
+        58,
+        128
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 291.0,
+        "width": 73,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          286,
+          296
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        115,
+        134,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-10",
+      "page": "bridge42-hero-catch",
+      "sha256": "d2e6b1d57cacfafbcae450cc53a06cd0876bddd583afe429fd369b6268dad05a",
+      "sourceBounds": [
+        66,
+        8,
+        258,
+        339
+      ],
+      "helmetBounds": [
+        108,
+        51,
+        247,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        69,
+        130
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 293.0,
+        "width": 79,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          288,
+          298
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        115,
+        136,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-catch-11",
+      "page": "bridge42-hero-catch",
+      "sha256": "15e3eb4c0078d95ed60c1c57f15c785d0f7c60a09cdb9cbd7da20c90ec0196ac",
+      "sourceBounds": [
+        56,
+        5,
+        242,
+        339
+      ],
+      "helmetBounds": [
+        92,
+        51,
+        231,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        80,
+        130
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 292.5,
+        "width": 79,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          288,
+          297
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        133,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-00",
+      "page": "bridge42-hero-special",
+      "sha256": "3fe4aba0f65f849840ad98a55d136d98ddff631fa1ba3e67b2983067f7313cd3",
+      "sourceBounds": [
+        106,
+        3,
+        292,
+        340
+      ],
+      "helmetBounds": [
+        138,
+        49,
+        279,
+        123
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        49,
+        132
+      ],
+      "basket": {
+        "x": 193.0,
+        "y": 293.0,
+        "width": 74,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          295
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        134,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-01",
+      "page": "bridge42-hero-special",
+      "sha256": "bc8d8a5df95c63096e4b1eb0a2ba1ac6fd341bc1c09aae0308ad41e358c318b6",
+      "sourceBounds": [
+        88,
+        3,
+        277,
+        340
+      ],
+      "helmetBounds": [
+        121,
+        49,
+        262,
+        123
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        61,
+        132
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 290.0,
+        "width": 68,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          286,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        134,
+        251,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-02",
+      "page": "bridge42-hero-special",
+      "sha256": "79146870dc8383f8915e2918244b2de75824baef95cfb30a1730d359672daefd",
+      "sourceBounds": [
+        78,
+        3,
+        261,
+        339
+      ],
+      "helmetBounds": [
+        108,
+        47,
+        249,
+        120
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        70,
+        133
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 279.5,
+        "width": 68,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          276,
+          283
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        135,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-03",
+      "page": "bridge42-hero-special",
+      "sha256": "a91943fabec5d9de03f8ca547e683bfbe941645aaedbf8bf702d37a67e6ede42",
+      "sourceBounds": [
+        67,
+        3,
+        248,
+        340
+      ],
+      "helmetBounds": [
+        97,
+        48,
+        238,
+        121
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        77,
+        132
+      ],
+      "basket": {
+        "x": 192.5,
+        "y": 278.0,
+        "width": 79,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          274,
+          282
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        134,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-04",
+      "page": "bridge42-hero-special",
+      "sha256": "628c35e96d94d023b9697065abeebb4654051d3395115cb7e48445fd75b4adbb",
+      "sourceBounds": [
+        106,
+        8,
+        292,
+        338
+      ],
+      "helmetBounds": [
+        138,
+        49,
+        281,
+        122
+      ],
+      "registrationScale": 0.6748251748251748,
+      "registrationOffset": [
+        51,
+        137
+      ],
+      "basket": {
+        "x": 192.5,
+        "y": 281.5,
+        "width": 73,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          278,
+          285
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        142,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-05",
+      "page": "bridge42-hero-special",
+      "sha256": "ce82ddf557c8c7b66811dccaca1e2ffb1f1a86387ba2418ac6be0a72a8432256",
+      "sourceBounds": [
+        89,
+        8,
+        277,
+        338
+      ],
+      "helmetBounds": [
+        121,
+        50,
+        263,
+        123
+      ],
+      "registrationScale": 0.6795774647887324,
+      "registrationOffset": [
+        62,
+        135
+      ],
+      "basket": {
+        "x": 190.5,
+        "y": 281.5,
+        "width": 69,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          278,
+          285
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        140,
+        250,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-06",
+      "page": "bridge42-hero-special",
+      "sha256": "24d42a39b176cc2abeb89b55073c4370cbfb7efcf55a6a4ddd0e86109537a84e",
+      "sourceBounds": [
+        79,
+        5,
+        263,
+        338
+      ],
+      "helmetBounds": [
+        108,
+        50,
+        251,
+        123
+      ],
+      "registrationScale": 0.6748251748251748,
+      "registrationOffset": [
+        71,
+        137
+      ],
+      "basket": {
+        "x": 186.5,
+        "y": 282.5,
+        "width": 73,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          279,
+          286
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        141,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-07",
+      "page": "bridge42-hero-special",
+      "sha256": "25199d3a0f009796356c8566147d3e7f4eb6dbe36956ba0fd8ef049b0faed258",
+      "sourceBounds": [
+        67,
+        5,
+        251,
+        338
+      ],
+      "helmetBounds": [
+        94,
+        51,
+        236,
+        123
+      ],
+      "registrationScale": 0.6795774647887324,
+      "registrationOffset": [
+        80,
+        135
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 281.0,
+        "width": 70,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          278,
+          284
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        125,
+        138,
+        251,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-08",
+      "page": "bridge42-hero-special",
+      "sha256": "be76a30fe8239b7aa65bafc7a21a95551ced1576e015c8f67312e5cfe46d9051",
+      "sourceBounds": [
+        108,
+        6,
+        294,
+        341
+      ],
+      "helmetBounds": [
+        138,
+        50,
+        282,
+        123
+      ],
+      "registrationScale": 0.6701388888888888,
+      "registrationOffset": [
+        51,
+        136
+      ],
+      "basket": {
+        "x": 186.0,
+        "y": 285.5,
+        "width": 74,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          281,
+          290
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        140,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-09",
+      "page": "bridge42-hero-special",
+      "sha256": "bb97bf96515ce4173581377434a9eb357e01cb610c6f124eafa10bfeedaca57e",
+      "sourceBounds": [
+        89,
+        7,
+        279,
+        340
+      ],
+      "helmetBounds": [
+        121,
+        51,
+        264,
+        123
+      ],
+      "registrationScale": 0.6748251748251748,
+      "registrationOffset": [
+        62,
+        136
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 288.5,
+        "width": 68,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          285,
+          292
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        141,
+        250,
+        365
+      ]
+    },
+    {
+      "key": "hero-special-10",
+      "page": "bridge42-hero-special",
+      "sha256": "1805a719241beda67a0916fcf6697a56444fa852d3834d48149f29b44c5d075e",
+      "sourceBounds": [
+        78,
+        7,
+        266,
+        340
+      ],
+      "helmetBounds": [
+        108,
+        50,
+        253,
+        123
+      ],
+      "registrationScale": 0.6655172413793103,
+      "registrationOffset": [
+        72,
+        139
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 292.0,
+        "width": 69,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          290,
+          294
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        144,
+        249,
+        366
+      ]
+    },
+    {
+      "key": "hero-special-11",
+      "page": "bridge42-hero-special",
+      "sha256": "cdb2de0c38edb0232e5ace14186658414e070ca8c44c68cffff8fe1f896a8763",
+      "sourceBounds": [
+        66,
+        6,
+        255,
+        340
+      ],
+      "helmetBounds": [
+        96,
+        49,
+        240,
+        123
+      ],
+      "registrationScale": 0.6701388888888888,
+      "registrationOffset": [
+        79,
+        137
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 295.0,
+        "width": 69,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          299
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        141,
+        250,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-00",
+      "page": "bridge42-hero-transitions",
+      "sha256": "8dded2f1ee07a2fc12da3e46054100d58ddd747f19eac5b98da7c4d7fef55e71",
+      "sourceBounds": [
+        111,
+        12,
+        243,
+        286
+      ],
+      "helmetBounds": [
+        128,
+        49,
+        236,
+        107
+      ],
+      "registrationScale": 0.8935185185185185,
+      "registrationOffset": [
+        29,
+        109
+      ],
+      "basket": {
+        "x": 191.0,
+        "y": 282.5,
+        "width": 78,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          278,
+          287
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        128,
+        119,
+        245,
+        364
+      ]
+    },
+    {
+      "key": "hero-transitions-01",
+      "page": "bridge42-hero-transitions",
+      "sha256": "00e1c7e01dd2767d825f54ea9b698b356eefecad7c6dd0a93b18950a4e06c79e",
+      "sourceBounds": [
+        114,
+        13,
+        240,
+        286
+      ],
+      "helmetBounds": [
+        130,
+        51,
+        237,
+        108
+      ],
+      "registrationScale": 0.9018691588785047,
+      "registrationOffset": [
+        27,
+        107
+      ],
+      "basket": {
+        "x": 193.5,
+        "y": 282.5,
+        "width": 65,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          278,
+          287
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        129,
+        119,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-02",
+      "page": "bridge42-hero-transitions",
+      "sha256": "da7be272017ff02e42c0047cbb0b6e6722f2ab02b2fac3736b86503769cf29d5",
+      "sourceBounds": [
+        117,
+        14,
+        242,
+        285
+      ],
+      "helmetBounds": [
+        132,
+        52,
+        239,
+        109
+      ],
+      "registrationScale": 0.9018691588785047,
+      "registrationOffset": [
+        25,
+        108
+      ],
+      "basket": {
+        "x": 191.5,
+        "y": 284.0,
+        "width": 65,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          279,
+          289
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        131,
+        121,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-03",
+      "page": "bridge42-hero-transitions",
+      "sha256": "62c787be0c64410a6dcb28a9c74298de7cb12ff002c452c58c411bf03c2ad7bf",
+      "sourceBounds": [
+        108,
+        19,
+        243,
+        285
+      ],
+      "helmetBounds": [
+        132,
+        56,
+        240,
+        114
+      ],
+      "registrationScale": 0.8935185185185185,
+      "registrationOffset": [
+        26,
+        110
+      ],
+      "basket": {
+        "x": 193.5,
+        "y": 283.5,
+        "width": 59,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          279,
+          288
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        122,
+        126,
+        243,
+        364
+      ]
+    },
+    {
+      "key": "hero-transitions-04",
+      "page": "bridge42-hero-transitions",
+      "sha256": "6a59e377543cc023817aea2401f7d373fb2f33b22aeda5c0129cd0c3e6ad15fb",
+      "sourceBounds": [
+        99,
+        21,
+        245,
+        284
+      ],
+      "helmetBounds": [
+        132,
+        56,
+        241,
+        114
+      ],
+      "registrationScale": 0.8853211009174312,
+      "registrationOffset": [
+        27,
+        114
+      ],
+      "basket": {
+        "x": 195.5,
+        "y": 285.0,
+        "width": 59,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          281,
+          289
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        115,
+        132,
+        244,
+        366
+      ]
+    },
+    {
+      "key": "hero-transitions-05",
+      "page": "bridge42-hero-transitions",
+      "sha256": "0fea1376872a86ce6b6e7a5eef7a2b9e660ea30da3bc367ddec1fcf21f365fe8",
+      "sourceBounds": [
+        85,
+        21,
+        247,
+        285
+      ],
+      "helmetBounds": [
+        134,
+        55,
+        242,
+        114
+      ],
+      "registrationScale": 0.8935185185185185,
+      "registrationOffset": [
+        24,
+        110
+      ],
+      "basket": {
+        "x": 194.0,
+        "y": 279.0,
+        "width": 58,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          275,
+          283
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        99,
+        129,
+        244,
+        364
+      ]
+    },
+    {
+      "key": "hero-transitions-06",
+      "page": "bridge42-hero-transitions",
+      "sha256": "eac1b79a831229fe61e451f662779088bdb103ee6326e372be78680dd463e378",
+      "sourceBounds": [
+        77,
+        19,
+        247,
+        282
+      ],
+      "helmetBounds": [
+        134,
+        54,
+        241,
+        111
+      ],
+      "registrationScale": 0.9018691588785047,
+      "registrationOffset": [
+        23,
+        111
+      ],
+      "basket": {
+        "x": 194.0,
+        "y": 280.0,
+        "width": 60,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          276,
+          284
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        92,
+        128,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-07",
+      "page": "bridge42-hero-transitions",
+      "sha256": "885c6e4ae1cce2cce131a3f37ed18222242beb6479ea696151e7280cf7b5819f",
+      "sourceBounds": [
+        95,
+        19,
+        240,
+        282
+      ],
+      "helmetBounds": [
+        130,
+        53,
+        236,
+        110
+      ],
+      "registrationScale": 0.910377358490566,
+      "registrationOffset": [
+        25,
+        108
+      ],
+      "basket": {
+        "x": 197.5,
+        "y": 279.0,
+        "width": 57,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          275,
+          283
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        112,
+        125,
+        244,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-08",
+      "page": "bridge42-hero-transitions",
+      "sha256": "4af6681bbd1aa0c05a2f01a63fdaeb698b1cff4872b76aeae297de2854cc18a9",
+      "sourceBounds": [
+        111,
+        16,
+        234,
+        283
+      ],
+      "helmetBounds": [
+        124,
+        52,
+        229,
+        112
+      ],
+      "registrationScale": 0.919047619047619,
+      "registrationOffset": [
+        30,
+        105
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 277.0,
+        "width": 57,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          281
+        ],
+        "candidateBand": 0,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        132,
+        120,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-09",
+      "page": "bridge42-hero-transitions",
+      "sha256": "ef25fcba16a3f1e0382e9ca6b57cff50e605c3579c224dc4712e8983c094cba4",
+      "sourceBounds": [
+        106,
+        15,
+        230,
+        283
+      ],
+      "helmetBounds": [
+        120,
+        51,
+        226,
+        111
+      ],
+      "registrationScale": 0.910377358490566,
+      "registrationOffset": [
+        35,
+        107
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 277.0,
+        "width": 59,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          281
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        131,
+        121,
+        244,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-10",
+      "page": "bridge42-hero-transitions",
+      "sha256": "edb05d62988f60f87ad1511de7fdbb0fd56dfa63195e31c8f698666ad425b742",
+      "sourceBounds": [
+        106,
+        14,
+        223,
+        284
+      ],
+      "helmetBounds": [
+        117,
+        51,
+        220,
+        107
+      ],
+      "registrationScale": 0.9368932038834952,
+      "registrationOffset": [
+        34,
+        99
+      ],
+      "basket": {
+        "x": 194.0,
+        "y": 274.5,
+        "width": 66,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          270,
+          279
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        133,
+        112,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-11",
+      "page": "bridge42-hero-transitions",
+      "sha256": "4ba1d06fc4ae6e1c9d960d8c0d95fc7b64717d20f214b030cdc0154641d13121",
+      "sourceBounds": [
+        95,
+        12,
+        224,
+        284
+      ],
+      "helmetBounds": [
+        110,
+        47,
+        216,
+        103
+      ],
+      "registrationScale": 0.910377358490566,
+      "registrationOffset": [
+        44,
+        106
+      ],
+      "basket": {
+        "x": 192.0,
+        "y": 278.0,
+        "width": 78,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          283
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        130,
+        117,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-12",
+      "page": "bridge42-hero-transitions",
+      "sha256": "f1e74c6e276ac2106a2545ced8e26e9a5e44c2c2c1ab5f7cb7698475fcec3170",
+      "sourceBounds": [
+        90,
+        12,
+        224,
+        284
+      ],
+      "helmetBounds": [
+        109,
+        50,
+        212,
+        113
+      ],
+      "registrationScale": 0.9368932038834952,
+      "registrationOffset": [
+        42,
+        99
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 276.0,
+        "width": 63,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          271,
+          281
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        126,
+        110,
+        251,
+        364
+      ]
+    },
+    {
+      "key": "hero-transitions-13",
+      "page": "bridge42-hero-transitions",
+      "sha256": "e00520e442a5ba27b395bf47fe9e9af3b7d50c6dcaf845f06e56c524219c43fd",
+      "sourceBounds": [
+        90,
+        12,
+        225,
+        283
+      ],
+      "helmetBounds": [
+        109,
+        48,
+        214,
+        108
+      ],
+      "registrationScale": 0.919047619047619,
+      "registrationOffset": [
+        44,
+        105
+      ],
+      "basket": {
+        "x": 201.5,
+        "y": 278.0,
+        "width": 67,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          283
+        ],
+        "candidateBand": 1,
+        "occludedSide": "left"
+      },
+      "visibleBounds": [
+        127,
+        116,
+        250,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-14",
+      "page": "bridge42-hero-transitions",
+      "sha256": "06060a465cc79cb545931f463e6e9f663955615ef701b1e27c379fb37fd1520e",
+      "sourceBounds": [
+        93,
+        12,
+        228,
+        284
+      ],
+      "helmetBounds": [
+        112,
+        47,
+        219,
+        104
+      ],
+      "registrationScale": 0.9018691588785047,
+      "registrationOffset": [
+        43,
+        109
+      ],
+      "basket": {
+        "x": 193.5,
+        "y": 279.5,
+        "width": 77,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          275,
+          284
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        127,
+        120,
+        248,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-15",
+      "page": "bridge42-hero-transitions",
+      "sha256": "31ddcd054a6c9e22742f6065caa91e50cda2193b56e272d218753fb99fc261fd",
+      "sourceBounds": [
+        97,
+        13,
+        223,
+        284
+      ],
+      "helmetBounds": [
+        111,
+        48,
+        220,
+        113
+      ],
+      "registrationScale": 0.8853211009174312,
+      "registrationOffset": [
+        45,
+        114
+      ],
+      "basket": {
+        "x": 178.0,
+        "y": 281.5,
+        "width": 60,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          286
+        ],
+        "candidateBand": 1,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        131,
+        126,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-16",
+      "page": "bridge42-hero-transitions",
+      "sha256": "7d61be5bb1066e573a0bec11f7d83a651bd6498a40f5f57551f0fa62bb26ea2d",
+      "sourceBounds": [
+        93,
+        15,
+        219,
+        283
+      ],
+      "helmetBounds": [
+        111,
+        50,
+        216,
+        119
+      ],
+      "registrationScale": 0.919047619047619,
+      "registrationOffset": [
+        42,
+        105
+      ],
+      "basket": {
+        "x": 170.0,
+        "y": 278.5,
+        "width": 58,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          274,
+          283
+        ],
+        "candidateBand": 1,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        128,
+        119,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-transitions-17",
+      "page": "bridge42-hero-transitions",
+      "sha256": "05c12b44c35090b55941477206c51c19405968fb6c767ac4ff5381f137b5db74",
+      "sourceBounds": [
+        91,
+        13,
+        218,
+        281
+      ],
+      "helmetBounds": [
+        108,
+        48,
+        210,
+        116
+      ],
+      "registrationScale": 0.946078431372549,
+      "registrationOffset": [
+        42,
+        99
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 274.5,
+        "width": 57,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          270,
+          279
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        128,
+        111,
+        249,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-00",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "b7306d0c8a18838f2375f6dbb755d2a837504564d47a595f58cef92883263df6",
+      "sourceBounds": [
+        137,
+        11,
+        300,
+        332
+      ],
+      "helmetBounds": [
+        163,
+        48,
+        292,
+        116
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        22,
+        117
+      ],
+      "basket": {
+        "x": 187.5,
+        "y": 280.5,
+        "width": 77,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          276,
+          285
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        125,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-left-transitions-01",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "858bcf72ab1122a42aa714a9682dccaf08fdef2df51591a9cfef69a2d27368df",
+      "sourceBounds": [
+        114,
+        11,
+        272,
+        334
+      ],
+      "helmetBounds": [
+        142,
+        52,
+        269,
+        124
+      ],
+      "registrationScale": 0.7598425196850394,
+      "registrationOffset": [
+        36,
+        111
+      ],
+      "basket": {
+        "x": 169.5,
+        "y": 279.5,
+        "width": 43,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          282
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        122,
+        119,
+        243,
+        364
+      ]
+    },
+    {
+      "key": "hero-left-transitions-02",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "79c2b37d6f5bbca2b622e5a9a7b0ac5629c6d2713e834f69383a9822f5ce9af0",
+      "sourceBounds": [
+        97,
+        11,
+        255,
+        334
+      ],
+      "helmetBounds": [
+        127,
+        52,
+        251,
+        125
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        45,
+        105
+      ],
+      "basket": {
+        "x": 173.0,
+        "y": 276.0,
+        "width": 62,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          271,
+          281
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        120,
+        114,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-03",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "0c32b277c6ea8eff69bdfc645effce98ba2b936dfafb2d25eedfb99f0562f21e",
+      "sourceBounds": [
+        82,
+        11,
+        243,
+        333
+      ],
+      "helmetBounds": [
+        112,
+        53,
+        235,
+        125
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        56,
+        104
+      ],
+      "basket": {
+        "x": 173.5,
+        "y": 276.5,
+        "width": 61,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          272,
+          281
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        120,
+        113,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-04",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "1d390538ee66105d48565779d8cc80d1756e7d95be1c43e522b09758d9fa8c90",
+      "sourceBounds": [
+        69,
+        12,
+        246,
+        332
+      ],
+      "helmetBounds": [
+        98,
+        53,
+        221,
+        126
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        67,
+        105
+      ],
+      "basket": {
+        "x": 171.0,
+        "y": 277.5,
+        "width": 62,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          273,
+          282
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        121,
+        114,
+        260,
+        366
+      ]
+    },
+    {
+      "key": "hero-left-transitions-05",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "c73c750903309e060565f634a50dc64acd1bacb0319c1dd4f1e6ceeaf50b45a7",
+      "sourceBounds": [
+        57,
+        11,
+        259,
+        330
+      ],
+      "helmetBounds": [
+        88,
+        52,
+        209,
+        126
+      ],
+      "registrationScale": 0.7975206611570248,
+      "registrationOffset": [
+        74,
+        102
+      ],
+      "basket": {
+        "x": 163.5,
+        "y": 271.0,
+        "width": 49,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          269,
+          273
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        119,
+        111,
+        281,
+        366
+      ]
+    },
+    {
+      "key": "hero-left-transitions-06",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "a35c0c0e6a346fd01a8a7d85186f1d976bcc5f64fc151d279dc3b3181806fcb7",
+      "sourceBounds": [
+        122,
+        13,
+        317,
+        332
+      ],
+      "helmetBounds": [
+        157,
+        54,
+        280,
+        127
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        21,
+        105
+      ],
+      "basket": {
+        "x": 174,
+        "y": 276.5,
+        "width": 58,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "manual enlarged-frame measurement",
+        "frame": "hero-left-transitions-06"
+      },
+      "visibleBounds": [
+        117,
+        115,
+        269,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-07",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "b41adf17d765c952087c581d76e8fa424c521568fc8651172caf3905387b6942",
+      "sourceBounds": [
+        106,
+        13,
+        268,
+        331
+      ],
+      "helmetBounds": [
+        140,
+        54,
+        265,
+        127
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        36,
+        109
+      ],
+      "basket": {
+        "x": 174.0,
+        "y": 276.0,
+        "width": 62,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          272,
+          280
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        117,
+        119,
+        243,
+        364
+      ]
+    },
+    {
+      "key": "hero-left-transitions-08",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "cd69484cc8219f7aa14a56c349e01c66c7d96258e6db853d31400b279345c3d9",
+      "sourceBounds": [
+        90,
+        13,
+        252,
+        333
+      ],
+      "helmetBounds": [
+        124,
+        54,
+        248,
+        127
+      ],
+      "registrationScale": 0.7782258064516129,
+      "registrationOffset": [
+        47,
+        106
+      ],
+      "basket": {
+        "x": 174,
+        "y": 275.5,
+        "width": 58,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "manual enlarged-frame measurement",
+        "frame": "hero-left-transitions-08"
+      },
+      "visibleBounds": [
+        117,
+        116,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-09",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "9ef35a2207b08ce71540e67a26e41060ef6ae5ac0ff454702d003b4a2fa48719",
+      "sourceBounds": [
+        77,
+        12,
+        240,
+        333
+      ],
+      "helmetBounds": [
+        110,
+        53,
+        237,
+        123
+      ],
+      "registrationScale": 0.7598425196850394,
+      "registrationOffset": [
+        60,
+        112
+      ],
+      "basket": {
+        "x": 168.0,
+        "y": 278.5,
+        "width": 48,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          274,
+          283
+        ],
+        "candidateBand": 0,
+        "occludedSide": "right"
+      },
+      "visibleBounds": [
+        118,
+        121,
+        242,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-10",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "96580216df151e96ec3f97dd27fab8a5c915efc98397353ab6f59c5e0efd77f4",
+      "sourceBounds": [
+        71,
+        11,
+        233,
+        332
+      ],
+      "helmetBounds": [
+        102,
+        51,
+        229,
+        118
+      ],
+      "registrationScale": 0.7598425196850394,
+      "registrationOffset": [
+        66,
+        113
+      ],
+      "basket": {
+        "x": 184.0,
+        "y": 279.5,
+        "width": 76,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          275,
+          284
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        120,
+        121,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-left-transitions-11",
+      "page": "bridge42-hero-left-transitions",
+      "sha256": "34b3f7ddf6bd5598e8fd21a6151e6fb04458542d37095cf2acd57074653d010b",
+      "sourceBounds": [
+        57,
+        10,
+        223,
+        332
+      ],
+      "helmetBounds": [
+        87,
+        50,
+        216,
+        118
+      ],
+      "registrationScale": 0.748062015503876,
+      "registrationOffset": [
+        79,
+        117
+      ],
+      "basket": {
+        "x": 187.5,
+        "y": 282.0,
+        "width": 77,
+        "height": 14
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          287
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        124,
+        246,
+        366
+      ]
+    },
+    {
+      "key": "hero-hit-recover-00",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "68a92e79e2afe4b87993728d708b7bcb8fc7bd3c6275bd6f81766a3a6178f534",
+      "sourceBounds": [
+        109,
+        0,
+        274,
+        295
+      ],
+      "helmetBounds": [
+        141,
+        43,
+        268,
+        113
+      ],
+      "registrationScale": 0.7598425196850394,
+      "registrationOffset": [
+        37,
+        141
+      ],
+      "basket": {
+        "x": 191.5,
+        "y": 297.0,
+        "width": 79,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          295,
+          299
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        120,
+        141,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-01",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "22fb4a19d4291f07998a9f9fcf8942b7000be61f3dc30cb8a6662d7a9c762859",
+      "sourceBounds": [
+        91,
+        3,
+        255,
+        295
+      ],
+      "helmetBounds": [
+        125,
+        45,
+        250,
+        112
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        47,
+        137
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 294.0,
+        "width": 79,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          290,
+          298
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        117,
+        139,
+        244,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-02",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "63b75335f51b905b5cf1113f2999fadd333a57db2fdfa17b5a38de932b24fe69",
+      "sourceBounds": [
+        79,
+        5,
+        238,
+        294
+      ],
+      "helmetBounds": [
+        109,
+        47,
+        234,
+        114
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        60,
+        138
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 292.5,
+        "width": 78,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          288,
+          297
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        121,
+        142,
+        244,
+        366
+      ]
+    },
+    {
+      "key": "hero-hit-recover-03",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "444412070015d298ccb2e83c4c59324f985c31a8f558f65d71ba3159992b8f0a",
+      "sourceBounds": [
+        63,
+        5,
+        227,
+        295
+      ],
+      "helmetBounds": [
+        96,
+        47,
+        221,
+        112
+      ],
+      "registrationScale": 0.772,
+      "registrationOffset": [
+        70,
+        137
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 289.0,
+        "width": 67,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          287,
+          291
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        141,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-04",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "2ffd795cdb735a4f58089e9694e4a0a31edce47efbe905bbef3f585f4a4b9a3d",
+      "sourceBounds": [
+        114,
+        6,
+        274,
+        283
+      ],
+      "helmetBounds": [
+        145,
+        47,
+        268,
+        112
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        30,
+        143
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 295.5,
+        "width": 78,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          300
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        119,
+        148,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-05",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "a8ebedf73f5a1dfa25bf8b99da449eef3c9218c4b7e9dd446a812c4898a650e9",
+      "sourceBounds": [
+        95,
+        7,
+        256,
+        283
+      ],
+      "helmetBounds": [
+        128,
+        47,
+        250,
+        111
+      ],
+      "registrationScale": 0.7909836065573771,
+      "registrationOffset": [
+        43,
+        141
+      ],
+      "basket": {
+        "x": 184.5,
+        "y": 295.5,
+        "width": 79,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          300
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        118,
+        147,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-06",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "2514d9d58dc50223ba3a2af303e932d30cad0d33bdc17fb12f81765190f124c8",
+      "sourceBounds": [
+        81,
+        8,
+        242,
+        284
+      ],
+      "helmetBounds": [
+        114,
+        48,
+        237,
+        112
+      ],
+      "registrationScale": 0.7845528455284553,
+      "registrationOffset": [
+        54,
+        142
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 295.0,
+        "width": 74,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          299
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        117,
+        148,
+        244,
+        365
+      ]
+    },
+    {
+      "key": "hero-hit-recover-07",
+      "page": "bridge42-hero-hit-recover",
+      "sha256": "47639b8fa3d58c0ac670a7bdeba931c806562a301064f39263ee3c97816b61bb",
+      "sourceBounds": [
+        69,
+        8,
+        231,
+        284
+      ],
+      "helmetBounds": [
+        101,
+        48,
+        223,
+        112
+      ],
+      "registrationScale": 0.7909836065573771,
+      "registrationOffset": [
+        64,
+        140
+      ],
+      "basket": {
+        "x": 190.5,
+        "y": 294.0,
+        "width": 75,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          290,
+          298
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        118,
+        146,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-00",
+      "page": "bridge42-hero-recover",
+      "sha256": "5666e7850feb2ce30a8584a8718fc331704c5239d0942c19c03b3e108f4dede6",
+      "sourceBounds": [
+        103,
+        7,
+        287,
+        343
+      ],
+      "helmetBounds": [
+        136,
+        52,
+        279,
+        126
+      ],
+      "registrationScale": 0.6748251748251748,
+      "registrationOffset": [
+        52,
+        134
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 294.0,
+        "width": 79,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          292,
+          296
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        138,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-01",
+      "page": "bridge42-hero-recover",
+      "sha256": "f74c53de2eb01bbe0350348038cdec5abf4286444a195f0236ff9d37492a3840",
+      "sourceBounds": [
+        88,
+        7,
+        272,
+        343
+      ],
+      "helmetBounds": [
+        121,
+        52,
+        263,
+        125
+      ],
+      "registrationScale": 0.6795774647887324,
+      "registrationOffset": [
+        62,
+        132
+      ],
+      "basket": {
+        "x": 190.5,
+        "y": 291.5,
+        "width": 79,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          287,
+          296
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        137,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-02",
+      "page": "bridge42-hero-recover",
+      "sha256": "d888ff1d33b88dba42bdf0fd4b3e8b7347b8ca31e022a9e1b7b6631e303f6f3e",
+      "sourceBounds": [
+        80,
+        6,
+        259,
+        343
+      ],
+      "helmetBounds": [
+        110,
+        51,
+        250,
+        124
+      ],
+      "registrationScale": 0.6892857142857143,
+      "registrationOffset": [
+        68,
+        129
+      ],
+      "basket": {
+        "x": 188.0,
+        "y": 282.5,
+        "width": 70,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          279,
+          286
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        123,
+        133,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-recover-03",
+      "page": "bridge42-hero-recover",
+      "sha256": "59a6f874b2d785ef6c0a2351761d8c4e538488d49bb33e46d8a390e83f313823",
+      "sourceBounds": [
+        72,
+        9,
+        253,
+        343
+      ],
+      "helmetBounds": [
+        104,
+        53,
+        245,
+        124
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        73,
+        130
+      ],
+      "basket": {
+        "x": 187.0,
+        "y": 281.0,
+        "width": 74,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          277,
+          285
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        136,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-04",
+      "page": "bridge42-hero-recover",
+      "sha256": "f5efcb4c8999478ae3524543342e0c4a195f169baf3db5e78e199b2f3d9adafe",
+      "sourceBounds": [
+        103,
+        9,
+        286,
+        343
+      ],
+      "helmetBounds": [
+        136,
+        52,
+        277,
+        123
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        51,
+        130
+      ],
+      "basket": {
+        "x": 192.5,
+        "y": 289.0,
+        "width": 73,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          287,
+          291
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        136,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-05",
+      "page": "bridge42-hero-recover",
+      "sha256": "63e3c385088edca54c50c115d537073b9ba724f82fdd151d6027180316fe20c1",
+      "sourceBounds": [
+        90,
+        10,
+        273,
+        343
+      ],
+      "helmetBounds": [
+        123,
+        53,
+        264,
+        123
+      ],
+      "registrationScale": 0.6843971631205674,
+      "registrationOffset": [
+        60,
+        130
+      ],
+      "basket": {
+        "x": 187.0,
+        "y": 285.0,
+        "width": 74,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          281,
+          289
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        136,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-06",
+      "page": "bridge42-hero-recover",
+      "sha256": "e327b92aaaebe3655ea3402762a2a34c6ae684d7d4ce9040a234055efcf16805",
+      "sourceBounds": [
+        82,
+        4,
+        262,
+        343
+      ],
+      "helmetBounds": [
+        113,
+        52,
+        252,
+        123
+      ],
+      "registrationScale": 0.6942446043165468,
+      "registrationOffset": [
+        65,
+        127
+      ],
+      "basket": {
+        "x": 186.0,
+        "y": 284.5,
+        "width": 74,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          280,
+          289
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        130,
+        246,
+        365
+      ]
+    },
+    {
+      "key": "hero-recover-07",
+      "page": "bridge42-hero-recover",
+      "sha256": "f1ac066bf299677f63da0c8a76da2bf04db3dbdf02c489f730aca9a7f5414d63",
+      "sourceBounds": [
+        74,
+        7,
+        255,
+        343
+      ],
+      "helmetBounds": [
+        106,
+        52,
+        246,
+        124
+      ],
+      "registrationScale": 0.6892857142857143,
+      "registrationOffset": [
+        71,
+        129
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 286.0,
+        "width": 69,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          282,
+          290
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        122,
+        134,
+        247,
+        366
+      ]
+    },
+    {
+      "key": "hero-celebrate-00",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "88709b721e9e0f9800ac3f7e75dfa472d57030c9df7b255acb342fd524d7fd1e",
+      "sourceBounds": [
+        118,
+        6,
+        259,
+        263
+      ],
+      "helmetBounds": [
+        139,
+        45,
+        253,
+        105
+      ],
+      "registrationScale": 0.8464912280701754,
+      "registrationOffset": [
+        26,
+        142
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 301.0,
+        "width": 79,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          297,
+          305
+        ],
+        "candidateBand": 1,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        126,
+        147,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-01",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "fbe881533996108a0bb35d13370ac1aa0e853f3546d3a79ad84131f8419d70de",
+      "sourceBounds": [
+        115,
+        5,
+        256,
+        264
+      ],
+      "helmetBounds": [
+        135,
+        43,
+        250,
+        103
+      ],
+      "registrationScale": 0.8391304347826087,
+      "registrationOffset": [
+        30,
+        143
+      ],
+      "basket": {
+        "x": 190.0,
+        "y": 297.5,
+        "width": 78,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          294,
+          301
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        126,
+        147,
+        245,
+        364
+      ]
+    },
+    {
+      "key": "hero-celebrate-02",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "ae05aa255b7963619ef4bf9500e69646b05953146e42f19b82672a855c688ed7",
+      "sourceBounds": [
+        112,
+        4,
+        252,
+        263
+      ],
+      "helmetBounds": [
+        135,
+        42,
+        248,
+        103
+      ],
+      "registrationScale": 0.8539823008849557,
+      "registrationOffset": [
+        28,
+        140
+      ],
+      "basket": {
+        "x": 188.0,
+        "y": 294.0,
+        "width": 78,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          291,
+          297
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        144,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-03",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "bd226da3a1a1e8f0067bd186d8fb6cfd1baa80ec6cbb3c32c250493f495ef0b4",
+      "sourceBounds": [
+        112,
+        2,
+        250,
+        264
+      ],
+      "helmetBounds": [
+        135,
+        39,
+        247,
+        102
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        27,
+        138
+      ],
+      "basket": {
+        "x": 190,
+        "y": 293,
+        "width": 72,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "manual enlarged-frame measurement",
+        "frame": "hero-celebrate-03"
+      },
+      "visibleBounds": [
+        123,
+        140,
+        242,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-04",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "d96c860d47836ae1548d9380e60a81f72dbc9f08119bf11857e0d8def1b289f1",
+      "sourceBounds": [
+        115,
+        2,
+        255,
+        262
+      ],
+      "helmetBounds": [
+        138,
+        41,
+        250,
+        102
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        25,
+        139
+      ],
+      "basket": {
+        "x": 188.5,
+        "y": 290.5,
+        "width": 65,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          288,
+          293
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        141,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-05",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "9a5b5493ca8a66e85c0f7d424577d596050ad7c3410b79077e53e8c6c8b5107e",
+      "sourceBounds": [
+        118,
+        2,
+        254,
+        262
+      ],
+      "helmetBounds": [
+        137,
+        40,
+        249,
+        102
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        26,
+        139
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 286.5,
+        "width": 79,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          283,
+          290
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        128,
+        141,
+        245,
+        364
+      ]
+    },
+    {
+      "key": "hero-celebrate-06",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "4fb02c5dbadeadabfd400750c72501eb1eb48a858b190007ccc13215c376cf5f",
+      "sourceBounds": [
+        115,
+        4,
+        253,
+        262
+      ],
+      "helmetBounds": [
+        136,
+        43,
+        248,
+        104
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        27,
+        139
+      ],
+      "basket": {
+        "x": 192,
+        "y": 292.5,
+        "width": 74,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "manual enlarged-frame measurement",
+        "frame": "hero-celebrate-06"
+      },
+      "visibleBounds": [
+        126,
+        143,
+        245,
+        364
+      ]
+    },
+    {
+      "key": "hero-celebrate-07",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "6e03768bd13014ea81aeb9f33959493035eb409c23f10b44cfdeb3ccc05bdeaa",
+      "sourceBounds": [
+        114,
+        5,
+        252,
+        262
+      ],
+      "helmetBounds": [
+        135,
+        43,
+        248,
+        104
+      ],
+      "registrationScale": 0.8539823008849557,
+      "registrationOffset": [
+        28,
+        141
+      ],
+      "basket": {
+        "x": 188.0,
+        "y": 295.5,
+        "width": 78,
+        "height": 11
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          292,
+          299
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        125,
+        145,
+        243,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-08",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "3640a9f3c867519dd8bb5ace61d2ac575e323ddd5d78bb294e05d9a30103c6ab",
+      "sourceBounds": [
+        116,
+        6,
+        257,
+        264
+      ],
+      "helmetBounds": [
+        138,
+        44,
+        252,
+        105
+      ],
+      "registrationScale": 0.8464912280701754,
+      "registrationOffset": [
+        27,
+        142
+      ],
+      "basket": {
+        "x": 189.0,
+        "y": 296.0,
+        "width": 78,
+        "height": 10
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          294,
+          298
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        125,
+        147,
+        244,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-09",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "ea54b7a7d2870d7eb685a4c5b0d8ae92d5ac989b1ba1408cbdab2ccf5f38025e",
+      "sourceBounds": [
+        113,
+        4,
+        256,
+        264
+      ],
+      "helmetBounds": [
+        135,
+        42,
+        249,
+        109
+      ],
+      "registrationScale": 0.8464912280701754,
+      "registrationOffset": [
+        29,
+        142
+      ],
+      "basket": {
+        "x": 191,
+        "y": 297,
+        "width": 72,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "manual enlarged-frame measurement",
+        "frame": "hero-celebrate-09"
+      },
+      "visibleBounds": [
+        124,
+        145,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-10",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "41a2e8b553dac0431b132a9bd405911599dcb01087b2043689e31cef3403ab67",
+      "sourceBounds": [
+        114,
+        4,
+        254,
+        264
+      ],
+      "helmetBounds": [
+        137,
+        42,
+        249,
+        110
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        26,
+        138
+      ],
+      "basket": {
+        "x": 189.5,
+        "y": 296.0,
+        "width": 79,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          292,
+          300
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        124,
+        141,
+        245,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-11",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "dd18a6b1904c88362627f61ad2466beedce7bd03db79286a35859121d4012ced",
+      "sourceBounds": [
+        108,
+        3,
+        253,
+        264
+      ],
+      "helmetBounds": [
+        127,
+        43,
+        241,
+        113
+      ],
+      "registrationScale": 0.8464912280701754,
+      "registrationOffset": [
+        36,
+        142
+      ],
+      "basket": {
+        "x": 194.0,
+        "y": 298.0,
+        "width": 78,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          294,
+          302
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        128,
+        145,
+        250,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-12",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "909aa5de299bfcc6cb6eecf0ba80df2383a87f178f3d847bd680205f0941decf",
+      "sourceBounds": [
+        116,
+        6,
+        257,
+        264
+      ],
+      "helmetBounds": [
+        136,
+        44,
+        250,
+        106
+      ],
+      "registrationScale": 0.8464912280701754,
+      "registrationOffset": [
+        29,
+        142
+      ],
+      "basket": {
+        "x": 191.0,
+        "y": 299.0,
+        "width": 78,
+        "height": 12
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          295,
+          303
+        ],
+        "candidateBand": 1,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        127,
+        147,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-13",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "5c6726d32e1b757f97d6f93db52ecec039b5800f6180ecdc60526d67c57c6fcb",
+      "sourceBounds": [
+        117,
+        7,
+        257,
+        264
+      ],
+      "helmetBounds": [
+        137,
+        45,
+        250,
+        102
+      ],
+      "registrationScale": 0.8539823008849557,
+      "registrationOffset": [
+        27,
+        140
+      ],
+      "basket": {
+        "x": 191.5,
+        "y": 298.5,
+        "width": 79,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          294,
+          303
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        127,
+        146,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-14",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "282de320a3cd9f01c8de122c77d026d4edf5c82ab994a5a97fa29a7bf2ad732c",
+      "sourceBounds": [
+        116,
+        7,
+        257,
+        264
+      ],
+      "helmetBounds": [
+        137,
+        45,
+        249,
+        102
+      ],
+      "registrationScale": 0.8616071428571429,
+      "registrationOffset": [
+        26,
+        138
+      ],
+      "basket": {
+        "x": 192.5,
+        "y": 297.5,
+        "width": 77,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          293,
+          302
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        126,
+        144,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "hero-celebrate-15",
+      "page": "bridge42-hero-celebrate",
+      "sha256": "3de1d976abeb89495f2e68b34da16e722ed3b38109c52b118c4a10e959197f2f",
+      "sourceBounds": [
+        115,
+        7,
+        256,
+        264
+      ],
+      "helmetBounds": [
+        136,
+        44,
+        249,
+        102
+      ],
+      "registrationScale": 0.8539823008849557,
+      "registrationOffset": [
+        28,
+        140
+      ],
+      "basket": {
+        "x": 191.5,
+        "y": 298.5,
+        "width": 79,
+        "height": 13
+      },
+      "apertureMeasurement": {
+        "method": "sustained interior band, enlarged-frame review and visible hand occlusion",
+        "band": [
+          294,
+          303
+        ],
+        "candidateBand": 0,
+        "occludedSide": null
+      },
+      "visibleBounds": [
+        126,
+        146,
+        247,
+        365
+      ]
+    },
+    {
+      "key": "objects-00",
+      "page": "bridge42-objects",
+      "sha256": "5aa4101838dc92ec8c8438af17ee35b5628d579060f9702b594f7f8ac8ef3723",
+      "sourceBounds": [
+        48,
+        56,
+        307,
+        302
+      ],
+      "visibleBounds": [
+        6,
+        9,
+        122,
+        119
+      ]
+    },
+    {
+      "key": "objects-01",
+      "page": "bridge42-objects",
+      "sha256": "211ae628568acce14c4c829620203b1cf99af74c561c8f3c6fde94df612d1539",
+      "sourceBounds": [
+        39,
+        52,
+        294,
+        295
+      ],
+      "visibleBounds": [
+        6,
+        8,
+        122,
+        119
+      ]
+    },
+    {
+      "key": "objects-02",
+      "page": "bridge42-objects",
+      "sha256": "08360631c77d7bc896def8996ecd21e6bdc4ecdc7385310fbe76e26fd5071e61",
+      "sourceBounds": [
+        35,
+        84,
+        273,
+        280
+      ],
+      "visibleBounds": [
+        6,
+        16,
+        122,
+        112
+      ]
+    },
+    {
+      "key": "objects-03",
+      "page": "bridge42-objects",
+      "sha256": "129fd8095a22556de305930e6307c034b9986d26bb124c8a4162c9fd7f7f81d2",
+      "sourceBounds": [
+        19,
+        48,
+        279,
+        302
+      ],
+      "visibleBounds": [
+        6,
+        7,
+        122,
+        120
+      ]
+    },
+    {
+      "key": "objects-04",
+      "page": "bridge42-objects",
+      "sha256": "696e2bec5c1063089a2b7f550e76814659aaed2ea53c21eeca157a5b49b71348",
+      "sourceBounds": [
+        39,
+        50,
+        312,
+        272
+      ],
+      "visibleBounds": [
+        6,
+        17,
+        122,
+        111
+      ]
+    },
+    {
+      "key": "objects-05",
+      "page": "bridge42-objects",
+      "sha256": "cf0f37a27cd15e651c79d19771f8c64a5a1e4f60afdfa95b3acf0597008da953",
+      "sourceBounds": [
+        47,
+        42,
+        267,
+        285
+      ],
+      "visibleBounds": [
+        11,
+        6,
+        116,
+        122
+      ]
+    },
+    {
+      "key": "objects-06",
+      "page": "bridge42-objects",
+      "sha256": "4120bf049e7efca55b2bd1aee477b2cac540ee0bef63e69cec1a0c6d74d54a61",
+      "sourceBounds": [
+        47,
+        39,
+        250,
+        286
+      ],
+      "visibleBounds": [
+        16,
+        6,
+        111,
+        122
+      ]
+    },
+    {
+      "key": "objects-07",
+      "page": "bridge42-objects",
+      "sha256": "65c4262b9dff386033e5d5f0e3968c35cba847b48f5f673cdb3b84f6254d2e21",
+      "sourceBounds": [
+        5,
+        62,
+        291,
+        263
+      ],
+      "visibleBounds": [
+        6,
+        23,
+        122,
+        105
+      ]
+    },
+    {
+      "key": "objects-08",
+      "page": "bridge42-objects",
+      "sha256": "985968025da613d06eb9a34d7b18584a8d5a2ac6d4ce35ac37919d5682a7f88a",
+      "sourceBounds": [
+        42,
+        37,
+        284,
+        278
+      ],
+      "visibleBounds": [
+        6,
+        6,
+        122,
+        122
+      ]
+    },
+    {
+      "key": "objects-09",
+      "page": "bridge42-objects",
+      "sha256": "a18cc1a781ba112b1a548ba9f679a43696e8b2d0d9300bd9f61e7fa7810f450b",
+      "sourceBounds": [
+        46,
+        18,
+        278,
+        282
+      ],
+      "visibleBounds": [
+        13,
+        6,
+        115,
+        122
+      ]
+    },
+    {
+      "key": "objects-10",
+      "page": "bridge42-objects",
+      "sha256": "65d99e7955549401c452428b0e2d3211dabe93f45134c99ef6ab272299c69918",
+      "sourceBounds": [
+        23,
+        31,
+        274,
+        272
+      ],
+      "visibleBounds": [
+        6,
+        8,
+        122,
+        119
+      ]
+    },
+    {
+      "key": "objects-11",
+      "page": "bridge42-objects",
+      "sha256": "dbbf19c9620620835ee231b524b06aa516950b35fb7a49dc070b1d6faad07106",
+      "sourceBounds": [
+        37,
+        18,
+        261,
+        290
+      ],
+      "visibleBounds": [
+        16,
+        6,
+        112,
+        122
+      ]
+    },
+    {
+      "key": "objects-12",
+      "page": "bridge42-objects",
+      "sha256": "fbabda887fa5671c166ac14a8741e4c328563f3635d7ce2e3dc0207c88aab122",
+      "sourceBounds": [
+        49,
+        11,
+        290,
+        277
+      ],
+      "visibleBounds": [
+        11,
+        6,
+        116,
+        122
+      ]
+    },
+    {
+      "key": "objects-13",
+      "page": "bridge42-objects",
+      "sha256": "9cc3abfda39b76ff64544cbb7b408050c71c21792c87631267d4618a6e7c9fcb",
+      "sourceBounds": [
+        26,
+        36,
+        278,
+        244
+      ],
+      "visibleBounds": [
+        6,
+        16,
+        122,
+        112
+      ]
+    },
+    {
+      "key": "objects-14",
+      "page": "bridge42-objects",
+      "sha256": "0739abd741ad1887ae8149088004fce1b631c02a547b180fe675248f3edad21e",
+      "sourceBounds": [
+        59,
+        39,
+        242,
+        229
+      ],
+      "visibleBounds": [
+        8,
+        6,
+        120,
+        122
+      ]
+    },
+    {
+      "key": "objects-15",
+      "page": "bridge42-objects",
+      "sha256": "f6bf7f522a18c7f701018655afb9a60b29612c24207e6a93444c0aad6d5e69d3",
+      "sourceBounds": [
+        13,
+        37,
+        267,
+        240
+      ],
+      "visibleBounds": [
+        6,
+        17,
+        122,
+        110
+      ]
+    },
+    {
+      "key": "worker-walk-00",
+      "page": "bridge42-worker-walk",
+      "sha256": "12a7df92a44854d296377c363a2bd6d5e31b387cc3c21622ac8e4f75d0cadc00",
+      "sourceBounds": [
+        145,
+        12,
+        337,
+        339
+      ],
+      "registrationScale": 1.2345679012345678,
+      "registrationOffset": [
+        -109,
+        -54
+      ],
+      "visibleBounds": [
+        71,
+        0,
+        307,
+        364
+      ]
+    },
+    {
+      "key": "worker-walk-01",
+      "page": "bridge42-worker-walk",
+      "sha256": "0abd13b519fb217ef17c19d8b90eab1f7c5cb61717a86c72a55a4dafa64153c1",
+      "sourceBounds": [
+        132,
+        11,
+        274,
+        338
+      ],
+      "registrationScale": 1.2820512820512822,
+      "registrationOffset": [
+        -98,
+        -68
+      ],
+      "visibleBounds": [
+        71,
+        0,
+        253,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-02",
+      "page": "bridge42-worker-walk",
+      "sha256": "100a704516eb644ba101ee680414dedee3fcb9fecf3c82b5b6e580d6edac915c",
+      "sourceBounds": [
+        126,
+        11,
+        244,
+        339
+      ],
+      "registrationScale": 1.2658227848101267,
+      "registrationOffset": [
+        -57,
+        -64
+      ],
+      "visibleBounds": [
+        103,
+        0,
+        251,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-03",
+      "page": "bridge42-worker-walk",
+      "sha256": "7d2d0359d9cf668a2cc7bdc95ab68a8666b8c923767f717649061bf5b261477d",
+      "sourceBounds": [
+        95,
+        12,
+        222,
+        339
+      ],
+      "registrationScale": 1.2345679012345678,
+      "registrationOffset": [
+        -22,
+        -54
+      ],
+      "visibleBounds": [
+        96,
+        0,
+        252,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-04",
+      "page": "bridge42-worker-walk",
+      "sha256": "a21d4a4acb29095b693fc16fa6cc8bd2ccdb659bc808ef80873ca85dafc4d002",
+      "sourceBounds": [
+        147,
+        12,
+        344,
+        335
+      ],
+      "registrationScale": 1.25,
+      "registrationOffset": [
+        -113,
+        -54
+      ],
+      "visibleBounds": [
+        71,
+        0,
+        317,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-05",
+      "page": "bridge42-worker-walk",
+      "sha256": "6fff1a66fa9758a1f6abcf74d35a067722f993c4f4d729f486220a00b447b84e",
+      "sourceBounds": [
+        109,
+        12,
+        329,
+        309
+      ],
+      "registrationScale": 1.2658227848101267,
+      "registrationOffset": [
+        -83,
+        -26
+      ],
+      "visibleBounds": [
+        54,
+        0,
+        333,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-06",
+      "page": "bridge42-worker-walk",
+      "sha256": "5f1a0ad46779e343af60d08560c531b1bca5f31dd0b2f8c506cd6163966004b4",
+      "sourceBounds": [
+        99,
+        12,
+        264,
+        338
+      ],
+      "registrationScale": 1.2658227848101267,
+      "registrationOffset": [
+        -44,
+        -63
+      ],
+      "visibleBounds": [
+        81,
+        0,
+        290,
+        364
+      ]
+    },
+    {
+      "key": "worker-walk-07",
+      "page": "bridge42-worker-walk",
+      "sha256": "dc19fbd5b5c33a6424c0c48490639806b6e1d775d228e0387aeb219cd7fc64a5",
+      "sourceBounds": [
+        82,
+        12,
+        212,
+        338
+      ],
+      "registrationScale": 1.2820512820512822,
+      "registrationOffset": [
+        -9,
+        -68
+      ],
+      "visibleBounds": [
+        96,
+        0,
+        262,
+        366
+      ]
+    },
+    {
+      "key": "worker-walk-08",
+      "page": "bridge42-worker-walk",
+      "sha256": "93427b7026c90a2c9b8724c969e9610ca8255f224c45182db4b55a6d322de19f",
+      "sourceBounds": [
+        158,
+        13,
+        287,
+        345
+      ],
+      "registrationScale": 1.25,
+      "registrationOffset": [
+        -96,
+        -66
+      ],
+      "visibleBounds": [
+        101,
+        0,
+        263,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-09",
+      "page": "bridge42-worker-walk",
+      "sha256": "f691cc0d35506ce62858b0f041bd0e5f6746d33c762215dfd3d1ddafe82c8720",
+      "sourceBounds": [
+        128,
+        13,
+        254,
+        344
+      ],
+      "registrationScale": 1.25,
+      "registrationOffset": [
+        -59,
+        -65
+      ],
+      "visibleBounds": [
+        100,
+        0,
+        259,
+        365
+      ]
+    },
+    {
+      "key": "worker-walk-10",
+      "page": "bridge42-worker-walk",
+      "sha256": "c30af494735856c056e229d31503382e9ec7561a0d882f9de7a5550f4874be40",
+      "sourceBounds": [
+        85,
+        13,
+        265,
+        344
+      ],
+      "registrationScale": 1.25,
+      "registrationOffset": [
+        -18,
+        -65
+      ],
+      "visibleBounds": [
+        88,
+        0,
+        313,
+        364
+      ]
+    },
+    {
+      "key": "worker-walk-11",
+      "page": "bridge42-worker-walk",
+      "sha256": "f903391f6679c8c01a8b188e13b256d9b5f6eee91b48f1eec474dd17a2edc5ba",
+      "sourceBounds": [
+        45,
+        13,
+        236,
+        342
+      ],
+      "registrationScale": 1.2345679012345678,
+      "registrationOffset": [
+        15,
+        -57
+      ],
+      "visibleBounds": [
+        70,
+        0,
+        307,
+        366
+      ]
+    },
+    {
+      "key": "excavator-00",
+      "page": "bridge42-excavator",
+      "sha256": "76467ca697230a0edf4dddb258d416cac02626cbdc8f8dbc7c6f6d6560bf58e2",
+      "sourceBounds": [
+        12,
+        68,
+        359,
+        314
+      ],
+      "trackBounds": [
+        127,
+        260,
+        356,
+        313
+      ],
+      "registrationScale": 1.3537117903930131,
+      "registrationOffset": [
+        18,
+        66
+      ]
+    },
+    {
+      "key": "excavator-01",
+      "page": "bridge42-excavator",
+      "sha256": "5830efaad8e7d79dc36fbf606b91ed28db3e5a5e14a1cba7a0581fd6f0cd958b",
+      "sourceBounds": [
+        10,
+        83,
+        358,
+        314
+      ],
+      "trackBounds": [
+        125,
+        260,
+        355,
+        313
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        22,
+        68
+      ]
+    },
+    {
+      "key": "excavator-02",
+      "page": "bridge42-excavator",
+      "sha256": "df40da704683caf09a40bc162ea3741cab4001ae900654dc50ab2d3ee5dc0bdc",
+      "sourceBounds": [
+        15,
+        101,
+        354,
+        315
+      ],
+      "trackBounds": [
+        124,
+        261,
+        353,
+        313
+      ],
+      "registrationScale": 1.3537117903930131,
+      "registrationOffset": [
+        22,
+        66
+      ]
+    },
+    {
+      "key": "excavator-03",
+      "page": "bridge42-excavator",
+      "sha256": "b46c84fdd940a3b49da7c1da362f09ea1570933733ce6f8b3af65a2269d8167e",
+      "sourceBounds": [
+        14,
+        107,
+        353,
+        314
+      ],
+      "trackBounds": [
+        122,
+        260,
+        351,
+        313
+      ],
+      "registrationScale": 1.3537117903930131,
+      "registrationOffset": [
+        25,
+        66
+      ]
+    },
+    {
+      "key": "excavator-04",
+      "page": "bridge42-excavator",
+      "sha256": "b25748da2676de52879d6de38cacf893287b64583564bddc292cd29935283560",
+      "sourceBounds": [
+        19,
+        111,
+        359,
+        315
+      ],
+      "trackBounds": [
+        127,
+        261,
+        357,
+        314
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        19,
+        67
+      ]
+    },
+    {
+      "key": "excavator-05",
+      "page": "bridge42-excavator",
+      "sha256": "67cb6e3a6c934e675d1729bc172afe62e569242f14d7174a3a7436e628093b9f",
+      "sourceBounds": [
+        25,
+        96,
+        357,
+        315
+      ],
+      "trackBounds": [
+        125,
+        261,
+        355,
+        314
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        22,
+        67
+      ]
+    },
+    {
+      "key": "excavator-06",
+      "page": "bridge42-excavator",
+      "sha256": "57145cf1e4eafac5b861f46968930f2e11467e3d35d9dd4a8951d4606d5be183",
+      "sourceBounds": [
+        20,
+        64,
+        355,
+        315
+      ],
+      "trackBounds": [
+        123,
+        261,
+        353,
+        314
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        24,
+        67
+      ]
+    },
+    {
+      "key": "excavator-07",
+      "page": "bridge42-excavator",
+      "sha256": "4111c445005b5e943c12dc98dead11354892e6ad4e8979341d5ead88c5068a26",
+      "sourceBounds": [
+        20,
+        29,
+        353,
+        315
+      ],
+      "trackBounds": [
+        123,
+        261,
+        351,
+        314
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        23,
+        63
+      ]
+    },
+    {
+      "key": "excavator-08",
+      "page": "bridge42-excavator",
+      "sha256": "5511f1e4003e66a9e3e192cb8a11edee5b5525d4540cef005ebc37a511f4161b",
+      "sourceBounds": [
+        10,
+        25,
+        359,
+        315
+      ],
+      "trackBounds": [
+        128,
+        261,
+        357,
+        314
+      ],
+      "registrationScale": 1.3537117903930131,
+      "registrationOffset": [
+        17,
+        65
+      ]
+    },
+    {
+      "key": "excavator-09",
+      "page": "bridge42-excavator",
+      "sha256": "a4b9763eda9a6f613183453e5c46c49f930b8dc1473fdc37f17b14186d649fbe",
+      "sourceBounds": [
+        9,
+        33,
+        357,
+        315
+      ],
+      "trackBounds": [
+        125,
+        261,
+        355,
+        314
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        22,
+        67
+      ]
+    },
+    {
+      "key": "excavator-10",
+      "page": "bridge42-excavator",
+      "sha256": "66546e39328a3b21515133f9ff05d41de7f211c2642f4acfbd20a8af2cde61ff",
+      "sourceBounds": [
+        9,
+        55,
+        355,
+        315
+      ],
+      "trackBounds": [
+        123,
+        261,
+        353,
+        314
+      ],
+      "registrationScale": 1.3478260869565217,
+      "registrationOffset": [
+        24,
+        67
+      ]
+    },
+    {
+      "key": "excavator-11",
+      "page": "bridge42-excavator",
+      "sha256": "2000d35c62c6a368382b4a29efc836824bbbd02947d02f9d7d2ae21eaad55e9f",
+      "sourceBounds": [
+        11,
+        61,
+        353,
+        315
+      ],
+      "trackBounds": [
+        122,
+        261,
+        351,
+        314
+      ],
+      "registrationScale": 1.3537117903930131,
+      "registrationOffset": [
+        25,
+        65
+      ]
+    },
+    {
+      "key": "truck-00",
+      "page": "bridge42-truck",
+      "sha256": "897fd888d9fcba721a2ae13be69e8d44e3175ac6eccc4de08b1f96e2e653e850",
+      "sourceBounds": [
+        27,
+        123,
+        424,
+        355
+      ],
+      "registrationScale": 1.2090680100755669,
+      "registrationOffset": [
+        16,
+        19
+      ]
+    },
+    {
+      "key": "truck-01",
+      "page": "bridge42-truck",
+      "sha256": "33fc90178f7437f4e195fc8bd4d758c6f977784027b3895dc7c7cf4bc7297ff5",
+      "sourceBounds": [
+        26,
+        123,
+        424,
+        355
+      ],
+      "registrationScale": 1.2060301507537687,
+      "registrationOffset": [
+        16,
+        20
+      ]
+    },
+    {
+      "key": "truck-02",
+      "page": "bridge42-truck",
+      "sha256": "18cd850e7de492709bedf5bb6200851fc0fb519cbf42c6ed0d2298b90ec6f7f1",
+      "sourceBounds": [
+        27,
+        123,
+        424,
+        355
+      ],
+      "registrationScale": 1.2090680100755669,
+      "registrationOffset": [
+        16,
+        19
+      ]
+    },
+    {
+      "key": "truck-03",
+      "page": "bridge42-truck",
+      "sha256": "f293b6009eaf0f6236769e2b0f573159f712b630f1e0be9a38af3f590b58b976",
+      "sourceBounds": [
+        27,
+        123,
+        425,
+        355
+      ],
+      "registrationScale": 1.2060301507537687,
+      "registrationOffset": [
+        16,
+        20
+      ]
+    },
+    {
+      "key": "workers-00",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        109,
+        35,
+        295,
+        366
+      ],
+      "sha256": "b6e4045401fae6a2a62bb4b5d0019e19e165619565ac9ff2410e7cd8de28fb4b",
+      "sourceBounds": [
+        227,
+        8,
+        372,
+        266
+      ],
+      "helmetBounds": [
+        273,
+        104,
+        368,
+        157
+      ],
+      "registrationScale": 1.2790697674418605,
+      "registrationOffset": [
+        -181,
+        25
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-01",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        108,
+        35,
+        294,
+        364
+      ],
+      "sha256": "0210679fb861149c6d15bf3e72c2febc257d2c184f648c8ad4194ab3b0e61e49",
+      "sourceBounds": [
+        165,
+        9,
+        310,
+        266
+      ],
+      "helmetBounds": [
+        209,
+        104,
+        306,
+        158
+      ],
+      "registrationScale": 1.284046692607004,
+      "registrationOffset": [
+        -104,
+        23
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-02",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        104,
+        34,
+        288,
+        365
+      ],
+      "sha256": "943a3c281ec7ea233c3567178c28045403979ca871345c64920e352730f7d06a",
+      "sourceBounds": [
+        98,
+        6,
+        243,
+        266
+      ],
+      "helmetBounds": [
+        142,
+        102,
+        238,
+        156
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -21,
+        27
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-03",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        110,
+        35,
+        292,
+        365
+      ],
+      "sha256": "30a95c15f76a4245c3a04da04597239485c533e6242174574f5e65f085bff05b",
+      "sourceBounds": [
+        228,
+        3,
+        372,
+        265
+      ],
+      "helmetBounds": [
+        272,
+        101,
+        369,
+        154
+      ],
+      "registrationScale": 1.2595419847328244,
+      "registrationOffset": [
+        -177,
+        31
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-04",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        108,
+        34,
+        290,
+        365
+      ],
+      "sha256": "7a4389c83a48076c9e587e5843f19958624123c9ca2f41ec7d420a62be0c8312",
+      "sourceBounds": [
+        166,
+        2,
+        311,
+        265
+      ],
+      "helmetBounds": [
+        210,
+        101,
+        308,
+        154
+      ],
+      "registrationScale": 1.2547528517110267,
+      "registrationOffset": [
+        -100,
+        32
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-05",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        108,
+        35,
+        292,
+        366
+      ],
+      "sha256": "a9e5cf99a4301f7426b569a2f36d89eac82ce94353820807929b93e46767cab3",
+      "sourceBounds": [
+        93,
+        5,
+        238,
+        265
+      ],
+      "helmetBounds": [
+        137,
+        102,
+        234,
+        155
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -10,
+        29
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-06",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        138,
+        35,
+        265,
+        366
+      ],
+      "sha256": "88694a99cbcd719a22b688c75ae82098ae61e181bd87c547fa060d5aade013db",
+      "sourceBounds": [
+        245,
+        4,
+        345,
+        265
+      ],
+      "helmetBounds": [
+        255,
+        6,
+        326,
+        49
+      ],
+      "registrationScale": 1.264367816091954,
+      "registrationOffset": [
+        -172,
+        30
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-07",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        110,
+        35,
+        264,
+        365
+      ],
+      "sha256": "a4f21e51c6ee7ab5bbf22fe2c4d916b62a56961837657f8608321cba9e913ef4",
+      "sourceBounds": [
+        164,
+        4,
+        285,
+        265
+      ],
+      "helmetBounds": [
+        195,
+        6,
+        265,
+        50
+      ],
+      "registrationScale": 1.264367816091954,
+      "registrationOffset": [
+        -97,
+        30
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-08",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        76,
+        35,
+        265,
+        365
+      ],
+      "sha256": "55d155e5fae3f63f3282223d2c332fa53269a180b5a65d41b213614e5de55123",
+      "sourceBounds": [
+        62,
+        5,
+        211,
+        265
+      ],
+      "helmetBounds": [
+        122,
+        7,
+        192,
+        52
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -3,
+        29
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-09",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        63,
+        34,
+        264,
+        365
+      ],
+      "sha256": "50da37178467c40fc72658d7fbb224ec67f8b84051057879ec3c35145696f072",
+      "sourceBounds": [
+        189,
+        6,
+        347,
+        265
+      ],
+      "helmetBounds": [
+        257,
+        8,
+        327,
+        52
+      ],
+      "registrationScale": 1.2741312741312742,
+      "registrationOffset": [
+        -178,
+        27
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-10",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        101,
+        34,
+        266,
+        365
+      ],
+      "sha256": "b0f8758ff9f82b730f4deba4237ee67b6e7bd7cc1e3c6e5d7dce79cce5794c2c",
+      "sourceBounds": [
+        158,
+        6,
+        287,
+        265
+      ],
+      "helmetBounds": [
+        196,
+        8,
+        266,
+        52
+      ],
+      "registrationScale": 1.2741312741312742,
+      "registrationOffset": [
+        -100,
+        27
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "workers-11",
+      "page": "bridge42-workers",
+      "visibleBounds": [
+        138,
+        36,
+        267,
+        365
+      ],
+      "sha256": "ccf50ebda8bfa722f972a15c7a84bdcf6dbbc4b21fc6101a522501eb8da2c1e3",
+      "sourceBounds": [
+        112,
+        5,
+        214,
+        265
+      ],
+      "helmetBounds": [
+        121,
+        8,
+        193,
+        49
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -4,
+        29
+      ],
+      "reusedSource": "assets/menu42a/workers.webp"
+    },
+    {
+      "key": "environment-00",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        65,
+        91,
+        318,
+        293
+      ],
+      "sha256": "f1398796dcf84bd1b21d11b7d3047aff9749f3077d00e2c0ce1127dc6dc07469",
+      "sourceBounds": [
+        78,
+        110,
+        331,
+        312
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-01",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        100,
+        104,
+        283,
+        279
+      ],
+      "sha256": "bb9cb970fb7f3c1e440665509fe752027134582b0a5ee5ad071fc915b4bfc8f1",
+      "sourceBounds": [
+        102,
+        119,
+        285,
+        294
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-02",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        126,
+        108,
+        258,
+        276
+      ],
+      "sha256": "be6a672c4630ee5cf7313e9fdf882ea1aedd2c570a8993c45ec92dcb8442829e",
+      "sourceBounds": [
+        134,
+        135,
+        266,
+        303
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-03",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        73,
+        97,
+        311,
+        287
+      ],
+      "sha256": "ab31ca86a8fc91ff444b636ea27bca0ff170ebf1f94f3e0859caa58c2188cf20",
+      "sourceBounds": [
+        43,
+        105,
+        281,
+        295
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-04",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        48,
+        143,
+        336,
+        240
+      ],
+      "sha256": "4ce830406c2298641b18839de132c0721c2d240d8c5310bf01bc0385567cd432",
+      "sourceBounds": [
+        49,
+        138,
+        337,
+        235
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-05",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        49,
+        143,
+        335,
+        241
+      ],
+      "sha256": "8d13eb3a0c605131ac5f508fdbd406ec0ccb91eabf440aceef8f48a25fa53436",
+      "sourceBounds": [
+        50,
+        139,
+        336,
+        237
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-06",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        32,
+        143,
+        351,
+        241
+      ],
+      "sha256": "786819cf101f33d9280a5cb91736cff6575c89a6ca4427c78f9bdb132c380879",
+      "sourceBounds": [
+        25,
+        139,
+        344,
+        237
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-07",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        41,
+        144,
+        343,
+        239
+      ],
+      "sha256": "27878e7f9b1c900cb4763b433cb3bb2b7290c928be3d8a17b5d5c18d4aabfc88",
+      "sourceBounds": [
+        28,
+        140,
+        330,
+        235
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-08",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        74,
+        116,
+        310,
+        267
+      ],
+      "sha256": "4b7eeeb6957c0f20fd1dd7c0f835b3b5d48827b465418bf99766f7228476949f",
+      "sourceBounds": [
+        67,
+        104,
+        303,
+        255
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-09",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        56,
+        117,
+        327,
+        267
+      ],
+      "sha256": "d021617b90984fda1e11ed4fa5eebbe6ce6a1141dc9a0ea2e290eba2cf158526",
+      "sourceBounds": [
+        46,
+        105,
+        317,
+        255
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-10",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        93,
+        105,
+        290,
+        278
+      ],
+      "sha256": "5bbc83b6fd5861c3803a5b38953dc67083fc054bdece5e8510919c785c71973b",
+      "sourceBounds": [
+        81,
+        96,
+        278,
+        269
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    },
+    {
+      "key": "environment-11",
+      "page": "bridge42-environment",
+      "visibleBounds": [
+        55,
+        153,
+        329,
+        231
+      ],
+      "sha256": "7935f585ba8f08ad1644b3cae572e34d0b1369a5c7e63f0460ac94d1b1a7f1ea",
+      "sourceBounds": [
+        41,
+        148,
+        315,
+        226
+      ],
+      "reusedSource": "assets/menu42a/environment.webp"
+    }
+  ],
+  "rejected": [
+    {
+      "source": "hero-hit-recover.png",
+      "cells": [
+        14,
+        15
+      ],
+      "reason": "Near-identical terminal recovery holds excluded from the six-frame clip"
+    },
+    {
+      "source": "hero-recover-v2.png",
+      "reason": "Brown alpha haze; never loaded into runtime"
+    },
+    {
+      "source": "hero-recover-clean.png",
+      "reason": "Brown alpha haze; never loaded into runtime"
+    },
+    {
+      "source": "truck.png",
+      "cells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "reason": "Second row changes cab perspective; excluded from atlas"
+    },
+    {
+      "source": "worker-walk-v1.png",
+      "reason": "Brown haze and inconsistent folder hand; replaced by v2"
+    },
+    {
+      "source": "hero-hit-v2.png",
+      "reason": "Curved nose lost in several frames; do not integrate"
+    },
+    {
+      "source": "hero-hit-recover.png",
+      "cells": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reason": "Recovery replaced by independent newly drawn sequence"
+    },
+    {
+      "source": "hero-recover.png",
+      "cells": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "reason": "Unneeded terminal blink/hold poses; not included in production atlas"
+    }
+  ],
+  "items": {
+    "profesionales": 0,
+    "experiencia": 1,
+    "recursos": 2,
+    "documentos": 3,
+    "banana": 4,
+    "calcetin": 5,
+    "lata": 6,
+    "pez": 7,
+    "power-magnet": 8,
+    "power-shield": 9,
+    "estrella": 10,
+    "power-slow": 11,
+    "power-double": 12
+  },
+  "reusedWholeEntities": [
+    {
+      "source": "public/assets/menu42a/workers.webp",
+      "reason": "Accepted complete entity, same V3 art direction; no anatomical or mechanical assembly"
+    },
+    {
+      "source": "public/assets/menu42a/environment.webp",
+      "reason": "Accepted complete entity, same V3 art direction; no anatomical or mechanical assembly"
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "environment": "Local Windows / Chrome headless / 1280x720 output, logical1920x1080; not reference kiosk hardware",
+  "sampleCount": 463,
+  "medianFPS": 60.24269305858333,
+  "p10FPS": 59.475461304187775,
+  "meanFPS": 60.03353586334337,
+  "wallDurationMs": 75712,
+  "activeDurationMs": 60000,
+  "animationsSeen": [
+    "idle",
+    "blink",
+    "catch",
+    "run",
+    "turn",
+    "run-start",
+    "super-combo",
+    "run-stop",
+    "powerup-activate",
+    "shield-impact",
+    "hit",
+    "recover",
+    "star-catch",
+    "magnet-catch",
+    "tired-idle"
+  ],
+  "final": {
+    "missionId": "MISSION_BRIDGE",
+    "difficulty": "constructor",
+    "fallElapsed": 60000,
+    "power": null,
+    "powerUpsUsed": [
+      "power-shield",
+      "power-magnet"
+    ],
+    "protectedHits": 1,
+    "roundEvents": [
+      "star-rain",
+      "final-rush"
+    ],
+    "world": {
+      "environment": "bridge",
+      "layers": 11,
+      "components": 27
+    },
+    "textureCount": 44,
+    "estimatedTextureBytes": 257271376,
+    "sceneObjects": 136,
+    "activeObjects": 0,
+    "state": "finished",
+    "missionState": "ROUND_FINISHED",
+    "history": [
+      "MENU",
+      "MISSION_INTRO",
+      "COUNTDOWN",
+      "PLAYING",
+      "ROUND_FINISHED"
+    ],
+    "result": {
+      "missionId": "MISSION_BRIDGE",
+      "score": 10050,
+      "maxCombo": 12,
+      "catches": 48,
+      "mistakes": 13,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "targets": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "durationMs": 60000,
+      "seed": 42,
+      "powerUpsUsed": [
+        "power-shield",
+        "power-magnet"
+      ],
+      "protectedHits": 1,
+      "events": [
+        "star-rain",
+        "final-rush"
+      ]
+    },
+    "constructionCount": 0,
+    "constructionElapsed": 0,
+    "components": [
+      {
+        "id": "foundation-0",
+        "stage": 1,
+        "at": 650,
+        "x": 730,
+        "y": 915,
+        "width": 118,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-1",
+        "stage": 1,
+        "at": 860,
+        "x": 1030,
+        "y": 915,
+        "width": 118,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-2",
+        "stage": 1,
+        "at": 1070,
+        "x": 1330,
+        "y": 915,
+        "width": 118,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-3",
+        "stage": 1,
+        "at": 1280,
+        "x": 1630,
+        "y": 915,
+        "width": 118,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-0",
+        "stage": 2,
+        "at": 1700,
+        "x": 730,
+        "y": 894,
+        "width": 104,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-1",
+        "stage": 2,
+        "at": 1940,
+        "x": 1030,
+        "y": 894,
+        "width": 104,
+        "dependencies": [
+          "foundation-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-2",
+        "stage": 2,
+        "at": 2180,
+        "x": 1330,
+        "y": 894,
+        "width": 104,
+        "dependencies": [
+          "foundation-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-3",
+        "stage": 2,
+        "at": 2420,
+        "x": 1630,
+        "y": 894,
+        "width": 104,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-0",
+        "stage": 3,
+        "at": 3000,
+        "x": 880,
+        "y": 704.8633879781421,
+        "width": 320,
+        "dependencies": [
+          "pier-0",
+          "pier-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-1",
+        "stage": 3,
+        "at": 3310,
+        "x": 1180,
+        "y": 704.8633879781421,
+        "width": 320,
+        "dependencies": [
+          "pier-1",
+          "pier-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-2",
+        "stage": 3,
+        "at": 3620,
+        "x": 1480,
+        "y": 704.8633879781421,
+        "width": 320,
+        "dependencies": [
+          "pier-2",
+          "pier-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-0",
+        "stage": 4,
+        "at": 4300,
+        "x": 880,
+        "y": 660.664324746292,
+        "width": 324,
+        "dependencies": [
+          "girder-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-1",
+        "stage": 4,
+        "at": 4560,
+        "x": 1180,
+        "y": 660.664324746292,
+        "width": 324,
+        "dependencies": [
+          "girder-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-2",
+        "stage": 4,
+        "at": 4820,
+        "x": 1480,
+        "y": 660.664324746292,
+        "width": 324,
+        "dependencies": [
+          "girder-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-0",
+        "stage": 5,
+        "at": 5400,
+        "x": 880,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "deck-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-1",
+        "stage": 5,
+        "at": 5540,
+        "x": 1180,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "deck-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-2",
+        "stage": 5,
+        "at": 5680,
+        "x": 1480,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "deck-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-0",
+        "stage": 5,
+        "at": 5930,
+        "x": 880,
+        "y": 620.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-1",
+        "stage": 5,
+        "at": 6100,
+        "x": 1180,
+        "y": 620.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-2",
+        "stage": 5,
+        "at": 6270,
+        "x": 1480,
+        "y": 620.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-left",
+        "stage": 2,
+        "at": 2700,
+        "x": 700,
+        "y": 910,
+        "width": 120,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-right",
+        "stage": 2,
+        "at": 2860,
+        "x": 1660,
+        "y": 910,
+        "width": 120,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "road-sign",
+        "stage": 6,
+        "at": 6700,
+        "x": 1675,
+        "y": 623.5172659227626,
+        "width": 48,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-0",
+        "stage": 5,
+        "at": 6400,
+        "x": 130,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-1",
+        "stage": 5,
+        "at": 6460,
+        "x": 430,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-2",
+        "stage": 5,
+        "at": 6520,
+        "x": 580,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-3",
+        "stage": 5,
+        "at": 6580,
+        "x": 1810,
+        "y": 629.5172659227626,
+        "width": 320,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    ],
+    "seed": 42,
+    "elapsed": 60000,
+    "remaining": 0,
+    "x": 480,
+    "velocity": 0,
+    "score": 10050,
+    "maxCombo": 12,
+    "streak": 2,
+    "multiplier": 1,
+    "requirements": {
+      "profesionales": 3,
+      "experiencia": 3,
+      "recursos": 3,
+      "documentos": 3
+    },
+    "complete": true,
+    "animation": "tired-idle",
+    "frame": "tired-idle-000",
+    "basket": {
+      "x": 469.5833333333333,
+      "y": 1022.6,
+      "width": 0,
+      "height": 0
+    },
+    "collected": 68,
+    "collections": [
+      {
+        "id": 0,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 100
+      },
+      {
+        "id": 1,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 200
+      },
+      {
+        "id": 2,
+        "kind": "recursos",
+        "points": 200,
+        "score": 400
+      },
+      {
+        "id": 3,
+        "kind": "documentos",
+        "points": 200,
+        "score": 600
+      },
+      {
+        "id": 4,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 800
+      },
+      {
+        "id": 5,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 1100
+      },
+      {
+        "id": 6,
+        "kind": "recursos",
+        "points": 300,
+        "score": 1400
+      },
+      {
+        "id": 7,
+        "kind": "documentos",
+        "points": 300,
+        "score": 1700
+      },
+      {
+        "id": 8,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 2000
+      },
+      {
+        "id": 9,
+        "kind": "experiencia",
+        "points": 400,
+        "score": 2400
+      },
+      {
+        "id": 10,
+        "kind": "recursos",
+        "points": 400,
+        "score": 2800
+      },
+      {
+        "id": 11,
+        "kind": "documentos",
+        "points": 400,
+        "score": 3200
+      },
+      {
+        "id": 13,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 3300
+      },
+      {
+        "id": 14,
+        "kind": "recursos",
+        "points": 100,
+        "score": 3400
+      },
+      {
+        "id": 15,
+        "kind": "documentos",
+        "points": 200,
+        "score": 3600
+      },
+      {
+        "id": 16,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 3800
+      },
+      {
+        "id": 17,
+        "kind": "experiencia",
+        "points": 200,
+        "score": 4000
+      },
+      {
+        "id": 18,
+        "kind": "power-shield",
+        "points": 0,
+        "score": 4000
+      },
+      {
+        "id": 19,
+        "kind": "recursos",
+        "points": 300,
+        "score": 4300
+      },
+      {
+        "id": 20,
+        "kind": "documentos",
+        "points": 300,
+        "score": 4600
+      },
+      {
+        "id": 21,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 4900
+      },
+      {
+        "id": 22,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 5200
+      },
+      {
+        "id": 23,
+        "kind": "pez",
+        "points": 0,
+        "score": 5200
+      },
+      {
+        "id": 24,
+        "kind": "calcetin",
+        "points": -50,
+        "score": 5150
+      },
+      {
+        "id": 25,
+        "kind": "recursos",
+        "points": 100,
+        "score": 5250
+      },
+      {
+        "id": 26,
+        "kind": "lata",
+        "points": -50,
+        "score": 5200
+      },
+      {
+        "id": 27,
+        "kind": "documentos",
+        "points": 100,
+        "score": 5300
+      },
+      {
+        "id": 28,
+        "kind": "banana",
+        "points": -50,
+        "score": 5250
+      },
+      {
+        "id": 29,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 5350
+      },
+      {
+        "id": 10000,
+        "kind": "estrella",
+        "points": 300,
+        "score": 5650
+      },
+      {
+        "id": 30,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 5750
+      },
+      {
+        "id": 10001,
+        "kind": "estrella",
+        "points": 300,
+        "score": 6050
+      },
+      {
+        "id": 31,
+        "kind": "recursos",
+        "points": 200,
+        "score": 6250
+      },
+      {
+        "id": 10002,
+        "kind": "estrella",
+        "points": 300,
+        "score": 6550
+      },
+      {
+        "id": 32,
+        "kind": "power-magnet",
+        "points": 0,
+        "score": 6550
+      },
+      {
+        "id": 33,
+        "kind": "documentos",
+        "points": 200,
+        "score": 6750
+      },
+      {
+        "id": 34,
+        "kind": "lata",
+        "points": -50,
+        "score": 6700
+      },
+      {
+        "id": 35,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 6800
+      },
+      {
+        "id": 36,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 6900
+      },
+      {
+        "id": 37,
+        "kind": "recursos",
+        "points": 200,
+        "score": 7100
+      },
+      {
+        "id": 38,
+        "kind": "documentos",
+        "points": 200,
+        "score": 7300
+      },
+      {
+        "id": 39,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 7500
+      },
+      {
+        "id": 40,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 7800
+      },
+      {
+        "id": 41,
+        "kind": "recursos",
+        "points": 300,
+        "score": 8100
+      },
+      {
+        "id": 42,
+        "kind": "documentos",
+        "points": 300,
+        "score": 8400
+      },
+      {
+        "id": 43,
+        "kind": "calcetin",
+        "points": -50,
+        "score": 8350
+      },
+      {
+        "id": 44,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 8450
+      },
+      {
+        "id": 45,
+        "kind": "pez",
+        "points": -50,
+        "score": 8400
+      },
+      {
+        "id": 46,
+        "kind": "lata",
+        "points": -50,
+        "score": 8350
+      },
+      {
+        "id": 47,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 8450
+      },
+      {
+        "id": 48,
+        "kind": "pez",
+        "points": -50,
+        "score": 8400
+      },
+      {
+        "id": 49,
+        "kind": "recursos",
+        "points": 100,
+        "score": 8500
+      },
+      {
+        "id": 50,
+        "kind": "calcetin",
+        "points": -50,
+        "score": 8450
+      },
+      {
+        "id": 51,
+        "kind": "documentos",
+        "points": 100,
+        "score": 8550
+      },
+      {
+        "id": 52,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 8650
+      },
+      {
+        "id": 53,
+        "kind": "experiencia",
+        "points": 200,
+        "score": 8850
+      },
+      {
+        "id": 54,
+        "kind": "estrella",
+        "points": 300,
+        "score": 9150
+      },
+      {
+        "id": 55,
+        "kind": "recursos",
+        "points": 200,
+        "score": 9350
+      },
+      {
+        "id": 56,
+        "kind": "documentos",
+        "points": 200,
+        "score": 9550
+      },
+      {
+        "id": 57,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 9850
+      },
+      {
+        "id": 58,
+        "kind": "banana",
+        "points": -50,
+        "score": 9800
+      },
+      {
+        "id": 59,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 9900
+      },
+      {
+        "id": 60,
+        "kind": "pez",
+        "points": -50,
+        "score": 9850
+      },
+      {
+        "id": 61,
+        "kind": "lata",
+        "points": -50,
+        "score": 9800
+      },
+      {
+        "id": 62,
+        "kind": "recursos",
+        "points": 100,
+        "score": 9900
+      },
+      {
+        "id": 63,
+        "kind": "calcetin",
+        "points": -50,
+        "score": 9850
+      },
+      {
+        "id": 64,
+        "kind": "documentos",
+        "points": 100,
+        "score": 9950
+      },
+      {
+        "id": 65,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 10050
+      }
+    ],
+    "items": [],
+    "poolSize": 28,
+    "listeners": 2,
+    "bridgeStage": 0,
+    "fps": 60.24885602499687,
+    "timing": {
+      "intro": 0,
+      "countdown": 0,
+      "lastNow": 66614.70000004768,
+      "now": 66624.60000002384,
+      "phaseElapsed": 66.5
+    }
+  },
+  "errors": []
+}

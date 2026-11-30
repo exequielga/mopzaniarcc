@@ -1,0 +1,325 @@
+{
+  "method": "Full initial regression52cases (51pass,1old-atlas-path expectation failure), then15final menu/resource cases after correction, including one new initial reduced-motion case. Last result for each unique file/title. Gameplay source unchanged; final menu corrections retested. Not a single monolithic53case run.",
+  "cases": 53,
+  "passed": 53,
+  "results": [
+    {
+      "file": "art.spec.ts",
+      "title": "men\u00fa arcade, escena Phaser y arte independiente en producci\u00f3n",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "art.spec.ts",
+      "title": "herramientas internas, atlas y siete etapas coherentes",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "assets-local.spec.ts",
+      "title": "todos los recursos del inventario, atlas y originales se sirven localmente",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "Bridge UI stays in top tenth, resize keeps controls and pause freezes whole scene",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "reduced motion keeps ambient actors still while the playable round continues",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "all new art/audio files load locally; real catch retains movement and physical opening",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "men\u00fa de producci\u00f3n con recursos independientes, sin red externa ni m\u00fasica antigua",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "FIT, escala y capturas reales en tres resoluciones y otras proporciones",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "teclado, instrucciones, selecci\u00f3n de obras, foco y cr\u00e9ditos de la pista",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "audio real desbloqueado por gesto; encendido, apagado y persistencia",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "secuencias completas, escala fija, entrada breve y movimiento reducido",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "veinte regresos al men\u00fa sin acumulaci\u00f3n de texturas, animaciones o m\u00fasica",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "Jugar, controles y pausa de la partida conservados; regreso al nuevo men\u00fa",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "entrada t\u00e1ctil real sobre botones y sonido",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "pista ausente permite seguir jugando con efectos; no bloquea el men\u00fa",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "arte obligatorio ausente muestra error y permite reintentar la carga",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "el espacio de m\u00fasica acepta un OGG local desde la configuraci\u00f3n editable",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 visible mascot stays prominent, planted and clear of unchanged controls at every requested size",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 road starts off-screen, follows the same logical surface on resize and enables diagnostics only by explicit parameter",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00fa accesible a 360x640",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00fa accesible a 844x390",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00fa accesible a 1280x720",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00fa accesible a 1366x768",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00fa accesible a 1920x1080",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00f3n: assets/environments/common/sky.webp",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00f3n: assets/characters/hormigon/atlas/hormigon-0.webp",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00f3n: assets/audio/music/mopzania-loop.wav",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00f3n: data/gameplay.json",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00f3n: data/animations.json",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "configuraci\u00f3n inv\u00e1lida muestra error, no inicia el motor",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners duplicados",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inspector reproduce, pausa, avanza y muestra los 29 clips reales",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "rat\u00f3n y botones t\u00e1ctiles desplazan con aceleraci\u00f3n, sin teletransporte",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "arrastre t\u00e1ctil real conserva el desplazamiento relativo al tocar",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "ronda completa REAL de 60 segundos, captura \u00fanica, categor\u00edas, r\u00e9cord y v\u00eddeo",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "grabaci\u00f3n real del cat\u00e1logo de animaciones y avance por fotograma",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "m\u00fasica y efectos solo comienzan por gesto, con controles de volumen separados",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "veinte rondas incompletas reproducibles: sin aprobaci\u00f3n ni construcci\u00f3n y sin acumulaci\u00f3n",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "cancelar una construcci\u00f3n real del motor cancela su secuencia al volver al men\u00fa",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "men\u00fa, tutorial y cuatro tarjetas accesibles en cuatro resoluciones; selecci\u00f3n manual y dificultad",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "cuatro escenarios reales, componentes y capas",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00f3n: MISSION_BRIDGE",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00f3n: MISSION_ROAD",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00f3n: MISSION_WATER",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00f3n: MISSION_AIRPORT",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "pausa real de cinco segundos congela personaje y mundo; v\u00eddeo de quince segundos",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "reposo real durante diez segundos sin escala acumulativa; v\u00eddeo 01",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "movimiento real durante quince segundos con giros, frenado y l\u00edmites; v\u00eddeo 02",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "partida completa REAL, pausa con potenciador y construcci\u00f3n, audio y reanudaci\u00f3n; v\u00eddeo 04",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "video-review.spec.ts",
+      "title": "Chrome decodifica las grabaciones reales y extrae muestras de movimiento",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "zz-stabilization-video-review.spec.ts",
+      "title": "decodifica los cuatro v\u00eddeos t\u00e9cnicos \u00edntegros y extrae fotogramas reales",
+      "lastStatus": "passed",
+      "source": "REGRESSION_ATTEMPT_1.json"
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 initial reduced motion shows a planted static truck and resumes without repositioning",
+      "lastStatus": "passed",
+      "source": "REGRESSION_FINAL_MENU.json"
+    }
+  ]
+}

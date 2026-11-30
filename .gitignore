@@ -1,0 +1,38 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.local
+
+# Paquetes de respaldo del proyecto
+/RCC.Mopzania_Fase_*.zip
+
+# Dependencias
+node_modules/
+
+# Compilaciones
+dist/
+.vite/
+
+# Resultados de pruebas
+test-results/
+playwright-report/
+coverage/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuraciones sensibles
+.env
+.env.*
+!.env.example
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+

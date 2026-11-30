@@ -1,0 +1,13 @@
+{
+  "method": "Compare each preexisting runtime file except exactly five listed menu/inventory corrections against the pre-edit SHA-256 snapshot. New runtime files are confined to src/menu/MenuRoad.ts and public/assets/menu42a1.",
+  "protectedFiles": 628,
+  "changedProtectedFiles": [],
+  "authorizedChanges": [
+    "public/assets/menu42a/manifest.json",
+    "public/data/asset-manifest.json",
+    "src/menu/MenuWorld.ts",
+    "src/menu/assets.ts",
+    "src/menu/manifest.generated.json"
+  ],
+  "aggregateSHA256": "ce6aa9397550fc44b9d6cebbefb9a2df88bcb03ff5ee569a3dd2e27d6eecb402"
+}

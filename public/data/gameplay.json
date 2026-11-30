@@ -1,0 +1,19 @@
+{
+  "duration": 60,
+  "playerSpeed": 1120,
+  "acceleration": 5600,
+  "deceleration": 7200,
+  "spawnStartMs": 1100,
+  "spawnEndMs": 650,
+  "fallSpeedStart": 200,
+  "fallSpeedEnd": 360,
+  "targets": { "profesionales": 3, "experiencia": 3, "recursos": 3, "documentos": 3 },
+  "points": 100,
+  "badPoints": 50,
+  "bonusPoints": 300,
+  "comboThresholds": [3, 6, 10, 15],
+  "breakComboOnMiss": true,
+  "badProbability": 0.23,
+  "bonusProbability": 0.07,
+  "seed": 27112026
+}

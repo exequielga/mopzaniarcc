@@ -1,0 +1,308 @@
+{
+  "method": "Last recorded result for each unique file/title; full initial regression plus focused corrected reruns and new accessibility case",
+  "cases": 50,
+  "passed": 50,
+  "pending": [],
+  "results": [
+    {
+      "file": "art.spec.ts",
+      "title": "menú arcade, escena Phaser y arte independiente en producción",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "art.spec.ts",
+      "title": "herramientas internas, atlas y siete etapas coherentes",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "assets-local.spec.ts",
+      "title": "todos los recursos del inventario, atlas y originales se sirven localmente",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "Bridge UI stays in top tenth, resize keeps controls and pause freezes whole scene",
+      "lastStatus": "passed",
+      "source": "regression-aperture-final.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "all new art/audio files load locally; real catch retains movement and physical opening",
+      "lastStatus": "passed",
+      "source": "regression-aperture-final.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "menú de producción con recursos independientes, sin red externa ni música antigua",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "FIT, escala y capturas reales en tres resoluciones y otras proporciones",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "teclado, instrucciones, selección de obras, foco y créditos de la pista",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "audio real desbloqueado por gesto; encendido, apagado y persistencia",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "secuencias completas, escala fija, entrada breve y movimiento reducido",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "veinte regresos al menú sin acumulación de texturas, animaciones o música",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "Jugar, controles y pausa de la partida conservados; regreso al nuevo menú",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "entrada táctil real sobre botones y sonido",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "pista ausente permite seguir jugando con efectos; no bloquea el menú",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "arte obligatorio ausente muestra error y permite reintentar la carga",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "el espacio de música acepta un OGG local desde la configuración editable",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y menú accesible a 360x640",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y menú accesible a 844x390",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y menú accesible a 1280x720",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y menú accesible a 1366x768",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y menú accesible a 1920x1080",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperación: assets/environments/common/sky.webp",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperación: assets/characters/hormigon/atlas/hormigon-0.webp",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperación: assets/audio/music/mopzania-loop.wav",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperación: data/gameplay.json",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperación: data/animations.json",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "configuración inválida muestra error, no inicia el motor",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners duplicados",
+      "lastStatus": "passed",
+      "source": "regression-attempt-3.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inspector reproduce, pausa, avanza y muestra los 29 clips reales",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "ratón y botones táctiles desplazan con aceleración, sin teletransporte",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "arrastre táctil real conserva el desplazamiento relativo al tocar",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "ronda completa REAL de 60 segundos, captura única, categorías, récord y vídeo",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "grabación real del catálogo de animaciones y avance por fotograma",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "música y efectos solo comienzan por gesto, con controles de volumen separados",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "veinte rondas incompletas reproducibles: sin aprobación ni construcción y sin acumulación",
+      "lastStatus": "passed",
+      "source": "regression-attempt-2.json"
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "cancelar una construcción real del motor cancela su secuencia al volver al menú",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables",
+      "lastStatus": "passed",
+      "source": "regression-attempt-4.json"
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "menú, tutorial y cuatro tarjetas accesibles en cuatro resoluciones; selección manual y dificultad",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "cuatro escenarios reales, componentes y capas",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_BRIDGE",
+      "lastStatus": "passed",
+      "source": "regression-attempt-2.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_ROAD",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_WATER",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_AIRPORT",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "pausa real de cinco segundos congela personaje y mundo; vídeo de quince segundos",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "reposo real durante diez segundos sin escala acumulativa; vídeo 01",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "movimiento real durante quince segundos con giros, frenado y límites; vídeo 02",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "partida completa REAL, pausa con potenciador y construcción, audio y reanudación; vídeo 04",
+      "lastStatus": "passed",
+      "source": "regression-attempt-3.json"
+    },
+    {
+      "file": "video-review.spec.ts",
+      "title": "Chrome decodifica las grabaciones reales y extrae muestras de movimiento",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "zz-stabilization-video-review.spec.ts",
+      "title": "decodifica los cuatro vídeos técnicos íntegros y extrae fotogramas reales",
+      "lastStatus": "passed",
+      "source": "regression-attempt-1.json"
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "reduced motion keeps ambient actors still while the playable round continues",
+      "lastStatus": "passed",
+      "source": "regression-reduced-motion.json"
+    }
+  ]
+}

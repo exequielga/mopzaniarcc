@@ -1,0 +1,18 @@
+{
+  "sources": [
+    "./assets/bridge42b1/items/profesionales.webp",
+    "./assets/bridge42b1/items/experiencia.webp",
+    "./assets/bridge42b1/items/recursos.webp",
+    "./assets/bridge42b1/items/documentos.webp"
+  ],
+  "hud": [
+    "./assets/bridge42b1/items/profesionales.webp",
+    "./assets/bridge42b1/items/experiencia.webp",
+    "./assets/bridge42b1/items/recursos.webp",
+    "./assets/bridge42b1/items/documentos.webp"
+  ],
+  "practiceComplete": true,
+  "practiceWallMs": 11190,
+  "movedX": 1346.4254720052515,
+  "errors": []
+}

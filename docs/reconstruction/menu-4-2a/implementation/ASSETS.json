@@ -1,0 +1,2792 @@
+{
+  "version": 1,
+  "origin": "ImageGen integrated; complete entities",
+  "pages": [
+    {
+      "key": "menu42-hormigon-idle",
+      "image": "assets/menu42a/hormigon-idle.webp",
+      "data": "assets/menu42a/hormigon-idle.json",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 558858
+    },
+    {
+      "key": "menu42-hormigon-wave",
+      "image": "assets/menu42a/hormigon-wave.webp",
+      "data": "assets/menu42a/hormigon-wave.json",
+      "width": 1536,
+      "height": 1536,
+      "bytes": 780904
+    },
+    {
+      "key": "menu42-hormigon-invite",
+      "image": "assets/menu42a/hormigon-invite.webp",
+      "data": "assets/menu42a/hormigon-invite.json",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 570354
+    },
+    {
+      "key": "menu42-hormigon-celebrate",
+      "image": "assets/menu42a/hormigon-celebrate.webp",
+      "data": "assets/menu42a/hormigon-celebrate.json",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 601048
+    },
+    {
+      "key": "menu42-excavator",
+      "image": "assets/menu42a/excavator.webp",
+      "data": "assets/menu42a/excavator.json",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 1905704
+    },
+    {
+      "key": "menu42-truck",
+      "image": "assets/menu42a/truck.webp",
+      "data": "assets/menu42a/truck.json",
+      "width": 2048,
+      "height": 320,
+      "bytes": 629102
+    },
+    {
+      "key": "menu42-workers",
+      "image": "assets/menu42a/workers.webp",
+      "data": "assets/menu42a/workers.json",
+      "width": 1152,
+      "height": 1536,
+      "bytes": 730066
+    },
+    {
+      "key": "menu42-environment",
+      "image": "assets/menu42a/environment.webp",
+      "data": "assets/menu42a/environment.json",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 372156
+    }
+  ],
+  "clips": {
+    "idle": {
+      "page": "menu42-hormigon-idle",
+      "frames": [
+        "hormigon-idle-00",
+        "hormigon-idle-01",
+        "hormigon-idle-02",
+        "hormigon-idle-03",
+        "hormigon-idle-04",
+        "hormigon-idle-05",
+        "hormigon-idle-06",
+        "hormigon-idle-07",
+        "hormigon-idle-08",
+        "hormigon-idle-09",
+        "hormigon-idle-10",
+        "hormigon-idle-11"
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "wave": {
+      "page": "menu42-hormigon-wave",
+      "frames": [
+        "hormigon-wave-00",
+        "hormigon-wave-01",
+        "hormigon-wave-02",
+        "hormigon-wave-03",
+        "hormigon-wave-04",
+        "hormigon-wave-05",
+        "hormigon-wave-06",
+        "hormigon-wave-07",
+        "hormigon-wave-08",
+        "hormigon-wave-09",
+        "hormigon-wave-10",
+        "hormigon-wave-11",
+        "hormigon-wave-12",
+        "hormigon-wave-13",
+        "hormigon-wave-14",
+        "hormigon-wave-15"
+      ],
+      "fps": 10,
+      "repeat": 0,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "invite": {
+      "page": "menu42-hormigon-invite",
+      "frames": [
+        "hormigon-invite-00",
+        "hormigon-invite-01",
+        "hormigon-invite-02",
+        "hormigon-invite-03",
+        "hormigon-invite-04",
+        "hormigon-invite-05",
+        "hormigon-invite-06",
+        "hormigon-invite-07",
+        "hormigon-invite-08",
+        "hormigon-invite-09",
+        "hormigon-invite-10",
+        "hormigon-invite-11"
+      ],
+      "fps": 9,
+      "repeat": 0,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "celebrate": {
+      "page": "menu42-hormigon-celebrate",
+      "frames": [
+        "hormigon-celebrate-00",
+        "hormigon-celebrate-01",
+        "hormigon-celebrate-02",
+        "hormigon-celebrate-03",
+        "hormigon-celebrate-04",
+        "hormigon-celebrate-05",
+        "hormigon-celebrate-06",
+        "hormigon-celebrate-07",
+        "hormigon-celebrate-08",
+        "hormigon-celebrate-09",
+        "hormigon-celebrate-10",
+        "hormigon-celebrate-11"
+      ],
+      "fps": 10,
+      "repeat": 0,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "dig": {
+      "page": "menu42-excavator",
+      "frames": [
+        "excavator-00",
+        "excavator-01",
+        "excavator-02",
+        "excavator-03",
+        "excavator-04",
+        "excavator-05",
+        "excavator-06",
+        "excavator-07",
+        "excavator-08",
+        "excavator-09",
+        "excavator-10",
+        "excavator-11"
+      ],
+      "fps": 4,
+      "repeat": 0,
+      "frameSize": [
+        512,
+        512
+      ]
+    },
+    "drive": {
+      "page": "menu42-truck",
+      "frames": [
+        "truck-00",
+        "truck-01",
+        "truck-02",
+        "truck-03"
+      ],
+      "fps": 8,
+      "repeat": -1,
+      "frameSize": [
+        512,
+        320
+      ]
+    },
+    "worker-man": {
+      "page": "menu42-workers",
+      "frames": [
+        "workers-00",
+        "workers-01",
+        "workers-02",
+        "workers-03",
+        "workers-04",
+        "workers-05"
+      ],
+      "fps": 2.4,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "worker-woman": {
+      "page": "menu42-workers",
+      "frames": [
+        "workers-06",
+        "workers-07",
+        "workers-08",
+        "workers-09",
+        "workers-10",
+        "workers-11"
+      ],
+      "fps": 2,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "butterfly": {
+      "page": "menu42-environment",
+      "frames": [
+        "environment-00",
+        "environment-01",
+        "environment-02",
+        "environment-03"
+      ],
+      "fps": 10,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    },
+    "river": {
+      "page": "menu42-environment",
+      "frames": [
+        "environment-04",
+        "environment-05",
+        "environment-06",
+        "environment-07"
+      ],
+      "fps": 5,
+      "repeat": -1,
+      "frameSize": [
+        384,
+        384
+      ]
+    }
+  },
+  "images": {
+    "background": {
+      "path": "assets/menu42a/background.webp",
+      "nativeSourceSize": [
+        1672,
+        941
+      ],
+      "encodedSize": [
+        1672,
+        941
+      ],
+      "upscaled": false
+    },
+    "logo": {
+      "path": "assets/menu42a/logo.webp",
+      "nativeSourceSize": [
+        1959,
+        803
+      ],
+      "encodedSize": [
+        1891,
+        739
+      ],
+      "upscaled": false
+    },
+    "bridge-front": {
+      "path": "assets/menu42a/bridge-front.webp",
+      "nativeSourceSize": [
+        1672,
+        941
+      ],
+      "encodedSize": [
+        1672,
+        941
+      ],
+      "upscaled": false,
+      "method": "Exact background pixels, foreground occlusion alpha mask; no generated bridge parts"
+    },
+    "play": {
+      "path": "assets/menu42a/play.webp",
+      "encodedSize": [
+        813,
+        261
+      ],
+      "upscaled": false
+    },
+    "how": {
+      "path": "assets/menu42a/how.webp",
+      "encodedSize": [
+        806,
+        164
+      ],
+      "upscaled": false
+    },
+    "choose": {
+      "path": "assets/menu42a/choose.webp",
+      "encodedSize": [
+        805,
+        163
+      ],
+      "upscaled": false
+    },
+    "sound": {
+      "path": "assets/menu42a/sound.webp",
+      "encodedSize": [
+        353,
+        365
+      ],
+      "upscaled": false
+    }
+  },
+  "frames": [
+    {
+      "key": "hormigon-idle-00",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        95,
+        81,
+        266,
+        365
+      ],
+      "sha256": "434e9947a366ecba33f0b6f03b9c41c57eda2708749cd9329fa357fa1e93fd7d",
+      "sourceBounds": [
+        98,
+        15,
+        295,
+        344
+      ],
+      "helmetBounds": [
+        130,
+        76,
+        292,
+        156
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        11,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-idle-01",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        91,
+        77,
+        266,
+        365
+      ],
+      "sha256": "66d70e9b4cee450d62f9100bf0778e14349c34d460ba70b74ff66bd0b588094e",
+      "sourceBounds": [
+        81,
+        11,
+        284,
+        344
+      ],
+      "helmetBounds": [
+        118,
+        74,
+        280,
+        154
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        21,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-idle-02",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        88,
+        71,
+        267,
+        365
+      ],
+      "sha256": "7cac20ed1e87dc25ac21a469d892eb414774eddcb43ad09bad626ab3e094c3a3",
+      "sourceBounds": [
+        66,
+        4,
+        272,
+        344
+      ],
+      "helmetBounds": [
+        106,
+        72,
+        268,
+        155
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        31,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-idle-03",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        89,
+        65,
+        268,
+        365
+      ],
+      "sha256": "f4a505823c2ea26af1047da3bf3d868eaac9c33b6dc6c47a681861b6912f390e",
+      "sourceBounds": [
+        54,
+        2,
+        258,
+        344
+      ],
+      "helmetBounds": [
+        94,
+        70,
+        254,
+        152
+      ],
+      "registrationScale": 0.875,
+      "registrationOffset": [
+        42,
+        64
+      ]
+    },
+    {
+      "key": "hormigon-idle-04",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        91,
+        72,
+        264,
+        366
+      ],
+      "sha256": "0bc0eeb90f35097889280845cfe49b108a3b8481e3b0d06026d0c1f13e465cc7",
+      "sourceBounds": [
+        84,
+        4,
+        284,
+        343
+      ],
+      "helmetBounds": [
+        118,
+        69,
+        280,
+        154
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        19,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-idle-05",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        90,
+        76,
+        264,
+        366
+      ],
+      "sha256": "61f09df778f42a180a3aca0ac4747cad01b27366eadf5bd0c57bd258b8571865",
+      "sourceBounds": [
+        75,
+        10,
+        275,
+        343
+      ],
+      "helmetBounds": [
+        110,
+        70,
+        271,
+        152
+      ],
+      "registrationScale": 0.8695652173913043,
+      "registrationOffset": [
+        25,
+        67
+      ]
+    },
+    {
+      "key": "hormigon-idle-06",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        92,
+        81,
+        266,
+        366
+      ],
+      "sha256": "97f89af20ccd8b0bda5dc4a67883f4d8c183c33bd0d9bea6c8c5388c98f1057e",
+      "sourceBounds": [
+        70,
+        14,
+        271,
+        343
+      ],
+      "helmetBounds": [
+        105,
+        71,
+        267,
+        154
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        31,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-idle-07",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        96,
+        88,
+        267,
+        365
+      ],
+      "sha256": "170cb363fb9b2462f96562e4defff316f93340ce549fa8dcf9c038095153acc1",
+      "sourceBounds": [
+        64,
+        19,
+        263,
+        343
+      ],
+      "helmetBounds": [
+        95,
+        72,
+        259,
+        154
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        42,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-idle-08",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        96,
+        87,
+        266,
+        365
+      ],
+      "sha256": "550296a0f2b18f461d3777de02864e10be81b4dbf0bfd6e7be8139b60cadc98d",
+      "sourceBounds": [
+        95,
+        16,
+        296,
+        344
+      ],
+      "helmetBounds": [
+        127,
+        74,
+        292,
+        153
+      ],
+      "registrationScale": 0.8484848484848485,
+      "registrationOffset": [
+        15,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-idle-09",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        94,
+        85,
+        265,
+        365
+      ],
+      "sha256": "c37c342bc6aa0eba66b8813381611bbdf2add12a9fd619a0b8e3394b4df62ba8",
+      "sourceBounds": [
+        83,
+        15,
+        286,
+        344
+      ],
+      "helmetBounds": [
+        117,
+        72,
+        282,
+        150
+      ],
+      "registrationScale": 0.8484848484848485,
+      "registrationOffset": [
+        23,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-idle-10",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        92,
+        83,
+        267,
+        365
+      ],
+      "sha256": "a795ca6611693b32ab8bc959bc5a233d82461249be81208fad23830f088f5ede",
+      "sourceBounds": [
+        70,
+        12,
+        276,
+        344
+      ],
+      "helmetBounds": [
+        107,
+        71,
+        272,
+        151
+      ],
+      "registrationScale": 0.8484848484848485,
+      "registrationOffset": [
+        33,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-idle-11",
+      "page": "menu42-hormigon-idle",
+      "visibleBounds": [
+        92,
+        83,
+        268,
+        365
+      ],
+      "sha256": "2dfe97d5a2e83d9bb105ee018a5ef8496443abdd6460f066879fb050a7747623",
+      "sourceBounds": [
+        59,
+        12,
+        267,
+        344
+      ],
+      "helmetBounds": [
+        98,
+        71,
+        263,
+        152
+      ],
+      "registrationScale": 0.8484848484848485,
+      "registrationOffset": [
+        42,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-wave-00",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        96,
+        81,
+        266,
+        365
+      ],
+      "sha256": "47c7c1a95a81e364398f03eba1aea2cff86a16f70c90cd55722a8a019225dd18",
+      "sourceBounds": [
+        107,
+        11,
+        258,
+        264
+      ],
+      "helmetBounds": [
+        130,
+        63,
+        255,
+        125
+      ],
+      "registrationScale": 1.12,
+      "registrationOffset": [
+        -23,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-wave-01",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        97,
+        77,
+        268,
+        365
+      ],
+      "sha256": "6ff674dfec2ef59532a95d90de8682ebee9872e4f8b9900ebfbb60aaaf85f638",
+      "sourceBounds": [
+        108,
+        9,
+        259,
+        264
+      ],
+      "helmetBounds": [
+        132,
+        63,
+        256,
+        127
+      ],
+      "registrationScale": 1.1290322580645162,
+      "registrationOffset": [
+        -25,
+        67
+      ]
+    },
+    {
+      "key": "hormigon-wave-02",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        99,
+        77,
+        268,
+        365
+      ],
+      "sha256": "97509609bcda5adb2446d40daa287e8b67ab7af19ea24c1a4b685f5dd8723d1b",
+      "sourceBounds": [
+        109,
+        8,
+        260,
+        264
+      ],
+      "helmetBounds": [
+        132,
+        62,
+        257,
+        129
+      ],
+      "registrationScale": 1.12,
+      "registrationOffset": [
+        -23,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-wave-03",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        103,
+        75,
+        271,
+        365
+      ],
+      "sha256": "d6182140fd6289d633b9ee520d9af620fcfe89b39c22626ef7ec973c32a79f94",
+      "sourceBounds": [
+        112,
+        7,
+        261,
+        264
+      ],
+      "helmetBounds": [
+        134,
+        62,
+        258,
+        131
+      ],
+      "registrationScale": 1.1290322580645162,
+      "registrationOffset": [
+        -24,
+        67
+      ]
+    },
+    {
+      "key": "hormigon-wave-04",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        98,
+        70,
+        273,
+        365
+      ],
+      "sha256": "834227dfab2e3abc6a9227e4b25a6cdb6a86119f04ba2e10ad20e8609b321d27",
+      "sourceBounds": [
+        108,
+        4,
+        261,
+        263
+      ],
+      "helmetBounds": [
+        135,
+        60,
+        258,
+        133
+      ],
+      "registrationScale": 1.1382113821138211,
+      "registrationOffset": [
+        -25,
+        66
+      ]
+    },
+    {
+      "key": "hormigon-wave-05",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        91,
+        81,
+        268,
+        365
+      ],
+      "sha256": "8b476ef6063ae4ffa7d073043062a754e8ccfec62e8d4862dc186a899b2de277",
+      "sourceBounds": [
+        101,
+        7,
+        260,
+        263
+      ],
+      "helmetBounds": [
+        132,
+        60,
+        258,
+        128
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -21,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-wave-06",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        96,
+        77,
+        269,
+        365
+      ],
+      "sha256": "6c0544e9e7609b66c23369dbedc47507e2aac84b549c5f615ce971b3f8083718",
+      "sourceBounds": [
+        107,
+        8,
+        260,
+        263
+      ],
+      "helmetBounds": [
+        133,
+        60,
+        257,
+        126
+      ],
+      "registrationScale": 1.1290322580645162,
+      "registrationOffset": [
+        -25,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-wave-07",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        95,
+        79,
+        268,
+        365
+      ],
+      "sha256": "6b8912047092ba18981e041fa3812932e1b989d0b4d7d692be3630f2e08fcca5",
+      "sourceBounds": [
+        105,
+        8,
+        259,
+        263
+      ],
+      "helmetBounds": [
+        131,
+        60,
+        256,
+        125
+      ],
+      "registrationScale": 1.12,
+      "registrationOffset": [
+        -22,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-wave-08",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        92,
+        81,
+        267,
+        365
+      ],
+      "sha256": "29b4527dcc0c35556a2ed0e2917f9f805189d8b2df91dfb14933dc5bfdea8468",
+      "sourceBounds": [
+        104,
+        11,
+        260,
+        264
+      ],
+      "helmetBounds": [
+        132,
+        61,
+        257,
+        126
+      ],
+      "registrationScale": 1.12,
+      "registrationOffset": [
+        -24,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-wave-09",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        86,
+        84,
+        267,
+        365
+      ],
+      "sha256": "d6aa2f1ace7b032e062125ab4ae74b042eacebff7f915825d048461bcbae67be",
+      "sourceBounds": [
+        97,
+        11,
+        260,
+        264
+      ],
+      "helmetBounds": [
+        131,
+        62,
+        257,
+        125
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-wave-10",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        92,
+        84,
+        267,
+        365
+      ],
+      "sha256": "6062b845ac3cd7974834dc56cde2d7a9cfe9a661ca95e8c218c9cb1d1ec2d109",
+      "sourceBounds": [
+        102,
+        11,
+        260,
+        264
+      ],
+      "helmetBounds": [
+        131,
+        62,
+        257,
+        125
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-wave-11",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        92,
+        84,
+        268,
+        365
+      ],
+      "sha256": "c24f2c9b6e342d5af8c14d0f3ea030e46153f640a2322a08472a62ef68dec4c1",
+      "sourceBounds": [
+        102,
+        11,
+        260,
+        264
+      ],
+      "helmetBounds": [
+        131,
+        61,
+        257,
+        125
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -21,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-wave-12",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        89,
+        83,
+        266,
+        365
+      ],
+      "sha256": "ddf230b6cc6cd88e01d984d8ed76c31a58622e0f5180d4ab6d81754973ae13ef",
+      "sourceBounds": [
+        100,
+        11,
+        260,
+        265
+      ],
+      "helmetBounds": [
+        131,
+        62,
+        257,
+        124
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        71
+      ]
+    },
+    {
+      "key": "hormigon-wave-13",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        89,
+        85,
+        267,
+        365
+      ],
+      "sha256": "59aaa57817571783b873df3c3235f26f7857aadfdc34b7daed0c7fd8dfd8a2dd",
+      "sourceBounds": [
+        100,
+        13,
+        260,
+        265
+      ],
+      "helmetBounds": [
+        131,
+        63,
+        257,
+        124
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        71
+      ]
+    },
+    {
+      "key": "hormigon-wave-14",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        90,
+        85,
+        267,
+        365
+      ],
+      "sha256": "aa0ed940756fa3ced1894adad0ff7b2d495ac80d64f3b633a077de9576b00998",
+      "sourceBounds": [
+        100,
+        13,
+        260,
+        265
+      ],
+      "helmetBounds": [
+        131,
+        63,
+        257,
+        123
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        71
+      ]
+    },
+    {
+      "key": "hormigon-wave-15",
+      "page": "menu42-hormigon-wave",
+      "visibleBounds": [
+        91,
+        85,
+        267,
+        365
+      ],
+      "sha256": "1f63a847a57bf8369cd0ca198718bc163cea6aae8c1193ad1bd6ad94345e4412",
+      "sourceBounds": [
+        102,
+        13,
+        260,
+        265
+      ],
+      "helmetBounds": [
+        131,
+        63,
+        257,
+        124
+      ],
+      "registrationScale": 1.1111111111111112,
+      "registrationOffset": [
+        -22,
+        71
+      ]
+    },
+    {
+      "key": "hormigon-invite-00",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        96,
+        74,
+        264,
+        365
+      ],
+      "sha256": "28fd7c7437163826d71a294645d6c293f32fefd5b02042863e62b7b94f8f2c42",
+      "sourceBounds": [
+        94,
+        14,
+        287,
+        346
+      ],
+      "helmetBounds": [
+        123,
+        74,
+        283,
+        155
+      ],
+      "registrationScale": 0.875,
+      "registrationOffset": [
+        13,
+        62
+      ]
+    },
+    {
+      "key": "hormigon-invite-01",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        89,
+        79,
+        264,
+        365
+      ],
+      "sha256": "f5ce9cbb2ec3ba7152715a291aa71b6aff3f6b35efeb75973bb39ce50788243b",
+      "sourceBounds": [
+        76,
+        15,
+        279,
+        346
+      ],
+      "helmetBounds": [
+        113,
+        74,
+        275,
+        155
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        23,
+        66
+      ]
+    },
+    {
+      "key": "hormigon-invite-02",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        87,
+        78,
+        264,
+        365
+      ],
+      "sha256": "dffbc53f2501888c8c1f5014bf57ad1b9551ac44acb494ee6d9c59d48520222d",
+      "sourceBounds": [
+        62,
+        14,
+        267,
+        346
+      ],
+      "helmetBounds": [
+        98,
+        74,
+        260,
+        159
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        33,
+        66
+      ]
+    },
+    {
+      "key": "hormigon-invite-03",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        85,
+        82,
+        287,
+        365
+      ],
+      "sha256": "2f6a6312af29c350a554a07c381273eab5952df06a5de9d2745f0c844935c9ad",
+      "sourceBounds": [
+        46,
+        14,
+        282,
+        346
+      ],
+      "helmetBounds": [
+        87,
+        74,
+        251,
+        161
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        46,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-invite-04",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        81,
+        83,
+        297,
+        365
+      ],
+      "sha256": "ad951cdf4260080683f28cd3dfa6e2b427a00608e3f51bc22e82cf609ad6f169",
+      "sourceBounds": [
+        70,
+        15,
+        324,
+        346
+      ],
+      "helmetBounds": [
+        117,
+        71,
+        281,
+        160
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        21,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-invite-05",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        80,
+        81,
+        302,
+        365
+      ],
+      "sha256": "55f23bcff08cfa7c4ed9a7c6f4e910b7bee075f5f0ebfd7aad72f01abdf35b9a",
+      "sourceBounds": [
+        61,
+        15,
+        319,
+        346
+      ],
+      "helmetBounds": [
+        106,
+        72,
+        269,
+        160
+      ],
+      "registrationScale": 0.8588957055214724,
+      "registrationOffset": [
+        28,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-invite-06",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        80,
+        81,
+        306,
+        365
+      ],
+      "sha256": "194fec9a917f3c63f901cb4a4ef0d0c8b01027574dbc042a2bf653f81897f7f5",
+      "sourceBounds": [
+        51,
+        15,
+        314,
+        346
+      ],
+      "helmetBounds": [
+        96,
+        71,
+        259,
+        159
+      ],
+      "registrationScale": 0.8588957055214724,
+      "registrationOffset": [
+        36,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-invite-07",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        80,
+        81,
+        306,
+        365
+      ],
+      "sha256": "a836d40a12e8cc9964076623fb80464627812ebbf9d3cf21d46996a2e262ca20",
+      "sourceBounds": [
+        43,
+        15,
+        306,
+        346
+      ],
+      "helmetBounds": [
+        88,
+        72,
+        251,
+        160
+      ],
+      "registrationScale": 0.8588957055214724,
+      "registrationOffset": [
+        43,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-invite-08",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        83,
+        83,
+        294,
+        366
+      ],
+      "sha256": "e4f6dea6926728aad462e3776c0a7f306080ab4bc1c9333719489ab7078d319a",
+      "sourceBounds": [
+        73,
+        15,
+        320,
+        346
+      ],
+      "helmetBounds": [
+        117,
+        71,
+        281,
+        159
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        21,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-invite-09",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        84,
+        83,
+        281,
+        366
+      ],
+      "sha256": "8ea4978c7bbed5897eb273b8b486c08803b1dadbe154f553a76fbcadfddc23a7",
+      "sourceBounds": [
+        67,
+        15,
+        297,
+        346
+      ],
+      "helmetBounds": [
+        109,
+        71,
+        273,
+        157
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        27,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-invite-10",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        88,
+        82,
+        264,
+        366
+      ],
+      "sha256": "98948d7ae1a78b03f0ab5101fb8e608466a12ec9943cab74138df99fa8354555",
+      "sourceBounds": [
+        62,
+        14,
+        269,
+        346
+      ],
+      "helmetBounds": [
+        100,
+        71,
+        264,
+        154
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        35,
+        70
+      ]
+    },
+    {
+      "key": "hormigon-invite-11",
+      "page": "menu42-hormigon-invite",
+      "visibleBounds": [
+        92,
+        85,
+        265,
+        365
+      ],
+      "sha256": "dc3874fc06d7099ee87cb4bc9e5d886ce81e8d3b23197057685b5e47d8968521",
+      "sourceBounds": [
+        57,
+        14,
+        262,
+        346
+      ],
+      "helmetBounds": [
+        92,
+        70,
+        258,
+        155
+      ],
+      "registrationScale": 0.8433734939759037,
+      "registrationOffset": [
+        44,
+        73
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-00",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        100,
+        81,
+        266,
+        365
+      ],
+      "sha256": "ca597e319da6abd29ac608e2b6b3232ac7f592b960a6595fe9b1dd63ea84fa85",
+      "sourceBounds": [
+        95,
+        11,
+        292,
+        348
+      ],
+      "helmetBounds": [
+        122,
+        75,
+        288,
+        159
+      ],
+      "registrationScale": 0.8433734939759037,
+      "registrationOffset": [
+        20,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-01",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        96,
+        86,
+        267,
+        365
+      ],
+      "sha256": "e2f171bb621ead0361afbd86d6bcada930d375022ba6f24eb1615f66d40cbdd6",
+      "sourceBounds": [
+        76,
+        23,
+        274,
+        348
+      ],
+      "helmetBounds": [
+        107,
+        86,
+        270,
+        169
+      ],
+      "registrationScale": 0.8588957055214724,
+      "registrationOffset": [
+        31,
+        66
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-02",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        98,
+        80,
+        279,
+        366
+      ],
+      "sha256": "9d6d97820aee9fa14545c7d44213fb4b6d660bde089c8ce53218cf9cc9857ffc",
+      "sourceBounds": [
+        64,
+        13,
+        276,
+        347
+      ],
+      "helmetBounds": [
+        97,
+        76,
+        261,
+        162
+      ],
+      "registrationScale": 0.8536585365853658,
+      "registrationOffset": [
+        44,
+        69
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-03",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        98,
+        69,
+        293,
+        364
+      ],
+      "sha256": "c186c86afc64668adccb7ae0fd72eba2e9a5fca5770cc8c05459854e5f29ab1a",
+      "sourceBounds": [
+        58,
+        8,
+        282,
+        348
+      ],
+      "helmetBounds": [
+        90,
+        68,
+        251,
+        156
+      ],
+      "registrationScale": 0.8695652173913043,
+      "registrationOffset": [
+        48,
+        62
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-04",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        99,
+        72,
+        291,
+        365
+      ],
+      "sha256": "05fabadf5bfad436c1ec5e77c0dacdfd94240b4ec4207c104dc0baa6f3f5bdd4",
+      "sourceBounds": [
+        82,
+        11,
+        304,
+        349
+      ],
+      "helmetBounds": [
+        116,
+        67,
+        278,
+        155
+      ],
+      "registrationScale": 0.8641975308641975,
+      "registrationOffset": [
+        28,
+        63
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-05",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        101,
+        83,
+        283,
+        366
+      ],
+      "sha256": "f55964e706cb674863609f5d37bed0e6a9d947c0d5971e70c272ed9266b74e7e",
+      "sourceBounds": [
+        75,
+        24,
+        284,
+        349
+      ],
+      "helmetBounds": [
+        102,
+        75,
+        263,
+        164
+      ],
+      "registrationScale": 0.8695652173913043,
+      "registrationOffset": [
+        36,
+        62
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-06",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        96,
+        80,
+        280,
+        365
+      ],
+      "sha256": "4d9e7ab3af273ce2f856330fa76fef80977d1f9fa378e34846c9f9a14d1a9472",
+      "sourceBounds": [
+        63,
+        16,
+        277,
+        348
+      ],
+      "helmetBounds": [
+        97,
+        76,
+        260,
+        161
+      ],
+      "registrationScale": 0.8588957055214724,
+      "registrationOffset": [
+        42,
+        66
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-07",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        99,
+        87,
+        269,
+        365
+      ],
+      "sha256": "574d0e8023422b1a3157f8080250fdb340f22efb5849ccf8963be02808714b29",
+      "sourceBounds": [
+        61,
+        18,
+        262,
+        348
+      ],
+      "helmetBounds": [
+        89,
+        75,
+        255,
+        161
+      ],
+      "registrationScale": 0.8433734939759037,
+      "registrationOffset": [
+        48,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-08",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        94,
+        89,
+        270,
+        364
+      ],
+      "sha256": "6c3229c2ae93b74e824d74379e1a4a181f6bbaf945daa3e09cb76b476a4d6db5",
+      "sourceBounds": [
+        79,
+        20,
+        289,
+        349
+      ],
+      "helmetBounds": [
+        117,
+        72,
+        284,
+        160
+      ],
+      "registrationScale": 0.8383233532934131,
+      "registrationOffset": [
+        28,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-09",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        98,
+        80,
+        272,
+        365
+      ],
+      "sha256": "bd04c0157500c30044c707cfd6a6481fa95ec9bdcb9f5b53022f2d932ce30ce9",
+      "sourceBounds": [
+        75,
+        14,
+        279,
+        350
+      ],
+      "helmetBounds": [
+        107,
+        72,
+        272,
+        158
+      ],
+      "registrationScale": 0.8484848484848485,
+      "registrationOffset": [
+        35,
+        68
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-10",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        99,
+        84,
+        269,
+        365
+      ],
+      "sha256": "ee0ba7f22a7d55fcbec0204622357233a1f9e8c9806770b2db2b6a3679ae732a",
+      "sourceBounds": [
+        64,
+        14,
+        267,
+        350
+      ],
+      "helmetBounds": [
+        95,
+        74,
+        262,
+        158
+      ],
+      "registrationScale": 0.8383233532934131,
+      "registrationOffset": [
+        45,
+        72
+      ]
+    },
+    {
+      "key": "hormigon-celebrate-11",
+      "page": "menu42-hormigon-celebrate",
+      "visibleBounds": [
+        101,
+        91,
+        268,
+        365
+      ],
+      "sha256": "53aca4d5d0e3a704ff38c96155a59538de94cd36fc08bae01e892510d6995b5d",
+      "sourceBounds": [
+        64,
+        20,
+        265,
+        350
+      ],
+      "helmetBounds": [
+        91,
+        73,
+        260,
+        158
+      ],
+      "registrationScale": 0.8284023668639053,
+      "registrationOffset": [
+        48,
+        75
+      ]
+    },
+    {
+      "key": "excavator-00",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        35,
+        162,
+        504,
+        491
+      ],
+      "sha256": "4db850583a48640ef7283a6578607d039c328d29bf33e9778685bde3d0bdcdc6",
+      "sourceBounds": [
+        14,
+        72,
+        359,
+        314
+      ],
+      "trackBounds": [
+        128,
+        260,
+        356,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        16,
+        64
+      ]
+    },
+    {
+      "key": "excavator-01",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        37,
+        180,
+        505,
+        491
+      ],
+      "sha256": "70973d6f1eeb2fb43765d7c7c15a5b7a1563ad7a2a14d0818dd6fec5c4d51a9e",
+      "sourceBounds": [
+        13,
+        85,
+        357,
+        314
+      ],
+      "trackBounds": [
+        126,
+        260,
+        354,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        19,
+        64
+      ]
+    },
+    {
+      "key": "excavator-02",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        36,
+        202,
+        501,
+        492
+      ],
+      "sha256": "46298130554eed9d77ad348ce2c24fac21d44d8e500820f92062df8aced95841",
+      "sourceBounds": [
+        12,
+        102,
+        353,
+        314
+      ],
+      "trackBounds": [
+        125,
+        260,
+        352,
+        313
+      ],
+      "registrationScale": 1.3656387665198237,
+      "registrationOffset": [
+        19,
+        63
+      ]
+    },
+    {
+      "key": "excavator-03",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        38,
+        220,
+        503,
+        495
+      ],
+      "sha256": "97412d0d04a94a07734b50da1484989a1582f20fb5ab68524794af65b4b22e2f",
+      "sourceBounds": [
+        12,
+        115,
+        352,
+        317
+      ],
+      "trackBounds": [
+        123,
+        263,
+        350,
+        313
+      ],
+      "registrationScale": 1.3656387665198237,
+      "registrationOffset": [
+        22,
+        63
+      ]
+    },
+    {
+      "key": "excavator-04",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        49,
+        222,
+        503,
+        492
+      ],
+      "sha256": "35d79e1d334698d33d2bfc5e2be129dfc434cda106ebabd0477ed507a963f38a",
+      "sourceBounds": [
+        25,
+        116,
+        359,
+        315
+      ],
+      "trackBounds": [
+        129,
+        261,
+        357,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        15,
+        64
+      ]
+    },
+    {
+      "key": "excavator-05",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        54,
+        199,
+        502,
+        491
+      ],
+      "sha256": "fe83d33aac38a5f94b28e3b46d3d24a11c0495cd453dac29379fc61b8a872496",
+      "sourceBounds": [
+        27,
+        100,
+        357,
+        314
+      ],
+      "trackBounds": [
+        127,
+        260,
+        355,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        17,
+        64
+      ]
+    },
+    {
+      "key": "excavator-06",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        51,
+        159,
+        501,
+        491
+      ],
+      "sha256": "20113d3603b47eb9d2adc27f9fa18bce47f7d8ee282a0153eb05208cbfc91c51",
+      "sourceBounds": [
+        23,
+        70,
+        354,
+        314
+      ],
+      "trackBounds": [
+        125,
+        260,
+        353,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        20,
+        64
+      ]
+    },
+    {
+      "key": "excavator-07",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        53,
+        112,
+        502,
+        491
+      ],
+      "sha256": "349cc6e7f9c479689abf00b6fce30d60a2575e6a9be6f3620aa7b4cf931e09b3",
+      "sourceBounds": [
+        22,
+        35,
+        352,
+        314
+      ],
+      "trackBounds": [
+        123,
+        260,
+        351,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        23,
+        64
+      ]
+    },
+    {
+      "key": "excavator-08",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        29,
+        103,
+        505,
+        492
+      ],
+      "sha256": "f28ff05d33cc9ad029595435207ac4c9a082e6a4b1111bda236cc2c4a138fda7",
+      "sourceBounds": [
+        11,
+        30,
+        360,
+        314
+      ],
+      "trackBounds": [
+        129,
+        260,
+        356,
+        313
+      ],
+      "registrationScale": 1.3656387665198237,
+      "registrationOffset": [
+        14,
+        63
+      ]
+    },
+    {
+      "key": "excavator-09",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        36,
+        116,
+        503,
+        491
+      ],
+      "sha256": "23bf619541f5626f229c3e2d6ee7b6464131b567142b11edf71b31e71f597165",
+      "sourceBounds": [
+        14,
+        38,
+        357,
+        315
+      ],
+      "trackBounds": [
+        127,
+        261,
+        355,
+        313
+      ],
+      "registrationScale": 1.3596491228070176,
+      "registrationOffset": [
+        17,
+        64
+      ]
+    },
+    {
+      "key": "excavator-10",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        35,
+        140,
+        502,
+        492
+      ],
+      "sha256": "7d784d0ec3a3910be4428c8b6f64d8f8615dd0c1fa1e4ea623c042df07fb7a34",
+      "sourceBounds": [
+        12,
+        57,
+        354,
+        314
+      ],
+      "trackBounds": [
+        125,
+        260,
+        352,
+        313
+      ],
+      "registrationScale": 1.3656387665198237,
+      "registrationOffset": [
+        19,
+        63
+      ]
+    },
+    {
+      "key": "excavator-11",
+      "page": "menu42-excavator",
+      "visibleBounds": [
+        35,
+        149,
+        502,
+        492
+      ],
+      "sha256": "eff86bfddd15486b59cdee8a13056ba9195133ebd1bcce3872df12101a4ac685",
+      "sourceBounds": [
+        11,
+        63,
+        352,
+        314
+      ],
+      "trackBounds": [
+        124,
+        260,
+        351,
+        313
+      ],
+      "registrationScale": 1.3656387665198237,
+      "registrationOffset": [
+        21,
+        63
+      ]
+    },
+    {
+      "key": "truck-00",
+      "page": "menu42-truck",
+      "visibleBounds": [
+        16,
+        15,
+        496,
+        300
+      ],
+      "sha256": "3ca09caa1b5ac70c91166f71785798f47740e5109c325322e5f9075713bfa117",
+      "sourceBounds": [
+        29,
+        123,
+        420,
+        355
+      ],
+      "registrationScale": 1.227621483375959,
+      "registrationOffset": [
+        16,
+        15
+      ]
+    },
+    {
+      "key": "truck-01",
+      "page": "menu42-truck",
+      "visibleBounds": [
+        16,
+        16,
+        496,
+        300
+      ],
+      "sha256": "7e991066bb6e5cdf283d594fee13ddc8887fce5c9910d80ee315cab68f388c50",
+      "sourceBounds": [
+        28,
+        123,
+        420,
+        355
+      ],
+      "registrationScale": 1.2244897959183674,
+      "registrationOffset": [
+        16,
+        16
+      ]
+    },
+    {
+      "key": "truck-02",
+      "page": "menu42-truck",
+      "visibleBounds": [
+        16,
+        15,
+        496,
+        300
+      ],
+      "sha256": "44138b4c6b9e334ffadd8b75d922db65295592360d020fd0d747c2dc14a2fbe9",
+      "sourceBounds": [
+        29,
+        123,
+        420,
+        355
+      ],
+      "registrationScale": 1.227621483375959,
+      "registrationOffset": [
+        16,
+        15
+      ]
+    },
+    {
+      "key": "truck-03",
+      "page": "menu42-truck",
+      "visibleBounds": [
+        16,
+        16,
+        496,
+        300
+      ],
+      "sha256": "037343dc5a486d63f4592c61d790b31f728ad933ef8819cee420607db9998447",
+      "sourceBounds": [
+        29,
+        123,
+        421,
+        355
+      ],
+      "registrationScale": 1.2244897959183674,
+      "registrationOffset": [
+        16,
+        16
+      ]
+    },
+    {
+      "key": "workers-00",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        109,
+        35,
+        295,
+        366
+      ],
+      "sha256": "b6e4045401fae6a2a62bb4b5d0019e19e165619565ac9ff2410e7cd8de28fb4b",
+      "sourceBounds": [
+        227,
+        8,
+        372,
+        266
+      ],
+      "helmetBounds": [
+        273,
+        104,
+        368,
+        157
+      ],
+      "registrationScale": 1.2790697674418605,
+      "registrationOffset": [
+        -181,
+        25
+      ]
+    },
+    {
+      "key": "workers-01",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        108,
+        35,
+        294,
+        364
+      ],
+      "sha256": "0210679fb861149c6d15bf3e72c2febc257d2c184f648c8ad4194ab3b0e61e49",
+      "sourceBounds": [
+        165,
+        9,
+        310,
+        266
+      ],
+      "helmetBounds": [
+        209,
+        104,
+        306,
+        158
+      ],
+      "registrationScale": 1.284046692607004,
+      "registrationOffset": [
+        -104,
+        23
+      ]
+    },
+    {
+      "key": "workers-02",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        104,
+        34,
+        288,
+        365
+      ],
+      "sha256": "943a3c281ec7ea233c3567178c28045403979ca871345c64920e352730f7d06a",
+      "sourceBounds": [
+        98,
+        6,
+        243,
+        266
+      ],
+      "helmetBounds": [
+        142,
+        102,
+        238,
+        156
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -21,
+        27
+      ]
+    },
+    {
+      "key": "workers-03",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        110,
+        35,
+        292,
+        365
+      ],
+      "sha256": "30a95c15f76a4245c3a04da04597239485c533e6242174574f5e65f085bff05b",
+      "sourceBounds": [
+        228,
+        3,
+        372,
+        265
+      ],
+      "helmetBounds": [
+        272,
+        101,
+        369,
+        154
+      ],
+      "registrationScale": 1.2595419847328244,
+      "registrationOffset": [
+        -177,
+        31
+      ]
+    },
+    {
+      "key": "workers-04",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        108,
+        34,
+        290,
+        365
+      ],
+      "sha256": "7a4389c83a48076c9e587e5843f19958624123c9ca2f41ec7d420a62be0c8312",
+      "sourceBounds": [
+        166,
+        2,
+        311,
+        265
+      ],
+      "helmetBounds": [
+        210,
+        101,
+        308,
+        154
+      ],
+      "registrationScale": 1.2547528517110267,
+      "registrationOffset": [
+        -100,
+        32
+      ]
+    },
+    {
+      "key": "workers-05",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        108,
+        35,
+        292,
+        366
+      ],
+      "sha256": "a9e5cf99a4301f7426b569a2f36d89eac82ce94353820807929b93e46767cab3",
+      "sourceBounds": [
+        93,
+        5,
+        238,
+        265
+      ],
+      "helmetBounds": [
+        137,
+        102,
+        234,
+        155
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -10,
+        29
+      ]
+    },
+    {
+      "key": "workers-06",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        138,
+        35,
+        265,
+        366
+      ],
+      "sha256": "88694a99cbcd719a22b688c75ae82098ae61e181bd87c547fa060d5aade013db",
+      "sourceBounds": [
+        245,
+        4,
+        345,
+        265
+      ],
+      "helmetBounds": [
+        255,
+        6,
+        326,
+        49
+      ],
+      "registrationScale": 1.264367816091954,
+      "registrationOffset": [
+        -172,
+        30
+      ]
+    },
+    {
+      "key": "workers-07",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        110,
+        35,
+        264,
+        365
+      ],
+      "sha256": "a4f21e51c6ee7ab5bbf22fe2c4d916b62a56961837657f8608321cba9e913ef4",
+      "sourceBounds": [
+        164,
+        4,
+        285,
+        265
+      ],
+      "helmetBounds": [
+        195,
+        6,
+        265,
+        50
+      ],
+      "registrationScale": 1.264367816091954,
+      "registrationOffset": [
+        -97,
+        30
+      ]
+    },
+    {
+      "key": "workers-08",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        76,
+        35,
+        265,
+        365
+      ],
+      "sha256": "55d155e5fae3f63f3282223d2c332fa53269a180b5a65d41b213614e5de55123",
+      "sourceBounds": [
+        62,
+        5,
+        211,
+        265
+      ],
+      "helmetBounds": [
+        122,
+        7,
+        192,
+        52
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -3,
+        29
+      ]
+    },
+    {
+      "key": "workers-09",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        63,
+        34,
+        264,
+        365
+      ],
+      "sha256": "50da37178467c40fc72658d7fbb224ec67f8b84051057879ec3c35145696f072",
+      "sourceBounds": [
+        189,
+        6,
+        347,
+        265
+      ],
+      "helmetBounds": [
+        257,
+        8,
+        327,
+        52
+      ],
+      "registrationScale": 1.2741312741312742,
+      "registrationOffset": [
+        -178,
+        27
+      ]
+    },
+    {
+      "key": "workers-10",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        101,
+        34,
+        266,
+        365
+      ],
+      "sha256": "b0f8758ff9f82b730f4deba4237ee67b6e7bd7cc1e3c6e5d7dce79cce5794c2c",
+      "sourceBounds": [
+        158,
+        6,
+        287,
+        265
+      ],
+      "helmetBounds": [
+        196,
+        8,
+        266,
+        52
+      ],
+      "registrationScale": 1.2741312741312742,
+      "registrationOffset": [
+        -100,
+        27
+      ]
+    },
+    {
+      "key": "workers-11",
+      "page": "menu42-workers",
+      "visibleBounds": [
+        138,
+        36,
+        267,
+        365
+      ],
+      "sha256": "ccf50ebda8bfa722f972a15c7a84bdcf6dbbc4b21fc6101a522501eb8da2c1e3",
+      "sourceBounds": [
+        112,
+        5,
+        214,
+        265
+      ],
+      "helmetBounds": [
+        121,
+        8,
+        193,
+        49
+      ],
+      "registrationScale": 1.2692307692307692,
+      "registrationOffset": [
+        -4,
+        29
+      ]
+    },
+    {
+      "key": "environment-00",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        65,
+        91,
+        318,
+        293
+      ],
+      "sha256": "f1398796dcf84bd1b21d11b7d3047aff9749f3077d00e2c0ce1127dc6dc07469",
+      "sourceBounds": [
+        78,
+        110,
+        331,
+        312
+      ]
+    },
+    {
+      "key": "environment-01",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        100,
+        104,
+        283,
+        279
+      ],
+      "sha256": "bb9cb970fb7f3c1e440665509fe752027134582b0a5ee5ad071fc915b4bfc8f1",
+      "sourceBounds": [
+        102,
+        119,
+        285,
+        294
+      ]
+    },
+    {
+      "key": "environment-02",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        126,
+        108,
+        258,
+        276
+      ],
+      "sha256": "be6a672c4630ee5cf7313e9fdf882ea1aedd2c570a8993c45ec92dcb8442829e",
+      "sourceBounds": [
+        134,
+        135,
+        266,
+        303
+      ]
+    },
+    {
+      "key": "environment-03",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        73,
+        97,
+        311,
+        287
+      ],
+      "sha256": "ab31ca86a8fc91ff444b636ea27bca0ff170ebf1f94f3e0859caa58c2188cf20",
+      "sourceBounds": [
+        43,
+        105,
+        281,
+        295
+      ]
+    },
+    {
+      "key": "environment-04",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        48,
+        143,
+        336,
+        240
+      ],
+      "sha256": "4ce830406c2298641b18839de132c0721c2d240d8c5310bf01bc0385567cd432",
+      "sourceBounds": [
+        49,
+        138,
+        337,
+        235
+      ]
+    },
+    {
+      "key": "environment-05",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        49,
+        143,
+        335,
+        241
+      ],
+      "sha256": "8d13eb3a0c605131ac5f508fdbd406ec0ccb91eabf440aceef8f48a25fa53436",
+      "sourceBounds": [
+        50,
+        139,
+        336,
+        237
+      ]
+    },
+    {
+      "key": "environment-06",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        32,
+        143,
+        351,
+        241
+      ],
+      "sha256": "786819cf101f33d9280a5cb91736cff6575c89a6ca4427c78f9bdb132c380879",
+      "sourceBounds": [
+        25,
+        139,
+        344,
+        237
+      ]
+    },
+    {
+      "key": "environment-07",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        41,
+        144,
+        343,
+        239
+      ],
+      "sha256": "27878e7f9b1c900cb4763b433cb3bb2b7290c928be3d8a17b5d5c18d4aabfc88",
+      "sourceBounds": [
+        28,
+        140,
+        330,
+        235
+      ]
+    },
+    {
+      "key": "environment-08",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        74,
+        116,
+        310,
+        267
+      ],
+      "sha256": "4b7eeeb6957c0f20fd1dd7c0f835b3b5d48827b465418bf99766f7228476949f",
+      "sourceBounds": [
+        67,
+        104,
+        303,
+        255
+      ]
+    },
+    {
+      "key": "environment-09",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        56,
+        117,
+        327,
+        267
+      ],
+      "sha256": "d021617b90984fda1e11ed4fa5eebbe6ce6a1141dc9a0ea2e290eba2cf158526",
+      "sourceBounds": [
+        46,
+        105,
+        317,
+        255
+      ]
+    },
+    {
+      "key": "environment-10",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        93,
+        105,
+        290,
+        278
+      ],
+      "sha256": "5bbc83b6fd5861c3803a5b38953dc67083fc054bdece5e8510919c785c71973b",
+      "sourceBounds": [
+        81,
+        96,
+        278,
+        269
+      ]
+    },
+    {
+      "key": "environment-11",
+      "page": "menu42-environment",
+      "visibleBounds": [
+        55,
+        153,
+        329,
+        231
+      ],
+      "sha256": "7935f585ba8f08ad1644b3cae572e34d0b1369a5c7e63f0460ac94d1b1a7f1ea",
+      "sourceBounds": [
+        41,
+        148,
+        315,
+        226
+      ]
+    }
+  ],
+  "hormigonScale": {
+    "v3ManualVisibleBounds": [
+      180,
+      621,
+      382,
+      870
+    ],
+    "v3NativeCanvas": [
+      1672,
+      941
+    ],
+    "v3LogicalHeight": 285.7810839532412,
+    "targetLogicalVisibleHeight": 228,
+    "reductionPercent": 20.218652387327076,
+    "registration": "helmet white-region width140; feet baseline365; whole entity uniform scaling during packing only",
+    "automaticOriginalSegmentation": false
+  },
+  "rejected": [
+    {
+      "source": "art-source/menu42a/truck.png",
+      "cells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "reason": "Cab perspective changes between rows; excluded from runtime atlas"
+    }
+  ]
+}

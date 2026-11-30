@@ -1,0 +1,23 @@
+{
+  "rounds": [
+    {
+      "seed": 42,
+      "completedAt": 36756.699999928474,
+      "complete": true,
+      "score": 7000
+    },
+    {
+      "seed": 43,
+      "completedAt": 42222.300000071526,
+      "complete": true,
+      "score": 6450
+    },
+    {
+      "seed": 44,
+      "completedAt": 40224.5,
+      "complete": true,
+      "score": 8850
+    }
+  ],
+  "humanPilot": false
+}

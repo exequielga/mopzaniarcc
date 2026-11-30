@@ -1,0 +1,5947 @@
+{
+  "version": 4,
+  "logicalResolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "approvalPolicy": "Verificación técnica y revisión visual no constituyen aprobación institucional.",
+  "animationManifest": "data/animations.json",
+  "entries": [
+    {
+      "id": "road-landscape",
+      "path": "assets/production/fase4/road-landscape.webp",
+      "dimensions": {
+        "width": 2172,
+        "height": 724
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "road-landscape",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/road-landscape.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1791236,
+      "subframes": [
+        {
+          "id": "band",
+          "rect": {
+            "x": 0,
+            "y": 127,
+            "width": 2172,
+            "height": 597
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "road-kit",
+      "path": "assets/production/fase4/road-kit.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "road-kit",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/road-kit.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 727924,
+      "subframes": [
+        {
+          "id": "subgrade",
+          "rect": {
+            "x": 3,
+            "y": 152,
+            "width": 333,
+            "height": 96
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "base",
+          "rect": {
+            "x": 349,
+            "y": 158,
+            "width": 326,
+            "height": 73
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "asphalt",
+          "rect": {
+            "x": 688,
+            "y": 158,
+            "width": 335,
+            "height": 73
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "markings",
+          "rect": {
+            "x": 11,
+            "y": 505,
+            "width": 321,
+            "height": 14
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "rail",
+          "rect": {
+            "x": 350,
+            "y": 476,
+            "width": 324,
+            "height": 79
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "sign",
+          "rect": {
+            "x": 775,
+            "y": 412,
+            "width": 160,
+            "height": 224
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "house",
+          "rect": {
+            "x": 4,
+            "y": 728,
+            "width": 335,
+            "height": 249
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "shelter",
+          "rect": {
+            "x": 352,
+            "y": 738,
+            "width": 323,
+            "height": 241
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "verge",
+          "rect": {
+            "x": 688,
+            "y": 750,
+            "width": 329,
+            "height": 226
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "road-machinery",
+      "path": "assets/production/fase4/road-machinery.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 512
+      },
+      "format": "WebP lossless",
+      "frames": 8,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "road-machinery",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/road-machinery.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 481482,
+      "subframes": [
+        {
+          "id": "grader",
+          "rect": {
+            "x": 13,
+            "y": 29,
+            "width": 495,
+            "height": 192
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "blade",
+          "rect": {
+            "x": 521,
+            "y": 62,
+            "width": 273,
+            "height": 156
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tire",
+          "rect": {
+            "x": 817,
+            "y": 27,
+            "width": 197,
+            "height": 205
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "paver",
+          "rect": {
+            "x": 3,
+            "y": 272,
+            "width": 450,
+            "height": 200
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tracks",
+          "rect": {
+            "x": 467,
+            "y": 365,
+            "width": 279,
+            "height": 103
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "hopper",
+          "rect": {
+            "x": 761,
+            "y": 313,
+            "width": 259,
+            "height": 157
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "sprocket-left",
+          "rect": {
+            "x": 481,
+            "y": 382,
+            "width": 63,
+            "height": 63
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "sprocket-right",
+          "rect": {
+            "x": 670,
+            "y": 375,
+            "width": 72,
+            "height": 72
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "water-landscape",
+      "path": "assets/production/fase4/water-landscape.webp",
+      "dimensions": {
+        "width": 2172,
+        "height": 724
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "water-landscape",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/water-landscape.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1798996,
+      "subframes": [
+        {
+          "id": "band",
+          "rect": {
+            "x": 0,
+            "y": 207,
+            "width": 2172,
+            "height": 517
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "water-kit",
+      "path": "assets/production/fase4/water-kit.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 10,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "water-kit",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/water-kit.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 738268,
+      "subframes": [
+        {
+          "id": "pipe",
+          "rect": {
+            "x": 7,
+            "y": 90,
+            "width": 348,
+            "height": 133
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "elbow",
+          "rect": {
+            "x": 407,
+            "y": 29,
+            "width": 255,
+            "height": 234
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tee",
+          "rect": {
+            "x": 701,
+            "y": 29,
+            "width": 313,
+            "height": 216
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "pump",
+          "rect": {
+            "x": 11,
+            "y": 360,
+            "width": 344,
+            "height": 264
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "foundation",
+          "rect": {
+            "x": 376,
+            "y": 434,
+            "width": 318,
+            "height": 111
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "leg",
+          "rect": {
+            "x": 786,
+            "y": 308,
+            "width": 158,
+            "height": 335
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tank",
+          "rect": {
+            "x": 3,
+            "y": 705,
+            "width": 363,
+            "height": 269
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "platform",
+          "rect": {
+            "x": 377,
+            "y": 785,
+            "width": 317,
+            "height": 158
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "valve",
+          "rect": {
+            "x": 698,
+            "y": 716,
+            "width": 281,
+            "height": 248
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "valve-wheel",
+          "rect": {
+            "x": 786,
+            "y": 714,
+            "width": 155,
+            "height": 65
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "airport-landscape",
+      "path": "assets/production/fase4/airport-landscape.webp",
+      "dimensions": {
+        "width": 2172,
+        "height": 724
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "airport-landscape",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/airport-landscape.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1501806,
+      "subframes": [
+        {
+          "id": "band",
+          "rect": {
+            "x": 0,
+            "y": 286,
+            "width": 2172,
+            "height": 438
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "airport-kit",
+      "path": "assets/production/fase4/airport-kit.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 683
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "airport-kit",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/airport-kit.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 373104,
+      "subframes": [
+        {
+          "id": "subgrade",
+          "rect": {
+            "x": 9,
+            "y": 84,
+            "width": 327,
+            "height": 68
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "base",
+          "rect": {
+            "x": 354,
+            "y": 85,
+            "width": 317,
+            "height": 65
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "runway",
+          "rect": {
+            "x": 689,
+            "y": 86,
+            "width": 327,
+            "height": 63
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "markings",
+          "rect": {
+            "x": 9,
+            "y": 274,
+            "width": 325,
+            "height": 61
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "light",
+          "rect": {
+            "x": 465,
+            "y": 219,
+            "width": 95,
+            "height": 174
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "windsock",
+          "rect": {
+            "x": 757,
+            "y": 204,
+            "width": 195,
+            "height": 201
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "terminal",
+          "rect": {
+            "x": 3,
+            "y": 497,
+            "width": 382,
+            "height": 156
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tower",
+          "rect": {
+            "x": 456,
+            "y": 420,
+            "width": 116,
+            "height": 251
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "cart",
+          "rect": {
+            "x": 674,
+            "y": 469,
+            "width": 349,
+            "height": 178
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "aircraft",
+      "path": "assets/production/fase4/aircraft.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 683
+      },
+      "format": "WebP lossless",
+      "frames": 8,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "aircraft",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/aircraft.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 294922,
+      "subframes": [
+        {
+          "id": "body",
+          "rect": {
+            "x": 7,
+            "y": 101,
+            "width": 322,
+            "height": 132
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "wing",
+          "rect": {
+            "x": 348,
+            "y": 95,
+            "width": 324,
+            "height": 239
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tail",
+          "rect": {
+            "x": 689,
+            "y": 134,
+            "width": 315,
+            "height": 201
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "propeller",
+          "rect": {
+            "x": 140,
+            "y": 356,
+            "width": 60,
+            "height": 315
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "main-gear",
+          "rect": {
+            "x": 348,
+            "y": 348,
+            "width": 265,
+            "height": 317
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "nose-gear",
+          "rect": {
+            "x": 689,
+            "y": 348,
+            "width": 238,
+            "height": 288
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "main-wheel",
+          "rect": {
+            "x": 438,
+            "y": 515,
+            "width": 130,
+            "height": 145
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "nose-wheel",
+          "rect": {
+            "x": 807,
+            "y": 525,
+            "width": 86,
+            "height": 109
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "powerups",
+      "path": "assets/production/fase4/powerups.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 512
+      },
+      "format": "WebP lossless",
+      "frames": 8,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "powerups",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/powerups.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 509028,
+      "subframes": [
+        {
+          "id": "magnet",
+          "rect": {
+            "x": 6,
+            "y": 5,
+            "width": 244,
+            "height": 240
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "slow",
+          "rect": {
+            "x": 294,
+            "y": 3,
+            "width": 178,
+            "height": 244
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "double",
+          "rect": {
+            "x": 525,
+            "y": 26,
+            "width": 223,
+            "height": 230
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "shield",
+          "rect": {
+            "x": 782,
+            "y": 3,
+            "width": 229,
+            "height": 244
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "magnet-field",
+          "rect": {
+            "x": 5,
+            "y": 308,
+            "width": 246,
+            "height": 152
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "slow-field",
+          "rect": {
+            "x": 263,
+            "y": 263,
+            "width": 240,
+            "height": 224
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "shield-field",
+          "rect": {
+            "x": 545,
+            "y": 256,
+            "width": 189,
+            "height": 252
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "shards",
+          "rect": {
+            "x": 795,
+            "y": 289,
+            "width": 179,
+            "height": 166
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "recognitions4",
+      "path": "assets/production/fase4/recognitions4.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 683
+      },
+      "format": "WebP lossless",
+      "frames": 6,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "recognitions4",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/recognitions4.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 773546,
+      "subframes": [
+        {
+          "id": "bridge",
+          "rect": {
+            "x": 16,
+            "y": 9,
+            "width": 309,
+            "height": 325
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "road",
+          "rect": {
+            "x": 351,
+            "y": 7,
+            "width": 317,
+            "height": 325
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "water",
+          "rect": {
+            "x": 711,
+            "y": 7,
+            "width": 279,
+            "height": 329
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "airport",
+          "rect": {
+            "x": 2,
+            "y": 371,
+            "width": 338,
+            "height": 286
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "combo",
+          "rect": {
+            "x": 348,
+            "y": 349,
+            "width": 329,
+            "height": 312
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "journey",
+          "rect": {
+            "x": 683,
+            "y": 373,
+            "width": 338,
+            "height": 286
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "secondary",
+      "path": "assets/production/fase4/secondary.webp",
+      "dimensions": {
+        "width": 1280,
+        "height": 1600
+      },
+      "format": "WebP lossless",
+      "frames": 16,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "secondary",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase4/secondary.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1067322,
+      "subframes": [
+        {
+          "id": "engineer-review-0",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-review-1",
+          "rect": {
+            "x": 320,
+            "y": 0,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-review-2",
+          "rect": {
+            "x": 640,
+            "y": 0,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-review-3",
+          "rect": {
+            "x": 960,
+            "y": 0,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-point-0",
+          "rect": {
+            "x": 0,
+            "y": 400,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-point-1",
+          "rect": {
+            "x": 320,
+            "y": 400,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-point-2",
+          "rect": {
+            "x": 640,
+            "y": 400,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "engineer-point-3",
+          "rect": {
+            "x": 960,
+            "y": 400,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-walk-0",
+          "rect": {
+            "x": 0,
+            "y": 800,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-walk-1",
+          "rect": {
+            "x": 320,
+            "y": 800,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-walk-2",
+          "rect": {
+            "x": 640,
+            "y": 800,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-walk-3",
+          "rect": {
+            "x": 960,
+            "y": 800,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-wave-0",
+          "rect": {
+            "x": 0,
+            "y": 1200,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-wave-1",
+          "rect": {
+            "x": 320,
+            "y": 1200,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-wave-2",
+          "rect": {
+            "x": 640,
+            "y": 1200,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "worker-wave-3",
+          "rect": {
+            "x": 960,
+            "y": 1200,
+            "width": 320,
+            "height": 400
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "woodland",
+      "path": "assets/production/fase3/woodland.webp",
+      "dimensions": {
+        "width": 2172,
+        "height": 724
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "woodland",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/woodland.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1381814,
+      "subframes": [
+        {
+          "id": "band",
+          "rect": {
+            "x": 0,
+            "y": 270,
+            "width": 2172,
+            "height": 454
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": 2,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "bridge-parts",
+      "path": "assets/production/fase3/bridgekit.webp",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "bridge-parts",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/bridgekit.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 712444,
+      "subframes": [
+        {
+          "id": "foundation",
+          "rect": {
+            "x": 17,
+            "y": 228,
+            "width": 395,
+            "height": 114
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "foundation-0",
+              "stage": 1,
+              "at": 650,
+              "x": 730,
+              "y": 915,
+              "width": 118,
+              "dependencies": [],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "foundation-1",
+              "stage": 1,
+              "at": 860,
+              "x": 1030,
+              "y": 915,
+              "width": 118,
+              "dependencies": [],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "foundation-2",
+              "stage": 1,
+              "at": 1070,
+              "x": 1330,
+              "y": 915,
+              "width": 118,
+              "dependencies": [],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "foundation-3",
+              "stage": 1,
+              "at": 1280,
+              "x": 1630,
+              "y": 915,
+              "width": 118,
+              "dependencies": [],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": []
+        },
+        {
+          "id": "pier",
+          "rect": {
+            "x": 532,
+            "y": 47,
+            "width": 183,
+            "height": 368
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "pier-0",
+              "stage": 2,
+              "at": 1700,
+              "x": 730,
+              "y": 894,
+              "width": 104,
+              "dependencies": [
+                "foundation-0"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "pier-1",
+              "stage": 2,
+              "at": 1940,
+              "x": 1030,
+              "y": 894,
+              "width": 104,
+              "dependencies": [
+                "foundation-1"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "pier-2",
+              "stage": 2,
+              "at": 2180,
+              "x": 1330,
+              "y": 894,
+              "width": 104,
+              "dependencies": [
+                "foundation-2"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "pier-3",
+              "stage": 2,
+              "at": 2420,
+              "x": 1630,
+              "y": 894,
+              "width": 104,
+              "dependencies": [
+                "foundation-3"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "foundation-0",
+            "foundation-1",
+            "foundation-2",
+            "foundation-3"
+          ]
+        },
+        {
+          "id": "girder",
+          "rect": {
+            "x": 819,
+            "y": 209,
+            "width": 427,
+            "height": 87
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "girder-0",
+              "stage": 3,
+              "at": 3000,
+              "x": 880,
+              "y": 704.8633879781421,
+              "width": 320,
+              "dependencies": [
+                "pier-0",
+                "pier-1"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "girder-1",
+              "stage": 3,
+              "at": 3310,
+              "x": 1180,
+              "y": 704.8633879781421,
+              "width": 320,
+              "dependencies": [
+                "pier-1",
+                "pier-2"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "girder-2",
+              "stage": 3,
+              "at": 3620,
+              "x": 1480,
+              "y": 704.8633879781421,
+              "width": 320,
+              "dependencies": [
+                "pier-2",
+                "pier-3"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "pier-0",
+            "pier-1",
+            "pier-1",
+            "pier-2",
+            "pier-2",
+            "pier-3"
+          ]
+        },
+        {
+          "id": "deck",
+          "rect": {
+            "x": 9,
+            "y": 599,
+            "width": 408,
+            "height": 77
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "deck-0",
+              "stage": 4,
+              "at": 4300,
+              "x": 880,
+              "y": 660.664324746292,
+              "width": 324,
+              "dependencies": [
+                "girder-0"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "deck-1",
+              "stage": 4,
+              "at": 4560,
+              "x": 1180,
+              "y": 660.664324746292,
+              "width": 324,
+              "dependencies": [
+                "girder-1"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "deck-2",
+              "stage": 4,
+              "at": 4820,
+              "x": 1480,
+              "y": 660.664324746292,
+              "width": 324,
+              "dependencies": [
+                "girder-2"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "girder-0",
+            "girder-1",
+            "girder-2"
+          ]
+        },
+        {
+          "id": "pavement",
+          "rect": {
+            "x": 429,
+            "y": 619,
+            "width": 392,
+            "height": 47
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "pavement-0",
+              "stage": 5,
+              "at": 5400,
+              "x": 880,
+              "y": 629.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "deck-0"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "pavement-1",
+              "stage": 5,
+              "at": 5540,
+              "x": 1180,
+              "y": 629.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "deck-1"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "pavement-2",
+              "stage": 5,
+              "at": 5680,
+              "x": 1480,
+              "y": 629.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "deck-2"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "deck-0",
+            "deck-1",
+            "deck-2"
+          ]
+        },
+        {
+          "id": "rail",
+          "rect": {
+            "x": 828,
+            "y": 594,
+            "width": 418,
+            "height": 86
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "rail-0",
+              "stage": 5,
+              "at": 5930,
+              "x": 880,
+              "y": 620.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "pavement-0"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "rail-1",
+              "stage": 5,
+              "at": 6100,
+              "x": 1180,
+              "y": 620.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "pavement-1"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "rail-2",
+              "stage": 5,
+              "at": 6270,
+              "x": 1480,
+              "y": 620.5172659227626,
+              "width": 320,
+              "dependencies": [
+                "pavement-2"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "pavement-0",
+            "pavement-1",
+            "pavement-2"
+          ]
+        },
+        {
+          "id": "abutment",
+          "rect": {
+            "x": 10,
+            "y": 912,
+            "width": 407,
+            "height": 299
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [
+            {
+              "id": "abutment-left",
+              "stage": 2,
+              "at": 2700,
+              "x": 700,
+              "y": 910,
+              "width": 120,
+              "dependencies": [
+                "foundation-0"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            },
+            {
+              "id": "abutment-right",
+              "stage": 2,
+              "at": 2860,
+              "x": 1660,
+              "y": 910,
+              "width": 120,
+              "dependencies": [
+                "foundation-3"
+              ],
+              "pivot": {
+                "x": 0.5,
+                "y": 1
+              }
+            }
+          ],
+          "dependencies": [
+            "foundation-0",
+            "foundation-3"
+          ]
+        },
+        {
+          "id": "sign",
+          "rect": {
+            "x": 511,
+            "y": 874,
+            "width": 226,
+            "height": 353
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "bollard",
+          "rect": {
+            "x": 863,
+            "y": 928,
+            "width": 376,
+            "height": 254
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "construction",
+      "depth": 7,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [
+        "MISSION_BRIDGE",
+        "SIMULATED_AWARD"
+      ],
+      "installationPoints": [
+        {
+          "id": "foundation-0",
+          "stage": 1,
+          "at": 650,
+          "x": 730,
+          "y": 915,
+          "width": 118,
+          "dependencies": [],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "foundation-1",
+          "stage": 1,
+          "at": 860,
+          "x": 1030,
+          "y": 915,
+          "width": 118,
+          "dependencies": [],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "foundation-2",
+          "stage": 1,
+          "at": 1070,
+          "x": 1330,
+          "y": 915,
+          "width": 118,
+          "dependencies": [],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "foundation-3",
+          "stage": 1,
+          "at": 1280,
+          "x": 1630,
+          "y": 915,
+          "width": 118,
+          "dependencies": [],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pier-0",
+          "stage": 2,
+          "at": 1700,
+          "x": 730,
+          "y": 894,
+          "width": 104,
+          "dependencies": [
+            "foundation-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pier-1",
+          "stage": 2,
+          "at": 1940,
+          "x": 1030,
+          "y": 894,
+          "width": 104,
+          "dependencies": [
+            "foundation-1"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pier-2",
+          "stage": 2,
+          "at": 2180,
+          "x": 1330,
+          "y": 894,
+          "width": 104,
+          "dependencies": [
+            "foundation-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pier-3",
+          "stage": 2,
+          "at": 2420,
+          "x": 1630,
+          "y": 894,
+          "width": 104,
+          "dependencies": [
+            "foundation-3"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "girder-0",
+          "stage": 3,
+          "at": 3000,
+          "x": 880,
+          "y": 704.8633879781421,
+          "width": 320,
+          "dependencies": [
+            "pier-0",
+            "pier-1"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "girder-1",
+          "stage": 3,
+          "at": 3310,
+          "x": 1180,
+          "y": 704.8633879781421,
+          "width": 320,
+          "dependencies": [
+            "pier-1",
+            "pier-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "girder-2",
+          "stage": 3,
+          "at": 3620,
+          "x": 1480,
+          "y": 704.8633879781421,
+          "width": 320,
+          "dependencies": [
+            "pier-2",
+            "pier-3"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "deck-0",
+          "stage": 4,
+          "at": 4300,
+          "x": 880,
+          "y": 660.664324746292,
+          "width": 324,
+          "dependencies": [
+            "girder-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "deck-1",
+          "stage": 4,
+          "at": 4560,
+          "x": 1180,
+          "y": 660.664324746292,
+          "width": 324,
+          "dependencies": [
+            "girder-1"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "deck-2",
+          "stage": 4,
+          "at": 4820,
+          "x": 1480,
+          "y": 660.664324746292,
+          "width": 324,
+          "dependencies": [
+            "girder-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pavement-0",
+          "stage": 5,
+          "at": 5400,
+          "x": 880,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "deck-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pavement-1",
+          "stage": 5,
+          "at": 5540,
+          "x": 1180,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "deck-1"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "pavement-2",
+          "stage": 5,
+          "at": 5680,
+          "x": 1480,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "deck-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "rail-0",
+          "stage": 5,
+          "at": 5930,
+          "x": 880,
+          "y": 620.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "rail-1",
+          "stage": 5,
+          "at": 6100,
+          "x": 1180,
+          "y": 620.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-1"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "rail-2",
+          "stage": 5,
+          "at": 6270,
+          "x": 1480,
+          "y": 620.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "abutment-left",
+          "stage": 2,
+          "at": 2700,
+          "x": 700,
+          "y": 910,
+          "width": 120,
+          "dependencies": [
+            "foundation-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "abutment-right",
+          "stage": 2,
+          "at": 2860,
+          "x": 1660,
+          "y": 910,
+          "width": 120,
+          "dependencies": [
+            "foundation-3"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "road-sign",
+          "stage": 6,
+          "at": 6700,
+          "x": 1675,
+          "y": 623.5172659227626,
+          "width": 48,
+          "dependencies": [
+            "pavement-2"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "approach-0",
+          "stage": 5,
+          "at": 6400,
+          "x": 130,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "approach-1",
+          "stage": 5,
+          "at": 6460,
+          "x": 430,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "approach-2",
+          "stage": 5,
+          "at": 6520,
+          "x": 580,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        {
+          "id": "approach-3",
+          "stage": 5,
+          "at": 6580,
+          "x": 1810,
+          "y": 629.5172659227626,
+          "width": 320,
+          "dependencies": [
+            "pavement-0"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "excavator-parts",
+      "path": "assets/production/fase3/excavator.webp",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 6,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "excavator-parts",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/excavator.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 750086,
+      "subframes": [
+        {
+          "id": "tracks",
+          "rect": {
+            "x": 12,
+            "y": 261,
+            "width": 501,
+            "height": 189
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "cab",
+          "rect": {
+            "x": 538,
+            "y": 121,
+            "width": 407,
+            "height": 331
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "boom",
+          "rect": {
+            "x": 979,
+            "y": 213,
+            "width": 550,
+            "height": 185
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "stick",
+          "rect": {
+            "x": 30,
+            "y": 715,
+            "width": 450,
+            "height": 102
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "bucket",
+          "rect": {
+            "x": 532,
+            "y": 593,
+            "width": 380,
+            "height": 325
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "cylinder",
+          "rect": {
+            "x": 966,
+            "y": 673,
+            "width": 554,
+            "height": 143
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "construction",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "machines",
+      "path": "assets/production/fase3/machines.webp",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "machines",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/machines.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1090514,
+      "subframes": [
+        {
+          "id": "truck",
+          "rect": {
+            "x": 10,
+            "y": 120,
+            "width": 450,
+            "height": 244
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "dump",
+          "rect": {
+            "x": 472,
+            "y": 167,
+            "width": 451,
+            "height": 198
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "wheel",
+          "rect": {
+            "x": 929,
+            "y": 80,
+            "width": 317,
+            "height": 329
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "roller",
+          "rect": {
+            "x": 35,
+            "y": 488,
+            "width": 484,
+            "height": 329
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "drum",
+          "rect": {
+            "x": 542,
+            "y": 514,
+            "width": 355,
+            "height": 328
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "rear-wheel",
+          "rect": {
+            "x": 960,
+            "y": 552,
+            "width": 254,
+            "height": 273
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "van",
+          "rect": {
+            "x": 8,
+            "y": 945,
+            "width": 451,
+            "height": 223
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "car",
+          "rect": {
+            "x": 471,
+            "y": 963,
+            "width": 440,
+            "height": 200
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "tire",
+          "rect": {
+            "x": 928,
+            "y": 988,
+            "width": 149,
+            "height": 165
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "construction",
+      "depth": 8,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "crane-parts",
+      "path": "assets/production/fase3/crane.webp",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 6,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "crane-parts",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/crane.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1111754,
+      "subframes": [
+        {
+          "id": "mast",
+          "rect": {
+            "x": 129,
+            "y": 13,
+            "width": 208,
+            "height": 478
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "jib",
+          "rect": {
+            "x": 421,
+            "y": 199,
+            "width": 604,
+            "height": 157
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "cab",
+          "rect": {
+            "x": 1057,
+            "y": 33,
+            "width": 462,
+            "height": 452
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "trolley",
+          "rect": {
+            "x": 17,
+            "y": 633,
+            "width": 479,
+            "height": 247
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "hook",
+          "rect": {
+            "x": 634,
+            "y": 519,
+            "width": 255,
+            "height": 489
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "counterweight",
+          "rect": {
+            "x": 1034,
+            "y": 575,
+            "width": 470,
+            "height": 363
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "construction",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "ambient",
+      "path": "assets/production/fase3/ambient.webp",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "format": "WebP lossless",
+      "frames": 12,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "ambient",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/ambient.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 823180,
+      "subframes": [
+        {
+          "id": "foam-0",
+          "rect": {
+            "x": 13,
+            "y": 185,
+            "width": 336,
+            "height": 82
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "foam-1",
+          "rect": {
+            "x": 374,
+            "y": 129,
+            "width": 336,
+            "height": 137
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "foam-2",
+          "rect": {
+            "x": 735,
+            "y": 111,
+            "width": 336,
+            "height": 155
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "foam-3",
+          "rect": {
+            "x": 1096,
+            "y": 173,
+            "width": 337,
+            "height": 88
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "flag-0",
+          "rect": {
+            "x": 50,
+            "y": 405,
+            "width": 254,
+            "height": 284
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "flag-1",
+          "rect": {
+            "x": 412,
+            "y": 405,
+            "width": 275,
+            "height": 284
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "flag-2",
+          "rect": {
+            "x": 770,
+            "y": 405,
+            "width": 276,
+            "height": 284
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "flag-3",
+          "rect": {
+            "x": 1127,
+            "y": 405,
+            "width": 271,
+            "height": 284
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "bird-up",
+          "rect": {
+            "x": 47,
+            "y": 741,
+            "width": 290,
+            "height": 255
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "bird-down",
+          "rect": {
+            "x": 394,
+            "y": 817,
+            "width": 290,
+            "height": 216
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "branch",
+          "rect": {
+            "x": 739,
+            "y": 748,
+            "width": 329,
+            "height": 281
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "splash",
+          "rect": {
+            "x": 1117,
+            "y": 814,
+            "width": 290,
+            "height": 180
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": 22,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "recognitions",
+      "path": "assets/production/fase3/recognitions.webp",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless",
+      "frames": 4,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "recognitions",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/production/fase3/recognitions.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1594596,
+      "subframes": [
+        {
+          "id": "explorer",
+          "rect": {
+            "x": 46,
+            "y": 0,
+            "width": 524,
+            "height": 591
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "expert",
+          "rect": {
+            "x": 655,
+            "y": 4,
+            "width": 549,
+            "height": 623
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "master",
+          "rect": {
+            "x": 14,
+            "y": 627,
+            "width": 579,
+            "height": 600
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "guardian",
+          "rect": {
+            "x": 634,
+            "y": 627,
+            "width": 611,
+            "height": 607
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sky",
+      "path": "assets/environments/common/sky.webp",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Cielo y nubes",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/common/sky.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 952586,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": 0,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "andes",
+      "path": "assets/environments/bridge/andes.webp",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Cordillera de los Andes",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/bridge/andes.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1543298,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": 1,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "forest",
+      "path": "assets/environments/bridge/forest.webp",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Bosque nativo",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/bridge/forest.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1294096,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": 3,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "river",
+      "path": "assets/environments/bridge/river.webp",
+      "dimensions": {
+        "width": 2172,
+        "height": 724
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Río turquesa",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/bridge/river.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1242508,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": 4,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "ground",
+      "path": "assets/environments/bridge/ground.webp",
+      "dimensions": {
+        "width": 1717,
+        "height": 916
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Superficie jugable",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/bridge/ground.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 668604,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": 10,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-hd",
+      "path": "assets/characters/hormigon/idle-hd.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Hormigón · restauración HD",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/characters/hormigon/idle-hd.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 463882,
+      "subframes": [],
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-basket",
+      "path": "assets/characters/hormigon/basket-hd.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Hormigón · canasto integrado",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/characters/hormigon/basket-hd.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 534528,
+      "subframes": [],
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "collectibles",
+      "path": "assets/collectibles/collectibles-atlas.webp",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "format": "WebP lossless",
+      "frames": 12,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Objetos y potenciadores",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/collectibles/collectibles-atlas.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1261608,
+      "subframes": [
+        {
+          "id": "profesionales",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "experiencia",
+          "rect": {
+            "x": 362,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "recursos",
+          "rect": {
+            "x": 724,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "documentos",
+          "rect": {
+            "x": 1086,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "banana",
+          "rect": {
+            "x": 0,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "pez",
+          "rect": {
+            "x": 362,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "calcetin",
+          "rect": {
+            "x": 724,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "lata",
+          "rect": {
+            "x": 1086,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "estrella",
+          "rect": {
+            "x": 0,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "reloj",
+          "rect": {
+            "x": 362,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "escudo",
+          "rect": {
+            "x": 724,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "iman",
+          "rect": {
+            "x": 1086,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "construction",
+      "path": "assets/construction/bridge-kit.webp",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Componentes independientes del puente",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/construction/bridge-kit.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 734978,
+      "subframes": [
+        {
+          "id": "foundations",
+          "rect": {
+            "x": 12,
+            "y": 354,
+            "width": 488,
+            "height": 90
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "piers",
+          "rect": {
+            "x": 532,
+            "y": 155,
+            "width": 474,
+            "height": 288
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "girders",
+          "rect": {
+            "x": 1023,
+            "y": 236,
+            "width": 512,
+            "height": 98
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "deck",
+          "rect": {
+            "x": 7,
+            "y": 731,
+            "width": 502,
+            "height": 95
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "rails",
+          "rect": {
+            "x": 522,
+            "y": 726,
+            "width": 496,
+            "height": 100
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "crane",
+          "rect": {
+            "x": 1048,
+            "y": 524,
+            "width": 470,
+            "height": 462
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "crane-mast",
+          "rect": {
+            "x": 1138,
+            "y": 645,
+            "width": 107,
+            "height": 335
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "crane-jib",
+          "rect": {
+            "x": 1055,
+            "y": 525,
+            "width": 457,
+            "height": 168
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "crane-hook",
+          "rect": {
+            "x": 1360,
+            "y": 640,
+            "width": 68,
+            "height": 142
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "props",
+      "path": "assets/environments/common/props-atlas.webp",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless",
+      "frames": 6,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Maquinaria y ambientación",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/environments/common/props-atlas.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1464000,
+      "subframes": [
+        {
+          "id": "excavator",
+          "rect": {
+            "x": 5,
+            "y": 45,
+            "width": 500,
+            "height": 450
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "truck",
+          "rect": {
+            "x": 510,
+            "y": 135,
+            "width": 530,
+            "height": 330
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "barrier",
+          "rect": {
+            "x": 1052,
+            "y": 132,
+            "width": 470,
+            "height": 357
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "cones",
+          "rect": {
+            "x": 22,
+            "y": 600,
+            "width": 425,
+            "height": 365
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "materials",
+          "rect": {
+            "x": 448,
+            "y": 610,
+            "width": 536,
+            "height": 365
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "ferns",
+          "rect": {
+            "x": 985,
+            "y": 545,
+            "width": 548,
+            "height": 435
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": 6,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "effects",
+      "path": "assets/effects/arcade-effects.webp",
+      "dimensions": {
+        "width": 1774,
+        "height": 887
+      },
+      "format": "WebP lossless",
+      "frames": 8,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Polvo y destellos ilustrados",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "assets/effects/arcade-effects.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 1269092,
+      "subframes": [
+        {
+          "id": "dust-0",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 444,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "dust-1",
+          "rect": {
+            "x": 444,
+            "y": 0,
+            "width": 443,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "dust-2",
+          "rect": {
+            "x": 887,
+            "y": 0,
+            "width": 444,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "dust-3",
+          "rect": {
+            "x": 1331,
+            "y": 0,
+            "width": 443,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "sparkle",
+          "rect": {
+            "x": 0,
+            "y": 443,
+            "width": 444,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "confetti",
+          "rect": {
+            "x": 444,
+            "y": 443,
+            "width": 443,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "leaf",
+          "rect": {
+            "x": 887,
+            "y": 443,
+            "width": 444,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        },
+        {
+          "id": "impact",
+          "rect": {
+            "x": 1331,
+            "y": 443,
+            "width": 443,
+            "height": 443
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "installationPoints": [],
+          "dependencies": []
+        }
+      ],
+      "category": "environment-and-ui",
+      "depth": 35,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-0",
+      "path": "assets/characters/hormigon/atlas/hormigon-0.webp",
+      "dimensions": {
+        "width": 2041,
+        "height": 1867
+      },
+      "format": "WebP lossless",
+      "frames": 31,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2626216,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-1",
+      "path": "assets/characters/hormigon/atlas/hormigon-1.webp",
+      "dimensions": {
+        "width": 2045,
+        "height": 1755
+      },
+      "format": "WebP lossless",
+      "frames": 32,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2867828,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-2",
+      "path": "assets/characters/hormigon/atlas/hormigon-2.webp",
+      "dimensions": {
+        "width": 1832,
+        "height": 1731
+      },
+      "format": "WebP lossless",
+      "frames": 28,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2594462,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-3",
+      "path": "assets/characters/hormigon/atlas/hormigon-3.webp",
+      "dimensions": {
+        "width": 2040,
+        "height": 1768
+      },
+      "format": "WebP lossless",
+      "frames": 29,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 3082024,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-4",
+      "path": "assets/characters/hormigon/atlas/hormigon-4.webp",
+      "dimensions": {
+        "width": 1907,
+        "height": 1880
+      },
+      "format": "WebP lossless",
+      "frames": 28,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2798248,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-5",
+      "path": "assets/characters/hormigon/atlas/hormigon-5.webp",
+      "dimensions": {
+        "width": 2017,
+        "height": 1881
+      },
+      "format": "WebP lossless",
+      "frames": 29,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2677802,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-6",
+      "path": "assets/characters/hormigon/atlas/hormigon-6.webp",
+      "dimensions": {
+        "width": 1986,
+        "height": 1855
+      },
+      "format": "WebP lossless",
+      "frames": 28,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2732666,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-7",
+      "path": "assets/characters/hormigon/atlas/hormigon-7.webp",
+      "dimensions": {
+        "width": 1927,
+        "height": 1859
+      },
+      "format": "WebP lossless",
+      "frames": 28,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2665264,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-8",
+      "path": "assets/characters/hormigon/atlas/hormigon-8.webp",
+      "dimensions": {
+        "width": 2028,
+        "height": 1845
+      },
+      "format": "WebP lossless",
+      "frames": 28,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2754610,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "hormigon-anim-9",
+      "path": "assets/characters/hormigon/atlas/hormigon-9.webp",
+      "dimensions": {
+        "width": 1854,
+        "height": 877
+      },
+      "format": "WebP lossless",
+      "frames": 9,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "use": "Animación real de Hormigón; ver data/animations.json para hitboxes por frame",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto; recorte, alineación y empaquetado reproducibles con scripts/pack-animations.py",
+      "license": "Misma revisión de derechos y aprobación que el personaje original",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 805166,
+      "category": "character",
+      "depth": 20,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "font-lilita",
+      "path": "assets/fonts/LilitaOne-Regular.ttf",
+      "format": "TrueType",
+      "frames": 0,
+      "pivot": null,
+      "dimensions": null,
+      "use": "Título, botones y HUD",
+      "origin": "https://github.com/google/fonts/tree/main/ofl/lilitaone",
+      "license": "SIL Open Font License 1.1; archivo LilitaOne-OFL.txt incluido",
+      "approval": "Licencia incluida; integración revisada técnicamente",
+      "category": "font",
+      "depth": null,
+      "transparency": false,
+      "status": "Licencia incluida; integración revisada técnicamente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "font-nunito",
+      "path": "assets/fonts/Nunito-Variable.ttf",
+      "format": "TrueType variable",
+      "frames": 0,
+      "pivot": null,
+      "dimensions": null,
+      "use": "Textos de interfaz",
+      "origin": "https://github.com/google/fonts/tree/main/ofl/nunito",
+      "license": "SIL Open Font License 1.1; archivo Nunito-OFL.txt incluido",
+      "approval": "Licencia incluida; integración revisada técnicamente",
+      "category": "font",
+      "depth": null,
+      "transparency": false,
+      "status": "Licencia incluida; integración revisada técnicamente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-theme",
+      "path": "assets/audio/music/mopzania-loop.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Bucle arcade original, solo tras interacción",
+      "origin": "scripts/compose-audio.py: melodía, bajo y percusión sintetizados para este proyecto",
+      "license": "Composición original generada en el proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva e institucional pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva e institucional pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-button",
+      "path": "assets/audio/sfx/button.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "button",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-countdown",
+      "path": "assets/audio/sfx/countdown.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "countdown",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-go",
+      "path": "assets/audio/sfx/go.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "go",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-pause",
+      "path": "assets/audio/sfx/pause.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "pause",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-resume",
+      "path": "assets/audio/sfx/resume.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "resume",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-finish",
+      "path": "assets/audio/sfx/finish.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "finish",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-star",
+      "path": "assets/audio/sfx/star.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "star",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-tick",
+      "path": "assets/audio/sfx/tick.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "tick",
+      "origin": "scripts/compose-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-review",
+      "path": "assets/audio/sfx/review.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "review",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-stamp",
+      "path": "assets/audio/sfx/stamp.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "stamp",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-install",
+      "path": "assets/audio/sfx/install.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "install",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-inauguration",
+      "path": "assets/audio/sfx/inauguration.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "inauguration",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-record",
+      "path": "assets/audio/sfx/record.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "record",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-hoist",
+      "path": "assets/audio/sfx/hoist.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "hoist",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-dig",
+      "path": "assets/audio/sfx/dig.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "dig",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-engine",
+      "path": "assets/audio/sfx/engine.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "engine",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-water",
+      "path": "assets/audio/sfx/water.wav",
+      "format": "PCM WAV mono 22050 Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "water",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Síntesis original del proyecto, sin grabaciones de terceros",
+      "approval": "Integrado; valoración auditiva pendiente",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Integrado; valoración auditiva pendiente",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-menu",
+      "path": "assets/audio/music/menu.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "menu",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Composición original sintetizada para este proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-construction",
+      "path": "assets/audio/music/construction.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "construction",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Composición original sintetizada para este proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-victory",
+      "path": "assets/audio/music/victory.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "victory",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Composición original sintetizada para este proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-results",
+      "path": "assets/audio/music/results.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "results",
+      "origin": "scripts/compose-phase3-audio.py",
+      "license": "Composición original sintetizada para este proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-game-bridge",
+      "path": "assets/audio/music/game-bridge.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Partida bridge; carga selectiva",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Composición original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-game-road",
+      "path": "assets/audio/music/game-road.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Partida road; carga selectiva",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Composición original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-game-water",
+      "path": "assets/audio/music/game-water.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Partida water; carga selectiva",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Composición original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "music-game-airport",
+      "path": "assets/audio/music/game-airport.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Partida airport; carga selectiva",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Composición original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-wind",
+      "path": "assets/audio/sfx/wind.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "wind",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-power-magnet",
+      "path": "assets/audio/sfx/power-magnet.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "power-magnet",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-power-slow",
+      "path": "assets/audio/sfx/power-slow.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "power-slow",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-power-double",
+      "path": "assets/audio/sfx/power-double.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "power-double",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-power-shield",
+      "path": "assets/audio/sfx/power-shield.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "power-shield",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-shield-impact",
+      "path": "assets/audio/sfx/shield-impact.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "shield-impact",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-star-rain",
+      "path": "assets/audio/sfx/star-rain.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "star-rain",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sfx-super-combo",
+      "path": "assets/audio/sfx/super-combo.wav",
+      "format": "PCM WAV mono22050Hz",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "super-combo",
+      "origin": "scripts/compose-phase4-audio.py",
+      "license": "Síntesis original del proyecto",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "inicio",
+      "path": "assets/audio/inicio.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "acierto",
+      "path": "assets/audio/acierto.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "error",
+      "path": "assets/audio/error.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "combo",
+      "path": "assets/audio/combo.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "sello",
+      "path": "assets/audio/sello.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "victoria",
+      "path": "assets/audio/victoria.wav",
+      "format": "PCM WAV",
+      "dimensions": null,
+      "frames": 0,
+      "pivot": null,
+      "use": "Efecto original aportado; sello/victoria reservados para integración posterior",
+      "origin": "Mopzania_Fase_01.zip",
+      "license": "Original sintético según documentación aportada; autorización de publicación por revisar",
+      "approval": "Origen conservado, sin certificación institucional",
+      "category": "audio",
+      "depth": null,
+      "transparency": false,
+      "status": "Origen conservado, sin certificación institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "bridge42b-background.webp",
+      "path": "assets/bridge42b/background.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 624040,
+      "sha256": "ea07829d849a98b58cdb84a6d13f7aa78d00cf5ff07b269623aec4c6344d01f6"
+    },
+    {
+      "id": "bridge42b-banana.webp",
+      "path": "assets/bridge42b/banana.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 13326,
+      "sha256": "40e65e49eb6f39a4915cc9ed940d57bf755f9cdb91b3db2a625af120ed4d383b"
+    },
+    {
+      "id": "bridge42b-blue.webp",
+      "path": "assets/bridge42b/blue.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 117320,
+      "sha256": "3091cc0f2782b252ba77c49501acb10b08ff7f81b26eb690e548ea041ad090c5"
+    },
+    {
+      "id": "bridge42b-board.webp",
+      "path": "assets/bridge42b/board.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 161402,
+      "sha256": "d98e04c67c9a555c27f2a620c7a8a183d09ee77687e7fd970c2a66b0e2f82649"
+    },
+    {
+      "id": "bridge42b-calcetin.webp",
+      "path": "assets/bridge42b/calcetin.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 14998,
+      "sha256": "e9ab51125d0fb87a6d274128a1e36b70363b437f305cc9da883f0454d2184e75"
+    },
+    {
+      "id": "bridge42b-count1.webp",
+      "path": "assets/bridge42b/count1.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 102322,
+      "sha256": "2f3ddf7d9027dfcfd3d98eda3aa5fe62c483bcdf6a304aec5f613c55e4d01fca"
+    },
+    {
+      "id": "bridge42b-count2.webp",
+      "path": "assets/bridge42b/count2.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 127026,
+      "sha256": "83e92cecc9e13f591093f9df8a8734f161e3a73c0e265d7db045349f9272b7be"
+    },
+    {
+      "id": "bridge42b-count3.webp",
+      "path": "assets/bridge42b/count3.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 124486,
+      "sha256": "cf413a6fc81d2ec12d93a5cae25666e9dabdd6e5be048245946c2ab967c2b9ce"
+    },
+    {
+      "id": "bridge42b-documentos.webp",
+      "path": "assets/bridge42b/documentos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 21164,
+      "sha256": "d14e6eb62aa3e889bb0d74e916b6026ef365c780f690496ec24269da4f5dfeba"
+    },
+    {
+      "id": "bridge42b-environment.json",
+      "path": "assets/bridge42b/environment.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4521,
+      "sha256": "5056f83a25baa367c9d0dc0f8e0265af56e3271e0dc7e3d68198240ee5acef6f"
+    },
+    {
+      "id": "bridge42b-environment.webp",
+      "path": "assets/bridge42b/environment.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 372156,
+      "sha256": "a0cd9f7e7a204cd9fe8e8a251e58b1ddf1cf552831b3afd86228d3d6b22bca40"
+    },
+    {
+      "id": "bridge42b-estrella.webp",
+      "path": "assets/bridge42b/estrella.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15312,
+      "sha256": "13e46e094ce7721b241e6e2b8519960f521677ef82e6223ad0f6e13543a076a7"
+    },
+    {
+      "id": "bridge42b-excavator.json",
+      "path": "assets/bridge42b/excavator.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4502,
+      "sha256": "e2a546e876a45816b8429246078d9053e0d7712c5aad46a2b0041f5c5ad92db1"
+    },
+    {
+      "id": "bridge42b-excavator.webp",
+      "path": "assets/bridge42b/excavator.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1905734,
+      "sha256": "21b2c654336c7ae048cef873be49ec053cf5e2573e8f5a80352f03cbf04800c8"
+    },
+    {
+      "id": "bridge42b-experiencia.webp",
+      "path": "assets/bridge42b/experiencia.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 20212,
+      "sha256": "ebe6f41e74f9791762ba5e98931b109b92cd671b4e8000e17754f8c4f3390aa1"
+    },
+    {
+      "id": "bridge42b-gold.webp",
+      "path": "assets/bridge42b/gold.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 115784,
+      "sha256": "913c3edbf430fea4fed1156d2843857afbb06bc1b9f15c0082b662f74f694bb6"
+    },
+    {
+      "id": "bridge42b-hero-catch.json",
+      "path": "assets/bridge42b/hero-catch.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4508,
+      "sha256": "c5e371abe78a94808efcb595fa19e46a61e4bd1a1d7eefaf173b7be5fc5e61aa"
+    },
+    {
+      "id": "bridge42b-hero-catch.webp",
+      "path": "assets/bridge42b/hero-catch.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 429048,
+      "sha256": "4514a8b77690d97c1c38631b26594380c01049ae87c7e1e425c5b7d9cdce65c5"
+    },
+    {
+      "id": "bridge42b-hero-celebrate.json",
+      "path": "assets/bridge42b/hero-celebrate.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 6035,
+      "sha256": "c3e15f45eb58dfa77afc2d28cf574f2f6d8f74e95849b4cca93481e983ed2c49"
+    },
+    {
+      "id": "bridge42b-hero-celebrate.webp",
+      "path": "assets/bridge42b/hero-celebrate.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 582622,
+      "sha256": "db9f1b414267e55de4c190f84818b5e757bdd171bf8e9d3c14333f2084ec7ac6"
+    },
+    {
+      "id": "bridge42b-hero-hit-recover.json",
+      "path": "assets/bridge42b/hero-hit-recover.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 3106,
+      "sha256": "ae4d352ac30c157a6c6194cbeabcd1198463590be45ca226b6cdfff67600a3cb"
+    },
+    {
+      "id": "bridge42b-hero-hit-recover.webp",
+      "path": "assets/bridge42b/hero-hit-recover.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 284546,
+      "sha256": "ea133d00f0ad2e48f5184bad510eddc4c3f8d0673d292c447de7a7a12f77ce3a"
+    },
+    {
+      "id": "bridge42b-hero-idle.json",
+      "path": "assets/bridge42b/hero-idle.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4495,
+      "sha256": "d8a1601d840a8a3309ab0b12ca1def4c2a3ae9e97992a6c66351ae3b391b9073"
+    },
+    {
+      "id": "bridge42b-hero-idle.webp",
+      "path": "assets/bridge42b/hero-idle.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 442298,
+      "sha256": "3d50334680125c389c359b924df4642af4ad94290864548b2b2fc368ff9e4153"
+    },
+    {
+      "id": "bridge42b-hero-left-transitions.json",
+      "path": "assets/bridge42b/hero-left-transitions.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4651,
+      "sha256": "ff40d53f88604497f7cb1b909478b4c5fd75d12ca736151d864a78587ad0cba8"
+    },
+    {
+      "id": "bridge42b-hero-left-transitions.webp",
+      "path": "assets/bridge42b/hero-left-transitions.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 469158,
+      "sha256": "cf43968a37d4d2c5ec8368779f824ad59d8f02597a41f934938f92b1c2c4cdfa"
+    },
+    {
+      "id": "bridge42b-hero-recover.json",
+      "path": "assets/bridge42b/hero-recover.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 3070,
+      "sha256": "0a458e0a028fa0a8eb9d97a584f3d9da2dda508866364eaa00245088f01e9c70"
+    },
+    {
+      "id": "bridge42b-hero-recover.webp",
+      "path": "assets/bridge42b/hero-recover.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 283214,
+      "sha256": "fa0a09a89667cc605154955792e982d24938ce63e143a857385dcac7c03bdacc"
+    },
+    {
+      "id": "bridge42b-hero-run-left.json",
+      "path": "assets/bridge42b/hero-run-left.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4547,
+      "sha256": "625116e15c5933d160275829478d866dcf979294ed2a0ddd38e9c3f0517c22bf"
+    },
+    {
+      "id": "bridge42b-hero-run-left.webp",
+      "path": "assets/bridge42b/hero-run-left.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 489640,
+      "sha256": "59193cc2c6e8af8f18b79cbe1366a85538981751868e313fdcad76571d5ece5d"
+    },
+    {
+      "id": "bridge42b-hero-run-right.json",
+      "path": "assets/bridge42b/hero-run-right.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4560,
+      "sha256": "04996569efc2b5a84b909362675a9d82a4161bd6c3c2e077c9c17510284b09bb"
+    },
+    {
+      "id": "bridge42b-hero-run-right.webp",
+      "path": "assets/bridge42b/hero-run-right.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 479566,
+      "sha256": "2d6aa88d73d40f1e93ecc18647de49623ab4485bffcf3d62c124c6d8b8e7dc07"
+    },
+    {
+      "id": "bridge42b-hero-special.json",
+      "path": "assets/bridge42b/hero-special.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4534,
+      "sha256": "3b6ab69ed5121fd9769e0513efe018f635e4ae46d12e98fc8068aea787b5402b"
+    },
+    {
+      "id": "bridge42b-hero-special.webp",
+      "path": "assets/bridge42b/hero-special.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 443196,
+      "sha256": "b9b0825fb978eecb86db2d31199c45afbf36acf0668754b404dcd82aede7a12e"
+    },
+    {
+      "id": "bridge42b-hero-transitions.json",
+      "path": "assets/bridge42b/hero-transitions.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 6808,
+      "sha256": "4410014d6f413b1271e600409bc9019b4f06c5d0f70e0bd724db2b31d8a3ba9e"
+    },
+    {
+      "id": "bridge42b-hero-transitions.webp",
+      "path": "assets/bridge42b/hero-transitions.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 718474,
+      "sha256": "d21fbf4a3560fb63727811e4eec8eccecc42edb33f640cc4c9762373b9a68b19"
+    },
+    {
+      "id": "bridge42b-lata.webp",
+      "path": "assets/bridge42b/lata.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 19200,
+      "sha256": "8cf18745e156d84f4aec9d7191aa306d268a2af1395844fca03c315525033637"
+    },
+    {
+      "id": "bridge42b-manifest.json",
+      "path": "assets/bridge42b/manifest.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 160705,
+      "sha256": "0e4fe49f45abe45de70006e97b1c3b7ec48f81c89588352bfb4337a1a65a4bdd"
+    },
+    {
+      "id": "bridge42b-objects.json",
+      "path": "assets/bridge42b/objects.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 5906,
+      "sha256": "5c4aa90502f077a7072ec6dea61f658aef11745bb38257d143acc6f9e8f33781"
+    },
+    {
+      "id": "bridge42b-objects.webp",
+      "path": "assets/bridge42b/objects.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 273280,
+      "sha256": "9d78ccfaac105eeb301ebb7c701aa750d7424f7042dddfcda5f64ab65cf5dad8"
+    },
+    {
+      "id": "bridge42b-pause.webp",
+      "path": "assets/bridge42b/pause.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 99476,
+      "sha256": "d1257977517d93a87f8ac58d13a46786d652d989974a921b92ce7107aec3083c"
+    },
+    {
+      "id": "bridge42b-pez.webp",
+      "path": "assets/bridge42b/pez.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15570,
+      "sha256": "cbbf2408b2f74ac0c573e94ed4444ab211394b70e0f522515b38a0f0c8c00ee5"
+    },
+    {
+      "id": "bridge42b-power-double.webp",
+      "path": "assets/bridge42b/power-double.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 22612,
+      "sha256": "4a9c152222666045bff35676bf7e6ec8f38a8d5570bc9c95abe7e484b4eb76c1"
+    },
+    {
+      "id": "bridge42b-power-magnet.webp",
+      "path": "assets/bridge42b/power-magnet.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17844,
+      "sha256": "3ffb045af3c2406f2defb0f19f5bb15f97b4525f52d1b487d184ded609951a8b"
+    },
+    {
+      "id": "bridge42b-power-shield.webp",
+      "path": "assets/bridge42b/power-shield.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17846,
+      "sha256": "eb396d0738d00f6152321e85ec775311d6cef34081dbf075f294249f43d11d18"
+    },
+    {
+      "id": "bridge42b-power-slow.webp",
+      "path": "assets/bridge42b/power-slow.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 19258,
+      "sha256": "d47c1c80e0677f3f613beab5129625d4e5756cb510e6017aa8c4b90641d5a769"
+    },
+    {
+      "id": "bridge42b-profesionales.webp",
+      "path": "assets/bridge42b/profesionales.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 20490,
+      "sha256": "cc3c92a5052070976eca081e64faaf2ee46fda3c1d054e5be6892d422fd89cfa"
+    },
+    {
+      "id": "bridge42b-recursos.webp",
+      "path": "assets/bridge42b/recursos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17794,
+      "sha256": "a0c341104dc99157cf298b88bddb2499a15c759740f464316b396d70efb9497c"
+    },
+    {
+      "id": "bridge42b-truck.json",
+      "path": "assets/bridge42b/truck.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1573,
+      "sha256": "30e948df7e26d609e1ea723dbf2021d4e4264f9923515522c5406b649994a15e"
+    },
+    {
+      "id": "bridge42b-truck.webp",
+      "path": "assets/bridge42b/truck.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 605060,
+      "sha256": "fba995890592658a60ee644250706eaedcbc34df418c014ff4ccae55a74c3a66"
+    },
+    {
+      "id": "bridge42b-vamos.webp",
+      "path": "assets/bridge42b/vamos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 140836,
+      "sha256": "f7c764002fc5adad41c6425b1c13e691e92847048dfdd61818a9f04628f19e53"
+    },
+    {
+      "id": "bridge42b-worker-walk.json",
+      "path": "assets/bridge42b/worker-walk.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4521,
+      "sha256": "c6ee7d0ad4d61150b140dd7b3a6471cc5b3200710b9ebbad32da0c31b02b2602"
+    },
+    {
+      "id": "bridge42b-worker-walk.webp",
+      "path": "assets/bridge42b/worker-walk.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 842222,
+      "sha256": "98a8d45ce4a056ad3fe74e3194904eeb46e99e029d19a2b5bf918506c390efe7"
+    },
+    {
+      "id": "bridge42b-workers.json",
+      "path": "assets/bridge42b/workers.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4469,
+      "sha256": "ba566f3b842ebf8e13ddf20d3f6248cad3ebf55ed0cd2b6888488759e315a81e"
+    },
+    {
+      "id": "bridge42b-workers.webp",
+      "path": "assets/bridge42b/workers.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 730066,
+      "sha256": "d28fdc4310ccb0e5eb7aee365d65a8f56b3dd8f7290b9030a5c4554fec3b19b5"
+    },
+    {
+      "id": "bridge42b-audio-bad1.ogg",
+      "path": "assets/bridge42b/audio/bad1.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 7369,
+      "sha256": "76810ec365f41078fd0507101da5bb7b8730fe011dde43908329fdabd8575e79"
+    },
+    {
+      "id": "bridge42b-audio-bad2.ogg",
+      "path": "assets/bridge42b/audio/bad2.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 12256,
+      "sha256": "885b28175c7b511118bcffab95675b48bbac9005cf6514656ebdad979276b3ab"
+    },
+    {
+      "id": "bridge42b-audio-combo.ogg",
+      "path": "assets/bridge42b/audio/combo.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 12391,
+      "sha256": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661"
+    },
+    {
+      "id": "bridge42b-audio-correct1.ogg",
+      "path": "assets/bridge42b/audio/correct1.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 8968,
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+    },
+    {
+      "id": "bridge42b-audio-correct2.ogg",
+      "path": "assets/bridge42b/audio/correct2.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 14169,
+      "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+    },
+    {
+      "id": "bridge42b-audio-correct3.ogg",
+      "path": "assets/bridge42b/audio/correct3.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9535,
+      "sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022"
+    },
+    {
+      "id": "bridge42b-audio-countdown.ogg",
+      "path": "assets/bridge42b/audio/countdown.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4497,
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+    },
+    {
+      "id": "bridge42b-audio-CREDITS.json",
+      "path": "assets/bridge42b/audio/CREDITS.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1135,
+      "sha256": "316a672342461536d76b89c54bf6edb7eaca5b80dccbbd73760854e3b7f451c6"
+    },
+    {
+      "id": "bridge42b-audio-go.ogg",
+      "path": "assets/bridge42b/audio/go.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4848,
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+    },
+    {
+      "id": "bridge42b-audio-KENNEY_LICENSE.txt",
+      "path": "assets/bridge42b/audio/KENNEY_LICENSE.txt",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 574,
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+    },
+    {
+      "id": "bridge42b-audio-nano-hoedown.mp3",
+      "path": "assets/bridge42b/audio/nano-hoedown.mp3",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4919151,
+      "sha256": "da28f1a327489e0307bccf8fe2aa31d3278baaf5729349aeceb4b62a35d81053"
+    },
+    {
+      "id": "bridge42b-audio-pause.ogg",
+      "path": "assets/bridge42b/audio/pause.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 11739,
+      "sha256": "400e1041499de85ec8b5529a35ff36787288175c4696cf2018ecff24a3a3fd29"
+    },
+    {
+      "id": "bridge42b-audio-power.ogg",
+      "path": "assets/bridge42b/audio/power.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 11748,
+      "sha256": "df16f25d45189f5d44d6a482ab20d5067350ca8525a9affa1f8ce599e31a20a5"
+    },
+    {
+      "id": "bridge42b-audio-requirement.ogg",
+      "path": "assets/bridge42b/audio/requirement.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15046,
+      "sha256": "bcdca6b5c9c33aa15ca3fb18a1fa8d98a01b528b85be08c5a610e57c75fc022d"
+    },
+    {
+      "id": "bridge42b-audio-resume.ogg",
+      "path": "assets/bridge42b/audio/resume.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9915,
+      "sha256": "cc51162cb4506158b953b121bf479aad070056533ade5c5cd2f980183127ceb4"
+    },
+    {
+      "id": "bridge42b-audio-tick.ogg",
+      "path": "assets/bridge42b/audio/tick.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4514,
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+    },
+    {
+      "id": "bridge42b-audio-victory.ogg",
+      "path": "assets/bridge42b/audio/victory.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9085,
+      "sha256": "57c074e600e193a303ce781c04c0ccc191c6030f9f106594fd94a65e55435c17"
+    },
+    {
+      "id": "menu42a1-hormigon-celebrate.json",
+      "path": "assets/menu42a1/hormigon-celebrate.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4619,
+      "sha256": "944464c924271bccbf70be494dcd988024cac852e9e7a6fbff2fd138808a0ee7"
+    },
+    {
+      "id": "menu42a1-hormigon-celebrate.webp",
+      "path": "assets/menu42a1/hormigon-celebrate.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1068574,
+      "sha256": "74466d5bee6c152ff6e3ecc74ee0a74e1f2aa777facf63ded9ce1093126c4f4b"
+    },
+    {
+      "id": "menu42a1-hormigon-idle.json",
+      "path": "assets/menu42a1/hormigon-idle.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4554,
+      "sha256": "7c54ee2def0798acde2665c823680c2ee1d0e2745ab579946f2961bbe562836a"
+    },
+    {
+      "id": "menu42a1-hormigon-idle.webp",
+      "path": "assets/menu42a1/hormigon-idle.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1016510,
+      "sha256": "b95cf3757c50941884f86e78130dd82609cb6d5c3824fe28e2acd17e7688b88f"
+    },
+    {
+      "id": "menu42a1-hormigon-invite.json",
+      "path": "assets/menu42a1/hormigon-invite.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4580,
+      "sha256": "0d1e8e57e5364575005d93396b3cec28be22ee7d8d98b59b80ab65d92badb525"
+    },
+    {
+      "id": "menu42a1-hormigon-invite.webp",
+      "path": "assets/menu42a1/hormigon-invite.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1064612,
+      "sha256": "83fd39bf028fc56ccccbcf9f2bf470b356c9c587cd1eec08981878e293811d89"
+    },
+    {
+      "id": "menu42a1-hormigon-wave.json",
+      "path": "assets/menu42a1/hormigon-wave.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 6026,
+      "sha256": "7952cb3169a815886c70aca3168b623c8928914659e04583b73e8b008e6143b5"
+    },
+    {
+      "id": "menu42a1-hormigon-wave.webp",
+      "path": "assets/menu42a1/hormigon-wave.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1396412,
+      "sha256": "3bd1cf90e12c359d1a37619a22ff30acac7025c2d3df98ee764db811e9feb8db"
+    },
+    {
+      "id": "menu42a1-tree-front.webp",
+      "path": "assets/menu42a1/tree-front.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 65428,
+      "sha256": "a2be65a3642825aa748985c22f8347ea99509ab43d6022839ec34322b6f8dc49"
+    },
+    {
+      "id": "menu42a1-manifest.json",
+      "path": "assets/menu42a/manifest.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 62266,
+      "sha256": "6191254eecfc87ce02a6a4f0fbc4b848533624eeb6d04ccc4951a4bb0486a4f1"
+    },
+    {
+      "id": "object-profesionales",
+      "path": "assets/bridge42b1/items/profesionales.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 66368,
+      "sha256": "3db155da454e9912d6960198a46d432524cd818b6d3fbd6677e88a9e9f928ce8",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-experiencia",
+      "path": "assets/bridge42b1/items/experiencia.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 111808,
+      "sha256": "ffee69cedd2b60184bab7dc792b6557ecdafc82a04770597860f63a6401c85ed",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-recursos",
+      "path": "assets/bridge42b1/items/recursos.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 86136,
+      "sha256": "a3d68b2c2441d505b78b7dd305a91d16c8617e630e1b379e42b0a6a0743b62f4",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-documentos",
+      "path": "assets/bridge42b1/items/documentos.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 84884,
+      "sha256": "48501320c832ae453993669fe1e62fc3ffca2f6518948678cee6f85220f2d90b",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-banana",
+      "path": "assets/bridge42b1/items/banana.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 67026,
+      "sha256": "4222ed9ab098dc3717d8d1bc10f9f0f769eeffcff92896a95a6fc789779622db",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-calcetin",
+      "path": "assets/bridge42b1/items/calcetin.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 87136,
+      "sha256": "bf5dc573cbfe515d9086aa4b53a0df8cf44578861fbe9c0e935038d51718f232",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-lata",
+      "path": "assets/bridge42b1/items/lata.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 78864,
+      "sha256": "3def9329e80353323ef7a2e4fc90d0af5e4f7f1ccfcae1807b36b8effcb7a39d",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-pez",
+      "path": "assets/bridge42b1/items/pez.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 77720,
+      "sha256": "e17e7a66f5ce5f583f84924e2dfe7beefa6eaedd04b39a582b6c5a5bb2eb90b7",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "bridge42b1-pause-panel",
+      "path": "assets/bridge42b1/pause-panel.webp",
+      "source": "art-source/bridge42b1/pause-panel.png",
+      "sha256": "2dcfbdfe72f0b74c0734768cfba0f5593ec90d60f76c791c17ba4b86d9cd8ac2",
+      "dimensions": {
+        "width": 850,
+        "height": 1047
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "use": "Original blue/gold pause panel, all missions",
+      "origin": "Integrated ImageGen; crop and uniform downsample only",
+      "approval": "Internal visual review; personal approval pending",
+      "bytes": 562420
+    },
+    {
+      "id": "bridge42b1-crew-c-idle",
+      "path": "assets/bridge42b1/crew-c-idle.webp",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 229674
+    },
+    {
+      "id": "bridge42b1-crew-c-walk-right",
+      "path": "assets/bridge42b1/crew-c-walk-right.webp",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 713380
+    },
+    {
+      "id": "bridge42b1-crew-c-walk-left",
+      "path": "assets/bridge42b1/crew-c-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 720892
+    },
+    {
+      "id": "bridge42b1-crew-c-turn",
+      "path": "assets/bridge42b1/crew-c-turn.webp",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 299850
+    },
+    {
+      "id": "bridge42b1-worksite",
+      "path": "assets/bridge42b1/worksite.webp",
+      "source": "art-source/bridge42b1/worksite.png",
+      "use": "Empty full landscape with graded real soil",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 2158876
+    }
+  ],
+  "originals": [
+    "referencias/hormigon_frontal.png",
+    "referencias/hormigon_pala.png"
+  ],
+  "conceptualImagesUsedAsTextures": false
+}

@@ -1,0 +1,13 @@
+[
+  "src/components/MissionPresentation.ts",
+  "src/entities/FallingItem.ts",
+  "src/gameplay/SpawnSystem.ts",
+  "src/scenes/GameScene.ts",
+  "src/scenes/MissionLoader.ts",
+  "src/systems/AudioSystem.ts",
+  "src/systems/EffectsSystem.ts",
+  "src/world/MissionWorldFactory.ts",
+  "public/data/asset-manifest.json",
+  "package.json",
+  "package-lock.json"
+]

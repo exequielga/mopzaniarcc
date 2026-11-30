@@ -1,0 +1,444 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\playwright.config.ts",
+    "rootDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node tests/server.mjs",
+      "url": "http://127.0.0.1:4173/mopzania/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "bridge42b.spec.ts",
+      "file": "bridge42b.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Bridge UI stays in top tenth, resize keeps controls and pause freezes whole scene",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16399,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:24:26.204Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2245e2dd07719cbcc14b-525ff319f359eefa1a1f",
+          "file": "bridge42b.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "all new art/audio files load locally; real catch retains movement and physical opening",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14627,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:24:42.777Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2245e2dd07719cbcc14b-032fd1c3427a0d229426",
+          "file": "bridge42b.spec.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase2.spec.ts",
+      "file": "phase2.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners duplicados",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13933,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts:34:95",
+                    "location": {
+                      "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts",
+                      "column": 95,
+                      "line": 34
+                    },
+                    "snippet": "  32 |   for(let i=0;i<10;i++){\n  33 |     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');\n> 34 |     expect((await snapshot(page)).poolSize).toBe(28);expect((await snapshot(page)).listeners).toBe(1);\n     |                                                                                               ^\n  35 |     await page.getByRole('button',{name:'Pausar partida',exact:true}).click();await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();\n  36 |   }\n  37 |   expect(errors).toEqual([]);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts",
+                        "column": 95,
+                        "line": 34
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\n\n  32 |   for(let i=0;i<10;i++){\n  33 |     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');\n> 34 |     expect((await snapshot(page)).poolSize).toBe(28);expect((await snapshot(page)).listeners).toBe(1);\n     |                                                                                               ^\n  35 |     await page.getByRole('button',{name:'Pausar partida',exact:true}).click();await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();\n  36 |   }\n  37 |   expect(errors).toEqual([]);\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts:34:95"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:26:38.517Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\test-results\\phase2-inicio-teclado-giro-40d21-io-sin-listeners-duplicados\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts",
+                    "column": 95,
+                    "line": 34
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e4611f7184bd5eaa3983-9f39c778f76a2485acab",
+          "file": "phase2.spec.ts",
+          "line": 15,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase3.spec.ts",
+      "file": "phase3.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "veinte rondas incompletas reproducibles: sin aprobación ni construcción y sin acumulación",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 99640,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:24:57.448Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a64b8b583ae028ac2231-71b1afa4e9c257e937c7",
+          "file": "phase3.spec.ts",
+          "line": 11,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase4-regression.spec.ts",
+      "file": "phase4-regression.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4645,
+                  "error": {
+                    "message": "Error: No PLAYING state after pumping scene loading and countdown",
+                    "stack": "Error: No PLAYING state after pumping scene loading and countdown\n    at playing (C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts:6:242)\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts:13:82",
+                    "location": {
+                      "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts",
+                      "column": 242,
+                      "line": 6
+                    },
+                    "snippet": "  4 | const dir='docs/phases/evidence/phase-04';\n  5 | const qa=(page:Page)=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());\n> 6 | async function playing(page:Page){for(let i=0;i<80;i++){await page.clock.runFor(100);const exists=await page.evaluate(()=>typeof(window as any).__MOPZANIA_QA__==='function');if(exists&&(await qa(page)).missionState==='PLAYING')return;}throw Error('No PLAYING state after pumping scene loading and countdown');}\n    |                                                                                                                                                                                                                                                  ^\n  7 | test.use({trace:'off'});\n  8 | test.beforeAll(async()=>{await mkdir(dir,{recursive:true});});\n  9 | test('veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables',async({page})=>{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts",
+                        "column": 242,
+                        "line": 6
+                      },
+                      "message": "Error: No PLAYING state after pumping scene loading and countdown\n\n  4 | const dir='docs/phases/evidence/phase-04';\n  5 | const qa=(page:Page)=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());\n> 6 | async function playing(page:Page){for(let i=0;i<80;i++){await page.clock.runFor(100);const exists=await page.evaluate(()=>typeof(window as any).__MOPZANIA_QA__==='function');if(exists&&(await qa(page)).missionState==='PLAYING')return;}throw Error('No PLAYING state after pumping scene loading and countdown');}\n    |                                                                                                                                                                                                                                                  ^\n  7 | test.use({trace:'off'});\n  8 | test.beforeAll(async()=>{await mkdir(dir,{recursive:true});});\n  9 | test('veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables',async({page})=>{\n    at playing (C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts:6:242)\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts:13:82"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:26:53.762Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\test-results\\phase4-regression-veinte-r-55c15-mpletos-y-recursos-estables\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4-regression.spec.ts",
+                    "column": 242,
+                    "line": 6
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "75872f5cecab5373e74f-56e2a50de932d72d4924",
+          "file": "phase4-regression.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase4.spec.ts",
+      "file": "phase4.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_BRIDGE",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 125000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 85137,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:26:59.655Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "598377eb1f598f6a1945-b920138be7fcdb887f5a",
+          "file": "phase4.spec.ts",
+          "line": 19,
+          "column": 43
+        }
+      ]
+    },
+    {
+      "title": "stabilization.spec.ts",
+      "file": "stabilization.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "partida completa REAL, pausa con potenciador y construcción, audio y reanudación; vídeo 04",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 94365,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3000\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3000\u001b[39m\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts:56:184",
+                    "location": {
+                      "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts",
+                      "column": 184,
+                      "line": 56
+                    },
+                    "snippet": "  54 |   const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});\n  55 |   await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds plus two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,pauses,final,errors},null,2));\n> 56 |   await page.getByRole('button',{name:'¡JUGAR OTRA VEZ!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');expect((await read(page)).score).toBe(0);\n     |                                                                                                                                                                                        ^\n  57 |  }finally{await context.close();await copyFile(await video.path(),`${evidence}/04-complete-round.webm`);}\n  58 | });\n  59 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts",
+                        "column": 184,
+                        "line": 56
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3000\u001b[39m\n\n  54 |   const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});\n  55 |   await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds plus two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,pauses,final,errors},null,2));\n> 56 |   await page.getByRole('button',{name:'¡JUGAR OTRA VEZ!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');expect((await read(page)).score).toBe(0);\n     |                                                                                                                                                                                        ^\n  57 |  }finally{await context.close();await copyFile(await video.path(),`${evidence}/04-complete-round.webm`);}\n  58 | });\n  59 |\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts:56:184"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T16:28:25.014Z",
+                  "annotations": [],
+                  "attachments": [],
+                  "errorLocation": {
+                    "file": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts",
+                    "column": 184,
+                    "line": 56
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a2318d7f8ee162e34ba8-c3fa6cb313c09729736a",
+          "file": "stabilization.spec.ts",
+          "line": 39,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T16:24:24.797Z",
+    "duration": 334911.29,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

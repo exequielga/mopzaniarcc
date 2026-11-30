@@ -1,0 +1,42 @@
+{
+  "file": "RCC.Mopzania_Fase_04_2B_Partida.zip",
+  "files": 2020,
+  "bytes": 1291892627,
+  "sha256": "c2583b9a070a4a91723144bad409470f000c0446e21cb9eae5a3b74ab6fa3098",
+  "crc": "all entries passed",
+  "compiledDistributionIncluded": true,
+  "deduplicatedSources": {
+    "public/assets/production/fase3/clap.png": "public/assets/characters/hormigon/source/clap.png",
+    "public/assets/production/fase3/jump.png": "public/assets/characters/hormigon/source/jump.png",
+    "public/assets/production/fase3/review.png": "public/assets/characters/hormigon/source/review.png",
+    "public/assets/production/fase3/stamp.png": "public/assets/characters/hormigon/source/stamp.png",
+    "public/assets/production/fase3/start.png": "public/assets/characters/hormigon/source/start.png",
+    "public/assets/production/fase3/trophy.png": "public/assets/characters/hormigon/source/trophy.png",
+    "public/assets/production/fase3/watch.png": "public/assets/characters/hormigon/source/watch.png",
+    "public/assets/production/fase4/magnet-catch.png": "public/assets/characters/hormigon/source/magnet-catch.png",
+    "public/assets/production/fase4/mission-complete.png": "public/assets/characters/hormigon/source/mission-complete.png",
+    "public/assets/production/fase4/powerup-activate.png": "public/assets/characters/hormigon/source/powerup-activate.png",
+    "public/assets/production/fase4/record-celebration.png": "public/assets/characters/hormigon/source/record-celebration.png",
+    "public/assets/production/fase4/shield-impact.png": "public/assets/characters/hormigon/source/shield-impact.png",
+    "public/assets/production/fase4/star-catch.png": "public/assets/characters/hormigon/source/star-catch.png",
+    "public/assets/production/fase4/super-combo.png": "public/assets/characters/hormigon/source/super-combo.png",
+    "public/assets/production/fase4/tired-idle.png": "public/assets/characters/hormigon/source/tired-idle.png"
+  },
+  "exclusions": [
+    "node_modules",
+    ".git",
+    "test-results",
+    "secrets",
+    "caches",
+    "temporary files"
+  ],
+  "extractionReport": "docs/reconstruction/bridge-4-2b/evidence/package-extraction-final.json",
+  "executableTreeSHA256": "7cd93b311f9387e6aeda9c73466f2a9751d8a124afa1f81d97072a9349c73a77",
+  "sameExecutableTreeAsCleanInstalledBuiltAndBrowserTestedCandidate": true,
+  "buildBytes": 91833435,
+  "unitTestsPassed": 49,
+  "browserCasesLatestPassed": 50,
+  "realRecordingsWithAudio": 6,
+  "server": "http://127.0.0.1:5173/",
+  "approval": "User artistic/institutional review and human playtest pending"
+}

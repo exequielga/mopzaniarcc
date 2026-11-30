@@ -1,0 +1,305 @@
+{
+  "copies": [
+    {
+      "name": "run",
+      "path": "public/assets/characters/hormigon/source/run.png"
+    },
+    {
+      "name": "idle",
+      "path": "public/assets/characters/hormigon/source/idle.png"
+    },
+    {
+      "name": "blink",
+      "path": "public/assets/characters/hormigon/source/blink.png"
+    },
+    {
+      "name": "transitions",
+      "path": "public/assets/characters/hormigon/source/transitions.png"
+    },
+    {
+      "name": "catches",
+      "path": "public/assets/characters/hormigon/source/catches.png"
+    },
+    {
+      "name": "hit-recover",
+      "path": "public/assets/characters/hormigon/source/hit-recover.png"
+    },
+    {
+      "name": "celebrate-wave",
+      "path": "public/assets/characters/hormigon/source/celebrate-wave.png"
+    },
+    {
+      "name": "victory-encourage",
+      "path": "public/assets/characters/hormigon/source/victory-encourage.png"
+    }
+  ],
+  "specs": [
+    {
+      "name": "idle",
+      "sheet": "idle",
+      "start": 0,
+      "count": 8,
+      "fps": 8,
+      "loop": true
+    },
+    {
+      "name": "blink",
+      "sheet": "blink",
+      "start": 0,
+      "count": 4,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "run-start",
+      "sheet": "transitions",
+      "start": 0,
+      "count": 5,
+      "fps": 15,
+      "loop": false
+    },
+    {
+      "name": "run",
+      "sheet": "run",
+      "start": 0,
+      "count": 12,
+      "fps": 16,
+      "loop": true
+    },
+    {
+      "name": "run-stop",
+      "sheet": "transitions",
+      "start": 5,
+      "count": 5,
+      "fps": 15,
+      "loop": false
+    },
+    {
+      "name": "turn",
+      "sheet": "transitions",
+      "start": 10,
+      "count": 6,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "catch",
+      "sheet": "catches",
+      "start": 0,
+      "count": 8,
+      "fps": 18,
+      "loop": false
+    },
+    {
+      "name": "bonus",
+      "sheet": "catches",
+      "start": 8,
+      "count": 10,
+      "fps": 18,
+      "loop": false
+    },
+    {
+      "name": "hit",
+      "sheet": "hit-recover",
+      "start": 0,
+      "count": 10,
+      "fps": 15,
+      "loop": false
+    },
+    {
+      "name": "recover",
+      "sheet": "hit-recover",
+      "start": 10,
+      "count": 6,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "celebrate",
+      "sheet": "celebrate-wave",
+      "start": 0,
+      "count": 12,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "sheet": "celebrate-wave",
+      "start": 12,
+      "count": 8,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "victory",
+      "sheet": "victory-encourage",
+      "start": 0,
+      "count": 16,
+      "fps": 16,
+      "loop": true
+    },
+    {
+      "name": "encourage",
+      "sheet": "victory-encourage",
+      "start": 18,
+      "count": 8,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "review-documents",
+      "sheet": "review",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "approval-stamp",
+      "sheet": "stamp",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "start-construction",
+      "sheet": "start",
+      "start": 0,
+      "count": 10,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "watch-construction",
+      "sheet": "watch",
+      "start": 0,
+      "count": 8,
+      "fps": 8,
+      "loop": true
+    },
+    {
+      "name": "clap",
+      "sheet": "clap",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "victory-jump",
+      "sheet": "jump",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "trophy",
+      "sheet": "trophy",
+      "start": 0,
+      "count": 10,
+      "fps": 10,
+      "loop": false
+    },
+    {
+      "name": "powerup-activate",
+      "sheet": "powerup-activate",
+      "start": 0,
+      "count": 8,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "magnet-catch",
+      "sheet": "magnet-catch",
+      "start": 0,
+      "count": 10,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "shield-impact",
+      "sheet": "shield-impact",
+      "start": 0,
+      "count": 8,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "super-combo",
+      "sheet": "super-combo",
+      "start": 0,
+      "count": 10,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "star-catch",
+      "sheet": "star-catch",
+      "start": 0,
+      "count": 8,
+      "fps": 16,
+      "loop": false
+    },
+    {
+      "name": "record-celebration",
+      "sheet": "record-celebration",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "mission-complete",
+      "sheet": "mission-complete",
+      "start": 0,
+      "count": 12,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "tired-idle",
+      "sheet": "tired-idle",
+      "start": 0,
+      "count": 8,
+      "fps": 10,
+      "loop": false
+    }
+  ],
+  "prompts": [
+    {
+      "name": "run",
+      "prompt": "Use case: identity-preserve. Asset type: ACTUAL production RUN animation sprite sheet, not concept art. Image1 official Hormig\u00c3\u0192\u00c2\u00b3n original is the identity authority. Image2 is the approved-for-production candidate basket pose to match precisely. Generate exactly12 DISTINCT full-body keyframes in a regular4 COLUMNS x3 ROWS grid, reading left-to-right top-to-bottom, genuine transparent background, no labels or text. Each cell is a portrait frame of the SAME character running to the RIGHT with a wicker basket held in BOTH hands at waist height; slightly three-quarter frontal like image2, face retains tiny black dot eyes, original curved nose, original mouth, huge orange rounded head, white helmet with BLUE then RED badge, very long angular antennae, tiny orange reflective vest, very thin limbs. Do not redesign the mascot or change head/body ratio. REAL traditional drawn run cycle: frames1-3 right foot forward contact -> down -> passing,4-6 up -> left foot forward contact -> down,7-9 passing -> up -> right foot contact,10-12 recover into first frame. Clear alternating extended legs and bent lifted knees, distinct foot contacts, basket connected to both hands in every frame, arms counter tiny body motion, antennae follow action with controlled arcs. NO rigid rotations or duplicate poses. Head scale and helmet design remain exactly consistent across all12 cells; face shape does not morph. Each complete antenna and foot stays in its own cell with8% clear gutter. Common horizontal foot baseline at90% of EACH cell height, head centered within cell. Crisp clean dark line art and orange color matching input, restrained smooth shading. No floor, no ground shadows, no scenery, no blur, no halos, no backing color, no watermark. Intended sheet1536x1728,4x3 grid of384x576 portrait cells. These must be real different drawn limb poses ready for16FPS playback."
+    },
+    {
+      "name": "idle",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Animation: IDLE, exactly8 frames in4columns x2rows. Full stationary cycle: frame1 neutral relaxed knees;2 inhale begins elbows subtly lift;3 chest gently rises while knees straighten;4 inhale apex antenna tips naturally follow;5 exhale begins elbows lower;6 knees soften;7 relaxed weight shifts back;8 returns nearframe1. Basket and hands remain synchronized. Head scale constant; natural secondary antenna movement. Fullbody, feet remain planted and face retains original expression. The differences are subtle but actually redrawn posture, not a rigid sprite shifted up or down. No running. Intended1536x1152 sheet."
+    },
+    {
+      "name": "blink-clean",
+      "prompt": "Use case: background-extraction. Edit target is this FOUR-FRAME Hormig\u00c3\u0192\u00c2\u00b3n blink sprite sheet. Change ONLY its background transparency. Remove ALL gray/beige cloudy background and ALL exterior drop shadows and halo completely to actual alpha0. Keep only the four character cutouts with clean antialiased edges; opaque alpha255 inside characters. Preserve EXACT pixel layout, 2x2 grid, full body, every antenna tip, original face, eyes/blink stages, outlines, colors, basket, helmet, poses and scale. Do not redraw, add objects, relight, crop or shift the characters. No checkerboard painted into output, no replacement color, no shadow, no glow. Output transparent PNG with same1024x1536 canvas and exact character placement."
+    },
+    {
+      "name": "transitions",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Animation atlas: exactly16 distinct full-body poses in4 COLUMNS x4 ROWS, reading left-to-right, then next row. This atlas contains THREE consecutive motion clips, precisely ordered. Frames1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u01535 RUN_START: neutral basket stance, then bent knees anticipating a run to the right, weight shifts, first lifted knee, first extended forward running step. Frames6\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015310 RUN_STOP: rightward run step, feet progressively come under torso, knees flex to absorb inertia, arms/basket settle, relaxed neutral stance. Frames11\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015316 TURN: running facing right, braking planted foot, body rotates quarter toward camera, front-facing feet apart, body rotates quarter toward left, first leftward step. Real coordinated limb articulation; every pose actually differs in leg/arm position, not a rigid rotation. All motions modest to keep exact large-head original identity. NO extra objects, no dirt effects baked in. One consistent basket held naturally at waist in all16 cells. Head scale stays constant, feet share baseline, no antennas clipped. Clean production sprites, portrait cells, ample gutter. Intended1536x2304 sheet."
+    },
+    {
+      "name": "catches",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Two production reaction clips, exactly18 frames in6 COLUMNS x3 ROWS. Frames1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u01538 CATCH:1 neutral holding basket;2 elbows anticipate incoming item;3 basket raises slightly;4 arms absorb impact with knees flexing;5 happy original smile;6 elbows recover;7 basket returns waist;8 neutral again. Frames9\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015318 CATCH_BONUS:1 neutral;2 anticipation crouch;3 lift basket joyfully slightly above waist;4 heel lift;5 small happy hop with knees bent;6 landing knees flex;7 delighted open original mouth;8 basket settles;9 recover;10 neutral. Absolutely NO falling objects, stars, effects or lettering baked into sprite. Hands always connected to basket. Motion real through arms/legs, never just scaling/rotating one drawing. Head and face proportions stay invariant; maintain ORIGINAL tiny black-dot eyes and curved nose, no huge eye whites. All18 complete bodies including antennae. 6x3 even grid, left-to-right reading, generous transparent gutters, intended2304x1728 sheet, eachcell384x576."
+    },
+    {
+      "name": "hit-recover",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Two clips, exactly16 frames in4 COLUMNS x4 ROWS. Frames1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015310 HIT, a friendly humorous stumble after catching a wrong object:1 neutral;2 original small mouth opens in surprise;3 knees flex and basket tilts slightly while BOTH hands stay gripping;4 one foot steps out to regain balance;5 torso leans a little but head identity stays;6 opposite foot catches balance;7 knees flex;8 basket levels;9 relieved expression;10 near-neutral. No actual injury, tears, violence, extra objects or impact effects baked in. Frames11\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015316 RECOVER:1 slightly bent knees;2 elbows settle;3 straighten torso;4 steady basket;5 relax shoulders;6 original neutral pose. Real articulated poses, consistent head scale and thin limbs, complete antennae, same basket at waist and exact source face. Do NOT rotate the whole drawing as a trick. Clear consistent transparent gutters, full-body cells, intended1536x2304. All sixteen frames genuinely transparent with NO colored/gray backdrop or shadow."
+    },
+    {
+      "name": "celebrate-wave",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Two animation clips, exactly20 full-body frames in5 COLUMNS x4 ROWS. Frames1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015312 CELEBRATE: neutral basket pose; anticipation knees bend; deeper crouch; push off toes; upward jump legs bend; joyful airborne apex; downward movement; landing feet reach; absorb landing; straighten; settle basket; neutral. Basketball-like jump but holding wicker basket with both hands, do not add balls. Frame sequence13\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015320 WAVE for menu: neutral basket held by left hand at waist; right hand lifts naturally from basket; raised right hand palm facing viewer; wrist waves one side; wrist waves opposite side; hand lowers; hand returns basket; neutral two-hand basket pose. Maintain original tiny black dot eyes and curved nose, slightly happy original mouth, strict official helmet and proportions. No extra hands or fingers, no gloves, no confetti/effects baked in. Real arm/leg articulation and secondary angular antenna motion; head scale fixed. Each full character has complete antennae and feet, consistent scale with transparent cell margins; same baseline when grounded, clear air beneath airborne jump frames. Genuine alpha0 background, no color matte or shadows. Intended1920x2304 sheet,5x4 grid of portrait cells."
+    },
+    {
+      "name": "victory-encourage",
+      "prompt": "Use case: identity-preserve. Production hand-drawn animation sprite sheet for the SAME official Hormig\u00c3\u0192\u00c2\u00b3n. Image1 is the original identity authority; image2 is the HD basket pose to match. Strict invariants in EVERY cell: very large orange rounded original head, small black dot eyes without eye whites, original curved nose and little smiling mouth, very long asymmetrical angular antennae with complete tips, white helmet with tiny BLUE then RED badge, orange vest with white reflective strips, tiny torso, thin limbs, wicker basket naturally held in BOTH connected hands at waist height unless the described gesture explicitly needs one hand. Preserve the same face, helmet and head/body scale across the whole sheet. Crisp clean dark outlines and restrained smooth dimensional shading, original bright orange. True transparent alpha, no white/black matte, halo, floor shadow, scenery, text, labels, numbers, HUD, motion blur or watermark. Regular grid with each complete full-body pose contained in its cell with generous clear gutters and a consistent ground baseline near90% cell height. Each frame is a genuinely drawn different pose/gesture from traditional animation, NOT a rotated or scaled duplicate. Body motion and limb articulation are natural, no face morphing. Read frames left-to-right, top-to-bottom. Two animation clips, exactly24 full-body keyframes in6 COLUMNS x4 ROWS, even regular grid. Frames1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015316 VICTORY_DANCE: an original happy dance, gently stepping right then left, alternate bent knees, small foot taps, hips and shoulders counter each other, a joyful small hop in middle, soft landing, return to neutral. The character holds wicker basket in left hand naturally at waist, right arm cheers then settles; basket never floats. Clear distinct limb articulation, no rigid whole-image rotation, original face stays recognizable. Frames17\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u015324 ENCOURAGE: neutral; soften knees; raise right hand into a reassuring thumbs-up; positive small smile; lean in friendly encouragement; lower hand; settle; neutral with both hands back on basket. No tears, frustration, violence or text. Exact original huge orange head, tiny black dot eyes, curved nose, long angular antennae, white helmet blue/red badge, little orange safety vest, thin limbs in all24 cells. All fully visible with transparent gutters, fixed head scale, consistent ground baseline. Genuinely alpha0 background and no exterior glow/shadows. Intended2304x2304 sheet,6x4 portrait-cell layout. Commercial production sprite sheet, not a poster."
+    }
+  ],
+  "status": "270 production frames / 29 clips; artistic and institutional review pending"
+}

@@ -1,0 +1,49 @@
+{
+  "file": "RCC.Mopzania_Fase_04_1_Estabilizacion.zip",
+  "files": 1433,
+  "bytes": 771704527,
+  "sha256": "f479c48bd0294b5c9521cc8d2e216ed4279903bafea70a9a5e8978500350e60d",
+  "crc": "all entries passed",
+  "compiledDistributionIncluded": true,
+  "deduplicatedSources": {
+    "public/assets/production/fase3/clap.png": "public/assets/characters/hormigon/source/clap.png",
+    "public/assets/production/fase3/jump.png": "public/assets/characters/hormigon/source/jump.png",
+    "public/assets/production/fase3/review.png": "public/assets/characters/hormigon/source/review.png",
+    "public/assets/production/fase3/stamp.png": "public/assets/characters/hormigon/source/stamp.png",
+    "public/assets/production/fase3/start.png": "public/assets/characters/hormigon/source/start.png",
+    "public/assets/production/fase3/trophy.png": "public/assets/characters/hormigon/source/trophy.png",
+    "public/assets/production/fase3/watch.png": "public/assets/characters/hormigon/source/watch.png",
+    "public/assets/production/fase4/magnet-catch.png": "public/assets/characters/hormigon/source/magnet-catch.png",
+    "public/assets/production/fase4/mission-complete.png": "public/assets/characters/hormigon/source/mission-complete.png",
+    "public/assets/production/fase4/powerup-activate.png": "public/assets/characters/hormigon/source/powerup-activate.png",
+    "public/assets/production/fase4/record-celebration.png": "public/assets/characters/hormigon/source/record-celebration.png",
+    "public/assets/production/fase4/shield-impact.png": "public/assets/characters/hormigon/source/shield-impact.png",
+    "public/assets/production/fase4/star-catch.png": "public/assets/characters/hormigon/source/star-catch.png",
+    "public/assets/production/fase4/super-combo.png": "public/assets/characters/hormigon/source/super-combo.png",
+    "public/assets/production/fase4/tired-idle.png": "public/assets/characters/hormigon/source/tired-idle.png"
+  },
+  "exclusions": [
+    "node_modules",
+    ".git",
+    "test-results",
+    "secrets",
+    "caches",
+    "temporary files"
+  ],
+  "extractionVerification": {
+    "finalEntriesCompared": 1433,
+    "allFinalEntriesMatchExtractedFiles": true,
+    "executableTreeSHA256": "5a7d1099a6a14b3b4e939a31e2916619ea5bc0f371f027c3ce0c7ce7c89adace",
+    "sameExecutableTreeAsInstalledBuiltAndBrowserTested": true,
+    "documentationUpdates": [
+      "docs/phases/evidence/phase-04/pause.png",
+      "docs/reconstruction/evidence/before/regression-27.json",
+      "docs/reconstruction/evidence/package-extraction.json",
+      "docs/reconstruction/TEST_RESULTS.md",
+      "docs/testing/DISTRIBUTION.json"
+    ],
+    "npmCi": "passed, 39 installed / 40 audited / 0 vulnerabilities",
+    "build": "passed, dist byte-identical",
+    "browserSmoke": "2 passed"
+  }
+}

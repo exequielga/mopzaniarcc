@@ -1,0 +1,3996 @@
+{
+  "method": "Real wall-clock round; ordinary mouse input; read-only QA snapshot; no score injection.",
+  "browser": "158.0.8127.88",
+  "menuLoadMs": 2702,
+  "missionLoadMs": 1348,
+  "activeWallMs": 59499,
+  "activeDurationMs": 60000,
+  "medianFPS": 60.28631956792677,
+  "p10FPS": 59.625052224844694,
+  "meanFPS": 60.13249592607362,
+  "samples": [
+    {
+      "fps": 57.30070495605469,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.30070495605469,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.30070495605469,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 57.975528717041016,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 58.48164653778076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.11123490333557,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.33342617750168,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.50006963312626,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.625052224844694,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.71878916863352,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.78909187647514,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 59.841818907356355,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.13136418051727,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.09852313538795,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.07389235154096,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.30541926365572,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.47906444774179,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.60929833580634,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.45697375185476,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.59273031389107,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.4445477354183,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.58341080156372,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.43755810117279,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.328168575879594,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.496126431909694,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.37209482393227,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2790711179492,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.2093033384619,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.40697750384643,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.55523312788482,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41642484591361,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.31231863443521,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.23423897582641,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.17567923186981,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 6,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 6,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 6,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.38175942390235,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 5,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28631956792677,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.464739675945076,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.348554756958805,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.261416067719104,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.19606205078933,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.397046538092,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.297784903568996,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22333867767675,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.167504008257566,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.375628006193175,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.53172100464488,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.39879075348366,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.29909306511274,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.22431979883456,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.41823984912592,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 4,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.56367988684444,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.67275991513333,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.504569936349995,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.3784274522625,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.28382058919688,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.21286544189766,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.15964908142325,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.11973681106743,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.08980260830057,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 3,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.06735195622543,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 2,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.300513967169074,
+      "objects": 121,
+      "active": 1,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    },
+    {
+      "fps": 60.225385475376804,
+      "objects": 121,
+      "active": 0,
+      "textures": 47,
+      "bytes": 275691608
+    }
+  ],
+  "final": {
+    "shadow": {
+      "x": 430,
+      "y": 1002
+    },
+    "missionId": "MISSION_ROAD",
+    "difficulty": "constructor",
+    "fallElapsed": 57999.999999999956,
+    "power": null,
+    "powerUpsUsed": [
+      "power-slow",
+      "power-shield",
+      "power-magnet"
+    ],
+    "protectedHits": 1,
+    "roundEvents": [
+      "star-rain",
+      "final-rush"
+    ],
+    "world": {
+      "environment": "road",
+      "layers": 9,
+      "components": 23
+    },
+    "textureCount": 47,
+    "estimatedTextureBytes": 275691608,
+    "sceneObjects": 121,
+    "activeObjects": 0,
+    "state": "finished",
+    "missionState": "RESULTS",
+    "history": [
+      "MENU",
+      "MISSION_INTRO",
+      "COUNTDOWN",
+      "PLAYING",
+      "ROUND_FINISHED",
+      "REQUIREMENT_VALIDATION",
+      "REGISTRATION_APPROVED",
+      "SIMULATED_AWARD",
+      "CONSTRUCTION",
+      "VICTORY",
+      "RESULTS"
+    ],
+    "result": {
+      "missionId": "MISSION_ROAD",
+      "score": 15200,
+      "maxCombo": 20,
+      "catches": 50,
+      "mistakes": 6,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "targets": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "durationMs": 60000,
+      "seed": 43,
+      "powerUpsUsed": [
+        "power-slow",
+        "power-shield",
+        "power-magnet"
+      ],
+      "protectedHits": 1,
+      "events": [
+        "star-rain",
+        "final-rush"
+      ]
+    },
+    "constructionCount": 1,
+    "constructionElapsed": 8000,
+    "components": [
+      {
+        "id": "soil-0",
+        "stage": 1,
+        "at": 550,
+        "x": 370,
+        "y": 865,
+        "width": 315,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "base-0",
+        "stage": 3,
+        "at": 2200,
+        "x": 370,
+        "y": 844,
+        "width": 315,
+        "dependencies": [
+          "soil-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "asphalt-0",
+        "stage": 4,
+        "at": 3300,
+        "x": 370,
+        "y": 825,
+        "width": 315,
+        "dependencies": [
+          "base-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "markings-0",
+        "stage": 6,
+        "at": 5400,
+        "x": 370,
+        "y": 805,
+        "width": 315,
+        "dependencies": [
+          "asphalt-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "soil-1",
+        "stage": 1,
+        "at": 660,
+        "x": 675,
+        "y": 865,
+        "width": 315,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "base-1",
+        "stage": 3,
+        "at": 2360,
+        "x": 675,
+        "y": 844,
+        "width": 315,
+        "dependencies": [
+          "soil-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "asphalt-1",
+        "stage": 4,
+        "at": 3470,
+        "x": 675,
+        "y": 825,
+        "width": 315,
+        "dependencies": [
+          "base-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "markings-1",
+        "stage": 6,
+        "at": 5540,
+        "x": 675,
+        "y": 805,
+        "width": 315,
+        "dependencies": [
+          "asphalt-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "soil-2",
+        "stage": 1,
+        "at": 770,
+        "x": 980,
+        "y": 865,
+        "width": 315,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "base-2",
+        "stage": 3,
+        "at": 2520,
+        "x": 980,
+        "y": 844,
+        "width": 315,
+        "dependencies": [
+          "soil-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "asphalt-2",
+        "stage": 4,
+        "at": 3640,
+        "x": 980,
+        "y": 825,
+        "width": 315,
+        "dependencies": [
+          "base-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "markings-2",
+        "stage": 6,
+        "at": 5680,
+        "x": 980,
+        "y": 805,
+        "width": 315,
+        "dependencies": [
+          "asphalt-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "soil-3",
+        "stage": 1,
+        "at": 880,
+        "x": 1285,
+        "y": 865,
+        "width": 315,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "base-3",
+        "stage": 3,
+        "at": 2680,
+        "x": 1285,
+        "y": 844,
+        "width": 315,
+        "dependencies": [
+          "soil-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "asphalt-3",
+        "stage": 4,
+        "at": 3810,
+        "x": 1285,
+        "y": 825,
+        "width": 315,
+        "dependencies": [
+          "base-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "markings-3",
+        "stage": 6,
+        "at": 5820,
+        "x": 1285,
+        "y": 805,
+        "width": 315,
+        "dependencies": [
+          "asphalt-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "soil-4",
+        "stage": 1,
+        "at": 990,
+        "x": 1590,
+        "y": 865,
+        "width": 315,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "base-4",
+        "stage": 3,
+        "at": 2840,
+        "x": 1590,
+        "y": 844,
+        "width": 315,
+        "dependencies": [
+          "soil-4"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "asphalt-4",
+        "stage": 4,
+        "at": 3980,
+        "x": 1590,
+        "y": 825,
+        "width": 315,
+        "dependencies": [
+          "base-4"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "markings-4",
+        "stage": 6,
+        "at": 5960,
+        "x": 1590,
+        "y": 805,
+        "width": 315,
+        "dependencies": [
+          "asphalt-4"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-left",
+        "stage": 7,
+        "at": 6300,
+        "x": 560,
+        "y": 775,
+        "width": 350,
+        "dependencies": [
+          "asphalt-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-right",
+        "stage": 7,
+        "at": 6450,
+        "x": 1450,
+        "y": 775,
+        "width": 350,
+        "dependencies": [
+          "asphalt-4"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "road-sign",
+        "stage": 7,
+        "at": 6700,
+        "x": 1780,
+        "y": 813,
+        "width": 70,
+        "dependencies": [
+          "asphalt-4"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    ],
+    "seed": 43,
+    "elapsed": 60000,
+    "remaining": 0,
+    "x": 240,
+    "velocity": 0,
+    "score": 15200,
+    "maxCombo": 20,
+    "streak": 1,
+    "multiplier": 1,
+    "requirements": {
+      "profesionales": 3,
+      "experiencia": 3,
+      "recursos": 3,
+      "documentos": 3
+    },
+    "complete": true,
+    "animation": "record-celebration",
+    "frame": "record-celebration-003",
+    "basket": {
+      "x": 430,
+      "y": 1022.6,
+      "width": 0,
+      "height": 0
+    },
+    "collected": 67,
+    "collections": [
+      {
+        "id": 0,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 100
+      },
+      {
+        "id": 1,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 200
+      },
+      {
+        "id": 2,
+        "kind": "recursos",
+        "points": 200,
+        "score": 400
+      },
+      {
+        "id": 3,
+        "kind": "documentos",
+        "points": 200,
+        "score": 600
+      },
+      {
+        "id": 4,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 800
+      },
+      {
+        "id": 5,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 1100
+      },
+      {
+        "id": 6,
+        "kind": "recursos",
+        "points": 300,
+        "score": 1400
+      },
+      {
+        "id": 7,
+        "kind": "documentos",
+        "points": 300,
+        "score": 1700
+      },
+      {
+        "id": 8,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 2000
+      },
+      {
+        "id": 9,
+        "kind": "experiencia",
+        "points": 400,
+        "score": 2400
+      },
+      {
+        "id": 10,
+        "kind": "recursos",
+        "points": 400,
+        "score": 2800
+      },
+      {
+        "id": 11,
+        "kind": "documentos",
+        "points": 400,
+        "score": 3200
+      },
+      {
+        "id": 12,
+        "kind": "profesionales",
+        "points": 400,
+        "score": 3600
+      },
+      {
+        "id": 13,
+        "kind": "experiencia",
+        "points": 400,
+        "score": 4000
+      },
+      {
+        "id": 14,
+        "kind": "recursos",
+        "points": 500,
+        "score": 4500
+      },
+      {
+        "id": 15,
+        "kind": "documentos",
+        "points": 500,
+        "score": 5000
+      },
+      {
+        "id": 16,
+        "kind": "power-slow",
+        "points": 0,
+        "score": 5000
+      },
+      {
+        "id": 17,
+        "kind": "profesionales",
+        "points": 500,
+        "score": 5500
+      },
+      {
+        "id": 18,
+        "kind": "experiencia",
+        "points": 500,
+        "score": 6000
+      },
+      {
+        "id": 19,
+        "kind": "recursos",
+        "points": 500,
+        "score": 6500
+      },
+      {
+        "id": 20,
+        "kind": "documentos",
+        "points": 500,
+        "score": 7000
+      },
+      {
+        "id": 21,
+        "kind": "pez",
+        "points": -50,
+        "score": 6950
+      },
+      {
+        "id": 22,
+        "kind": "estrella",
+        "points": 300,
+        "score": 7250
+      },
+      {
+        "id": 23,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 7350
+      },
+      {
+        "id": 24,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 7450
+      },
+      {
+        "id": 25,
+        "kind": "recursos",
+        "points": 200,
+        "score": 7650
+      },
+      {
+        "id": 26,
+        "kind": "documentos",
+        "points": 200,
+        "score": 7850
+      },
+      {
+        "id": 27,
+        "kind": "lata",
+        "points": -50,
+        "score": 7800
+      },
+      {
+        "id": 10001,
+        "kind": "estrella",
+        "points": 300,
+        "score": 8100
+      },
+      {
+        "id": 28,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 8200
+      },
+      {
+        "id": 10002,
+        "kind": "estrella",
+        "points": 300,
+        "score": 8500
+      },
+      {
+        "id": 29,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 8600
+      },
+      {
+        "id": 10003,
+        "kind": "estrella",
+        "points": 300,
+        "score": 8900
+      },
+      {
+        "id": 30,
+        "kind": "recursos",
+        "points": 200,
+        "score": 9100
+      },
+      {
+        "id": 31,
+        "kind": "documentos",
+        "points": 200,
+        "score": 9300
+      },
+      {
+        "id": 32,
+        "kind": "power-shield",
+        "points": 0,
+        "score": 9300
+      },
+      {
+        "id": 33,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 9500
+      },
+      {
+        "id": 34,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 9800
+      },
+      {
+        "id": 35,
+        "kind": "recursos",
+        "points": 300,
+        "score": 10100
+      },
+      {
+        "id": 36,
+        "kind": "documentos",
+        "points": 300,
+        "score": 10400
+      },
+      {
+        "id": 37,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 10700
+      },
+      {
+        "id": 38,
+        "kind": "experiencia",
+        "points": 400,
+        "score": 11100
+      },
+      {
+        "id": 39,
+        "kind": "recursos",
+        "points": 400,
+        "score": 11500
+      },
+      {
+        "id": 40,
+        "kind": "documentos",
+        "points": 400,
+        "score": 11900
+      },
+      {
+        "id": 41,
+        "kind": "banana",
+        "points": 0,
+        "score": 11900
+      },
+      {
+        "id": 42,
+        "kind": "lata",
+        "points": -50,
+        "score": 11850
+      },
+      {
+        "id": 43,
+        "kind": "pez",
+        "points": -50,
+        "score": 11800
+      },
+      {
+        "id": 44,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 11900
+      },
+      {
+        "id": 45,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 12000
+      },
+      {
+        "id": 46,
+        "kind": "recursos",
+        "points": 200,
+        "score": 12200
+      },
+      {
+        "id": 47,
+        "kind": "estrella",
+        "points": 300,
+        "score": 12500
+      },
+      {
+        "id": 10000,
+        "kind": "power-magnet",
+        "points": 0,
+        "score": 12500
+      },
+      {
+        "id": 48,
+        "kind": "documentos",
+        "points": 200,
+        "score": 12700
+      },
+      {
+        "id": 49,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 12900
+      },
+      {
+        "id": 50,
+        "kind": "estrella",
+        "points": 300,
+        "score": 13200
+      },
+      {
+        "id": 51,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 13500
+      },
+      {
+        "id": 52,
+        "kind": "recursos",
+        "points": 300,
+        "score": 13800
+      },
+      {
+        "id": 53,
+        "kind": "banana",
+        "points": -50,
+        "score": 13750
+      },
+      {
+        "id": 54,
+        "kind": "documentos",
+        "points": 100,
+        "score": 13850
+      },
+      {
+        "id": 55,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 13950
+      },
+      {
+        "id": 56,
+        "kind": "experiencia",
+        "points": 200,
+        "score": 14150
+      },
+      {
+        "id": 57,
+        "kind": "recursos",
+        "points": 200,
+        "score": 14350
+      },
+      {
+        "id": 58,
+        "kind": "documentos",
+        "points": 200,
+        "score": 14550
+      },
+      {
+        "id": 59,
+        "kind": "profesionales",
+        "points": 300,
+        "score": 14850
+      },
+      {
+        "id": 60,
+        "kind": "calcetin",
+        "points": -50,
+        "score": 14800
+      },
+      {
+        "id": 61,
+        "kind": "estrella",
+        "points": 300,
+        "score": 15100
+      },
+      {
+        "id": 62,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 15200
+      }
+    ],
+    "items": [],
+    "poolSize": 28,
+    "listeners": 2,
+    "bridgeStage": 8,
+    "fps": 60.33754805868988,
+    "player": {
+      "x": 430,
+      "y": 1022.6,
+      "scaleX": 0.88,
+      "scaleY": 0.88,
+      "rotation": 0,
+      "originX": 0.5,
+      "originY": 1,
+      "displayWidth": 563.2,
+      "displayHeight": 563.2,
+      "frameWidth": 640,
+      "frameHeight": 640,
+      "frame": "record-celebration-003",
+      "animation": "record-celebration",
+      "starts": 156,
+      "basket": {
+        "x": 430,
+        "y": 1022.6,
+        "width": 0,
+        "height": 0
+      }
+    },
+    "requirementsCompletedAt": 15550.600000023842,
+    "contacts": [],
+    "timing": {
+      "intro": 0,
+      "countdown": 0,
+      "lastNow": 83098.60000002384,
+      "now": 83101.69999992847,
+      "phaseElapsed": 316.2000000476837
+    }
+  },
+  "seen": [
+    "power-power-slow",
+    "event-star-rain",
+    "power-power-shield",
+    "power-power-magnet",
+    "event-final-rush",
+    "ROUND_FINISHED",
+    "REQUIREMENT_VALIDATION",
+    "REGISTRATION_APPROVED",
+    "SIMULATED_AWARD",
+    "construction-0",
+    "construction-1",
+    "construction-2",
+    "construction-3",
+    "construction-4",
+    "construction-5",
+    "construction-6",
+    "construction-7",
+    "construction-8",
+    "VICTORY",
+    "RESULTS"
+  ],
+  "storage": {
+    "production": null,
+    "qa": {
+      "version": 2,
+      "record": 15200,
+      "records": {
+        "MISSION_ROAD.constructor": 15200
+      },
+      "completed": [
+        "MISSION_ROAD"
+      ],
+      "bestCombo": 20,
+      "badges": [
+        "explorer",
+        "combo",
+        "road",
+        "expert",
+        "master"
+      ]
+    }
+  },
+  "errors": []
+}

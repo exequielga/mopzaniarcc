@@ -1,0 +1,20 @@
+{
+  "directory": "test-results\\zip-check-5f6c4a22a848",
+  "node": "22.17.0",
+  "npmCi": {
+    "exitCode": 0,
+    "installed": 39,
+    "audited": 40,
+    "vulnerabilitiesReported": 0
+  },
+  "npmRunBuild": {
+    "exitCode": 0,
+    "typecheckPassed": true,
+    "modules": 86,
+    "afterBytes": 91833435,
+    "warning": "Phaser chunk >500 kB"
+  },
+  "distFiles": 215,
+  "reproducedDistDifferences": [],
+  "launcher": "Extracted project: --check passed, --no-browser detected existing game server correctly. Automatic dependency recovery implemented; not forced by removing modules in this phase. BAT double-click not repeated."
+}

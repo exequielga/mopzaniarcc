@@ -1,0 +1,314 @@
+{
+  "runs": [
+    {
+      "report": "E2E_INITIAL.json",
+      "counts": {
+        "passed": 41,
+        "timedOut": 1,
+        "failed": 2
+      },
+      "durationMs": 1097474.466
+    },
+    {
+      "report": "E2E_RECHECK.json",
+      "counts": {
+        "passed": 13
+      },
+      "durationMs": 330710.97500000003
+    },
+    {
+      "report": "E2E_FINAL_ART.json",
+      "counts": {
+        "passed": 3
+      },
+      "durationMs": 119429.057
+    }
+  ],
+  "uniqueTestCases": 47,
+  "allLatestAttemptsPassed": true,
+  "cases": [
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "menú arcade, escena Phaser y arte independiente en producción",
+      "file": "art.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "herramientas internas, atlas y siete etapas coherentes",
+      "file": "art.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "todos los recursos del inventario, atlas y originales se sirven localmente",
+      "file": "assets-local.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "menú de producción con recursos independientes, sin red externa ni música antigua",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_FINAL_ART.json",
+      "title": "FIT, escala y capturas reales en tres resoluciones y otras proporciones",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "teclado, instrucciones, selección de obras, foco y créditos de la pista",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "audio real desbloqueado por gesto; encendido, apagado y persistencia",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_FINAL_ART.json",
+      "title": "secuencias completas, escala fija, entrada breve y movimiento reducido",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "veinte regresos al menú sin acumulación de texturas, animaciones o música",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "Jugar, controles y pausa de la partida conservados; regreso al nuevo menú",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "entrada táctil real sobre botones y sonido",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "FIT 1920x1080 y menú accesible a 360x640",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "FIT 1920x1080 y menú accesible a 844x390",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "FIT 1920x1080 y menú accesible a 1280x720",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "FIT 1920x1080 y menú accesible a 1366x768",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "FIT 1920x1080 y menú accesible a 1920x1080",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "error y recuperación: assets/environments/common/sky.webp",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "error y recuperación: assets/characters/hormigon/atlas/hormigon-0.webp",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "error y recuperación: assets/audio/music/mopzania-loop.wav",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "error y recuperación: data/gameplay.json",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "error y recuperación: data/animations.json",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "configuración inválida muestra error, no inicia el motor",
+      "file": "phase1.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners duplicados",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "inspector reproduce, pausa, avanza y muestra los 29 clips reales",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ratón y botones táctiles desplazan con aceleración, sin teletransporte",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "arrastre táctil real conserva el desplazamiento relativo al tocar",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ronda completa REAL de 60 segundos, captura única, categorías, récord y vídeo",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "grabación real del catálogo de animaciones y avance por fotograma",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "música y efectos solo comienzan por gesto, con controles de volumen separados",
+      "file": "phase2.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "veinte rondas incompletas reproducibles: sin aprobación ni construcción y sin acumulación",
+      "file": "phase3.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "cancelar una construcción real del motor cancela su secuencia al volver al menú",
+      "file": "phase3.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables",
+      "file": "phase4-regression.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "menú, tutorial y cuatro tarjetas accesibles en cuatro resoluciones; selección manual y dificultad",
+      "file": "phase4-regression.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "cuatro escenarios reales, componentes y capas",
+      "file": "phase4.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_BRIDGE",
+      "file": "phase4.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_ROAD",
+      "file": "phase4.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_WATER",
+      "file": "phase4.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "ronda REAL exitosa de 60 segundos y construcción: MISSION_AIRPORT",
+      "file": "phase4.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "pausa real de cinco segundos congela personaje y mundo; vídeo de quince segundos",
+      "file": "stabilization.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "reposo real durante diez segundos sin escala acumulativa; vídeo 01",
+      "file": "stabilization.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "movimiento real durante quince segundos con giros, frenado y límites; vídeo 02",
+      "file": "stabilization.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "partida completa REAL, pausa con potenciador y construcción, audio y reanudación; vídeo 04",
+      "file": "stabilization.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "Chrome decodifica las grabaciones reales y extrae muestras de movimiento",
+      "file": "video-review.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_INITIAL.json",
+      "title": "decodifica los cuatro vídeos técnicos íntegros y extrae fotogramas reales",
+      "file": "zz-stabilization-video-review.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "pista ausente permite seguir jugando con efectos; no bloquea el menú",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_RECHECK.json",
+      "title": "arte obligatorio ausente muestra error y permite reintentar la carga",
+      "file": "menu42a.spec.ts"
+    },
+    {
+      "status": "passed",
+      "run": "E2E_FINAL_ART.json",
+      "title": "el espacio de música acepta un OGG local desde la configuración editable",
+      "file": "menu42a.spec.ts"
+    }
+  ],
+  "interpretation": "Aggregate of initial suite and targeted reruns, not one all-green monolithic run. Final two-pose art registration was verified by the final FIT/animation cases and a refreshed real recording."
+}

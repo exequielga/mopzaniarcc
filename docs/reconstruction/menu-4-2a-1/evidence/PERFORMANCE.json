@@ -1,0 +1,11 @@
+{
+  "method": "Actual Phaser FPS during final uncut1920x1080 recording after first5s, with independent regression running; no hardware guarantee",
+  "median": 60.18787904933464,
+  "p10": 59.216253073420376,
+  "audioPeak": 0.09046520292758942,
+  "audioNonzeroSamples": 470,
+  "videoDuration": 77.64,
+  "completedRoutes": 2,
+  "visitedHeroFrames": 52,
+  "errors": []
+}

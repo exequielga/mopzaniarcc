@@ -1,0 +1,92 @@
+[
+  {
+    "source": "public/assets/characters/hormigon/idle-hd.png",
+    "output": "public/assets/characters/hormigon/idle-hd.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 1280684,
+    "outputBytes": 463882,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/characters/hormigon/basket-hd.png",
+    "output": "public/assets/characters/hormigon/basket-hd.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 1389351,
+    "outputBytes": 534528,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/common/sky.png",
+    "output": "public/assets/environments/common/sky.webp",
+    "width": 1672,
+    "height": 941,
+    "sourceBytes": 1466222,
+    "outputBytes": 952586,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/common/props-atlas.png",
+    "output": "public/assets/environments/common/props-atlas.webp",
+    "width": 1536,
+    "height": 1024,
+    "sourceBytes": 2573600,
+    "outputBytes": 1464000,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/bridge/andes.png",
+    "output": "public/assets/environments/bridge/andes.webp",
+    "width": 1672,
+    "height": 941,
+    "sourceBytes": 2109265,
+    "outputBytes": 1543298,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/bridge/forest.png",
+    "output": "public/assets/environments/bridge/forest.webp",
+    "width": 1672,
+    "height": 941,
+    "sourceBytes": 1780445,
+    "outputBytes": 1294096,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/bridge/river.png",
+    "output": "public/assets/environments/bridge/river.webp",
+    "width": 2172,
+    "height": 724,
+    "sourceBytes": 1637787,
+    "outputBytes": 1242508,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/environments/bridge/ground.png",
+    "output": "public/assets/environments/bridge/ground.webp",
+    "width": 1717,
+    "height": 916,
+    "sourceBytes": 970471,
+    "outputBytes": 668604,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/construction/bridge-kit.png",
+    "output": "public/assets/construction/bridge-kit.webp",
+    "width": 1536,
+    "height": 1024,
+    "sourceBytes": 1678930,
+    "outputBytes": 734978,
+    "visiblePixelsLossless": true
+  },
+  {
+    "source": "public/assets/collectibles/collectibles-atlas.png",
+    "output": "public/assets/collectibles/collectibles-atlas.webp",
+    "width": 1448,
+    "height": 1086,
+    "sourceBytes": 1700983,
+    "outputBytes": 1261608,
+    "visiblePixelsLossless": true
+  }
+]

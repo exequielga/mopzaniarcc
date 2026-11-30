@@ -1,0 +1,22 @@
+# Registro de cambios
+
+## 0.2.0 — reconstrucción visual y motor arcade
+
+- Se conservan el repositorio, las referencias originales, configuración histórica y recursos de origen.
+- Nueva dirección visual: mundo ilustrado por capas, puente por componentes, objetos coherentes, menú arcade y HUD de juego.
+- Resolución lógica actualizada a 1920×1080 por instrucción del nuevo brief; FIT y rutas relativas conservados.
+- Biblioteca movida a acceso explícito de desarrollo, sin enlace en experiencia pública.
+- 118 poses reales generadas, catorce clips, atlas, pivotes y boca de canasto por frame; inspector y hojas de contacto.
+- Motor de 60 segundos activos, aceleración/frenado, teclado/ratón/táctil, siete carriles reproducibles y generación por tiempos de llegada.
+- Captura única por abertura, puntuación, penalizaciones moderadas, combos y requisitos independientes.
+- Pausa por botón/teclado/foco, reanudación explícita, audio activable, volúmenes independientes, movimiento reducido, récord anónimo y reintento.
+- Ambiente animado y partículas con presupuestos. Música y tonos originales sintetizados localmente.
+- Validación real de navegador y vídeo, pruebas unitarias, manifiestos y paquete acumulativo.
+
+## Historial 0.1.0
+
+Base inicial Phaser 3.90/TypeScript/Vite, menú y biblioteca con SVG provisionales y resolución 1280×720. Sus informes y capturas se conservan como referencia histórica, pero su presentación fue reemplazada por petición del usuario.
+
+## Alcance no iniciado
+
+Fase 3: inscripción, adjudicación y construcción animada. Fases posteriores: refinamientos finales/potenciadores, quiosco completo y publicación autorizada. No hay commits, push ni despliegues automáticos.

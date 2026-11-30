@@ -1,0 +1,110 @@
+{
+  "method": "Integrated ImageGen, full-frame regeneration only; no character parts assembled; all13 original PNGs preserved",
+  "sources": [
+    {
+      "path": "art-source/menu42a1/idle-0.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "286f753f1b5c5d805e4ed9f2f92913e7f068ceaf0e0b24576f608589c89ff407"
+    },
+    {
+      "path": "art-source/menu42a1/idle-1.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "0632b7d5e2dff1f6b57e8e8037f679e13e2262af169c193861f8ebea58637432"
+    },
+    {
+      "path": "art-source/menu42a1/idle-2.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "5338ebc6475ce66ef2572eff7a576b45704020bb2ec73aee3e1563929450c6cf"
+    },
+    {
+      "path": "art-source/menu42a1/wave-0.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "158217571f00d139c6b903e3226f1e1a0fc91997c1aaa1e19f2af35b77f8aeef"
+    },
+    {
+      "path": "art-source/menu42a1/wave-1.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "3aa10c4a31fd7c0786188a4704049d5daa6d852048725dbb5eb382c274f3d1c3"
+    },
+    {
+      "path": "art-source/menu42a1/wave-2.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "21876855452d0091200ee1d263f10810045e12de2dc0ca6476d39d53d163c23d"
+    },
+    {
+      "path": "art-source/menu42a1/wave-3.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2d0a616c86a8b4eb0d8708d2e19a317867d51b7126472d906de9184116f51ab6"
+    },
+    {
+      "path": "art-source/menu42a1/invite-0.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "1ec511b50dbdded87c2a14de07c62a0a6558f42098b791b4e3504e3b9cd7127d"
+    },
+    {
+      "path": "art-source/menu42a1/invite-1.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "ce833416b0313acccbcc7c4975365d8615470337c1b53abcc3ae379ded898158"
+    },
+    {
+      "path": "art-source/menu42a1/invite-2.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "e8f3297acca9257d137bf2480058f0be4aa945d27ad4ba04ba82a1c26b9d65cd"
+    },
+    {
+      "path": "art-source/menu42a1/celebrate-0.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "3b1ce38897647aba5aed2481660f87fcd2f22a41450466c6fea27f3cbfe7c95b"
+    },
+    {
+      "path": "art-source/menu42a1/celebrate-1.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "9392c4dd847ad3d323018432893794507736a8ea820a8c3a4d0e9dd527d42342"
+    },
+    {
+      "path": "art-source/menu42a1/celebrate-2.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2c9ea65b0618eb18d0e574299324df68685719cd2da20b0feeeb31c8d3b16db5"
+    }
+  ],
+  "frames": 52
+}

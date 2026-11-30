@@ -1,0 +1,81 @@
+{
+  "browser": "158.0.8127.88",
+  "recordings": [
+    {
+      "file": "01-idle.webm",
+      "duration": 19.56,
+      "width": 1280,
+      "height": 720,
+      "sampleStartSeconds": 8,
+      "uniqueSamples": 8,
+      "hashes": [
+        "c4e67ee0a406d8145a514395b554ac4043b2a09ccf67682f96ca9b98a9ca25f3",
+        "82511f334606936b9227bd75505dc3025144bc6cebc4636b9043796bd43d0f8e",
+        "d8752fc7c981640fa718b5e814e359616f08edbb668842f022994eb7691b317a",
+        "d38037242df5ee48620b340d279bf91fe13d106d515fadca08f696354df83b8e",
+        "ad3ed3084ffe1ebc0da0da51f907fbb48cd55619e4197819aeab463650f2b485",
+        "483a3c34bdadcbdafabac7146f5c318736d744e29891a076a64b58cbbf3d4637",
+        "b6705b7b701d27190f09bcee62eba8f40332085c015862052f7b441a522d592d",
+        "e0e60f35d6a4dfeb4b60c136c8f2ffdebe5acdf70198fda1c2a88f2e3e08a52b"
+      ],
+      "source": "Unedited Playwright recording"
+    },
+    {
+      "file": "02-movement.webm",
+      "duration": 26.68,
+      "width": 1280,
+      "height": 720,
+      "sampleStartSeconds": 8,
+      "uniqueSamples": 8,
+      "hashes": [
+        "195cd52823373fb3ae08ea02c84ac880dd6507bac5225dc34c56d617b01fc673",
+        "3d6a7f7b5d92508bac0950035a27a93bd8435164e5980385436cb125e0f9be01",
+        "6c5e0979895a336a44ec55ae47cb2da74f4bec74ea81ec889996ee62cdef127e",
+        "ccb841ab79c9695af14daded852adc1ae16e48f4454db0751385766722a56b24",
+        "f354ea25a47bc3f791bde267cae24fa2e56f93b42d5a0829308651f2746c8350",
+        "88a312ae33425f55c090169b4a0a14c91784e39b85189fc5ff27a16b4b8def36",
+        "c10ef47279c787e02d534be6037e11e50d8da50e1dcf8c88b7c2cfd7c98406d8",
+        "5c06b4677d23a2a25f8c007bc1d78c1a625b0ac162c9cacb8cac00b57e53f656"
+      ],
+      "source": "Unedited Playwright recording"
+    },
+    {
+      "file": "03-pause.webm",
+      "duration": 24.68,
+      "width": 1280,
+      "height": 720,
+      "sampleStartSeconds": 15.545,
+      "uniqueSamples": 7,
+      "hashes": [
+        "cb58b511b858792b0452507b37a4165745bd6fe851a8795313c31ec42ad62eeb",
+        "00969ec0bbe66e7895a056987d9d6cd23b36b4a9fa0fdc9a859bdb5f1e999400",
+        "0b28bcfa16ffccc3ea8d8edab696b37478c415f7a8ca332a5be268fbf05ccb2b",
+        "11a208b0669b876a862a6df172ebc648cdddc49d0575a03c84b4e6d42f7f5784",
+        "ce266b6799305c375383688cd346b4cec98393fa99ddfdb66e7b968f4b8eb644",
+        "33b1c281f368beece2098514de25e66b63b138d917ce5b392c3b32497df4bceb",
+        "33b1c281f368beece2098514de25e66b63b138d917ce5b392c3b32497df4bceb",
+        "c19cceb1754f25e4eaae7f0ef94756d091f8ff1ff747eeefe530de200dba9494"
+      ],
+      "source": "Unedited Playwright recording"
+    },
+    {
+      "file": "04-complete-round.webm",
+      "duration": 94.48,
+      "width": 1280,
+      "height": 720,
+      "sampleStartSeconds": 30,
+      "uniqueSamples": 8,
+      "hashes": [
+        "04bc43f37cc5f61903ded9e94b3db326c17dd45a2bfbad900996b1c4f02e14d6",
+        "5a13497fe34c370532e0154df24b595d8124c3bad7f5e2ccdfcbdd8ca208d06c",
+        "4d9c643995440714de70515d8aad0ca74dcd8af2aa2b2cf17c4a005086ba8f44",
+        "7d194cd8f298be4dc9339ad82aab718b6a8348857482de77b1ed0bf24a6a1979",
+        "a5cb5fbe7d1a6e3740066262cc26ab4a8503044eab480462e01d106b20c5845e",
+        "6aaa42e730600d761ff02981a6a1b58317993e0b488acc7cd230fe0a608e2d39",
+        "8fdc9d762beb9584b52835d90c2e6522fcac641e0ac8c7d9c8136a9273dec42e",
+        "f04fb9c8139e0d62b8e5d3572c785b2712caeabdf08dee4b54b279433682a61b"
+      ],
+      "source": "Unedited Playwright recording"
+    }
+  ]
+}

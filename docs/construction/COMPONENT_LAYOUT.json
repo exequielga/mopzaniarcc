@@ -1,0 +1,402 @@
+[
+  {
+    "id": "foundation-0",
+    "stage": 1,
+    "at": 650,
+    "x": 730,
+    "y": 915,
+    "width": 118,
+    "dependencies": [],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "foundation-1",
+    "stage": 1,
+    "at": 860,
+    "x": 1030,
+    "y": 915,
+    "width": 118,
+    "dependencies": [],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "foundation-2",
+    "stage": 1,
+    "at": 1070,
+    "x": 1330,
+    "y": 915,
+    "width": 118,
+    "dependencies": [],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "foundation-3",
+    "stage": 1,
+    "at": 1280,
+    "x": 1630,
+    "y": 915,
+    "width": 118,
+    "dependencies": [],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pier-0",
+    "stage": 2,
+    "at": 1700,
+    "x": 730,
+    "y": 894,
+    "width": 104,
+    "dependencies": [
+      "foundation-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pier-1",
+    "stage": 2,
+    "at": 1940,
+    "x": 1030,
+    "y": 894,
+    "width": 104,
+    "dependencies": [
+      "foundation-1"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pier-2",
+    "stage": 2,
+    "at": 2180,
+    "x": 1330,
+    "y": 894,
+    "width": 104,
+    "dependencies": [
+      "foundation-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pier-3",
+    "stage": 2,
+    "at": 2420,
+    "x": 1630,
+    "y": 894,
+    "width": 104,
+    "dependencies": [
+      "foundation-3"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "girder-0",
+    "stage": 3,
+    "at": 3000,
+    "x": 880,
+    "y": 704.8633879781421,
+    "width": 320,
+    "dependencies": [
+      "pier-0",
+      "pier-1"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "girder-1",
+    "stage": 3,
+    "at": 3310,
+    "x": 1180,
+    "y": 704.8633879781421,
+    "width": 320,
+    "dependencies": [
+      "pier-1",
+      "pier-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "girder-2",
+    "stage": 3,
+    "at": 3620,
+    "x": 1480,
+    "y": 704.8633879781421,
+    "width": 320,
+    "dependencies": [
+      "pier-2",
+      "pier-3"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "deck-0",
+    "stage": 4,
+    "at": 4300,
+    "x": 880,
+    "y": 660.664324746292,
+    "width": 324,
+    "dependencies": [
+      "girder-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "deck-1",
+    "stage": 4,
+    "at": 4560,
+    "x": 1180,
+    "y": 660.664324746292,
+    "width": 324,
+    "dependencies": [
+      "girder-1"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "deck-2",
+    "stage": 4,
+    "at": 4820,
+    "x": 1480,
+    "y": 660.664324746292,
+    "width": 324,
+    "dependencies": [
+      "girder-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pavement-0",
+    "stage": 5,
+    "at": 5400,
+    "x": 880,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "deck-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pavement-1",
+    "stage": 5,
+    "at": 5540,
+    "x": 1180,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "deck-1"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "pavement-2",
+    "stage": 5,
+    "at": 5680,
+    "x": 1480,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "deck-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "rail-0",
+    "stage": 5,
+    "at": 5930,
+    "x": 880,
+    "y": 620.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "rail-1",
+    "stage": 5,
+    "at": 6100,
+    "x": 1180,
+    "y": 620.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-1"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "rail-2",
+    "stage": 5,
+    "at": 6270,
+    "x": 1480,
+    "y": 620.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "abutment-left",
+    "stage": 2,
+    "at": 2700,
+    "x": 700,
+    "y": 910,
+    "width": 120,
+    "dependencies": [
+      "foundation-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "abutment-right",
+    "stage": 2,
+    "at": 2860,
+    "x": 1660,
+    "y": 910,
+    "width": 120,
+    "dependencies": [
+      "foundation-3"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "road-sign",
+    "stage": 6,
+    "at": 6700,
+    "x": 1675,
+    "y": 623.5172659227626,
+    "width": 48,
+    "dependencies": [
+      "pavement-2"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "approach-0",
+    "stage": 5,
+    "at": 6400,
+    "x": 130,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "approach-1",
+    "stage": 5,
+    "at": 6460,
+    "x": 430,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "approach-2",
+    "stage": 5,
+    "at": 6520,
+    "x": 580,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  },
+  {
+    "id": "approach-3",
+    "stage": 5,
+    "at": 6580,
+    "x": 1810,
+    "y": 629.5172659227626,
+    "width": 320,
+    "dependencies": [
+      "pavement-0"
+    ],
+    "pivot": {
+      "x": 0.5,
+      "y": 1
+    }
+  }
+]

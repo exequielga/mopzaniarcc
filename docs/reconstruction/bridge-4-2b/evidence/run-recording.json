@@ -1,0 +1,6305 @@
+{
+  "scenario": "run",
+  "method": "Continuous real-time Playwright browser video + contemporaneous actual WebAudio output. Stream copy mux only, no cuts, no speed edits, no reconstructed audio.",
+  "syncLimit": "Aligned to first visible VAMOS frame in original recording by pixel matching the actual UI asset; approximately one video frame plus user-wait callback latency, not hardware/sample timecode.",
+  "videoStartAt": 1795980500749,
+  "audioOffsetSeconds": 3.1509999999999883,
+  "events": [
+    {
+      "name": "voluntary-audio",
+      "at": 1795980503586
+    },
+    {
+      "name": "playing",
+      "at": 1795980509409
+    }
+  ],
+  "samples": [
+    {
+      "at": 1795980509434,
+      "elapsed": 0,
+      "state": "PLAYING",
+      "player": {
+        "x": 960,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-01",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 5,
+        "basket": {
+          "x": 957.5,
+          "y": 943,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          122,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509518,
+      "elapsed": 83.60000002384186,
+      "state": "PLAYING",
+      "player": {
+        "x": 985.3019280116388,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-01",
+        "animation": "run-start",
+        "clip": "start",
+        "starts": 6,
+        "basket": {
+          "x": 986.8019280116387,
+          "y": 937.5,
+          "width": 65,
+          "height": 13
+        },
+        "visibleBounds": [
+          129,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509600,
+      "elapsed": 166.70000004768372,
+      "state": "PLAYING",
+      "player": {
+        "x": 1049.259392045868,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-03",
+        "animation": "run-start",
+        "clip": "start",
+        "starts": 6,
+        "basket": {
+          "x": 1050.759392045868,
+          "y": 938.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          122,
+          126,
+          243,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509686,
+      "elapsed": 250.20000004768372,
+      "state": "PLAYING",
+      "player": {
+        "x": 1141.5187520506747,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-05",
+        "animation": "run-start",
+        "clip": "start",
+        "starts": 6,
+        "basket": {
+          "x": 1143.5187520506747,
+          "y": 934,
+          "width": 58,
+          "height": 12
+        },
+        "visibleBounds": [
+          99,
+          129,
+          244,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509776,
+      "elapsed": 351,
+      "state": "PLAYING",
+      "player": {
+        "x": 1254.4147519972694,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-03",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 7,
+        "basket": {
+          "x": 1268.9147519972694,
+          "y": 937,
+          "width": 57,
+          "height": 14
+        },
+        "visibleBounds": [
+          113,
+          124,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509872,
+      "elapsed": 450.10000002384186,
+      "state": "PLAYING",
+      "player": {
+        "x": 1365.4067520239723,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-08",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 7,
+        "basket": {
+          "x": 1379.4067520239723,
+          "y": 928.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          114,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980509952,
+      "elapsed": 517,
+      "state": "PLAYING",
+      "player": {
+        "x": 1440.3347519972694,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 7,
+        "basket": {
+          "x": 1454.3347519972694,
+          "y": 927.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980510030,
+      "elapsed": 600.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 1533.8547519972697,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-03",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 7,
+        "basket": {
+          "x": 1548.3547519972697,
+          "y": 937,
+          "width": 57,
+          "height": 14
+        },
+        "visibleBounds": [
+          113,
+          124,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980510110,
+      "elapsed": 683.3999999761581,
+      "state": "PLAYING",
+      "player": {
+        "x": 1626.7027519705669,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-07",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 7,
+        "basket": {
+          "x": 1635.7027519705669,
+          "y": 928,
+          "width": 66,
+          "height": 14
+        },
+        "visibleBounds": [
+          120,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980510194,
+      "elapsed": 766.8999999761581,
+      "state": "PLAYING",
+      "player": {
+        "x": 1710,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-06",
+        "animation": "run-stop",
+        "clip": "stop",
+        "starts": 8,
+        "basket": {
+          "x": 1712,
+          "y": 935,
+          "width": 60,
+          "height": 12
+        },
+        "visibleBounds": [
+          92,
+          128,
+          246,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980510288,
+      "elapsed": 850.2000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 1710,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-08",
+        "animation": "run-stop",
+        "clip": "stop",
+        "starts": 8,
+        "basket": {
+          "x": 1719.5,
+          "y": 932,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          132,
+          120,
+          245,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 56.66413879394531
+    },
+    {
+      "at": 1795980510376,
+      "elapsed": 950.2000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 1710,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-10",
+        "animation": "run-stop",
+        "clip": "stop",
+        "starts": 8,
+        "basket": {
+          "x": 1712,
+          "y": 929.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          133,
+          112,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980510456,
+      "elapsed": 1033.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 1710,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-00",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 9,
+        "basket": {
+          "x": 1709.5,
+          "y": 943,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          122,
+          124,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980510893,
+      "elapsed": 1466.8999999761581,
+      "state": "PLAYING",
+      "player": {
+        "x": 1710,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-03",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 9,
+        "basket": {
+          "x": 1707.5,
+          "y": 943.5,
+          "width": 79,
+          "height": 15
+        },
+        "visibleBounds": [
+          122,
+          124,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980510971,
+      "elapsed": 1550.2999999523163,
+      "state": "PLAYING",
+      "player": {
+        "x": 1684.7986160117853,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 10,
+        "basket": {
+          "x": 1694.2986160117853,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980511054,
+      "elapsed": 1617,
+      "state": "PLAYING",
+      "player": {
+        "x": 1636.6096399793626,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 10,
+        "basket": {
+          "x": 1622.6096399793626,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980511138,
+      "elapsed": 1706.3999999761581,
+      "state": "PLAYING",
+      "player": {
+        "x": 1540.5771680030173,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1521.0771680030173,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980511220,
+      "elapsed": 1783.6000000238419,
+      "state": "PLAYING",
+      "player": {
+        "x": 1454.1131679496111,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-03",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1431.6131679496111,
+          "y": 941.5,
+          "width": 63,
+          "height": 13
+        },
+        "visibleBounds": [
+          106,
+          117,
+          255,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980511302,
+      "elapsed": 1866.8999999761581,
+      "state": "PLAYING",
+      "player": {
+        "x": 1360.8171680030166,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-07",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1338.3171680030166,
+          "y": 940,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          107,
+          117,
+          256,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 57.498104095458984
+    },
+    {
+      "at": 1795980511389,
+      "elapsed": 1950.6000000238419,
+      "state": "PLAYING",
+      "player": {
+        "x": 1267.0731679496107,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-11",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1247.5731679496107,
+          "y": 943.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          108,
+          121,
+          255,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511479,
+      "elapsed": 2050.2999999523163,
+      "state": "PLAYING",
+      "player": {
+        "x": 1155.409168029719,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1135.409168029719,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511570,
+      "elapsed": 2133.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 1062.2251679763133,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-08",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 1041.7251679763133,
+          "y": 924,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          102,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511649,
+      "elapsed": 2217.7000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 967.9211679229076,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 948.4211679229074,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511726,
+      "elapsed": 2300.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 875.6331679496107,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 855.6331679496107,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511806,
+      "elapsed": 2383.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 782.1131679496108,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-08",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 761.6131679496108,
+          "y": 924,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          102,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511898,
+      "elapsed": 2467.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 688.1451679763138,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 668.6451679763138,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980511986,
+      "elapsed": 2550.2999999523163,
+      "state": "PLAYING",
+      "player": {
+        "x": 595.4091680297198,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 575.4091680297198,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.12357807159424
+    },
+    {
+      "at": 1795980512435,
+      "elapsed": 3000.2000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 423.50933598252647,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-left-transitions-11",
+        "animation": "run-stop",
+        "clip": "stop-left",
+        "starts": 12,
+        "basket": {
+          "x": 419.0093359825264,
+          "y": 937,
+          "width": 77,
+          "height": 14
+        },
+        "visibleBounds": [
+          122,
+          124,
+          246,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512516,
+      "elapsed": 3083.7000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 448.60301598452924,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-16",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 13,
+        "basket": {
+          "x": 426.6030159845293,
+          "y": 933.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512596,
+      "elapsed": 3167.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 512.802519961662,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 13,
+        "basket": {
+          "x": 522.302519961662,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512686,
+      "elapsed": 3250.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 604.9422799060532,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-00",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 613.9422799060532,
+          "y": 927.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          105,
+          115,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512768,
+      "elapsed": 3333.7000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 698.2382799861618,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-04",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 711.7382799861618,
+          "y": 933,
+          "width": 59,
+          "height": 14
+        },
+        "visibleBounds": [
+          109,
+          121,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512853,
+      "elapsed": 3417.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 791.6462799594589,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-08",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 805.6462799594589,
+          "y": 928.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          114,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980512935,
+      "elapsed": 3500.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 884.9422799060529,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-00",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 893.942279906053,
+          "y": 927.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          105,
+          115,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980513014,
+      "elapsed": 3583.7999999523163,
+      "state": "PLAYING",
+      "player": {
+        "x": 978.35027987935,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-04",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 991.85027987935,
+          "y": 933,
+          "width": 59,
+          "height": 14
+        },
+        "visibleBounds": [
+          109,
+          121,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980513106,
+      "elapsed": 3666.7000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 1071.1982799861612,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-08",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 1085.1982799861612,
+          "y": 928.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          114,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980513197,
+      "elapsed": 3766.7000000476837,
+      "state": "PLAYING",
+      "player": {
+        "x": 1183.1982799861614,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-01",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 1197.1982799861614,
+          "y": 925.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          120,
+          112,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980513278,
+      "elapsed": 3850.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1277.166279959459,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-05",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 1290.666279959459,
+          "y": 928,
+          "width": 59,
+          "height": 14
+        },
+        "visibleBounds": [
+          114,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 58.84268355369568
+    },
+    {
+      "at": 1795980513361,
+      "elapsed": 3933.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 1370.0142799327566,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-09",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 1384.0142799327566,
+          "y": 927.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          120,
+          114,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980513457,
+      "elapsed": 4033.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1482.12627995946,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-02",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 14,
+        "basket": {
+          "x": 1491.12627995946,
+          "y": 925.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          114,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980513904,
+      "elapsed": 4483.700000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 1652.3908239487234,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-12",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 16,
+        "basket": {
+          "x": 1661.8908239487234,
+          "y": 931,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          126,
+          110,
+          251,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980513990,
+      "elapsed": 4566.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 1619.461127957604,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-14",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 16,
+        "basket": {
+          "x": 1620.961127957604,
+          "y": 934.5,
+          "width": 77,
+          "height": 13
+        },
+        "visibleBounds": [
+          127,
+          120,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980514069,
+      "elapsed": 4633.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 1565.264775957617,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-16",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 16,
+        "basket": {
+          "x": 1543.264775957617,
+          "y": 933.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980514154,
+      "elapsed": 4717.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1472.863975904211,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 1453.363975904211,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980514233,
+      "elapsed": 4800.200000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 1379.7919758775079,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 1359.7919758775079,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980514314,
+      "elapsed": 4883.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1286.3839759042105,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-08",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 1265.8839759042105,
+          "y": 924,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          102,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.13201266527176
+    },
+    {
+      "at": 1795980514394,
+      "elapsed": 4966.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 1193.0879759576158,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 1173.5879759576158,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514478,
+      "elapsed": 5050.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1099.9039759042098,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 1079.9039759042098,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514572,
+      "elapsed": 5150.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 987.9039759042099,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-09",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 965.4039759042098,
+          "y": 921.5,
+          "width": 61,
+          "height": 13
+        },
+        "visibleBounds": [
+          108,
+          100,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514651,
+      "elapsed": 5217.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 912.5279759576159,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 893.027975957616,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514737,
+      "elapsed": 5300.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 819.567975957616,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 799.567975957616,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514824,
+      "elapsed": 5400.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 707.9039759042106,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-09",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 685.4039759042106,
+          "y": 921.5,
+          "width": 61,
+          "height": 13
+        },
+        "visibleBounds": [
+          108,
+          100,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514902,
+      "elapsed": 5467.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 632.5279759576166,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 613.0279759576166,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980514985,
+      "elapsed": 5550.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 539.5679759576168,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 17,
+        "basket": {
+          "x": 519.5679759576168,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.34900949895382
+    },
+    {
+      "at": 1795980515422,
+      "elapsed": 6000.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 369.4750238757286,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 18,
+        "basket": {
+          "x": 363.97502387572854,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515505,
+      "elapsed": 6083.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 402.57172783642955,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 18,
+        "basket": {
+          "x": 397.07172783642955,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515589,
+      "elapsed": 6166.799999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 474.0424077780743,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 18,
+        "basket": {
+          "x": 468.5424077780742,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515674,
+      "elapsed": 6250.299999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 567.5624077780742,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-02",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 576.5624077780742,
+          "y": 925.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          114,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515757,
+      "elapsed": 6333.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 661.1944078047768,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-06",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 670.6944078047768,
+          "y": 928,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          121,
+          116,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515839,
+      "elapsed": 6417,
+      "state": "PLAYING",
+      "player": {
+        "x": 754.2664078314795,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-10",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 763.7664078314795,
+          "y": 928.5,
+          "width": 67,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          116,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980515924,
+      "elapsed": 6500.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 847.7864078314793,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-02",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 856.7864078314792,
+          "y": 925.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          114,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980516009,
+      "elapsed": 6583.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 941.1944078047761,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-06",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 950.6944078047761,
+          "y": 928,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          121,
+          116,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980516104,
+      "elapsed": 6666.799999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 1034.042407778073,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-10",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 1043.542407778073,
+          "y": 928.5,
+          "width": 67,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          116,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980516194,
+      "elapsed": 6767.200000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 1146.490407884885,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-03",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 1160.990407884885,
+          "y": 937,
+          "width": 57,
+          "height": 14
+        },
+        "visibleBounds": [
+          113,
+          124,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980516277,
+      "elapsed": 6850.200000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 1239.4504078848852,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-07",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 1248.4504078848852,
+          "y": 928,
+          "width": 66,
+          "height": 14
+        },
+        "visibleBounds": [
+          120,
+          115,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.511757124215364
+    },
+    {
+      "at": 1795980516360,
+      "elapsed": 6933.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1332.8584078581828,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 1346.8584078581828,
+          "y": 927.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980516444,
+      "elapsed": 7017.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1426.378407858183,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-03",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 19,
+        "basket": {
+          "x": 1440.878407858183,
+          "y": 937,
+          "width": 57,
+          "height": 14
+        },
+        "visibleBounds": [
+          113,
+          124,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980516876,
+      "elapsed": 7450.399999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 1598.2834237791312,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-10",
+        "animation": "run-stop",
+        "clip": "stop",
+        "starts": 20,
+        "basket": {
+          "x": 1600.2834237791312,
+          "y": 929.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          133,
+          112,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980516957,
+      "elapsed": 7533.5,
+      "state": "PLAYING",
+      "player": {
+        "x": 1573.2302237671722,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 21,
+        "basket": {
+          "x": 1582.7302237671722,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980517043,
+      "elapsed": 7616.799999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 1509.3136158018915,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-16",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 21,
+        "basket": {
+          "x": 1487.3136158018915,
+          "y": 933.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980517127,
+      "elapsed": 7700.299999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 1417.0093038072262,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 1397.5093038072262,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980517210,
+      "elapsed": 7783.600000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 1323.713303727117,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 1303.713303727117,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980517291,
+      "elapsed": 7867,
+      "state": "PLAYING",
+      "player": {
+        "x": 1230.3053037538193,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-08",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 1209.8053037538193,
+          "y": 924,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          102,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.88381784316152
+    },
+    {
+      "at": 1795980517374,
+      "elapsed": 7950.299999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 1137.0093038072246,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 1117.5093038072246,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517470,
+      "elapsed": 8033.700000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 1043.6013037004125,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 1023.6013037004125,
+          "y": 921.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517551,
+      "elapsed": 8117.100000023842,
+      "state": "PLAYING",
+      "player": {
+        "x": 950.1933037271153,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-08",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 929.6933037271153,
+          "y": 924,
+          "width": 57,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          102,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517638,
+      "elapsed": 8216.700000047684,
+      "state": "PLAYING",
+      "player": {
+        "x": 838.6413037004127,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-01",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 22,
+        "basket": {
+          "x": 818.6413037004127,
+          "y": 923,
+          "width": 58,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          98,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517726,
+      "elapsed": 8300.299999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 745.0093038072243,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 23,
+        "basket": {
+          "x": 742.5093038072243,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517806,
+      "elapsed": 8383.799999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 651.4893038072246,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 23,
+        "basket": {
+          "x": 645.9893038072246,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517890,
+      "elapsed": 8466.899999976158,
+      "state": "PLAYING",
+      "player": {
+        "x": 558.4173037805219,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 23,
+        "basket": {
+          "x": 552.9173037805219,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    },
+    {
+      "at": 1795980517973,
+      "elapsed": 8533.799999952316,
+      "state": "PLAYING",
+      "player": {
+        "x": 483.48930380722487,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 23,
+        "basket": {
+          "x": 477.9893038072248,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "score": 0,
+      "power": null,
+      "fps": 59.91286338237114
+    }
+  ],
+  "final": {
+    "shadow": {
+      "x": 311.50595972791547,
+      "y": 1020
+    },
+    "missionId": "MISSION_BRIDGE",
+    "difficulty": "constructor",
+    "fallElapsed": 9583.600000023842,
+    "power": null,
+    "powerUpsUsed": [],
+    "protectedHits": 0,
+    "roundEvents": [],
+    "world": {
+      "environment": "bridge",
+      "layers": 8,
+      "components": 27
+    },
+    "textureCount": 81,
+    "estimatedTextureBytes": 383141944,
+    "sceneObjects": 112,
+    "activeObjects": 4,
+    "state": "playing",
+    "missionState": "PLAYING",
+    "history": [
+      "MENU",
+      "MISSION_INTRO",
+      "COUNTDOWN",
+      "PLAYING"
+    ],
+    "constructionCount": 0,
+    "constructionElapsed": 0,
+    "components": [
+      {
+        "id": "foundation-0",
+        "stage": 1,
+        "at": 650,
+        "x": 481.875,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-1",
+        "stage": 1,
+        "at": 860,
+        "x": 700.625,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-2",
+        "stage": 1,
+        "at": 1070,
+        "x": 919.375,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-3",
+        "stage": 1,
+        "at": 1280,
+        "x": 1138.125,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-0",
+        "stage": 2,
+        "at": 1700,
+        "x": 481.875,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-1",
+        "stage": 2,
+        "at": 1940,
+        "x": 700.625,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-2",
+        "stage": 2,
+        "at": 2180,
+        "x": 919.375,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-3",
+        "stage": 2,
+        "at": 2420,
+        "x": 1138.125,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-0",
+        "stage": 3,
+        "at": 3000,
+        "x": 591.25,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-0",
+          "pier-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-1",
+        "stage": 3,
+        "at": 3310,
+        "x": 810,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-1",
+          "pier-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-2",
+        "stage": 3,
+        "at": 3620,
+        "x": 1028.75,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-2",
+          "pier-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-0",
+        "stage": 4,
+        "at": 4300,
+        "x": 591.25,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-1",
+        "stage": 4,
+        "at": 4560,
+        "x": 810,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-2",
+        "stage": 4,
+        "at": 4820,
+        "x": 1028.75,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-0",
+        "stage": 5,
+        "at": 5400,
+        "x": 591.25,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-1",
+        "stage": 5,
+        "at": 5540,
+        "x": 810,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-2",
+        "stage": 5,
+        "at": 5680,
+        "x": 1028.75,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-0",
+        "stage": 5,
+        "at": 5930,
+        "x": 591.25,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-1",
+        "stage": 5,
+        "at": 6100,
+        "x": 810,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-2",
+        "stage": 5,
+        "at": 6270,
+        "x": 1028.75,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-left",
+        "stage": 2,
+        "at": 2700,
+        "x": 460,
+        "y": 749.0625,
+        "width": 87.5,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-right",
+        "stage": 2,
+        "at": 2860,
+        "x": 1160,
+        "y": 749.0625,
+        "width": 87.5,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "road-sign",
+        "stage": 6,
+        "at": 6700,
+        "x": 1170.9375,
+        "y": 540.1688397353477,
+        "width": 35,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-0",
+        "stage": 5,
+        "at": 6400,
+        "x": 44.375,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-1",
+        "stage": 5,
+        "at": 6460,
+        "x": 263.125,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-2",
+        "stage": 5,
+        "at": 6520,
+        "x": 372.5,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-3",
+        "stage": 5,
+        "at": 6580,
+        "x": 1269.375,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    ],
+    "seed": 42,
+    "elapsed": 9583.600000023842,
+    "remaining": 50416.39999997616,
+    "x": 311.50595972791547,
+    "velocity": 0,
+    "score": 0,
+    "maxCombo": 0,
+    "streak": 0,
+    "multiplier": 1,
+    "requirements": {
+      "profesionales": 0,
+      "experiencia": 0,
+      "recursos": 0,
+      "documentos": 0
+    },
+    "complete": false,
+    "animation": "idle",
+    "frame": "hero-idle-04",
+    "basket": {
+      "x": 309.50595972791547,
+      "y": 944,
+      "width": 74,
+      "height": 14
+    },
+    "collected": 0,
+    "collections": [],
+    "items": [
+      {
+        "id": 5,
+        "kind": "lata",
+        "x": 960,
+        "y": 880.1378094936539,
+        "arrivalAt": 9848.170482947706
+      },
+      {
+        "id": 6,
+        "kind": "banana",
+        "x": 1200,
+        "y": 665.0528953216501,
+        "arrivalAt": 10785.495077521598
+      },
+      {
+        "id": 7,
+        "kind": "estrella",
+        "x": 960,
+        "y": 446.244683023659,
+        "arrivalAt": 11718.757932185672
+      },
+      {
+        "id": 8,
+        "kind": "documentos",
+        "x": 1200,
+        "y": 223.76956569195858,
+        "arrivalAt": 12647.976647812868
+      }
+    ],
+    "poolSize": 28,
+    "listeners": 1,
+    "bridgeStage": 0,
+    "fps": 59.93464753677836,
+    "player": {
+      "x": 311.50595972791547,
+      "y": 1039,
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "originX": 0.5,
+      "originY": 1,
+      "displayWidth": 384,
+      "displayHeight": 384,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frame": "hero-idle-04",
+      "animation": "idle",
+      "clip": "idle",
+      "starts": 24,
+      "basket": {
+        "x": 309.50595972791547,
+        "y": 944,
+        "width": 74,
+        "height": 14
+      },
+      "visibleBounds": [
+        122,
+        124,
+        248,
+        366
+      ],
+      "prepared": false,
+      "art": "bridge42b-whole-entity"
+    },
+    "requirementsCompletedAt": null,
+    "contacts": [],
+    "worldState": {
+      "objects": [
+        {
+          "path": "0",
+          "type": "Image",
+          "x": 960,
+          "y": 540,
+          "scaleX": 1.1483253588516746,
+          "scaleY": 1.1477151965993624,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "1",
+          "type": "Sprite",
+          "x": 130,
+          "y": 791,
+          "scaleX": 0.1953125,
+          "scaleY": 0.1953125,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-06"
+        },
+        {
+          "path": "2",
+          "type": "Sprite",
+          "x": 430,
+          "y": 710,
+          "scaleX": 0.22916666666666666,
+          "scaleY": 0.22916666666666666,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-06"
+        },
+        {
+          "path": "3",
+          "type": "Sprite",
+          "x": 744,
+          "y": 645,
+          "scaleX": 0.16666666666666666,
+          "scaleY": 0.16666666666666666,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-06"
+        },
+        {
+          "path": "4",
+          "type": "Sprite",
+          "x": 970,
+          "y": 594,
+          "scaleX": 0.125,
+          "scaleY": 0.125,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-06"
+        },
+        {
+          "path": "5",
+          "type": "Image",
+          "x": 481.875,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "6",
+          "type": "Image",
+          "x": 700.625,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "7",
+          "type": "Image",
+          "x": 919.375,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "8",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "9",
+          "type": "Image",
+          "x": 481.875,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "10",
+          "type": "Image",
+          "x": 700.625,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "11",
+          "type": "Image",
+          "x": 919.375,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "12",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "13",
+          "type": "Image",
+          "x": 591.25,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "14",
+          "type": "Image",
+          "x": 810,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "15",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "16",
+          "type": "Image",
+          "x": 591.25,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "17",
+          "type": "Image",
+          "x": 810,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "18",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "19",
+          "type": "Image",
+          "x": 591.25,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "20",
+          "type": "Image",
+          "x": 810,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "21",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "22",
+          "type": "Image",
+          "x": 591.25,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "23",
+          "type": "Image",
+          "x": 810,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "24",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "25",
+          "type": "Image",
+          "x": 460,
+          "y": 550.9375,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "abutment"
+        },
+        {
+          "path": "26",
+          "type": "Image",
+          "x": 1160,
+          "y": 550.9375,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "abutment"
+        },
+        {
+          "path": "27",
+          "type": "Image",
+          "x": 1170.9375,
+          "y": 759.8311602646523,
+          "scaleX": 0.15486725663716813,
+          "scaleY": 0.15486725663716813,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "sign"
+        },
+        {
+          "path": "28",
+          "type": "Image",
+          "x": 44.375,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "29",
+          "type": "Image",
+          "x": 263.125,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "30",
+          "type": "Image",
+          "x": 372.5,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "31",
+          "type": "Image",
+          "x": 1269.375,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "32",
+          "type": "Image",
+          "x": 481.875,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "33",
+          "type": "Image",
+          "x": 700.625,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "34",
+          "type": "Image",
+          "x": 919.375,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "35",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "36",
+          "type": "Image",
+          "x": 481.875,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "37",
+          "type": "Image",
+          "x": 700.625,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "38",
+          "type": "Image",
+          "x": 919.375,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "39",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "40",
+          "type": "Image",
+          "x": 591.25,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "41",
+          "type": "Image",
+          "x": 810,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "42",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "43",
+          "type": "Image",
+          "x": 591.25,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "44",
+          "type": "Image",
+          "x": 810,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "45",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "46",
+          "type": "Image",
+          "x": 591.25,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "47",
+          "type": "Image",
+          "x": 810,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "48",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "49",
+          "type": "Image",
+          "x": 591.25,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "50",
+          "type": "Image",
+          "x": 810,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "51",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "52",
+          "type": "Image",
+          "x": 460,
+          "y": 749.0625,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "abutment"
+        },
+        {
+          "path": "53",
+          "type": "Image",
+          "x": 1160,
+          "y": 749.0625,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "abutment"
+        },
+        {
+          "path": "54",
+          "type": "Image",
+          "x": 1170.9375,
+          "y": 540.1688397353477,
+          "scaleX": 0.15486725663716813,
+          "scaleY": 0.15486725663716813,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "sign"
+        },
+        {
+          "path": "55",
+          "type": "Image",
+          "x": 44.375,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "56",
+          "type": "Image",
+          "x": 263.125,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "57",
+          "type": "Image",
+          "x": 372.5,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "58",
+          "type": "Image",
+          "x": 1269.375,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "59",
+          "type": "Sprite",
+          "x": 1589.3667753019636,
+          "y": 550,
+          "scaleX": 0.478515625,
+          "scaleY": 0.478515625,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "truck-01"
+        },
+        {
+          "path": "60",
+          "type": "Sprite",
+          "x": 1675,
+          "y": 710,
+          "scaleX": 0.673828125,
+          "scaleY": 0.673828125,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "excavator-11"
+        },
+        {
+          "path": "61",
+          "type": "Image",
+          "x": 1300,
+          "y": 771,
+          "scaleX": 0.2265625,
+          "scaleY": 0.043046875000000005,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "62",
+          "type": "Image",
+          "x": 1395,
+          "y": 778,
+          "scaleX": 0.2265625,
+          "scaleY": 0.043046875000000005,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "63",
+          "type": "Sprite",
+          "x": 1300,
+          "y": 780,
+          "scaleX": 0.4635416666666667,
+          "scaleY": 0.4635416666666667,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "workers-03"
+        },
+        {
+          "path": "64",
+          "type": "Sprite",
+          "x": 1395,
+          "y": 787,
+          "scaleX": 0.4635416666666667,
+          "scaleY": 0.4635416666666667,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "workers-10"
+        },
+        {
+          "path": "65",
+          "type": "Sprite",
+          "x": 1202.3911904783477,
+          "y": 783,
+          "scaleX": 0.4296875,
+          "scaleY": 0.4296875,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "worker-walk-00"
+        },
+        {
+          "path": "66",
+          "type": "Image",
+          "x": 311.50595972791547,
+          "y": 1020,
+          "scaleX": 0.3541666666666667,
+          "scaleY": 0.06729166666666667,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "67",
+          "type": "Sprite",
+          "x": 311.50595972791547,
+          "y": 1039,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "hero-idle-04"
+        },
+        {
+          "path": "68",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "objects-15"
+        },
+        {
+          "path": "68.particles",
+          "particles": []
+        },
+        {
+          "path": "69",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "dust-0"
+        },
+        {
+          "path": "69.particles",
+          "particles": []
+        },
+        {
+          "path": "70",
+          "type": "Image",
+          "x": 960,
+          "y": 880.1378094936539,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-06"
+        },
+        {
+          "path": "71",
+          "type": "Image",
+          "x": 1200,
+          "y": 665.0528953216501,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-04"
+        },
+        {
+          "path": "72",
+          "type": "Image",
+          "x": 960,
+          "y": 446.244683023659,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-10"
+        },
+        {
+          "path": "73",
+          "type": "Image",
+          "x": 1200,
+          "y": 223.76956569195858,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-03"
+        },
+        {
+          "path": "74",
+          "type": "Image",
+          "x": 720,
+          "y": 1080.2548654318427,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-02"
+        },
+        {
+          "path": "75",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "76",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "77",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "78",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "79",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "80",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "81",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "82",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "83",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "84",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "85",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "86",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "87",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "88",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "89",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "90",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "91",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "92",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "93",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "94",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "95",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "96",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "97",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "98",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 0.4296875,
+          "scaleY": 0.4296875,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-14"
+        },
+        {
+          "path": "99",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "objects-14"
+        },
+        {
+          "path": "99.particles",
+          "particles": []
+        },
+        {
+          "path": "100",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "101",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "102",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "103",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "104",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "105",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "106",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "107",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "108",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "109",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "110",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "111",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        }
+      ],
+      "sceneTime": 18169.1,
+      "tweens": []
+    },
+    "audio": {
+      "paused": false,
+      "sounds": [
+        {
+          "key": "bridge42-music",
+          "playing": true,
+          "paused": false,
+          "seek": 14.090666666666667
+        },
+        {
+          "key": "sfx-water",
+          "playing": true,
+          "paused": false,
+          "seek": 2.0906666666666673
+        }
+      ]
+    },
+    "timing": {
+      "intro": 0,
+      "countdown": 0,
+      "lastNow": 18169.5,
+      "now": 18172.899999976158,
+      "phaseElapsed": 0
+    }
+  },
+  "audio": {
+    "startedAt": 1795980503590,
+    "samples": [
+      {
+        "at": 1795980509412,
+        "rms": 0.06289190912119601,
+        "peak": 0.2176327407360077,
+        "context": "running"
+      },
+      {
+        "at": 1795980509501,
+        "rms": 0.016337851162843607,
+        "peak": 0.04673014581203461,
+        "context": "running"
+      },
+      {
+        "at": 1795980509583,
+        "rms": 0.02390808264695091,
+        "peak": 0.08165592700242996,
+        "context": "running"
+      },
+      {
+        "at": 1795980509668,
+        "rms": 0.008725054078286332,
+        "peak": 0.031236864626407623,
+        "context": "running"
+      },
+      {
+        "at": 1795980509759,
+        "rms": 0.05355928473032545,
+        "peak": 0.11081939190626144,
+        "context": "running"
+      },
+      {
+        "at": 1795980509852,
+        "rms": 0.04344030261473179,
+        "peak": 0.08946094661951065,
+        "context": "running"
+      },
+      {
+        "at": 1795980509934,
+        "rms": 0.03256965829287059,
+        "peak": 0.14721561968326569,
+        "context": "running"
+      },
+      {
+        "at": 1795980510014,
+        "rms": 0.02333020554614971,
+        "peak": 0.08550753444433212,
+        "context": "running"
+      },
+      {
+        "at": 1795980510093,
+        "rms": 0.027353878584175245,
+        "peak": 0.08198973536491394,
+        "context": "running"
+      },
+      {
+        "at": 1795980510176,
+        "rms": 0.05549402972722863,
+        "peak": 0.13415783643722534,
+        "context": "running"
+      },
+      {
+        "at": 1795980510270,
+        "rms": 0.027156526115170377,
+        "peak": 0.07305862754583359,
+        "context": "running"
+      },
+      {
+        "at": 1795980510356,
+        "rms": 0.046697935539894556,
+        "peak": 0.1548951268196106,
+        "context": "running"
+      },
+      {
+        "at": 1795980510442,
+        "rms": 0.035732470959416375,
+        "peak": 0.08710262179374695,
+        "context": "running"
+      },
+      {
+        "at": 1795980510877,
+        "rms": 0.0342500117607794,
+        "peak": 0.10024971514940262,
+        "context": "running"
+      },
+      {
+        "at": 1795980510955,
+        "rms": 0.028592968325834692,
+        "peak": 0.09017224609851837,
+        "context": "running"
+      },
+      {
+        "at": 1795980511036,
+        "rms": 0.03572289305143829,
+        "peak": 0.14403843879699707,
+        "context": "running"
+      },
+      {
+        "at": 1795980511121,
+        "rms": 0.02833271992947621,
+        "peak": 0.14180773496627808,
+        "context": "running"
+      },
+      {
+        "at": 1795980511204,
+        "rms": 0.03258053926440164,
+        "peak": 0.07689978927373886,
+        "context": "running"
+      },
+      {
+        "at": 1795980511283,
+        "rms": 0.04000756917508795,
+        "peak": 0.10465314239263535,
+        "context": "running"
+      },
+      {
+        "at": 1795980511370,
+        "rms": 0.060732477141362255,
+        "peak": 0.14423860609531403,
+        "context": "running"
+      },
+      {
+        "at": 1795980511462,
+        "rms": 0.027910050690828695,
+        "peak": 0.09466885775327682,
+        "context": "running"
+      },
+      {
+        "at": 1795980511553,
+        "rms": 0.05129149676081059,
+        "peak": 0.18200816214084625,
+        "context": "running"
+      },
+      {
+        "at": 1795980511634,
+        "rms": 0.01748738784180547,
+        "peak": 0.04981888830661774,
+        "context": "running"
+      },
+      {
+        "at": 1795980511711,
+        "rms": 0.01666478565546395,
+        "peak": 0.04666212201118469,
+        "context": "running"
+      },
+      {
+        "at": 1795980511788,
+        "rms": 0.05796711516507644,
+        "peak": 0.1360822468996048,
+        "context": "running"
+      },
+      {
+        "at": 1795980511880,
+        "rms": 0.032308394185395044,
+        "peak": 0.06645633280277252,
+        "context": "running"
+      },
+      {
+        "at": 1795980511970,
+        "rms": 0.04006827792996163,
+        "peak": 0.15198226273059845,
+        "context": "running"
+      },
+      {
+        "at": 1795980512420,
+        "rms": 0.025202915894874316,
+        "peak": 0.08949904143810272,
+        "context": "running"
+      },
+      {
+        "at": 1795980512501,
+        "rms": 0.016784704169642995,
+        "peak": 0.044479772448539734,
+        "context": "running"
+      },
+      {
+        "at": 1795980512579,
+        "rms": 0.0502730163481777,
+        "peak": 0.11247819662094116,
+        "context": "running"
+      },
+      {
+        "at": 1795980512670,
+        "rms": 0.035689900243740066,
+        "peak": 0.10152823477983475,
+        "context": "running"
+      },
+      {
+        "at": 1795980512750,
+        "rms": 0.045675083598823246,
+        "peak": 0.19067302346229553,
+        "context": "running"
+      },
+      {
+        "at": 1795980512835,
+        "rms": 0.016002941323736565,
+        "peak": 0.050605177879333496,
+        "context": "running"
+      },
+      {
+        "at": 1795980512916,
+        "rms": 0.007762366073013233,
+        "peak": 0.026370951905846596,
+        "context": "running"
+      },
+      {
+        "at": 1795980512997,
+        "rms": 0.05109551578017185,
+        "peak": 0.12662933766841888,
+        "context": "running"
+      },
+      {
+        "at": 1795980513088,
+        "rms": 0.023997804347202133,
+        "peak": 0.06081821396946907,
+        "context": "running"
+      },
+      {
+        "at": 1795980513179,
+        "rms": 0.032089999581106844,
+        "peak": 0.09637025743722916,
+        "context": "running"
+      },
+      {
+        "at": 1795980513259,
+        "rms": 0.018761261285479485,
+        "peak": 0.057212911546230316,
+        "context": "running"
+      },
+      {
+        "at": 1795980513342,
+        "rms": 0.03799257606692291,
+        "peak": 0.11772367358207703,
+        "context": "running"
+      },
+      {
+        "at": 1795980513438,
+        "rms": 0.03903989594535602,
+        "peak": 0.08790699392557144,
+        "context": "running"
+      },
+      {
+        "at": 1795980513889,
+        "rms": 0.018049310857086245,
+        "peak": 0.04801411181688309,
+        "context": "running"
+      },
+      {
+        "at": 1795980513974,
+        "rms": 0.03262103834601698,
+        "peak": 0.1183156967163086,
+        "context": "running"
+      },
+      {
+        "at": 1795980514053,
+        "rms": 0.02017998456337923,
+        "peak": 0.0705144926905632,
+        "context": "running"
+      },
+      {
+        "at": 1795980514136,
+        "rms": 0.0258592001665017,
+        "peak": 0.10803504288196564,
+        "context": "running"
+      },
+      {
+        "at": 1795980514218,
+        "rms": 0.04407794695216515,
+        "peak": 0.08917426317930222,
+        "context": "running"
+      },
+      {
+        "at": 1795980514298,
+        "rms": 0.013514029630640271,
+        "peak": 0.036727357655763626,
+        "context": "running"
+      },
+      {
+        "at": 1795980514378,
+        "rms": 0.027861073522589486,
+        "peak": 0.11687389761209488,
+        "context": "running"
+      },
+      {
+        "at": 1795980514460,
+        "rms": 0.01905668812401449,
+        "peak": 0.07379916310310364,
+        "context": "running"
+      },
+      {
+        "at": 1795980514555,
+        "rms": 0.04427079242155134,
+        "peak": 0.10803718119859695,
+        "context": "running"
+      },
+      {
+        "at": 1795980514634,
+        "rms": 0.0453890207779477,
+        "peak": 0.0978621244430542,
+        "context": "running"
+      },
+      {
+        "at": 1795980514720,
+        "rms": 0.027558843036436898,
+        "peak": 0.145509272813797,
+        "context": "running"
+      },
+      {
+        "at": 1795980514805,
+        "rms": 0.027123914313103896,
+        "peak": 0.0733223408460617,
+        "context": "running"
+      },
+      {
+        "at": 1795980514886,
+        "rms": 0.013609668936270506,
+        "peak": 0.0342460535466671,
+        "context": "running"
+      },
+      {
+        "at": 1795980514969,
+        "rms": 0.05392815335591852,
+        "peak": 0.1441897600889206,
+        "context": "running"
+      },
+      {
+        "at": 1795980515407,
+        "rms": 0.060028665046110916,
+        "peak": 0.12208209186792374,
+        "context": "running"
+      },
+      {
+        "at": 1795980515489,
+        "rms": 0.025288646888605618,
+        "peak": 0.06212799623608589,
+        "context": "running"
+      },
+      {
+        "at": 1795980515570,
+        "rms": 0.04552243286463601,
+        "peak": 0.14386317133903503,
+        "context": "running"
+      },
+      {
+        "at": 1795980515658,
+        "rms": 0.01829886476246404,
+        "peak": 0.05973700433969498,
+        "context": "running"
+      },
+      {
+        "at": 1795980515742,
+        "rms": 0.047003354888621805,
+        "peak": 0.15596966445446014,
+        "context": "running"
+      },
+      {
+        "at": 1795980515820,
+        "rms": 0.06297064862284633,
+        "peak": 0.12303686141967773,
+        "context": "running"
+      },
+      {
+        "at": 1795980515904,
+        "rms": 0.03258057922958108,
+        "peak": 0.06974144279956818,
+        "context": "running"
+      },
+      {
+        "at": 1795980515992,
+        "rms": 0.021053905384618748,
+        "peak": 0.0835629403591156,
+        "context": "running"
+      },
+      {
+        "at": 1795980516085,
+        "rms": 0.008468426848943106,
+        "peak": 0.028064876794815063,
+        "context": "running"
+      },
+      {
+        "at": 1795980516173,
+        "rms": 0.05668913356041128,
+        "peak": 0.11977163702249527,
+        "context": "running"
+      },
+      {
+        "at": 1795980516260,
+        "rms": 0.03430507600635374,
+        "peak": 0.08509744703769684,
+        "context": "running"
+      },
+      {
+        "at": 1795980516344,
+        "rms": 0.051152238528673254,
+        "peak": 0.18831327557563782,
+        "context": "running"
+      },
+      {
+        "at": 1795980516429,
+        "rms": 0.040414217699658105,
+        "peak": 0.09002821892499924,
+        "context": "running"
+      },
+      {
+        "at": 1795980516860,
+        "rms": 0.021854532124568185,
+        "peak": 0.07710675150156021,
+        "context": "running"
+      },
+      {
+        "at": 1795980516941,
+        "rms": 0.037368570575197796,
+        "peak": 0.11819177120923996,
+        "context": "running"
+      },
+      {
+        "at": 1795980517022,
+        "rms": 0.04701948646525161,
+        "peak": 0.12314516305923462,
+        "context": "running"
+      },
+      {
+        "at": 1795980517108,
+        "rms": 0.016247126152672382,
+        "peak": 0.048600099980831146,
+        "context": "running"
+      },
+      {
+        "at": 1795980517195,
+        "rms": 0.03151243363528419,
+        "peak": 0.09485092014074326,
+        "context": "running"
+      },
+      {
+        "at": 1795980517276,
+        "rms": 0.028188540581592425,
+        "peak": 0.12373821437358856,
+        "context": "running"
+      },
+      {
+        "at": 1795980517354,
+        "rms": 0.03475383669276025,
+        "peak": 0.10226604342460632,
+        "context": "running"
+      },
+      {
+        "at": 1795980517454,
+        "rms": 0.0427866578254076,
+        "peak": 0.1383720338344574,
+        "context": "running"
+      },
+      {
+        "at": 1795980517535,
+        "rms": 0.03434412282938884,
+        "peak": 0.14080694317817688,
+        "context": "running"
+      },
+      {
+        "at": 1795980517620,
+        "rms": 0.03905898656809289,
+        "peak": 0.14285562932491302,
+        "context": "running"
+      },
+      {
+        "at": 1795980517711,
+        "rms": 0.023464821148451165,
+        "peak": 0.0781434178352356,
+        "context": "running"
+      },
+      {
+        "at": 1795980517791,
+        "rms": 0.06019184811379448,
+        "peak": 0.13123860955238342,
+        "context": "running"
+      },
+      {
+        "at": 1795980517872,
+        "rms": 0.02280037928441227,
+        "peak": 0.06337352097034454,
+        "context": "running"
+      },
+      {
+        "at": 1795980517955,
+        "rms": 0.04087252431697986,
+        "peak": 0.152756467461586,
+        "context": "running"
+      }
+    ],
+    "mime": "audio/webm;codecs=opus",
+    "bytes": 239655
+  },
+  "errors": [],
+  "muxStatus": 0,
+  "muxLog": "[libvpx @ 0000020210821f00] v1.14.1\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/run-silent-original.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:00:18.68, start: 0.000000, bitrate: 1388 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:18.680000000\r\n[aist#1:0/opus @ 0000020213480780] Guessed Channel Layout: stereo\r\nInput #1, matroska,webm, from 'docs/reconstruction/bridge-4-2b/evidence/run-direct-audio.webm':\r\n  Metadata:\r\n    encoder         : Chrome\r\n  Duration: N/A, start: 0.000000, bitrate: N/A\r\n  Stream #1:0(eng): Audio: opus, 48000 Hz, stereo (default)\r\nStream mapping:\r\n  Stream #0:0 -> #0:0 (copy)\r\n  Stream #1:0 -> #0:1 (copy)\r\nOutput #0, webm, to 'docs/reconstruction/bridge-4-2b/evidence/run-with-audio.webm':\r\n  Metadata:\r\n    encoder         : Lavf61.1.100\r\n  Stream #0:0: Video: vp8, yuv420p(tv, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:00:18.680000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\nPress [q] to stop, [?] for help\r\n[out#0/webm @ 0000020213480940] video:3162KiB audio:232KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.166704%\r\nsize=    3400KiB time=00:00:18.68 bitrate=1491.0kbits/s speed=3.11e+03x    \r\n",
+  "initialWallClockAudioOffsetSeconds": 2.841,
+  "videoPlayingStartSeconds": 8.969999999999988,
+  "sync": {
+    "name": "run",
+    "videoPlayingStartSeconds": 8.969999999999988,
+    "oldAudioOffsetSeconds": 2.841,
+    "audioOffsetSeconds": 3.1509999999999883,
+    "markerError": 13.712773722627738,
+    "bestMatch": {
+      "error": 12.732481751824817,
+      "time": 9.379999999999994
+    },
+    "referencePixels": 2740
+  }
+}

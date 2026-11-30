@@ -1,0 +1,6165 @@
+{
+  "seed": 42,
+  "method": "Real-time mouse input, no score/clock/object injection; skilled automated collector, not a human pilot",
+  "realDurationMs": 80391,
+  "requirementsCompletedAt": 36754.60000002384,
+  "final": {
+    "shadow": {
+      "x": 430,
+      "y": 1020
+    },
+    "missionId": "MISSION_BRIDGE",
+    "difficulty": "constructor",
+    "fallElapsed": 60000,
+    "power": null,
+    "powerUpsUsed": [
+      "power-shield",
+      "power-magnet"
+    ],
+    "protectedHits": 0,
+    "roundEvents": [
+      "requirement-rush",
+      "final-rush"
+    ],
+    "world": {
+      "environment": "bridge",
+      "layers": 8,
+      "components": 27
+    },
+    "textureCount": 81,
+    "estimatedTextureBytes": 383141944,
+    "sceneObjects": 112,
+    "activeObjects": 0,
+    "state": "finished",
+    "missionState": "RESULTS",
+    "history": [
+      "MENU",
+      "MISSION_INTRO",
+      "COUNTDOWN",
+      "PLAYING",
+      "PAUSED",
+      "PLAYING",
+      "ROUND_FINISHED",
+      "REQUIREMENT_VALIDATION",
+      "REGISTRATION_APPROVED",
+      "SIMULATED_AWARD",
+      "CONSTRUCTION",
+      "VICTORY",
+      "RESULTS"
+    ],
+    "result": {
+      "missionId": "MISSION_BRIDGE",
+      "score": 7000,
+      "maxCombo": 12,
+      "catches": 20,
+      "mistakes": 2,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "targets": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "durationMs": 60000,
+      "seed": 42,
+      "powerUpsUsed": [
+        "power-shield",
+        "power-magnet"
+      ],
+      "protectedHits": 0,
+      "events": [
+        "requirement-rush",
+        "final-rush"
+      ]
+    },
+    "constructionCount": 1,
+    "constructionElapsed": 7500,
+    "components": [
+      {
+        "id": "foundation-0",
+        "stage": 1,
+        "at": 650,
+        "x": 481.875,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-1",
+        "stage": 1,
+        "at": 860,
+        "x": 700.625,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-2",
+        "stage": 1,
+        "at": 1070,
+        "x": 919.375,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "foundation-3",
+        "stage": 1,
+        "at": 1280,
+        "x": 1138.125,
+        "y": 752.7083333333334,
+        "width": 86.04166666666666,
+        "dependencies": [],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-0",
+        "stage": 2,
+        "at": 1700,
+        "x": 481.875,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-1",
+        "stage": 2,
+        "at": 1940,
+        "x": 700.625,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-2",
+        "stage": 2,
+        "at": 2180,
+        "x": 919.375,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pier-3",
+        "stage": 2,
+        "at": 2420,
+        "x": 1138.125,
+        "y": 737.3958333333334,
+        "width": 75.83333333333333,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-0",
+        "stage": 3,
+        "at": 3000,
+        "x": 591.25,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-0",
+          "pier-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-1",
+        "stage": 3,
+        "at": 3310,
+        "x": 810,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-1",
+          "pier-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "girder-2",
+        "stage": 3,
+        "at": 3620,
+        "x": 1028.75,
+        "y": 599.4837204007285,
+        "width": 233.33333333333331,
+        "dependencies": [
+          "pier-2",
+          "pier-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-0",
+        "stage": 4,
+        "at": 4300,
+        "x": 591.25,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-1",
+        "stage": 4,
+        "at": 4560,
+        "x": 810,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "deck-2",
+        "stage": 4,
+        "at": 4820,
+        "x": 1028.75,
+        "y": 567.2552367941712,
+        "width": 236.25000000000003,
+        "dependencies": [
+          "girder-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-0",
+        "stage": 5,
+        "at": 5400,
+        "x": 591.25,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-1",
+        "stage": 5,
+        "at": 5540,
+        "x": 810,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "pavement-2",
+        "stage": 5,
+        "at": 5680,
+        "x": 1028.75,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "deck-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-0",
+        "stage": 5,
+        "at": 5930,
+        "x": 591.25,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-1",
+        "stage": 5,
+        "at": 6100,
+        "x": 810,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-1"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "rail-2",
+        "stage": 5,
+        "at": 6270,
+        "x": 1028.75,
+        "y": 537.9813397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-left",
+        "stage": 2,
+        "at": 2700,
+        "x": 460,
+        "y": 749.0625,
+        "width": 87.5,
+        "dependencies": [
+          "foundation-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "abutment-right",
+        "stage": 2,
+        "at": 2860,
+        "x": 1160,
+        "y": 749.0625,
+        "width": 87.5,
+        "dependencies": [
+          "foundation-3"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "road-sign",
+        "stage": 6,
+        "at": 6700,
+        "x": 1170.9375,
+        "y": 540.1688397353477,
+        "width": 35,
+        "dependencies": [
+          "pavement-2"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-0",
+        "stage": 5,
+        "at": 6400,
+        "x": 44.375,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-1",
+        "stage": 5,
+        "at": 6460,
+        "x": 263.125,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-2",
+        "stage": 5,
+        "at": 6520,
+        "x": 372.5,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      },
+      {
+        "id": "approach-3",
+        "stage": 5,
+        "at": 6580,
+        "x": 1269.375,
+        "y": 544.5438397353477,
+        "width": 233.33333333333334,
+        "dependencies": [
+          "pavement-0"
+        ],
+        "pivot": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    ],
+    "seed": 42,
+    "elapsed": 60000,
+    "remaining": 0,
+    "x": 1445,
+    "velocity": 0,
+    "score": 7000,
+    "maxCombo": 12,
+    "streak": 4,
+    "multiplier": 2,
+    "requirements": {
+      "profesionales": 3,
+      "experiencia": 3,
+      "recursos": 3,
+      "documentos": 3
+    },
+    "complete": true,
+    "animation": "record-celebration",
+    "frame": "hero-celebrate-00",
+    "basket": {
+      "x": 427.5,
+      "y": 956,
+      "width": 79,
+      "height": 12
+    },
+    "collected": 33,
+    "collections": [
+      {
+        "id": 0,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 100
+      },
+      {
+        "id": 2,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 200
+      },
+      {
+        "id": 4,
+        "kind": "recursos",
+        "points": 200,
+        "score": 400
+      },
+      {
+        "id": 7,
+        "kind": "estrella",
+        "points": 300,
+        "score": 700
+      },
+      {
+        "id": 8,
+        "kind": "documentos",
+        "points": 200,
+        "score": 900
+      },
+      {
+        "id": 9,
+        "kind": "banana",
+        "points": -50,
+        "score": 850
+      },
+      {
+        "id": 12,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 950
+      },
+      {
+        "id": 13,
+        "kind": "experiencia",
+        "points": 100,
+        "score": 1050
+      },
+      {
+        "id": 16,
+        "kind": "recursos",
+        "points": 200,
+        "score": 1250
+      },
+      {
+        "id": 17,
+        "kind": "estrella",
+        "points": 300,
+        "score": 1550
+      },
+      {
+        "id": 18,
+        "kind": "power-shield",
+        "points": 0,
+        "score": 1550
+      },
+      {
+        "id": 20,
+        "kind": "documentos",
+        "points": 200,
+        "score": 1750
+      },
+      {
+        "id": 22,
+        "kind": "estrella",
+        "points": 300,
+        "score": 2050
+      },
+      {
+        "id": 24,
+        "kind": "profesionales",
+        "points": 200,
+        "score": 2250
+      },
+      {
+        "id": 27,
+        "kind": "estrella",
+        "points": 300,
+        "score": 2550
+      },
+      {
+        "id": 28,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 2850
+      },
+      {
+        "id": 31,
+        "kind": "experiencia",
+        "points": 300,
+        "score": 3150
+      },
+      {
+        "id": 32,
+        "kind": "recursos",
+        "points": 300,
+        "score": 3450
+      },
+      {
+        "id": 33,
+        "kind": "power-magnet",
+        "points": 0,
+        "score": 3450
+      },
+      {
+        "id": 36,
+        "kind": "documentos",
+        "points": 300,
+        "score": 3750
+      },
+      {
+        "id": 37,
+        "kind": "estrella",
+        "points": 300,
+        "score": 4050
+      },
+      {
+        "id": 40,
+        "kind": "profesionales",
+        "points": 400,
+        "score": 4450
+      },
+      {
+        "id": 42,
+        "kind": "estrella",
+        "points": 300,
+        "score": 4750
+      },
+      {
+        "id": 44,
+        "kind": "experiencia",
+        "points": 400,
+        "score": 5150
+      },
+      {
+        "id": 47,
+        "kind": "estrella",
+        "points": 300,
+        "score": 5450
+      },
+      {
+        "id": 48,
+        "kind": "recursos",
+        "points": 400,
+        "score": 5850
+      },
+      {
+        "id": 50,
+        "kind": "lata",
+        "points": -50,
+        "score": 5800
+      },
+      {
+        "id": 52,
+        "kind": "documentos",
+        "points": 100,
+        "score": 5900
+      },
+      {
+        "id": 56,
+        "kind": "profesionales",
+        "points": 100,
+        "score": 6000
+      },
+      {
+        "id": 57,
+        "kind": "estrella",
+        "points": 300,
+        "score": 6300
+      },
+      {
+        "id": 60,
+        "kind": "experiencia",
+        "points": 200,
+        "score": 6500
+      },
+      {
+        "id": 62,
+        "kind": "estrella",
+        "points": 300,
+        "score": 6800
+      },
+      {
+        "id": 64,
+        "kind": "recursos",
+        "points": 200,
+        "score": 7000
+      }
+    ],
+    "items": [],
+    "poolSize": 28,
+    "listeners": 1,
+    "bridgeStage": 6,
+    "fps": 60.17100722981195,
+    "player": {
+      "x": 430,
+      "y": 1039,
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "originX": 0.5,
+      "originY": 1,
+      "displayWidth": 384,
+      "displayHeight": 384,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frame": "hero-celebrate-00",
+      "animation": "record-celebration",
+      "clip": "celebrate",
+      "starts": 401,
+      "basket": {
+        "x": 427.5,
+        "y": 956,
+        "width": 79,
+        "height": 12
+      },
+      "visibleBounds": [
+        126,
+        147,
+        245,
+        365
+      ],
+      "prepared": false,
+      "art": "bridge42b-whole-entity"
+    },
+    "requirementsCompletedAt": 36754.60000002384,
+    "contacts": [
+      {
+        "id": 0,
+        "kind": "profesionales",
+        "x": 720,
+        "y": 890.9360799898147,
+        "basket": {
+          "x": 719.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 2,
+        "kind": "experiencia",
+        "x": 480,
+        "y": 890.1699188243696,
+        "basket": {
+          "x": 479.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 4,
+        "kind": "recursos",
+        "x": 720,
+        "y": 890.0661947642685,
+        "basket": {
+          "x": 717.5198777036742,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 7,
+        "kind": "estrella",
+        "x": 960,
+        "y": 890.2678486440783,
+        "basket": {
+          "x": 959.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 8,
+        "kind": "documentos",
+        "x": 1200,
+        "y": 890.8524727655914,
+        "basket": {
+          "x": 1199.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 9,
+        "kind": "banana",
+        "x": 1440,
+        "y": 900.1848846683279,
+        "basket": {
+          "x": 1487.2576799563985,
+          "y": 933,
+          "width": 59,
+          "height": 14
+        },
+        "frame": "hero-run-right-04"
+      },
+      {
+        "id": 12,
+        "kind": "profesionales",
+        "x": 1680,
+        "y": 890.3292000554819,
+        "basket": {
+          "x": 1679.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 13,
+        "kind": "experiencia",
+        "x": 1440,
+        "y": 891.812312142289,
+        "basket": {
+          "x": 1441.5884137297153,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 16,
+        "kind": "recursos",
+        "x": 1680,
+        "y": 889.2081878889829,
+        "basket": {
+          "x": 1679.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 17,
+        "kind": "estrella",
+        "x": 1680,
+        "y": 890.365379915764,
+        "basket": {
+          "x": 1663.9145436031397,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 18,
+        "kind": "power-shield",
+        "x": 1680,
+        "y": 889.252331312133,
+        "basket": {
+          "x": 1679.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 20,
+        "kind": "documentos",
+        "x": 1680,
+        "y": 891.4743775015181,
+        "basket": {
+          "x": 1677.7175923243906,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 22,
+        "kind": "estrella",
+        "x": 1440,
+        "y": 890.6592276666171,
+        "basket": {
+          "x": 1445.988628938793,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 24,
+        "kind": "profesionales",
+        "x": 1440,
+        "y": 892.3160836857886,
+        "basket": {
+          "x": 1439.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 27,
+        "kind": "estrella",
+        "x": 1440,
+        "y": 892.5989717183696,
+        "basket": {
+          "x": 1439.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 28,
+        "kind": "experiencia",
+        "x": 1200,
+        "y": 891.7301095593855,
+        "basket": {
+          "x": 1203.2469339301488,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 31,
+        "kind": "experiencia",
+        "x": 1680,
+        "y": 890.4935371776177,
+        "basket": {
+          "x": 1677.9456962293211,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 32,
+        "kind": "recursos",
+        "x": 1680,
+        "y": 888.9358249916512,
+        "basket": {
+          "x": 1671.3771177148383,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 33,
+        "kind": "power-magnet",
+        "x": 1680,
+        "y": 893.3037656872211,
+        "basket": {
+          "x": 1682.9227463667794,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 36,
+        "kind": "documentos",
+        "x": 1682.3232566647146,
+        "y": 892.3452577042407,
+        "basket": {
+          "x": 1679.1019375586038,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 37,
+        "kind": "estrella",
+        "x": 1440,
+        "y": 893.1917418923973,
+        "basket": {
+          "x": 1439.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 40,
+        "kind": "profesionales",
+        "x": 1200,
+        "y": 890.5059295291054,
+        "basket": {
+          "x": 1199.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 42,
+        "kind": "estrella",
+        "x": 1200,
+        "y": 892.9606383909125,
+        "basket": {
+          "x": 1199.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 44,
+        "kind": "experiencia",
+        "x": 1440,
+        "y": 889.3726345835336,
+        "basket": {
+          "x": 1434.8850419590563,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 47,
+        "kind": "estrella",
+        "x": 1440,
+        "y": 889.0748192771302,
+        "basket": {
+          "x": 1440.31845834658,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 48,
+        "kind": "recursos",
+        "x": 1440,
+        "y": 891.6190973581638,
+        "basket": {
+          "x": 1455.27733049745,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 50,
+        "kind": "lata",
+        "x": 1680,
+        "y": 893.843890074954,
+        "basket": {
+          "x": 1679.2368183725953,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 52,
+        "kind": "documentos",
+        "x": 1680,
+        "y": 891.5266711998792,
+        "basket": {
+          "x": 1702.795196283355,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 56,
+        "kind": "profesionales",
+        "x": 1440,
+        "y": 888.9615257286856,
+        "basket": {
+          "x": 1449.1509490617807,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 57,
+        "kind": "estrella",
+        "x": 1680,
+        "y": 894.2474874696424,
+        "basket": {
+          "x": 1697.116243627394,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 60,
+        "kind": "experiencia",
+        "x": 1680,
+        "y": 892.9811516477546,
+        "basket": {
+          "x": 1679.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 62,
+        "kind": "estrella",
+        "x": 1680,
+        "y": 890.3536521251807,
+        "basket": {
+          "x": 1680.5091378093334,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      },
+      {
+        "id": 64,
+        "kind": "recursos",
+        "x": 1440,
+        "y": 891.9425441623374,
+        "basket": {
+          "x": 1424.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "frame": "hero-catch-03"
+      }
+    ],
+    "worldState": {
+      "objects": [
+        {
+          "path": "0",
+          "type": "Image",
+          "x": 960,
+          "y": 540,
+          "scaleX": 1.1483253588516746,
+          "scaleY": 1.1477151965993624,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "1",
+          "type": "Sprite",
+          "x": 130,
+          "y": 791,
+          "scaleX": 0.1953125,
+          "scaleY": 0.1953125,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-05"
+        },
+        {
+          "path": "2",
+          "type": "Sprite",
+          "x": 430,
+          "y": 710,
+          "scaleX": 0.22916666666666666,
+          "scaleY": 0.22916666666666666,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-05"
+        },
+        {
+          "path": "3",
+          "type": "Sprite",
+          "x": 744,
+          "y": 645,
+          "scaleX": 0.16666666666666666,
+          "scaleY": 0.16666666666666666,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-05"
+        },
+        {
+          "path": "4",
+          "type": "Sprite",
+          "x": 970,
+          "y": 594,
+          "scaleX": 0.125,
+          "scaleY": 0.125,
+          "rotation": 0,
+          "alpha": 0.28,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "environment-05"
+        },
+        {
+          "path": "5",
+          "type": "Image",
+          "x": 481.875,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "6",
+          "type": "Image",
+          "x": 700.625,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "7",
+          "type": "Image",
+          "x": 919.375,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "8",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 547.2916666666666,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "foundation"
+        },
+        {
+          "path": "9",
+          "type": "Image",
+          "x": 481.875,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "10",
+          "type": "Image",
+          "x": 700.625,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "11",
+          "type": "Image",
+          "x": 919.375,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "12",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 562.6041666666666,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pier"
+        },
+        {
+          "path": "13",
+          "type": "Image",
+          "x": 591.25,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "14",
+          "type": "Image",
+          "x": 810,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "15",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 700.5162795992715,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "girder"
+        },
+        {
+          "path": "16",
+          "type": "Image",
+          "x": 591.25,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "17",
+          "type": "Image",
+          "x": 810,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "18",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 732.7447632058288,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "deck"
+        },
+        {
+          "path": "19",
+          "type": "Image",
+          "x": 591.25,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "20",
+          "type": "Image",
+          "x": 810,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "21",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "22",
+          "type": "Image",
+          "x": 591.25,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "23",
+          "type": "Image",
+          "x": 810,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "24",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 762.0186602646523,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "rail"
+        },
+        {
+          "path": "25",
+          "type": "Image",
+          "x": 460,
+          "y": 550.9375,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "abutment"
+        },
+        {
+          "path": "26",
+          "type": "Image",
+          "x": 1160,
+          "y": 550.9375,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "abutment"
+        },
+        {
+          "path": "27",
+          "type": "Image",
+          "x": 1170.9375,
+          "y": 759.8311602646523,
+          "scaleX": 0.15486725663716813,
+          "scaleY": 0.15486725663716813,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "sign"
+        },
+        {
+          "path": "28",
+          "type": "Image",
+          "x": 44.375,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "29",
+          "type": "Image",
+          "x": 263.125,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "30",
+          "type": "Image",
+          "x": 372.5,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "31",
+          "type": "Image",
+          "x": 1269.375,
+          "y": 755.4561602646523,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 0.13,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0,
+          "frame": "pavement"
+        },
+        {
+          "path": "32",
+          "type": "Image",
+          "x": 481.875,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "33",
+          "type": "Image",
+          "x": 700.625,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "34",
+          "type": "Image",
+          "x": 919.375,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "35",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 752.7083333333334,
+          "scaleX": 0.21782700421940926,
+          "scaleY": 0.21782700421940926,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "foundation"
+        },
+        {
+          "path": "36",
+          "type": "Image",
+          "x": 481.875,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "37",
+          "type": "Image",
+          "x": 700.625,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "38",
+          "type": "Image",
+          "x": 919.375,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "39",
+          "type": "Image",
+          "x": 1138.125,
+          "y": 737.3958333333334,
+          "scaleX": 0.4143897996357013,
+          "scaleY": 0.4143897996357013,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pier"
+        },
+        {
+          "path": "40",
+          "type": "Image",
+          "x": 591.25,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "41",
+          "type": "Image",
+          "x": 810,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "42",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 599.4837204007285,
+          "scaleX": 0.5464480874316939,
+          "scaleY": 0.5464480874316939,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "girder"
+        },
+        {
+          "path": "43",
+          "type": "Image",
+          "x": 591.25,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "44",
+          "type": "Image",
+          "x": 810,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "45",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 567.2552367941712,
+          "scaleX": 0.5790441176470589,
+          "scaleY": 0.5790441176470589,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "deck"
+        },
+        {
+          "path": "46",
+          "type": "Image",
+          "x": 591.25,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "47",
+          "type": "Image",
+          "x": 810,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "48",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "49",
+          "type": "Image",
+          "x": 591.25,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "50",
+          "type": "Image",
+          "x": 810,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "51",
+          "type": "Image",
+          "x": 1028.75,
+          "y": 537.9813397353477,
+          "scaleX": 0.5582137161084529,
+          "scaleY": 0.5582137161084529,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "rail"
+        },
+        {
+          "path": "52",
+          "type": "Image",
+          "x": 460,
+          "y": 749.0625,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "abutment"
+        },
+        {
+          "path": "53",
+          "type": "Image",
+          "x": 1160,
+          "y": 749.0625,
+          "scaleX": 0.214987714987715,
+          "scaleY": 0.214987714987715,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "abutment"
+        },
+        {
+          "path": "54",
+          "type": "Image",
+          "x": 1170.9375,
+          "y": 540.1688397353477,
+          "scaleX": 0.15486725663716813,
+          "scaleY": 0.15486725663716813,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "sign"
+        },
+        {
+          "path": "55",
+          "type": "Image",
+          "x": 44.375,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "56",
+          "type": "Image",
+          "x": 263.125,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "57",
+          "type": "Image",
+          "x": 372.5,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "58",
+          "type": "Image",
+          "x": 1269.375,
+          "y": 544.5438397353477,
+          "scaleX": 0.5952380952380952,
+          "scaleY": 0.5952380952380952,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "pavement"
+        },
+        {
+          "path": "59",
+          "type": "Sprite",
+          "x": 1473.9827006243663,
+          "y": 550,
+          "scaleX": 0.478515625,
+          "scaleY": 0.478515625,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "truck-00"
+        },
+        {
+          "path": "60",
+          "type": "Sprite",
+          "x": 1675,
+          "y": 710,
+          "scaleX": 0.673828125,
+          "scaleY": 0.673828125,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "excavator-11"
+        },
+        {
+          "path": "61",
+          "type": "Image",
+          "x": 1300,
+          "y": 771,
+          "scaleX": 0.2265625,
+          "scaleY": 0.043046875000000005,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "62",
+          "type": "Image",
+          "x": 1395,
+          "y": 778,
+          "scaleX": 0.2265625,
+          "scaleY": 0.043046875000000005,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "63",
+          "type": "Sprite",
+          "x": 1300,
+          "y": 780,
+          "scaleX": 0.4635416666666667,
+          "scaleY": 0.4635416666666667,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "workers-03"
+        },
+        {
+          "path": "64",
+          "type": "Sprite",
+          "x": 1395,
+          "y": 787,
+          "scaleX": 0.4635416666666667,
+          "scaleY": 0.4635416666666667,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "workers-07"
+        },
+        {
+          "path": "65",
+          "type": "Sprite",
+          "x": 1183.771190477269,
+          "y": 783,
+          "scaleX": 0.4296875,
+          "scaleY": 0.4296875,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "worker-walk-04"
+        },
+        {
+          "path": "66",
+          "type": "Image",
+          "x": 430,
+          "y": 1020,
+          "scaleX": 0.3541666666666667,
+          "scaleY": 0.06729166666666667,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "67",
+          "type": "Sprite",
+          "x": 430,
+          "y": 1039,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 1,
+          "frame": "hero-celebrate-00"
+        },
+        {
+          "path": "68",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "objects-15"
+        },
+        {
+          "path": "68.particles",
+          "particles": []
+        },
+        {
+          "path": "69",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "dust-0"
+        },
+        {
+          "path": "69.particles",
+          "particles": [
+            {
+              "x": 420.98438162985434,
+              "y": 836.6201329415283,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1199.3613056171441,
+              "y": 705.0703415202057,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 593.3388453160312,
+              "y": 908.6661362411468,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 970.5761961210395,
+              "y": 811.604056783945,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1138.518556725607,
+              "y": 680.780677790794,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1006.2686911486645,
+              "y": 543.6448254817824,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 809.8322187181743,
+              "y": 727.0225661436249,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1332.924685705957,
+              "y": 723.8909578766692,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 809.7985988959242,
+              "y": 532.4159242934361,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1005.4057723767576,
+              "y": 640.4539216493764,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 967.0715172838693,
+              "y": 854.493288666066,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1260.6475086184082,
+              "y": 736.612965708595,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1247.5269736723626,
+              "y": 673.1810692396682,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1091.6732214021924,
+              "y": 914.7067807582278,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 782.2466941457736,
+              "y": 632.4647234397701,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1169.3459988904967,
+              "y": 722.1394245608413,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 516.0299506775287,
+              "y": 870.4889404615956,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 636.5878947990782,
+              "y": 744.2393846836154,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1143.9549151341355,
+              "y": 703.0141979012399,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 623.6437572462589,
+              "y": 777.5855368208013,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 766.4420926079642,
+              "y": 474.3840544864212,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1199.7463627814172,
+              "y": 554.8296654568212,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 506.59667838662426,
+              "y": 714.9833636633948,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 758.8710532462362,
+              "y": 719.6688839263857,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1218.2451729308762,
+              "y": 652.9169037963394,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 724.1479347309217,
+              "y": 482.25810895212084,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1015.2884992650812,
+              "y": 772.3527586324125,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1120.521280181938,
+              "y": 746.1305309062018,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 515.989821490659,
+              "y": 522.7570393075154,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 643.4693486158666,
+              "y": 753.858931061652,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1574.4876755186622,
+              "y": 669.5368389041025,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1522.1239102806205,
+              "y": 771.5206549293632,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1735.9685421031472,
+              "y": 574.0677813091463,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1510.754555642012,
+              "y": 460.7021582706598,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1340.2968600643035,
+              "y": 738.2622052692806,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1785.881552286623,
+              "y": 521.1372440211987,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1982.0815869987794,
+              "y": 819.9090439121798,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1555.9945947942028,
+              "y": 772.9837360849872,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1568.6491285437196,
+              "y": 785.9619856551499,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1902.438232660898,
+              "y": 797.2224797534334,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1599.9389022532275,
+              "y": 461.61970567973907,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1551.2645656267111,
+              "y": 812.7956687932289,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1890.6154904703062,
+              "y": 830.5199437095288,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1040.5891004645916,
+              "y": 766.1021768890197,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1858.421109867606,
+              "y": 902.7133302739646,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1299.5627062403503,
+              "y": 646.7224097347504,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1734.8378932093058,
+              "y": 838.3787115394355,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1740.3577207088063,
+              "y": 678.3926097433678,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1724.01118413313,
+              "y": 818.9065588528423,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1201.8513329732345,
+              "y": 897.125415524571,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1162.973897596329,
+              "y": 852.1709217393086,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1461.4975159657288,
+              "y": 537.1941689177432,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1742.896516283285,
+              "y": 932.7969367418265,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1266.3124766068672,
+              "y": 894.0573064028985,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1097.9169435357182,
+              "y": 756.988946765832,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1718.380257963116,
+              "y": 902.4565652757663,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1567.778659120463,
+              "y": 598.9333567120801,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1057.978588803009,
+              "y": 774.1203762469122,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 987.5595303783302,
+              "y": 776.1900499843833,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            },
+            {
+              "x": 1682.2008797122364,
+              "y": 594.0394964528008,
+              "life": 248.29000000000204,
+              "scaleX": 0.039057260869565257,
+              "scaleY": 0.039057260869565257,
+              "rotation": 2.3145114746218867,
+              "alpha": 0.10432956521739223
+            }
+          ]
+        },
+        {
+          "path": "70",
+          "type": "Image",
+          "x": 1680,
+          "y": 1085.6622894287916,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-05"
+        },
+        {
+          "path": "71",
+          "type": "Image",
+          "x": 1440,
+          "y": 891.9425441623374,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-02"
+        },
+        {
+          "path": "72",
+          "type": "Image",
+          "x": 1680,
+          "y": 1085.7918672705869,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-04"
+        },
+        {
+          "path": "73",
+          "type": "Image",
+          "x": 1680,
+          "y": 890.3536521251807,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-10"
+        },
+        {
+          "path": "74",
+          "type": "Image",
+          "x": 1200,
+          "y": 1081.5041994637309,
+          "scaleX": 0.609375,
+          "scaleY": 0.609375,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-05"
+        },
+        {
+          "path": "75",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "76",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "77",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "78",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "79",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "80",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "81",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "82",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "83",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "84",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "85",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "86",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "87",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "88",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "89",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "90",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "91",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "92",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "93",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "94",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "95",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "96",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "97",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "estrella"
+        },
+        {
+          "path": "98",
+          "type": "Image",
+          "x": 0,
+          "y": 0,
+          "scaleX": 0.4296875,
+          "scaleY": 0.4296875,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "objects-14"
+        },
+        {
+          "path": "99",
+          "type": "ParticleEmitter",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": true,
+          "frame": "objects-14"
+        },
+        {
+          "path": "99.particles",
+          "particles": []
+        },
+        {
+          "path": "100",
+          "type": "Text",
+          "x": 1180,
+          "y": 495,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 0,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "101",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "102",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "103",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "104",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "105",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "106",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "107",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "108",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "109",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "110",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        },
+        {
+          "path": "111",
+          "type": "Text",
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "alpha": 1,
+          "visible": false,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "__BASE"
+        }
+      ],
+      "sceneTime": 89920,
+      "tweens": [
+        {
+          "elapsed": 43,
+          "totalElapsed": 43,
+          "paused": false
+        }
+      ]
+    },
+    "audio": {
+      "paused": false,
+      "sounds": [
+        {
+          "key": "music-results",
+          "playing": true,
+          "paused": false,
+          "seek": 0.07200000000000273
+        },
+        {
+          "key": "sfx-water",
+          "playing": true,
+          "paused": false,
+          "seek": 2.109333333333325
+        },
+        {
+          "key": "music-victory",
+          "playing": true,
+          "paused": false,
+          "seek": 2.0799999999999983
+        },
+        {
+          "key": "sfx-record",
+          "playing": true,
+          "paused": false,
+          "seek": 0.0799999999999983
+        }
+      ]
+    },
+    "timing": {
+      "intro": 0,
+      "countdown": 0,
+      "lastNow": 89920.39999997616,
+      "now": 89933.80000007153,
+      "phaseElapsed": 64.89999997615814
+    }
+  },
+  "samples": [
+    {
+      "elapsed": 0,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 960,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-01",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 5,
+        "basket": {
+          "x": 957.5,
+          "y": 943,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          122,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 56.0115852355957,
+      "power": null
+    },
+    {
+      "elapsed": 900.1000000238419,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 960,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-08",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 5,
+        "basket": {
+          "x": 957.5,
+          "y": 944.5,
+          "width": 79,
+          "height": 15
+        },
+        "visibleBounds": [
+          122,
+          125,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 57.00868892669678,
+      "power": null
+    },
+    {
+      "elapsed": 1866.8999999761581,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 746.45709595919,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 9,
+        "basket": {
+          "x": 732.45709595919,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 57.75651669502258,
+      "power": null
+    },
+    {
+      "elapsed": 2767,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 719.6978978954864,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-17",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 19,
+        "basket": {
+          "x": 697.1978978954864,
+          "y": 929.5,
+          "width": 57,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          111,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 57.75651669502258,
+      "power": null
+    },
+    {
+      "elapsed": 3683.7000000476837,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 717.8552614044079,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-17",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 27,
+        "basket": {
+          "x": 695.3552614044079,
+          "y": 929.5,
+          "width": 57,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          111,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 58.56738752126694,
+      "power": null
+    },
+    {
+      "elapsed": 4600.399999976158,
+      "score": 0,
+      "requirements": {
+        "profesionales": 0,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 711.1141528018077,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 35,
+        "basket": {
+          "x": 705.6141528018077,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 58.9255406409502,
+      "power": null
+    },
+    {
+      "elapsed": 5516.899999976158,
+      "score": 100,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 555.540057959156,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 38,
+        "basket": {
+          "x": 565.040057959156,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 59.19415548071265,
+      "power": null
+    },
+    {
+      "elapsed": 6433.5,
+      "score": 100,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 0,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 479.73638418140246,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 45,
+        "basket": {
+          "x": 477.2363841814024,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 59.39561661053449,
+      "power": null
+    },
+    {
+      "elapsed": 7367.100000023842,
+      "score": 200,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 723.0148494867691,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 48,
+        "basket": {
+          "x": 732.5148494867691,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 59.54671245790087,
+      "power": null
+    },
+    {
+      "elapsed": 8583.5,
+      "score": 200,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 0,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 734,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 55,
+        "basket": {
+          "x": 728.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 59.66003434342565,
+      "power": null
+    },
+    {
+      "elapsed": 9504.5,
+      "score": 400,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 733.1914853862969,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-06",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 60,
+        "basket": {
+          "x": 710.6914853862969,
+          "y": 921,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          107,
+          98,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.20462006280957,
+      "power": null
+    },
+    {
+      "elapsed": 10420.800000071526,
+      "score": 400,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 944.9141807238368,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 68,
+        "basket": {
+          "x": 930.9141807238368,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.153465047107176,
+      "power": null
+    },
+    {
+      "elapsed": 11387,
+      "score": 400,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 962.0336030771269,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 75,
+        "basket": {
+          "x": 956.5336030771268,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.11509878533038,
+      "power": null
+    },
+    {
+      "elapsed": 12387.200000047684,
+      "score": 700,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 0
+      },
+      "complete": false,
+      "player": {
+        "x": 1205,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 81,
+        "basket": {
+          "x": 1199.5,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.086324088997785,
+      "power": null
+    },
+    {
+      "elapsed": 13354,
+      "score": 900,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1423.0725519237217,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-02",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 85,
+        "basket": {
+          "x": 1432.0725519237217,
+          "y": 925.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          121,
+          114,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.064743066748335,
+      "power": null
+    },
+    {
+      "elapsed": 14338,
+      "score": 850,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1691.7124058122051,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 91,
+        "basket": {
+          "x": 1701.2124058122051,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.29855730006125,
+      "power": null
+    },
+    {
+      "elapsed": 15321.100000023842,
+      "score": 850,
+      "requirements": {
+        "profesionales": 1,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1524.3513884021038,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 95,
+        "basket": {
+          "x": 1533.8513884021038,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.223917975045936,
+      "power": null
+    },
+    {
+      "elapsed": 16304.200000047684,
+      "score": 950,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 1,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1595.8388159769856,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-08",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 100,
+        "basket": {
+          "x": 1592.3388159769856,
+          "y": 943,
+          "width": 69,
+          "height": 10
+        },
+        "visibleBounds": [
+          116,
+          136,
+          245,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.41793848128445,
+      "power": null
+    },
+    {
+      "elapsed": 17204.800000071526,
+      "score": 1050,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1470.2018320474892,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-07",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 106,
+        "basket": {
+          "x": 1467.7018320474892,
+          "y": 944,
+          "width": 69,
+          "height": 12
+        },
+        "visibleBounds": [
+          117,
+          136,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.313453860963335,
+      "power": null
+    },
+    {
+      "elapsed": 18121.300000071526,
+      "score": 1050,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1687.118688038437,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-01",
+        "animation": "run-start",
+        "clip": "start",
+        "starts": 113,
+        "basket": {
+          "x": 1688.618688038437,
+          "y": 937.5,
+          "width": 65,
+          "height": 13
+        },
+        "visibleBounds": [
+          129,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.313453860963335,
+      "power": null
+    },
+    {
+      "elapsed": 19037.200000047684,
+      "score": 1050,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 1,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1446.4305975075663,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 117,
+        "basket": {
+          "x": 1440.9305975075663,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.4850903957225,
+      "power": null
+    },
+    {
+      "elapsed": 19987.5,
+      "score": 1250,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1682,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-10",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 120,
+        "basket": {
+          "x": 1679.5,
+          "y": 948,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          115,
+          136,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.61381779679188,
+      "power": null
+    },
+    {
+      "elapsed": 20920.899999976158,
+      "score": 1550,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1686,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-special-11",
+        "animation": "star-catch",
+        "clip": "special",
+        "starts": 127,
+        "basket": {
+          "x": 1683.5,
+          "y": 950,
+          "width": 69,
+          "height": 12
+        },
+        "visibleBounds": [
+          123,
+          141,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.46036334759391,
+      "power": null
+    },
+    {
+      "elapsed": 22171.5,
+      "score": 1550,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1681,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-02",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 133,
+        "basket": {
+          "x": 1681,
+          "y": 943,
+          "width": 76,
+          "height": 14
+        },
+        "visibleBounds": [
+          123,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.34527251069544,
+      "power": {
+        "id": "power-shield",
+        "remaining": 9353.300000071526
+      }
+    },
+    {
+      "elapsed": 23104.800000071526,
+      "score": 1550,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 1
+      },
+      "complete": false,
+      "player": {
+        "x": 1676.3153581195543,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 144,
+        "basket": {
+          "x": 1673.8153581195543,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.508954383021575,
+      "power": {
+        "id": "power-shield",
+        "remaining": 8420
+      }
+    },
+    {
+      "elapsed": 24038.200000047684,
+      "score": 1750,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1453.195179487028,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 149,
+        "basket": {
+          "x": 1433.695179487028,
+          "y": 924.5,
+          "width": 59,
+          "height": 13
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.38171578726618,
+      "power": {
+        "id": "power-shield",
+        "remaining": 7486.600000023842
+      }
+    },
+    {
+      "elapsed": 25037.600000023842,
+      "score": 1750,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1458.8943296236587,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 158,
+        "basket": {
+          "x": 1453.3943296236587,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.536286840449634,
+      "power": {
+        "id": "power-shield",
+        "remaining": 6487.200000047684
+      }
+    },
+    {
+      "elapsed": 25938.300000071526,
+      "score": 2050,
+      "requirements": {
+        "profesionales": 2,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1430.6871758821103,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-17",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 165,
+        "basket": {
+          "x": 1408.1871758821103,
+          "y": 929.5,
+          "width": 57,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          111,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.402215130337225,
+      "power": {
+        "id": "power-shield",
+        "remaining": 5586.5
+      }
+    },
+    {
+      "elapsed": 26954.800000071526,
+      "score": 2250,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1443,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-07",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 172,
+        "basket": {
+          "x": 1440.5,
+          "y": 944,
+          "width": 69,
+          "height": 12
+        },
+        "visibleBounds": [
+          117,
+          136,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.55166134775292,
+      "power": {
+        "id": "power-shield",
+        "remaining": 4570
+      }
+    },
+    {
+      "elapsed": 27955.100000023842,
+      "score": 2250,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1462.2929821346759,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-12",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 182,
+        "basket": {
+          "x": 1471.7929821346759,
+          "y": 931,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          126,
+          110,
+          251,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.41374601081469,
+      "power": {
+        "id": "power-shield",
+        "remaining": 3569.7000000476837
+      }
+    },
+    {
+      "elapsed": 28954.600000023842,
+      "score": 2250,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1462.5553085791098,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-12",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 191,
+        "basket": {
+          "x": 1472.0553085791098,
+          "y": 931,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          126,
+          110,
+          251,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.31030950811102,
+      "power": {
+        "id": "power-shield",
+        "remaining": 2570.2000000476837
+      }
+    },
+    {
+      "elapsed": 29888,
+      "score": 2550,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 2,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1211.56297372466,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 197,
+        "basket": {
+          "x": 1197.56297372466,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.48273213108327,
+      "power": {
+        "id": "power-shield",
+        "remaining": 1636.8000000715256
+      }
+    },
+    {
+      "elapsed": 30854.399999976158,
+      "score": 2850,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1689.8826883176807,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-00",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 201,
+        "basket": {
+          "x": 1698.8826883176807,
+          "y": 927.5,
+          "width": 66,
+          "height": 13
+        },
+        "visibleBounds": [
+          105,
+          115,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.362049098312454,
+      "power": {
+        "id": "power-shield",
+        "remaining": 670.4000000953674
+      }
+    },
+    {
+      "elapsed": 31871.200000047684,
+      "score": 2850,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1487.2316307964988,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-03",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 210,
+        "basket": {
+          "x": 1464.7316307964988,
+          "y": 941.5,
+          "width": 63,
+          "height": 13
+        },
+        "visibleBounds": [
+          106,
+          117,
+          255,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.27153682373434,
+      "power": null
+    },
+    {
+      "elapsed": 32871.60000002384,
+      "score": 3150,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 2,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1685,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-05",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 218,
+        "basket": {
+          "x": 1682,
+          "y": 943.5,
+          "width": 70,
+          "height": 11
+        },
+        "visibleBounds": [
+          116,
+          135,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.203652617800756,
+      "power": null
+    },
+    {
+      "elapsed": 33787.800000071526,
+      "score": 3450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1683,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-08",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 225,
+        "basket": {
+          "x": 1679.5,
+          "y": 943,
+          "width": 69,
+          "height": 10
+        },
+        "visibleBounds": [
+          116,
+          136,
+          245,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.40273946335057,
+      "power": null
+    },
+    {
+      "elapsed": 34704.5,
+      "score": 3450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1685,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-special-10",
+        "animation": "powerup-activate",
+        "clip": "special",
+        "starts": 232,
+        "basket": {
+          "x": 1681.5,
+          "y": 947,
+          "width": 69,
+          "height": 10
+        },
+        "visibleBounds": [
+          124,
+          144,
+          249,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.30205459751293,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 4749.800000071526
+      }
+    },
+    {
+      "elapsed": 35604.60000002384,
+      "score": 3450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1668.6327690156465,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-left-transitions-01",
+        "animation": "run-start",
+        "clip": "start-left",
+        "starts": 242,
+        "basket": {
+          "x": 1646.1327690156465,
+          "y": 934.5,
+          "width": 43,
+          "height": 10
+        },
+        "visibleBounds": [
+          122,
+          119,
+          243,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.2265409481347,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 3849.7000000476837
+      }
+    },
+    {
+      "elapsed": 36537.800000071526,
+      "score": 3450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 2
+      },
+      "complete": false,
+      "player": {
+        "x": 1651.714362480249,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 248,
+        "basket": {
+          "x": 1649.214362480249,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.16990571110102,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 2916.5
+      }
+    },
+    {
+      "elapsed": 37488.60000002384,
+      "score": 3750,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1438.3297640421952,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 253,
+        "basket": {
+          "x": 1432.8297640421952,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.12742928332577,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 1965.7000000476837
+      }
+    },
+    {
+      "elapsed": 38488.10000002384,
+      "score": 4050,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1190.8182640816729,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-01",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 258,
+        "basket": {
+          "x": 1170.8182640816729,
+          "y": 923,
+          "width": 58,
+          "height": 12
+        },
+        "visibleBounds": [
+          107,
+          98,
+          248,
+          366
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.345571962494326,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 966.2000000476837
+      }
+    },
+    {
+      "elapsed": 39438.10000002384,
+      "score": 4050,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1215.106819578568,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-12",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 267,
+        "basket": {
+          "x": 1224.606819578568,
+          "y": 931,
+          "width": 63,
+          "height": 14
+        },
+        "visibleBounds": [
+          126,
+          110,
+          251,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.259178971870746,
+      "power": {
+        "id": "power-magnet",
+        "remaining": 16.200000047683716
+      }
+    },
+    {
+      "elapsed": 40405,
+      "score": 4450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1205,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-special-09",
+        "animation": "super-combo",
+        "clip": "special",
+        "starts": 275,
+        "basket": {
+          "x": 1203,
+          "y": 943.5,
+          "width": 68,
+          "height": 11
+        },
+        "visibleBounds": [
+          122,
+          141,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.44438422890306,
+      "power": null
+    },
+    {
+      "elapsed": 41421.200000047684,
+      "score": 4450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1183.8231838058148,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 285,
+        "basket": {
+          "x": 1169.8231838058148,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.583288171677296,
+      "power": null
+    },
+    {
+      "elapsed": 42405,
+      "score": 4750,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1433.0559850166496,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 291,
+        "basket": {
+          "x": 1419.0559850166496,
+          "y": 936.5,
+          "width": 60,
+          "height": 13
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.437466128757976,
+      "power": null
+    },
+    {
+      "elapsed": 43305.300000071526,
+      "score": 4750,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1460.2400557090893,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 300,
+        "basket": {
+          "x": 1454.7400557090893,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.437466128757976,
+      "power": null
+    },
+    {
+      "elapsed": 44221.300000071526,
+      "score": 5150,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1437.317425203057,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 307,
+        "basket": {
+          "x": 1446.817425203057,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.32809959656848,
+      "power": null
+    },
+    {
+      "elapsed": 45171.800000071526,
+      "score": 5150,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1454.7572538489858,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-01",
+        "animation": "run-start",
+        "clip": "start",
+        "starts": 316,
+        "basket": {
+          "x": 1456.2572538489858,
+          "y": 937.5,
+          "width": 65,
+          "height": 13
+        },
+        "visibleBounds": [
+          129,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.49607469742636,
+      "power": null
+    },
+    {
+      "elapsed": 46121.5,
+      "score": 5450,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1442,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-00",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 322,
+        "basket": {
+          "x": 1441.5,
+          "y": 943,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          122,
+          124,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.37205602306977,
+      "power": null
+    },
+    {
+      "elapsed": 47088.60000002384,
+      "score": 5850,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1445,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 328,
+        "basket": {
+          "x": 1442.5,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.279042017302324,
+      "power": null
+    },
+    {
+      "elapsed": 48038.200000047684,
+      "score": 5850,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1651.5439871671153,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 330,
+        "basket": {
+          "x": 1649.0439871671153,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.459281512976744,
+      "power": null
+    },
+    {
+      "elapsed": 48954.700000047684,
+      "score": 5800,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1703.2247842978597,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-13",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 334,
+        "basket": {
+          "x": 1712.7247842978597,
+          "y": 933,
+          "width": 67,
+          "height": 14
+        },
+        "visibleBounds": [
+          127,
+          116,
+          250,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.594461134732555,
+      "power": null
+    },
+    {
+      "elapsed": 49888.200000047684,
+      "score": 5900,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1683,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-10",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 342,
+        "basket": {
+          "x": 1680.5,
+          "y": 948,
+          "width": 79,
+          "height": 14
+        },
+        "visibleBounds": [
+          115,
+          136,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.44584585104941,
+      "power": null
+    },
+    {
+      "elapsed": 50871.5,
+      "score": 5900,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1466.8539196602405,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-00",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 346,
+        "basket": {
+          "x": 1464.3539196602405,
+          "y": 948,
+          "width": 79,
+          "height": 10
+        },
+        "visibleBounds": [
+          121,
+          132,
+          245,
+          364
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.33438438828706,
+      "power": null
+    },
+    {
+      "elapsed": 51871.5,
+      "score": 5900,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1424.9578228604692,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-17",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 348,
+        "basket": {
+          "x": 1402.4578228604692,
+          "y": 929.5,
+          "width": 57,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          111,
+          249,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.2507882912153,
+      "power": null
+    },
+    {
+      "elapsed": 52788.800000071526,
+      "score": 6000,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1511.5690863587001,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-06",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 356,
+        "basket": {
+          "x": 1507.5690863587001,
+          "y": 947.5,
+          "width": 74,
+          "height": 13
+        },
+        "visibleBounds": [
+          116,
+          137,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.18809121841147,
+      "power": null
+    },
+    {
+      "elapsed": 53789.10000002384,
+      "score": 6300,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1683,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-left-transitions-07",
+        "animation": "run-stop",
+        "clip": "stop-left",
+        "starts": 363,
+        "basket": {
+          "x": 1665,
+          "y": 931,
+          "width": 62,
+          "height": 12
+        },
+        "visibleBounds": [
+          117,
+          119,
+          243,
+          364
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.391068413808604,
+      "power": null
+    },
+    {
+      "elapsed": 54804.800000071526,
+      "score": 6300,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1694.5861359871903,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 369,
+        "basket": {
+          "x": 1689.0861359871903,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.543301310356455,
+      "power": null
+    },
+    {
+      "elapsed": 55788.300000071526,
+      "score": 6500,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1685,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-06",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 372,
+        "basket": {
+          "x": 1681,
+          "y": 947.5,
+          "width": 74,
+          "height": 13
+        },
+        "visibleBounds": [
+          116,
+          137,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.65747598276734,
+      "power": null
+    },
+    {
+      "elapsed": 56705,
+      "score": 6500,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1528.0577926295916,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 376,
+        "basket": {
+          "x": 1522.5577926295916,
+          "y": 924.5,
+          "width": 77,
+          "height": 10
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.49310698707551,
+      "power": null
+    },
+    {
+      "elapsed": 57655,
+      "score": 6800,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1436.5890355731956,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-16",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 382,
+        "basket": {
+          "x": 1414.5890355731956,
+          "y": 933.5,
+          "width": 58,
+          "height": 13
+        },
+        "visibleBounds": [
+          128,
+          119,
+          243,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.61983024030663,
+      "power": null
+    },
+    {
+      "elapsed": 58672,
+      "score": 7000,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1444.7764076106569,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-05",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 389,
+        "basket": {
+          "x": 1441.7764076106569,
+          "y": 943.5,
+          "width": 70,
+          "height": 11
+        },
+        "visibleBounds": [
+          116,
+          135,
+          248,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.46487268022997,
+      "power": null
+    },
+    {
+      "elapsed": 59654.89999997616,
+      "score": 7000,
+      "requirements": {
+        "profesionales": 3,
+        "experiencia": 3,
+        "recursos": 3,
+        "documentos": 3
+      },
+      "complete": true,
+      "player": {
+        "x": 1445,
+        "y": 1039,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 384,
+        "displayHeight": 384,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-05",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 390,
+        "basket": {
+          "x": 1441,
+          "y": 943.5,
+          "width": 74,
+          "height": 15
+        },
+        "visibleBounds": [
+          122,
+          125,
+          247,
+          365
+        ],
+        "prepared": false,
+        "art": "bridge42b-whole-entity"
+      },
+      "fps": 60.34865451017248,
+      "power": null
+    }
+  ],
+  "errors": []
+}

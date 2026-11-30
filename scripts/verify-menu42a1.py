@@ -1,0 +1,20 @@
+"""Real alpha/pixel verification of full frames and environmental occlusion."""
+from pathlib import Path
+import hashlib,json
+import numpy as np
+from PIL import Image
+m=json.loads(Path('public/assets/menu42a/manifest.json').read_text());frames=[f for f in m['frames']if f['key'].startswith('hormigon-')];pages={p['key']:p for p in m['pages']};idle=[f['visibleBounds'][3]-f['visibleBounds'][1]for f in frames if 'idle'in f['key']];scale=m['hormigonScale']['targetLogicalVisibleHeight']/max(idle);rows=[]
+def encoded_registration_matches(im,f):
+ sheet=Image.open(f['source']).convert('RGBA');j=f['sourceCell'];cell=sheet.crop((round(j%2*sheet.width/2),round(j//2*sheet.height/2),round((j%2+1)*sheet.width/2),round((j//2+1)*sheet.height/2)));a=np.array(cell);a[a[:,:,3]<=12]=0;cell=Image.fromarray(a);s=f['registrationScale'];cell=cell.resize((round(cell.width*s),round(cell.height*s)),Image.Resampling.LANCZOS);registered=Image.new('RGBA',(512,512));registered.alpha_composite(cell,tuple(f['registrationOffset']));assert hashlib.sha256(registered.tobytes()).hexdigest()==f['sha256'];a=np.array(registered);b=np.array(im);assert np.array_equal(a[:,:,3],b[:,:,3]);visible=a[:,:,3]>0;assert np.array_equal(a[visible],b[visible]);return True
+for f in frames:
+ p=pages[f['page']];data=json.loads((Path('public')/p['data']).read_text())['frames'][f['key']]['frame'];im=Image.open(Path('public')/p['image']).convert('RGBA').crop((data['x'],data['y'],data['x']+512,data['y']+512));b=im.getchannel('A').point(lambda a:255 if a>32 else 0).getbbox();assert list(b)==f['visibleBounds'];assert encoded_registration_matches(im,f);height=(b[3]-b[1])*scale;assert 378<=height<=410;assert f['sourceBounds'][3]-f['sourceBounds'][1]>height;assert 255+(b[2]-256)*scale<425;assert min(b)>0 and b[2]<512 and b[3]<=491;rows.append({'frame':f['key'],'visibleHeight':height,'nativeSourceHeight':f['sourceBounds'][3]-f['sourceBounds'][1],'projectedRight':255+(b[2]-256)*scale,'footLine':995+(b[3]-490)*scale})
+foreground=np.array(Image.open('public/assets/menu42a1/tree-front.webp').convert('RGBA'));source=np.array(Image.open('public/assets/menu42a/background.webp').convert('RGBA'));opaque=foreground[:,:,3]>0;assert np.array_equal(foreground[:,:,:3][opaque],source[:,:,:3][opaque]);coverage=[]
+for i in range(4):
+ im=Image.open('public/assets/menu42a/truck.webp').crop((i*512,0,(i+1)*512,320));s=.318/(1920/1672);im=im.resize((round(512*s),round(320*s)));c=Image.new('RGBA',(1672,941));c.alpha_composite(im,(round(30-256*s),round(438-300*s)));uncovered=int(np.sum((np.array(c)[:,:,3]>32)&(foreground[:,:,3]<255)));assert uncovered==0;coverage.append({'frame':i,'uncoveredVisiblePixelsAtReset':uncovered})
+supports=[]
+for t in np.linspace(0,1,201):
+ a=1-t;x=a*a*a*155+3*a*a*t*135+3*a*t*t*105+t*t*t*70;y=438
+ for wheel in [209,365,438]:
+  px=round(x+(wheel-256)*(.318/(1920/1672)));py=round(y);rgb=source[py,px,:3].astype(float);occluded=foreground[py,px,3]==255;neutral=(rgb.max()-rgb.min())<rgb.max()*.30
+  assert occluded or neutral,('Visible wheel outside asphalt/paint',px,py,rgb);supports.append({'x':px,'y':py,'occluded':bool(occluded),'roadColorNeutral':bool(neutral)})
+report={'method':'Decode actual lossless atlas pixels, alpha >32, compare registered RGBA hashes and all encoded pixels with positive alpha, native source bounds, foot line and projected button clearance. Project all four complete truck frames under the exact original foreground matte at the reset point. Sample three wheel anchors along the final curve: original road/paint color or covered by original foliage. Color classification supports visual review, not a replacement for it.','scale':scale,'frames':rows,'occlusion':coverage,'finalCurveWheelSupport':supports,'foregroundRGBByteIdenticalToBackground':True};Path('docs/reconstruction/menu-4-2a-1/evidence/PIXEL_VERIFICATION.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps({'frames':len(rows),'visibleHeightRange':[min(r['visibleHeight']for r in rows),max(r['visibleHeight']for r in rows)],'maxRight':max(r['projectedRight']for r in rows),'occlusion':coverage,'wheelSupportSamples':len(supports)}))

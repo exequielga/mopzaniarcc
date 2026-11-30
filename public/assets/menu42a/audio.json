@@ -1,0 +1,66 @@
+{
+  "music": {
+    "path": "assets/menu42a/audio/menu-theme.mp3",
+    "title": "Monkeys Spinning Monkeys",
+    "author": "Kevin MacLeod",
+    "bpm": 144,
+    "license": "CC BY 4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "File unchanged; reduced playback volume only",
+    "attribution": "Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com). CC BY 4.0."
+  },
+  "effects": {
+    "hover": {
+      "path": "assets/menu42a/audio/hover.ogg",
+      "sourceFile": "Audio/click_001.ogg",
+      "author": "Kenney",
+      "license": "CC0 1.0"
+    },
+    "confirm": {
+      "path": "assets/menu42a/audio/confirm.ogg",
+      "sourceFile": "Audio/confirmation_002.ogg",
+      "author": "Kenney",
+      "license": "CC0 1.0"
+    },
+    "title": {
+      "path": "assets/menu42a/audio/title.ogg",
+      "sourceFile": "Audio/bong_001.ogg",
+      "author": "Kenney",
+      "license": "CC0 1.0"
+    },
+    "start": {
+      "path": "assets/menu42a/audio/start.ogg",
+      "sourceFile": "Audio/confirmation_004.ogg",
+      "author": "Kenney",
+      "license": "CC0 1.0"
+    },
+    "toggle": {
+      "path": "assets/menu42a/audio/toggle.ogg",
+      "sourceFile": "Audio/switch_002.ogg",
+      "author": "Kenney",
+      "license": "CC0 1.0"
+    },
+    "nature": {
+      "path": "assets/audio/sfx/water.wav",
+      "author": "MOPzania project",
+      "license": "Original project sound, retained from previous phases",
+      "sourceFile": "public/assets/audio/sfx/water.wav",
+      "production": "Original synthesized effect; not a field recording"
+    },
+    "machine": {
+      "path": "assets/audio/sfx/engine.wav",
+      "author": "MOPzania project",
+      "license": "Original project sound, retained from previous phases",
+      "sourceFile": "public/assets/audio/sfx/engine.wav",
+      "production": "Original synthesized effect; not a field recording"
+    },
+    "dig": {
+      "path": "assets/audio/sfx/dig.wav",
+      "author": "MOPzania project",
+      "license": "Original project sound, retained from previous phases",
+      "sourceFile": "public/assets/audio/sfx/dig.wav",
+      "production": "Original synthesized effect; not a field recording"
+    }
+  }
+}

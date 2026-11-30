@@ -1,0 +1,10 @@
+#ui #game-overlay>.arcade-pause-backdrop{position:absolute;inset:0;background:#061630ac;pointer-events:auto}
+#ui .arcade-pause-panel{position:absolute;left:50%;top:50%;translate:-50% -50%;width:730px;height:900px;box-sizing:border-box;padding:75px 80px 85px;background:center/contain no-repeat var(--pause-panel);text-align:center;color:#fff6d3;filter:drop-shadow(0 22px 26px #041a41b0);pointer-events:auto}
+#ui .arcade-pause-panel h2{font:74px/1.1 Lilita,sans-serif;margin:0 0 12px;color:#ffe384;text-shadow:0 5px #092761}
+#ui .arcade-pause-panel>p{font:28px/1.3 Nunito,sans-serif;margin:0 0 32px;color:#fff2c8}
+#ui .arcade-pause-actions{display:flex;flex-direction:column;gap:22px}
+#ui .arcade-pause-actions button{height:88px;width:100%;border:3px solid #80bde7;border-radius:23px;background:linear-gradient(#1766ac,#0b3d83);color:#fff7de;box-shadow:0 6px #031c49,inset 0 3px #7bc8ff66;font:28px Lilita,sans-serif;cursor:pointer}
+#ui .arcade-pause-actions button.pause-primary{height:98px;background:linear-gradient(#ffe27b,#ffae2a);border:4px solid #fff2a7;color:#12396c;box-shadow:0 7px #a65a15,inset 0 3px #fff4c5;font-size:33px}
+#ui .arcade-pause-actions button:hover{filter:brightness(1.1)}
+#ui .arcade-pause-actions button:active{translate:0 3px}
+#ui .arcade-pause-actions button:focus-visible{outline:5px solid #fff9d6;outline-offset:5px}

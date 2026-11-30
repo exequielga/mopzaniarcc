@@ -1,0 +1,18 @@
+{
+  "source": "art-source/bridge42b1/pause-panel.png",
+  "sourceSHA256": "4ca1d072db1e8c86457a75136393d91116473e06b6cf5f7ee9439f8e7fdfa726",
+  "nativeCrop": [
+    50,
+    81,
+    1068,
+    1335
+  ],
+  "path": "assets/bridge42b1/pause-panel.webp",
+  "encodedSize": [
+    850,
+    1047
+  ],
+  "sha256": "2dcfbdfe72f0b74c0734768cfba0f5593ec90d60f76c791c17ba4b86d9cd8ac2",
+  "method": "Transparent outer-margin crop and uniform downsample only; no art drawn or assembled",
+  "review": "Complete generated blue/gold panel inspected; no text, parchment or embedded controls"
+}

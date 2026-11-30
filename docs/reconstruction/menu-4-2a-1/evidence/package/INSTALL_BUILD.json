@@ -1,0 +1,17 @@
+{
+  "directory": "test-results/zip-check-bda81cc5d8bd",
+  "npmCi": {
+    "exitCode": 0,
+    "installed": 39,
+    "audited": 40,
+    "vulnerabilitiesReported": 0
+  },
+  "npmRunBuild": {
+    "exitCode": 0,
+    "typecheckPassed": true,
+    "bytes": 96485963,
+    "warning": "Phaser chunk >500 kB"
+  },
+  "reproducedDistFiles": 224,
+  "reproducedDistDifferences": []
+}

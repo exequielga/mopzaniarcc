@@ -1,0 +1,33 @@
+{
+  "status": "Propuesta visual pendiente de aprobación; no implementada",
+  "tool": "ImageGen integrado, tres llamadas de composición/edición; sin CLI/API alternativa",
+  "image": "docs/reconstruction/menu-4-2a/composicion-maestra-v3-propuesta.png",
+  "width": 1672,
+  "height": 941,
+  "requestedResolution": [
+    3840,
+    2160
+  ],
+  "minimumProductionResolution": [
+    1920,
+    1080
+  ],
+  "nativeResolutionMeetsMinimum": false,
+  "upscaled": false,
+  "characterScaleReview": {
+    "method": "Estimación visual manual, incluye antenas y pies",
+    "approximateVisualHeightPx": 245,
+    "imageHeightPx": 941,
+    "approximateHeightPercent": 26,
+    "automaticMeasurement": false
+  },
+  "musicGenerationAvailable": false,
+  "audioTracksProduced": 0,
+  "codeOrRuntimeFilesChanged": [],
+  "runtimeFilesCompared": 510,
+  "officialReferences": [
+    "referencias/hormigon_frontal.png",
+    "referencias/hormigon_pala.png"
+  ],
+  "sha256": "f17b59fccdd18e976aedbcd5f4afc57d0e93cd0f120fd4f79aaa0330c52c7424"
+}

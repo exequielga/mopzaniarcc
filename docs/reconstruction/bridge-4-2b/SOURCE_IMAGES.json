@@ -1,0 +1,263 @@
+{
+  "authority": [
+    "referencias/hormigon_frontal.png",
+    "referencias/hormigon_pala.png",
+    "docs/reconstruction/menu-4-2a/composicion-maestra-v3-propuesta.png"
+  ],
+  "method": "Integrated ImageGen; original PNGs preserved; whole-entity registration only",
+  "images": [
+    {
+      "file": "art-source/bridge42b/background.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "bytes": 2846076,
+      "sha256": "b5d96488fed2cb1ea610ce0054e5cac26ed13c740e84e5805fec8d5786fe61a3",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/excavator.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1757984,
+      "sha256": "9cfa576c425efce5d8050369a48e6a5163cbad165a9aa175a0389803b06239af",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-catch.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1162118,
+      "sha256": "7fbc553efdcd872c0c3f6c7e9b3cd4e6b827c322356f1b6108cd5169e9bb9788",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-celebrate.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1342858,
+      "sha256": "b45c1d4df2caaf13b7b74883054cb3ce86a61f8d9531421b15c378c4d3fe8829",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-hit-recover.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1188909,
+      "sha256": "0176b0f24eb2c4b8a5383b32f5898107883be282538adad9c651d371e484cd2b",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-hit-v2.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "bytes": 1169847,
+      "sha256": "ae758daff29361379576a776a9d0413123ba42e9d767dde994f0fc42f758fc7f",
+      "role": "rejected source; not runtime"
+    },
+    {
+      "file": "art-source/bridge42b/hero-idle.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1237427,
+      "sha256": "795a85bf8f3f537655a02fa5140b079ff4e6c398cda20889fa001085e391e022",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-left-transitions.png",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "bytes": 1095945,
+      "sha256": "bc67fa5cb95fc7f18a73b2995f5dc5180db3c05f90b8d0beb9d1e0eae988b915",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-recover-clean.png",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 1768628,
+      "sha256": "2d7cee77bc10f3c46acba2590014e09fb85a3f0dca4a90c724f11ec77ebd7146",
+      "role": "rejected source; not runtime"
+    },
+    {
+      "file": "art-source/bridge42b/hero-recover-v2.png",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 1851837,
+      "sha256": "8a8d732011a217d7854014175df6fb1901671370c4fff9e8efe676323db7321f",
+      "role": "rejected source; not runtime"
+    },
+    {
+      "file": "art-source/bridge42b/hero-recover.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1154818,
+      "sha256": "9dc995fa62e55c9594250e6224179d6a1a0c8d6cdd9b2e54c5baeabaf46596d7",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-reference.png",
+      "nativeSize": [
+        1216,
+        1293
+      ],
+      "mode": "RGBA",
+      "bytes": 979212,
+      "sha256": "8a8e1ef4d196b9cda28e42d3b5773f22314e520182465d1a9bc7e2b360c4b4ec",
+      "role": "reference only"
+    },
+    {
+      "file": "art-source/bridge42b/hero-run-left.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1207453,
+      "sha256": "7ed6757c148960e31b593a20e86ab0a0216cb809525eb8006bb62b8f23d053cf",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-run-right.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1180251,
+      "sha256": "193265aa4be8f14f8ecba2b1262f48e0de29ffe67ffe119af8c2bad05f43eaa4",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-special.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1259057,
+      "sha256": "ec782fbae15e1df5511c710cf6184947791964c10b807a9f763b548eee409ac4",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/hero-transitions.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "bytes": 1325676,
+      "sha256": "3e65b467d9117c66591bc1349250c3e0e0df1f3c0ebf90d8f7635e76b8c88b36",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/master-v1.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "bytes": 3093562,
+      "sha256": "1ccbcb80cba37fa67d1153c8bf8d2a10c895b7bd3ff28cc4e0188c834c2380c3",
+      "role": "reference only"
+    },
+    {
+      "file": "art-source/bridge42b/objects-spanish.png",
+      "nativeSize": [
+        1263,
+        1246
+      ],
+      "mode": "RGBA",
+      "bytes": 1500986,
+      "sha256": "ea3a28c9dbc230a0784ef00c256cc8b181dafd5b614d6b1d9ec76424206ccd03",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/objects.png",
+      "nativeSize": [
+        1263,
+        1246
+      ],
+      "mode": "RGBA",
+      "bytes": 1517782,
+      "sha256": "8255938f82446931e617fa618c1b1d0b49a5f98ddd790e848d70f3541daec6a6",
+      "role": "reference only"
+    },
+    {
+      "file": "art-source/bridge42b/truck.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "bytes": 1318566,
+      "sha256": "e91b9aa39cc57901f446ee09237020b96b60462d0ba68fdc0bb98416301ea2a3",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/ui.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "bytes": 1486914,
+      "sha256": "11faf90df557b1338d2cbc9b44fce721853d4cfcb50cd92fef6b425acb66f566",
+      "role": "production source; see selected cells in manifest"
+    },
+    {
+      "file": "art-source/bridge42b/worker-walk-v1.png",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 1812527,
+      "sha256": "d2cf4c1460daf65da7f739c4e2faeecabfbc14b2198384ab9343aba7336e5898",
+      "role": "rejected source; not runtime"
+    },
+    {
+      "file": "art-source/bridge42b/worker-walk.png",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "bytes": 1051674,
+      "sha256": "ae6ab953f54b7b2aca7a0035fadc60095e9283ca275597b5bd70c714e46d1187",
+      "role": "production source; see selected cells in manifest"
+    }
+  ]
+}

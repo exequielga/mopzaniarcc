@@ -1,0 +1,12 @@
+{
+  "archive": "RCC.Mopzania_Fase_04_2A_1_CorreccionesMenu.zip",
+  "archiveSHA256": "bda81cc5d8bd2a609da595abdd193dd49b3b6042638668e745c0b68174da4961",
+  "directory": "test-results/zip-check-bda81cc5d8bd",
+  "crc": "all entries passed",
+  "entries": 2179,
+  "extractedBytes": "every entry compared",
+  "executableTreeSHA256": "0e4e9a12ba52965afcc5eba1f2ae7ea67500fc94e20afe2c085a4992f1d8423e",
+  "installation": "npm ci exit0;39installed,40audited,0vulnerabilities reported",
+  "build": "npm run build exit0;strict TypeScript;224dist files byte-identical to delivered build",
+  "browserSmoke": "Chrome passed under /revision-menu/: normal public menu and instructions;352local responses,errors[];movement591.97px;5.1s pause clock delta0;music resumed;return to menu"
+}

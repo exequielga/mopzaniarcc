@@ -1,0 +1,34 @@
+{
+  "music": {
+    "title": "Nano Hoedown",
+    "author": "Kevin MacLeod",
+    "bpm": 150,
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500034",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nano%20Hoedown.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "None; original MP3, no speed change",
+    "sha256": "da28f1a327489e0307bccf8fe2aa31d3278baaf5729349aeceb4b62a35d81053"
+  },
+  "effects": {
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "license": "CC0",
+    "mapping": {
+      "correct1": "confirmation_001",
+      "correct2": "confirmation_002",
+      "correct3": "confirmation_003",
+      "bad1": "error_002",
+      "bad2": "error_003",
+      "combo": "confirmation_004",
+      "power": "maximize_003",
+      "requirement": "open_003",
+      "countdown": "tick_001",
+      "go": "bong_001",
+      "tick": "tick_002",
+      "victory": "maximize_008",
+      "pause": "minimize_003",
+      "resume": "maximize_002"
+    }
+  }
+}
