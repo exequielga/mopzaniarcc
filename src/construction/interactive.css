@@ -1,0 +1,17 @@
+#ui.interactive-build-wait #mission-banner{visibility:hidden}
+#ui .interactive-build{position:absolute;right:28px;bottom:22px;width:510px;box-sizing:border-box;padding:22px 26px 18px;border:3px solid #ffda70;border-radius:25px;background:linear-gradient(155deg,#185b98,#102c60 75%);color:#fff8e6;box-shadow:0 7px 0 #08244e,0 12px 28px #081b4966;pointer-events:auto;text-align:left;z-index:12;font-family:Nunito,sans-serif}
+#ui .interactive-build[hidden]{display:none}
+#ui .build-step{display:flex;align-items:center;gap:9px;color:#d7eaff;font-size:17px;letter-spacing:1px}
+#ui .build-step span{display:grid;place-items:center;width:33px;height:33px;border:2px solid #8bb6dd;border-radius:50%;font:21px Lilita,sans-serif;background:#0b3060}
+#ui .build-step span.current{background:#ffd45b;color:#17365f;border-color:#fff2b5}
+#ui .build-step span.finished{background:#45ce87;color:#103d36;border-color:#a5ffd0}
+#ui .build-step b{margin-left:6px}
+#ui .interactive-build h2{font:36px/1.05 Lilita,sans-serif;color:#ffe17b;margin:13px 0 8px;text-shadow:0 3px #09244c}
+#ui .interactive-build p{font:600 23px/1.25 Nunito,sans-serif;margin:0 0 16px}
+#ui .interactive-build button{display:block;width:100%;min-height:64px;padding:9px 15px;border:3px solid #fff0ad;border-radius:17px;background:linear-gradient(#ffe478,#ffb52d);color:#17365f;font:29px Lilita,sans-serif;box-shadow:0 5px #a75a18;cursor:pointer;pointer-events:auto}
+#ui .interactive-build button:hover{filter:brightness(1.08)}
+#ui .interactive-build button:active{transform:translateY(3px)}
+#ui .interactive-build button:focus-visible{outline:4px solid white;outline-offset:5px}
+#ui .build-auto{height:5px;border-radius:6px;background:#ffffff30;margin:15px 0 5px;overflow:hidden}
+#ui .build-auto-fill{display:block;width:100%;height:100%;background:#8bd6ff}
+#ui .interactive-build small{font-size:15px;color:#d0e4f6}

@@ -71,6 +71,8 @@ export class WholeSceneCinema implements ConstructionView {
    this.bitmaps.set(index,bitmap);
   })();this.decoding.set(index,job);void job.finally(()=>this.decoding.delete(index)).catch(()=>{});return job;
  }
+ allowedStage=7;
+ get nextStage():number|undefined{return this.clock.nextStage;}
  get complete():boolean{return this.ready&&this.clock.done&&this.lastRenderedId===this.manifestData.finalFrameId;}
  get label():string{return this.clock.frame?.label??'Terreno original';}
  get visualStage():number{return this.clock.frame?.stage??0;}
@@ -81,7 +83,7 @@ export class WholeSceneCinema implements ConstructionView {
   if(this.destroyed||this.complete)return;
   const delta=this.active?Math.max(0,elapsed-this.lastElapsed):0;this.active=true;this.lastElapsed=elapsed;
   if(!this.ready||this.pendingDrawIndex!==undefined)return;
-  this.clock.update(delta);
+  this.clock.update(delta,this.allowedStage);
   const index=this.clock.requestedIndex;
   if(index!==this.clock.displayedIndex){
    const bitmap=this.bitmaps.get(index);

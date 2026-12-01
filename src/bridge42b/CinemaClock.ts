@@ -26,15 +26,16 @@ export class CinemaClock {
  get displayedIndex():number{return this.visible;}
  get done():boolean{return this.finished;}
  get frame():CinemaFrame|undefined{return this.frames[this.visible];}
+ get nextStage():number|undefined{return this.visible>=0&&this.visible===this.requested&&this.held>=this.frames[this.visible]!.holdMs?this.frames[this.visible+1]?.stage:undefined;}
  get displayedFrames():readonly string[]{return [...this.drawn];}
  acknowledgeDraw(index:number):void{
   if(this.finished||index!==this.requested||index!==this.visible+1)throw new Error('Orden de dibujo cinematográfico incorrecto');
   this.visible=index;this.held=0;this.drawn.push(this.frames[index]!.id);
  }
- update(delta:number):void {
+ update(delta:number,allowedStage=7):void {
   if(this.finished||this.visible<0||this.visible!==this.requested)return;
-  this.held+=Math.max(0,delta);if(this.held<this.frames[this.visible]!.holdMs)return;
+  this.held=Math.min(this.frames[this.visible]!.holdMs,this.held+Math.max(0,delta));if(this.held<this.frames[this.visible]!.holdMs)return;
   if(this.visible===this.frames.length-1){this.finished=this.frame!.id===this.finalId&&this.frame!.complete&&this.drawn.length===this.frames.length;}
-  else this.requested=this.visible+1;
+  else if(this.frames[this.visible+1]!.stage<=allowedStage)this.requested=this.visible+1;
  }
 }

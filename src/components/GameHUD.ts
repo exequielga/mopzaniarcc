@@ -18,7 +18,7 @@ export class GameHUD {
   constructor(private readonly scene: Phaser.Scene, pause: ()=>void){
     screen(`${hud()}${controls()}<div class="game-brand"><b>MOPZANIA</b><span>REGISTRO DE CONTRATISTAS Y CONSULTORES<small>MINISTERIO DE OBRAS PÚBLICAS</small></span></div><div class="touch-controls"><button id="touch-left" class="icon-button" aria-label="Mover a la izquierda">←</button><button id="touch-right" class="icon-button" aria-label="Mover a la derecha">→</button></div><div id="countdown" class="countdown"><b>3</b><span>¡ATRAPA LOS REQUISITOS!</span><small>← → / A D · Ratón o arrastre</small><div>${[0,1,2,3].map(i=>spriteIcon(i)).join('')}</div></div><div id="game-overlay"></div>`, 'game');
     ui.querySelector('#pause-preview')?.setAttribute('aria-label','Pausar partida');
-    ui.querySelector('.requirement-hud')?.setAttribute('aria-label','Requisitos del Registro · simulación educativa');
+    ui.querySelector('.requirement-hud')?.setAttribute('aria-label','Requisitos para participar en obras públicas');
     button('pause-preview',pause);bindControls(scene);
     ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${readRecord()}`;
   }
@@ -45,7 +45,7 @@ export class GameHUD {
   clearOverlay(): void {ui.querySelector('#game-overlay')!.innerHTML='';}
   finished(score: ScoreSystem,retry: ()=>void,home: ()=>void): void {
     const prior=readRecord(),record=storeRecord(score.score);
-    ui.querySelector('#game-overlay')!.innerHTML=`<section class="round-panel finish-panel" role="dialog" aria-modal="true" aria-label="Ronda finalizada"><span class="finish-eyebrow">¡BUEN TRABAJO!</span><h2>${score.complete?'¡UN GRAN EQUIPO!':'¡CADA ACIERTO CUENTA!'}</h2><div class="final-score">${score.score}<small>PUNTOS</small></div><p>${score.score>prior?'¡NUEVO RÉCORD!':`RÉCORD: ${record}`} · ${score.catches} requisitos atrapados</p><p class="round-message">${score.complete?'Requisitos reunidos en esta simulación.':'Sigue practicando: ¡tu próxima gran misión te espera!'}</p><p class="institutional-note">El Registro comprueba antecedentes para participar. La inscripción no adjudica contratos. Requisitos simplificados para aprender jugando.</p><button id="retry-round" class="arcade-button compact">¡JUGAR OTRA VEZ!</button><button id="finish-home" class="secondary-arcade">VOLVER AL INICIO</button></section>`;
+    ui.querySelector('#game-overlay')!.innerHTML=`<section class="round-panel finish-panel" role="dialog" aria-modal="true" aria-label="Ronda finalizada"><span class="finish-eyebrow">¡BUEN TRABAJO!</span><h2>${score.complete?'¡UN GRAN EQUIPO!':'¡CADA ACIERTO CUENTA!'}</h2><div class="final-score">${score.score}<small>PUNTOS</small></div><p>${score.score>prior?'¡NUEVO RÉCORD!':`RÉCORD: ${record}`} · ${score.catches} requisitos atrapados</p><p class="round-message">${score.complete?'¡Reuniste todos los requisitos!':'Sigue practicando: ¡tu próxima gran misión te espera!'}</p><p class="institutional-note">El Registro ayuda a comprobar que las empresas estén preparadas para participar en obras públicas.</p><button id="retry-round" class="arcade-button compact">¡JUGAR OTRA VEZ!</button><button id="finish-home" class="secondary-arcade">VOLVER AL INICIO</button></section>`;
     button('retry-round',retry);button('finish-home',home);ui.querySelector<HTMLButtonElement>('#retry-round')?.focus();
   }
 }

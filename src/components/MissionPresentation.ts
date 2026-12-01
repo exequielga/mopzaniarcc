@@ -1,3 +1,4 @@
+import './victory.css';
 import { CATEGORIES } from '../gameplay/types';
 import type { RoundResult } from '../missions/MissionFlow';
 import type { MissionConfig } from '../missions/MissionSystem';
@@ -22,7 +23,7 @@ export function planning(progress:number,missionName='Un puente para Chile'):voi
   let node=ui.querySelector<HTMLElement>('#mission-plan');
   if(!node){node=document.createElement('aside');node.id='mission-plan';node.className='mission-plan';ui.append(node);}
   const key=String(Math.round(progress*100));if(node.dataset.progress===key)return;node.dataset.progress=key;
-  node.innerHTML=`${spriteIcon(3)}<span>PLANO DE LA MISIÓN<b>${missionName}</b><small>${Math.round(progress*100)}% del expediente preparado</small></span><i style="--progress:${progress*100}%"></i>`;
+  node.innerHTML=`${spriteIcon(3)}<span>PLANO DE LA MISIÓN<b>${missionName}</b><small>${Math.round(progress*100)}% de los requisitos reunidos</small></span><i style="--progress:${progress*100}%"></i>`;
 }
 export function flyRequirement(index:number,x:number,y:number,imageSrc?:string):void{
   const destination=ui.querySelectorAll<HTMLElement>('.requirement-hud > div')[index];if(!destination)return;
@@ -40,26 +41,21 @@ export function phaseBanner(title:string,message:string,badge='MISIÓN PUENTE'):
   banner.innerHTML=`<span>${badge}</span><h2>${title}</h2><p>${message}</p>`;
 }
 export function results(result:RoundResult,retry:()=>void,home:()=>void,options?:{mission:MissionConfig;difficulty:DifficultyId;other:()=>void;newRecord:boolean;unlocked:string[];constructionAvailable?:boolean}):void{
-  ui.querySelector('#post-home')?.remove();
-  ui.querySelector('#mission-banner')?.remove();
-  const mission=options?.mission??BRIDGE_MISSION,prior=readRecord(),record=options?progression().recordFor(mission.id,options.difficulty):storeRecord(result.score),award=recognition(result);
-  const requirements=CATEGORIES.map((k,i)=>`<div class="${result.requirements[k]>=result.targets[k]?'complete':''}">${spriteIcon(i)}<span>${objectDefinition(k).childName}<b>${result.requirements[k]} / ${result.targets[k]}${result.requirements[k]<result.targets[k]?` · faltan ${result.targets[k]-result.requirements[k]}`:' · ¡listo!'}</b></span></div>`).join('');
-  ui.querySelector('#game-overlay')!.innerHTML=`<section class="mission-results" role="dialog" aria-modal="true" aria-label="Ronda finalizada"><span class="finish-eyebrow">${result.complete?'¡DOS ORILLAS CONECTADAS!':'¡CADA ACIERTO CUENTA!'}</span><h2>${BRIDGE_MISSION.name}</h2><div class="result-award award-${award}" aria-hidden="true"></div><p class="award-name">${RECOGNITIONS[award]}</p><small class="symbolic-note">Reconocimiento simbólico del juego · no es una certificación</small><div class="result-numbers"><div><b>${result.score}</b><span>PUNTOS</span></div><div><b>${result.maxCombo}</b><span>COMBO MÁXIMO</span></div><div><b>${record}</b><span>${result.score>prior?'¡NUEVO RÉCORD!':'RÉCORD'}</span></div></div><div class="result-requirements">${requirements}</div><p class="result-message">${result.complete?'¡Gran trabajo en equipo! El puente ya conecta dos orillas.':'¡Vamos por los requisitos que faltan! Tu próxima misión te espera.'}</p><p class="institutional-note">${BRIDGE_MISSION.educationalMessage}</p><button id="retry-round" class="arcade-button compact">¡JUGAR OTRA VEZ!</button><button id="finish-home" class="secondary-arcade">VOLVER AL INICIO</button></section>`;
-  button('retry-round',retry);button('finish-home',home);ui.querySelector<HTMLButtonElement>('#retry-round')?.focus();
-  if(options){
-    const badge=bestRecognition(result,progression().progress.completed),image=ui.querySelector<HTMLElement>('.result-award')!;
-    image.className='result-award';image.style.backgroundImage=`url('${import.meta.env.BASE_URL}assets/production/${badge.texture==='recognitions4'?'fase4/recognitions4':'fase3/recognitions'}.webp')`;image.style.backgroundSize=`${badge.columns*100}% 200%`;image.style.backgroundPosition=`${badge.index%badge.columns/(badge.columns-1)*100}% ${Math.floor(badge.index/badge.columns)*100}%`;
-    ui.querySelector('.award-name')!.textContent=badge.name;image.setAttribute('aria-label',badge.description);
-    ui.classList.add('showing-results');ui.querySelector('.mission-results h2')!.textContent=mission.name;
-    ui.querySelector('.finish-eyebrow')!.textContent=result.complete?'¡OBRA COMPLETADA!':'¡CADA ACIERTO CUENTA!';
-    ui.querySelector('.result-message')!.textContent=result.complete?'¡Gran trabajo! Juntos construimos oportunidades.':'¡Vamos por los requisitos que faltan!';
-    ui.querySelector('.institutional-note')!.textContent=mission.educationalMessage;
-    const scoreLabel=ui.querySelectorAll('.result-numbers span')[2];if(scoreLabel)scoreLabel.textContent=options.newRecord?'¡NUEVO RÉCORD!':'RÉCORD DE LA OBRA';
-    const actions=document.createElement('div');actions.className='result-actions';const other=document.createElement('button');other.id='other-work';other.className='secondary-arcade';other.textContent='OTRA OBRA';other.addEventListener('click',options.other);actions.append(other,ui.querySelector('#finish-home')!);ui.querySelector('.mission-results')!.append(actions);
-    const title=document.createElement('h2');title.className='result-world-title';title.textContent=result.complete?'¡LO CONSTRUIMOS JUNTOS!':'¡VAMOS POR LA PRÓXIMA OBRA!';ui.append(title);
-    if(options.constructionAvailable===false){
-      if(result.complete){ui.querySelector('.finish-eyebrow')!.textContent='¡REQUISITOS COMPLETOS!';ui.querySelector('.result-message')!.textContent='¡Preparaste la empresa! La construcción del puente sigue en preparación.';title.textContent='¡BUEN TRABAJO EN EQUIPO!';}
-      else title.textContent='¡SIGAMOS REUNIENDO REQUISITOS!';
-    }
-  }
+  ui.querySelector('#post-home')?.remove();ui.querySelector('#mission-banner')?.remove();ui.querySelector('.result-world-title')?.remove();
+  const mission=options?.mission??BRIDGE_MISSION,prior=readRecord();
+  const record=options?progression().recordFor(mission.id,options.difficulty):storeRecord(result.score);
+  const won=result.complete&&options?.constructionAvailable!==false;
+  const badge=bestRecognition({...result,complete:won},won?progression().progress.completed:[]);
+  const total=CATEGORIES.reduce((n,k)=>n+result.targets[k],0), collected=CATEGORIES.reduce((n,k)=>n+Math.min(result.requirements[k],result.targets[k]),0);
+  const fresh=options?.newRecord??result.score>prior;
+  const fmt=(n:number)=>n.toLocaleString('es-CL');
+  const requirements=CATEGORIES.map((k,i)=>{const target=result.targets[k],count=Math.min(result.requirements[k],target),done=count>=target;return `<div class="${done?'complete':''}">${spriteIcon(i)}<span>${objectDefinition(k).childName}<b>${count} / ${target} ${done?'· ¡Listo!':''}</b><i class="victory-meter" style="--fill:${target?count/target*100:100}%"></i></span></div>`;}).join('');
+  ui.classList.add('showing-results');
+  ui.querySelector('#game-overlay')!.innerHTML=`<section class="mission-results victory-panel ${won?'victory-won':'victory-try'}" role="dialog" aria-modal="true" aria-labelledby="victory-heading"><header class="victory-header"><span class="finish-eyebrow">${mission.name}</span><h2 id="victory-heading">${won?'¡LO LOGRASTE!':result.complete?'¡EQUIPO PREPARADO!':'¡SIGUE INTENTÁNDOLO!'}</h2><p>${won?'¡Tu esfuerzo hizo posible una nueva obra!':result.complete?'¡Reuniste todo lo necesario!':'Cada objeto correcto te acerca a la meta.'}</p></header><div class="victory-medal-row"><div class="victory-medal-stage"><div class="result-award" role="img" aria-label="${badge.name}"></div></div><div class="victory-medal-copy"><span>${won?'MEDALLA CONSEGUIDA':'TU RECONOCIMIENTO'}</span><p class="award-name">${badge.name}</p><p>${won?badge.description:'¡Sigue practicando y supera tu propia marca!'}</p></div></div><div class="result-numbers"><div><b>${fmt(result.score)}</b><span>PUNTOS</span></div><div><b>${fmt(result.maxCombo)}</b><span>MEJOR RACHA</span></div><div class="${fresh?'victory-record':''}"><b>${fmt(record)}</b><span>${fresh?'¡NUEVO RÉCORD!':'TU RÉCORD'}</span></div></div><div class="victory-requirement-title"><strong>Tu equipo de construcción</strong><span>${collected} / ${total}</span></div><div class="result-requirements">${requirements}</div><p class="result-message">${won&&mission.id===BRIDGE_MISSION.id?'¡Ahora las personas pueden cruzar el río!':won?'¡Juntos construimos un Chile mejor!':result.complete?'¡Excelente trabajo en equipo!':`¡Solo te faltan ${total-collected} objetos para completar tu misión!`}</p><button id="retry-round" class="arcade-button compact">¡JUGAR OTRA VEZ!</button><div class="result-actions">${options?'<button id="other-work" class="secondary-arcade">OTRA OBRA</button>':''}<button id="finish-home" class="secondary-arcade">VOLVER AL INICIO</button></div></section>`;
+  const image=ui.querySelector<HTMLElement>('.result-award')!;
+  image.style.backgroundImage=`url('${import.meta.env.BASE_URL}assets/production/${badge.texture==='recognitions4'?'fase4/recognitions4':'fase3/recognitions'}.webp')`;
+  image.style.backgroundSize=`${badge.columns*100}% 200%`;
+  image.style.backgroundPosition=`${badge.index%badge.columns/(badge.columns-1)*100}% ${Math.floor(badge.index/badge.columns)*100}%`;
+  button('retry-round',retry);button('finish-home',home);if(options)button('other-work',options.other);
+  ui.querySelector<HTMLButtonElement>('#retry-round')?.focus({preventScroll:true});
 }
