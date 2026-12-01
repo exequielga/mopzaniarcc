@@ -1,0 +1,454 @@
+{
+  "label": "before",
+  "totalBytes": 13566547945,
+  "fileCount": 17102,
+  "directoryCount": 1768,
+  "trackedBytes": 2141819421,
+  "trackedFileCount": 2460,
+  "untrackedBytesExcludingGit": 2982786757,
+  "publicBytes": 342144849,
+  "distBytes": 204914300,
+  "nodeModulesBytes": 228002073,
+  "gitBytes": 8441941767,
+  "graphicsBytes": 632630434,
+  "audioBytes": 24628019,
+  "archiveBytesOutsideGitAndDependencies": 834536,
+  "top30Files": [
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": "node_modules/phaser/types/phaser.json",
+      "bytes": 47298654,
+      "tracked": false
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/node_modules/phaser/types/phaser.json",
+      "bytes": 47298654,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/bridge-4-2b/evidence/full-round-with-audio.webm",
+      "bytes": 14184802,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/bridge-4-2b/evidence/full-round-with-audio.webm",
+      "bytes": 14184802,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/fb/60b47619782188d53407254f38e61feff868f2",
+      "bytes": 14162915,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.webm",
+      "bytes": 13606480,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.webm",
+      "bytes": 13606480,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/31/6a837900311fe1c42341e3fe13a4d07231428d",
+      "bytes": 13548945,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/bridge-4-2b/evidence/full-round-silent-original.webm",
+      "bytes": 12906627,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/bridge-4-2b/evidence/full-round-silent-original.webm",
+      "bytes": 12906627,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/21/2292577749315077ac9b83ea82b0cd4a666bdc",
+      "bytes": 12885392,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-with-audio.webm",
+      "bytes": 12386313,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-with-audio.webm",
+      "bytes": 12386313,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/06/18d16cca4b7a2019a812a83c80a9952e719a14",
+      "bytes": 12341096,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados-video.webm",
+      "bytes": 12292666,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados-video.webm",
+      "bytes": 12292666,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/30/a71f21444e9b2075eb8f61e0ef051ebc30a8bb",
+      "bytes": 12236473,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/evidence/after/04-complete-round.webm",
+      "bytes": 12197495,
+      "tracked": true
+    },
+    {
+      "path": "test-results/recordings/05835022ed3e763692e40786dc64eced.webm",
+      "bytes": 12197495,
+      "tracked": false
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/evidence/after/04-complete-round.webm",
+      "bytes": 12197495,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/2e/58c95a5c3038855f92007653259ed374bd3a2e",
+      "bytes": 12158456,
+      "tracked": false
+    },
+    {
+      "path": "docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/menu-continuous-with-audio.webm",
+      "bytes": 11852305,
+      "tracked": true
+    },
+    {
+      "path": "test-results/zip-check-b1-dd3547665d46/docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/menu-continuous-with-audio.webm",
+      "bytes": 11852305,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/8a/e2ecf07f5441faa248a0db20cc48e3b975c2b7",
+      "bytes": 11757759,
+      "tracked": false
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64/esbuild.exe",
+      "bytes": 11694592,
+      "tracked": false
+    }
+  ],
+  "top20Directories": [
+    [
+      ".git",
+      8441941767
+    ],
+    [
+      ".git/objects",
+      8441613421
+    ],
+    [
+      "test-results",
+      2549847147
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46",
+      2537641230
+    ],
+    [
+      ".git/objects/b8",
+      1554754805
+    ],
+    [
+      "docs",
+      1481355454
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46/docs",
+      1480984305
+    ],
+    [
+      ".git/objects/60",
+      1311920302
+    ],
+    [
+      "docs/reconstruction",
+      1018129471
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46/docs/reconstruction",
+      1017768045
+    ],
+    [
+      ".git/objects/88",
+      890193333
+    ],
+    [
+      ".git/objects/dc",
+      792136350
+    ],
+    [
+      "docs/phases",
+      457585488
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46/docs/phases",
+      457579905
+    ],
+    [
+      "docs/phases/evidence",
+      457323558
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46/docs/phases/evidence",
+      457323558
+    ],
+    [
+      "public",
+      342144849
+    ],
+    [
+      "public/assets",
+      341565664
+    ],
+    [
+      "docs/phases/evidence/phase-04",
+      333982214
+    ],
+    [
+      "test-results/zip-check-b1-dd3547665d46/docs/phases/evidence/phase-04",
+      333982214
+    ]
+  ],
+  "extensions": {
+    "(none)": [
+      4443,
+      8443633488
+    ],
+    ".png": [
+      2953,
+      3048387560
+    ],
+    ".webp": [
+      632,
+      748420784
+    ],
+    ".webm": [
+      131,
+      731887677
+    ],
+    ".js": [
+      5683,
+      217811524
+    ],
+    ".json": [
+      884,
+      154690265
+    ],
+    ".mp3": [
+      12,
+      59546148
+    ],
+    ".map": [
+      103,
+      42346220
+    ],
+    ".ts": [
+      783,
+      28719821
+    ],
+    ".jpg": [
+      154,
+      27596626
+    ],
+    ".exe": [
+      2,
+      23389184
+    ],
+    ".wav": [
+      160,
+      18399368
+    ],
+    ".node": [
+      4,
+      10113024
+    ],
+    ".md": [
+      488,
+      4430812
+    ],
+    ".ttf": [
+      12,
+      1541456
+    ],
+    ".html": [
+      16,
+      1042240
+    ],
+    ".txt": [
+      30,
+      932526
+    ],
+    ".zip": [
+      1,
+      834536
+    ],
+    ".css": [
+      28,
+      721145
+    ],
+    ".ogg": [
+      76,
+      717844
+    ],
+    ".mjs": [
+      98,
+      637886
+    ],
+    ".py": [
+      65,
+      219214
+    ],
+    ".cjs": [
+      28,
+      154652
+    ],
+    ".mts": [
+      40,
+      106670
+    ],
+    ".cts": [
+      38,
+      55672
+    ],
+    ".svg": [
+      68,
+      53916
+    ],
+    ".frag": [
+      54,
+      47472
+    ],
+    ".ps1": [
+      34,
+      28554
+    ],
+    ".sample": [
+      14,
+      25827
+    ],
+    ".pyc": [
+      4,
+      19661
+    ],
+    ".sh": [
+      20,
+      18182
+    ],
+    ".vert": [
+      14,
+      6810
+    ],
+    ".cmd": [
+      20,
+      6514
+    ],
+    ".cff": [
+      2,
+      2492
+    ],
+    ".bat": [
+      2,
+      1322
+    ],
+    ".tag": [
+      4,
+      712
+    ],
+    ".log": [
+      2,
+      141
+    ]
+  },
+  "over50MB": [
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    }
+  ],
+  "over100MB": [
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    }
+  ]
+}

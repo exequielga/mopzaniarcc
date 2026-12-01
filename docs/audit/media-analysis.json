@@ -1,0 +1,857 @@
+{
+  "pngTextMetadata": [],
+  "webpMetadata": [],
+  "wav": [
+    {
+      "path": "public/assets/audio/acierto.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.29931972789115646,
+      "bytes": 13244
+    },
+    {
+      "path": "public/assets/audio/combo.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.4489795918367347,
+      "bytes": 19844
+    },
+    {
+      "path": "public/assets/audio/error.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.29931972789115646,
+      "bytes": 13244
+    },
+    {
+      "path": "public/assets/audio/inicio.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.4489795918367347,
+      "bytes": 19844
+    },
+    {
+      "path": "public/assets/audio/sello.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.29931972789115646,
+      "bytes": 13244
+    },
+    {
+      "path": "public/assets/audio/victoria.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.5986394557823129,
+      "bytes": 26444
+    },
+    {
+      "path": "public/assets/audio/music/construction.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 6.88,
+      "bytes": 303452
+    },
+    {
+      "path": "public/assets/audio/music/game-airport.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.275873015873016,
+      "bytes": 365010
+    },
+    {
+      "path": "public/assets/audio/music/game-bridge.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.275873015873016,
+      "bytes": 365010
+    },
+    {
+      "path": "public/assets/audio/music/game-road.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.275873015873016,
+      "bytes": 365010
+    },
+    {
+      "path": "public/assets/audio/music/game-water.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.275873015873016,
+      "bytes": 365010
+    },
+    {
+      "path": "public/assets/audio/music/menu.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.32,
+      "bytes": 366956
+    },
+    {
+      "path": "public/assets/audio/music/mopzania-loop.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 16.55174603174603,
+      "bytes": 729976
+    },
+    {
+      "path": "public/assets/audio/music/results.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.32,
+      "bytes": 366956
+    },
+    {
+      "path": "public/assets/audio/music/victory.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 8.32,
+      "bytes": 366956
+    },
+    {
+      "path": "public/assets/audio/sfx/button.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.4,
+      "bytes": 17684
+    },
+    {
+      "path": "public/assets/audio/sfx/countdown.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.31002267573696146,
+      "bytes": 13716
+    },
+    {
+      "path": "public/assets/audio/sfx/dig.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.47002267573696144,
+      "bytes": 20772
+    },
+    {
+      "path": "public/assets/audio/sfx/engine.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.47002267573696144,
+      "bytes": 20772
+    },
+    {
+      "path": "public/assets/audio/sfx/finish.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6699773242630386,
+      "bytes": 29590
+    },
+    {
+      "path": "public/assets/audio/sfx/go.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.58,
+      "bytes": 25622
+    },
+    {
+      "path": "public/assets/audio/sfx/hoist.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.5550113378684808,
+      "bytes": 24520
+    },
+    {
+      "path": "public/assets/audio/sfx/inauguration.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.7249886621315192,
+      "bytes": 32016
+    },
+    {
+      "path": "public/assets/audio/sfx/install.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.5550113378684808,
+      "bytes": 24520
+    },
+    {
+      "path": "public/assets/audio/sfx/pause.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.4,
+      "bytes": 17684
+    },
+    {
+      "path": "public/assets/audio/sfx/power-double.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6,
+      "bytes": 26504
+    },
+    {
+      "path": "public/assets/audio/sfx/power-magnet.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6,
+      "bytes": 26504
+    },
+    {
+      "path": "public/assets/audio/sfx/power-shield.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6,
+      "bytes": 26504
+    },
+    {
+      "path": "public/assets/audio/sfx/power-slow.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6,
+      "bytes": 26504
+    },
+    {
+      "path": "public/assets/audio/sfx/record.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.7249886621315192,
+      "bytes": 32016
+    },
+    {
+      "path": "public/assets/audio/sfx/resume.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.4,
+      "bytes": 17684
+    },
+    {
+      "path": "public/assets/audio/sfx/review.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.5550113378684808,
+      "bytes": 24520
+    },
+    {
+      "path": "public/assets/audio/sfx/shield-impact.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.5249886621315193,
+      "bytes": 23196
+    },
+    {
+      "path": "public/assets/audio/sfx/stamp.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.47002267573696144,
+      "bytes": 20772
+    },
+    {
+      "path": "public/assets/audio/sfx/star-rain.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6,
+      "bytes": 26504
+    },
+    {
+      "path": "public/assets/audio/sfx/star.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.58,
+      "bytes": 25622
+    },
+    {
+      "path": "public/assets/audio/sfx/super-combo.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.6750113378684808,
+      "bytes": 29812
+    },
+    {
+      "path": "public/assets/audio/sfx/tick.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 0.31002267573696146,
+      "bytes": 13716
+    },
+    {
+      "path": "public/assets/audio/sfx/water.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 4.0,
+      "bytes": 176444
+    },
+    {
+      "path": "public/assets/audio/sfx/wind.wav",
+      "rate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "seconds": 4.0,
+      "bytes": 176444
+    }
+  ],
+  "atlasAlpha": [
+    {
+      "path": "public/assets/bridge42b/background.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullyTransparentFraction": 0.0
+    },
+    {
+      "path": "public/assets/bridge42b/banana.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.67388916015625
+    },
+    {
+      "path": "public/assets/bridge42b/blue.webp",
+      "dimensions": [
+        466,
+        221
+      ],
+      "fullyTransparentFraction": 0.09713941700813702
+    },
+    {
+      "path": "public/assets/bridge42b/board.webp",
+      "dimensions": [
+        385,
+        374
+      ],
+      "fullyTransparentFraction": 0.16762275157997084
+    },
+    {
+      "path": "public/assets/bridge42b/calcetin.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.54595947265625
+    },
+    {
+      "path": "public/assets/bridge42b/count1.webp",
+      "dimensions": [
+        253,
+        368
+      ],
+      "fullyTransparentFraction": 0.22720828321017356
+    },
+    {
+      "path": "public/assets/bridge42b/count2.webp",
+      "dimensions": [
+        292,
+        369
+      ],
+      "fullyTransparentFraction": 0.1727920703864573
+    },
+    {
+      "path": "public/assets/bridge42b/count3.webp",
+      "dimensions": [
+        296,
+        373
+      ],
+      "fullyTransparentFraction": 0.22120679660894138
+    },
+    {
+      "path": "public/assets/bridge42b/documentos.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.3524169921875
+    },
+    {
+      "path": "public/assets/bridge42b/estrella.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.54437255859375
+    },
+    {
+      "path": "public/assets/bridge42b/excavator.webp",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "fullyTransparentFraction": 0.6663268407185873
+    },
+    {
+      "path": "public/assets/bridge42b/experiencia.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.360107421875
+    },
+    {
+      "path": "public/assets/bridge42b/gold.webp",
+      "dimensions": [
+        473,
+        217
+      ],
+      "fullyTransparentFraction": 0.09664753850800363
+    },
+    {
+      "path": "public/assets/bridge42b/hero-catch.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8882649739583334
+    },
+    {
+      "path": "public/assets/bridge42b/hero-celebrate.webp",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "fullyTransparentFraction": 0.8919724358452691
+    },
+    {
+      "path": "public/assets/bridge42b/hero-hit-recover.webp",
+      "dimensions": [
+        1536,
+        768
+      ],
+      "fullyTransparentFraction": 0.8919576009114584
+    },
+    {
+      "path": "public/assets/bridge42b/hero-idle.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8845373083043981
+    },
+    {
+      "path": "public/assets/bridge42b/hero-left-transitions.webp",
+      "dimensions": [
+        2304,
+        768
+      ],
+      "fullyTransparentFraction": 0.8799161557798032
+    },
+    {
+      "path": "public/assets/bridge42b/hero-recover.webp",
+      "dimensions": [
+        1536,
+        768
+      ],
+      "fullyTransparentFraction": 0.8885006374782987
+    },
+    {
+      "path": "public/assets/bridge42b/hero-run-left.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8664533827039931
+    },
+    {
+      "path": "public/assets/bridge42b/hero-run-right.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8801942048249422
+    },
+    {
+      "path": "public/assets/bridge42b/hero-special.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8860756202980324
+    },
+    {
+      "path": "public/assets/bridge42b/hero-transitions.webp",
+      "dimensions": [
+        2304,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8821365921585648
+    },
+    {
+      "path": "public/assets/bridge42b/lata.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.44854736328125
+    },
+    {
+      "path": "public/assets/bridge42b/objects.webp",
+      "dimensions": [
+        512,
+        512
+      ],
+      "fullyTransparentFraction": 0.49802398681640625
+    },
+    {
+      "path": "public/assets/bridge42b/pause.webp",
+      "dimensions": [
+        312,
+        320
+      ],
+      "fullyTransparentFraction": 0.2143028846153846
+    },
+    {
+      "path": "public/assets/bridge42b/pez.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.608642578125
+    },
+    {
+      "path": "public/assets/bridge42b/power-double.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.3970947265625
+    },
+    {
+      "path": "public/assets/bridge42b/power-magnet.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.46258544921875
+    },
+    {
+      "path": "public/assets/bridge42b/power-shield.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.455078125
+    },
+    {
+      "path": "public/assets/bridge42b/power-slow.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.4638671875
+    },
+    {
+      "path": "public/assets/bridge42b/profesionales.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.3936767578125
+    },
+    {
+      "path": "public/assets/bridge42b/recursos.webp",
+      "dimensions": [
+        128,
+        128
+      ],
+      "fullyTransparentFraction": 0.50775146484375
+    },
+    {
+      "path": "public/assets/bridge42b/truck.webp",
+      "dimensions": [
+        2048,
+        320
+      ],
+      "fullyTransparentFraction": 0.3400299072265625
+    },
+    {
+      "path": "public/assets/bridge42b/vamos.webp",
+      "dimensions": [
+        487,
+        213
+      ],
+      "fullyTransparentFraction": 0.12415767706857159
+    },
+    {
+      "path": "public/assets/bridge42b/worker-walk.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.7465498182508681
+    },
+    {
+      "path": "public/assets/menu42a/background.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullyTransparentFraction": 0.0
+    },
+    {
+      "path": "public/assets/menu42a/bridge-front.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullyTransparentFraction": 0.9268625202751831
+    },
+    {
+      "path": "public/assets/menu42a/choose.webp",
+      "dimensions": [
+        805,
+        163
+      ],
+      "fullyTransparentFraction": 0.046488587432839235
+    },
+    {
+      "path": "public/assets/menu42a/environment.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8823858190465856
+    },
+    {
+      "path": "public/assets/menu42a/excavator.webp",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "fullyTransparentFraction": 0.6680180231730143
+    },
+    {
+      "path": "public/assets/menu42a/hormigon-celebrate.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.826284337926794
+    },
+    {
+      "path": "public/assets/menu42a/hormigon-idle.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8435335512514468
+    },
+    {
+      "path": "public/assets/menu42a/hormigon-invite.webp",
+      "dimensions": [
+        1536,
+        1152
+      ],
+      "fullyTransparentFraction": 0.8345969871238426
+    },
+    {
+      "path": "public/assets/menu42a/hormigon-wave.webp",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "fullyTransparentFraction": 0.8322533501519097
+    },
+    {
+      "path": "public/assets/menu42a/how.webp",
+      "dimensions": [
+        806,
+        164
+      ],
+      "fullyTransparentFraction": 0.04328057858742359
+    },
+    {
+      "path": "public/assets/menu42a/logo.webp",
+      "dimensions": [
+        1891,
+        739
+      ],
+      "fullyTransparentFraction": 0.32939878306829085
+    },
+    {
+      "path": "public/assets/menu42a/play.webp",
+      "dimensions": [
+        813,
+        261
+      ],
+      "fullyTransparentFraction": 0.06528961841342551
+    },
+    {
+      "path": "public/assets/menu42a/sound.webp",
+      "dimensions": [
+        353,
+        365
+      ],
+      "fullyTransparentFraction": 0.20845201598820287
+    },
+    {
+      "path": "public/assets/menu42a/truck.webp",
+      "dimensions": [
+        2048,
+        320
+      ],
+      "fullyTransparentFraction": 0.32630615234375
+    },
+    {
+      "path": "public/assets/menu42a/workers.webp",
+      "dimensions": [
+        1152,
+        1536
+      ],
+      "fullyTransparentFraction": 0.7769052010995371
+    },
+    {
+      "path": "public/assets/menu42a1/hormigon-celebrate.webp",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "fullyTransparentFraction": 0.7893422444661459
+    },
+    {
+      "path": "public/assets/menu42a1/hormigon-idle.webp",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "fullyTransparentFraction": 0.8011385599772135
+    },
+    {
+      "path": "public/assets/menu42a1/hormigon-invite.webp",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "fullyTransparentFraction": 0.7875801722208658
+    },
+    {
+      "path": "public/assets/menu42a1/hormigon-wave.webp",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "fullyTransparentFraction": 0.7930691242218018
+    },
+    {
+      "path": "public/assets/menu42a1/tree-front.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fullyTransparentFraction": 0.9791477050272285
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-0.webp",
+      "dimensions": [
+        2041,
+        1867
+      ],
+      "fullyTransparentFraction": 0.5667808322532172
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-1.webp",
+      "dimensions": [
+        2045,
+        1755
+      ],
+      "fullyTransparentFraction": 0.5131183694508877
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-2.webp",
+      "dimensions": [
+        1832,
+        1731
+      ],
+      "fullyTransparentFraction": 0.48539981180578157
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-3.webp",
+      "dimensions": [
+        2040,
+        1768
+      ],
+      "fullyTransparentFraction": 0.4795944791943927
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-4.webp",
+      "dimensions": [
+        1907,
+        1880
+      ],
+      "fullyTransparentFraction": 0.5195059634716442
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-5.webp",
+      "dimensions": [
+        2017,
+        1881
+      ],
+      "fullyTransparentFraction": 0.5467041576688525
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-6.webp",
+      "dimensions": [
+        1986,
+        1855
+      ],
+      "fullyTransparentFraction": 0.5523244924715597
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-7.webp",
+      "dimensions": [
+        1927,
+        1859
+      ],
+      "fullyTransparentFraction": 0.5504840056354966
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-8.webp",
+      "dimensions": [
+        2028,
+        1845
+      ],
+      "fullyTransparentFraction": 0.5525248151889803
+    },
+    {
+      "path": "public/assets/characters/hormigon/atlas/hormigon-9.webp",
+      "dimensions": [
+        1854,
+        877
+      ],
+      "fullyTransparentFraction": 0.6928278590221888
+    }
+  ],
+  "decision": "Preserve all retained bytes. Atlas padding is part of coordinates/pivots; no trimming, resampling, recompression or audio transcoding applied."
+}

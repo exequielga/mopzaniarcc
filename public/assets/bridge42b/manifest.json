@@ -64,22 +64,22 @@
     {
       "key": "bridge42-excavator",
       "image": "assets/bridge42b/excavator.webp",
-      "data": "assets/bridge42b/excavator.json"
+      "data": "assets/menu42a/excavator.json"
     },
     {
       "key": "bridge42-truck",
       "image": "assets/bridge42b/truck.webp",
-      "data": "assets/bridge42b/truck.json"
+      "data": "assets/menu42a/truck.json"
     },
     {
       "key": "bridge42-workers",
-      "image": "assets/bridge42b/workers.webp",
-      "data": "assets/bridge42b/workers.json"
+      "image": "assets/menu42a/workers.webp",
+      "data": "assets/menu42a/workers.json"
     },
     {
       "key": "bridge42-environment",
-      "image": "assets/bridge42b/environment.webp",
-      "data": "assets/bridge42b/environment.json"
+      "image": "assets/menu42a/environment.webp",
+      "data": "assets/menu42a/environment.json"
     }
   ],
   "clips": {

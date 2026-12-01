@@ -1,0 +1,507 @@
+{
+  "method": "8x8 horizontal difference hash; candidates only, never deletion authority",
+  "images": 370,
+  "candidatePairs": 14921,
+  "samplePairs": [
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-hit-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-run-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-catch.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/hero-hit-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/hero-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/hero-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/hero-run-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-celebrate.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/hero-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/hero-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/hero-run-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-hit-recover.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/hero-recover.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/hero-run-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-idle.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b/hero-run-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-recover.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/bridge42b1/worker-c-idle.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/celebrate-0.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/celebrate-1.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/celebrate-2.png",
+      "distance": 1
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/idle-0.png",
+      "distance": 1
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/idle-1.png",
+      "distance": 1
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/idle-2.png",
+      "distance": 1
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/invite-0.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/invite-1.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/wave-0.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/wave-1.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/wave-2.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-reference.png",
+      "b": "art-source/menu42a1/wave-3.png",
+      "distance": 1
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b/hero-special.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/menu42a/hormigon-celebrate.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/menu42a/hormigon-idle.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/menu42a/hormigon-invite.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-run-left.png",
+      "b": "art-source/menu42a/hormigon-wave.png",
+      "distance": 2
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b/objects-spanish.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b/objects.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b/worker-walk.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b1/worker-b-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b1/worker-c-walk-left.png",
+      "distance": 0
+    },
+    {
+      "a": "art-source/bridge42b/hero-special.png",
+      "b": "art-source/bridge42b1/worker-c-walk-right.png",
+      "distance": 0
+    }
+  ]
+}

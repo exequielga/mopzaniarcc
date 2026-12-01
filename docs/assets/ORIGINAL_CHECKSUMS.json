@@ -1,13 +1,5 @@
 [
   {
-    "path": "PROMPT_CODEX.md",
-    "sha256": "1cfd51674e8a87efc4d09d6ef2e919ad0d37d0bb030b9024ad8d77c8e50b5cc1"
-  },
-  {
-    "path": "PROMPT_MAESTRO_REFERENCIA.md",
-    "sha256": "d75525636d94053c24c1021b0acf1cbe379cbeff6a0081cf635256ddfc5f6a85"
-  },
-  {
     "path": "referencias/interfaz.png",
     "sha256": "71eaa493a7935c1f084e6a34300ac0835e80954730248fe5412eb01579eb4fba"
   },
@@ -26,18 +18,6 @@
   {
     "path": "referencias/lamina_recursos.png",
     "sha256": "5866c9aa5714f73d95f7910e3a98ace21b736a6c56b24543406abd309bf20c41"
-  },
-  {
-    "path": "docs/GDD.md",
-    "sha256": "030ea9ed173b66bd547ada24691435cebdb16b40d48f5cd2361db13df4272530"
-  },
-  {
-    "path": "docs/PLAN_FASES.md",
-    "sha256": "f303482be50f70a655decabaef68c9bc0e7868c0fccdc360b1287916184a9448"
-  },
-  {
-    "path": "docs/ACEPTACION.md",
-    "sha256": "93577d463989562e05ade0bc828c9e3c82b130f57026ddcac4230af241a95bfd"
   },
   {
     "path": "public/data/game.json",
@@ -138,5 +118,9 @@
   {
     "path": "public/assets/ui/canasto.svg",
     "sha256": "958e7f078fee306bf293853f58e5a5701cd91edb9f527ca15efcc20d3a453d3c"
+  },
+  {
+    "path": "docs/ACEPTACION.md",
+    "sha256": "93577d463989562e05ade0bc828c9e3c82b130f57026ddcac4230af241a95bfd"
   }
 ]

@@ -1,9 +1,0 @@
-{
-  "candidateSHA256": "c02d3baf597e960e93f5b3743899021d0eafc3721d4a77d5d800cfcbfccd3c44",
-  "method": "Compare every regenerated distribution byte hash after clean npm ci/build against the actual ZIP distribution",
-  "files": 249,
-  "missing": [],
-  "extra": [],
-  "different": [],
-  "identical": true
-}

@@ -1,4 +1,5 @@
 import {returningPlayerStorage} from './helpers/returning-player';
+import {advanceConstruction} from './helpers/construction';
 import {HERO_GEOMETRY} from '../src/bridge42b/HeroGeometry';
 import{test,expect,type Page}from'@playwright/test';
 import{mkdir,writeFile,copyFile}from'node:fs/promises';
@@ -39,7 +40,7 @@ test('movimiento real durante quince segundos con giros, frenado y límites; ví
 });
 
 test('partida completa REAL, pausa con potenciador y construcción, audio y reanudación; vídeo 04',async({browser})=>{
- test.setTimeout(150000);const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}),page=await context.newPage(),video=page.video()!,errors:string[]=[],pauses:any[]=[],frames=new Set<string>();let powerPaused=false,buildPaused=false;
+ test.setTimeout(150000);const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}),page=await context.newPage(),video=page.video()!,errors:string[]=[],pauses:any[]=[],frames=new Set<string>();let powerPaused=false,buildPaused=false;const constructionActions:string[]=[];
  page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});page.on('response',response=>{if(response.status()>=400)errors.push(`${response.status()} ${response.url()}`);});
  const pauseCheck=async(label:string)=>{
   await page.getByRole('button',{name:'Pausar partida',exact:true}).click();const a=stable(await read(page)),began=Date.now();await page.screenshot({path:`${evidence}/${label}-paused.png`});await page.waitForTimeout(5100);const b=stable(await read(page));expect(b).toEqual(a);expect((b.audio as any).sounds.every((s:any)=>!s.playing)).toBe(true);
@@ -49,12 +50,13 @@ test('partida completa REAL, pausa con potenciador y construcción, audio y rean
   while(Date.now()-began<110000){const s=await read(page);frames.add(s.frame);expect(s.shadow.x).toBe(s.player.x);expect(s.player.scaleX).toBe(HERO_GEOMETRY.scale);expect(s.player.scaleY).toBe(HERO_GEOMETRY.scale);expect(s.player.originX).toBe(.5);expect(s.player.originY).toBe(1);
    if(s.power&&!powerPaused){powerPaused=true;await pauseCheck('active-power');}
    if(s.missionState==='CONSTRUCTION'&&s.world.cinema.frameIndex>5&&!buildPaused){buildPaused=true;await pauseCheck('construction');}
+   if(s.missionState==='CONSTRUCTION'){const action=await advanceConstruction(page);if(action)constructionActions.push(action);}
    if(s.missionState==='RESULTS')break;
    if(s.missionState==='PLAYING'){const target=s.items.filter((item:any)=>item.y<s.basket.y).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];if(target){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+target.x/1920*box.width,box.y+box.height*.7);}}
    await page.waitForTimeout(80);
   }
-  const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);expect(final.world.cinema.complete).toBe(true);expect(final.world.cinema.displayedFrames).toHaveLength(45);expect(final.history).toContain('VICTORY');expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});
-  await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds plus two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,pauses,final,errors},null,2));
+  const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);expect(final.world.cinema.complete).toBe(true);expect(final.world.cinema.displayedFrames).toHaveLength(45);expect(final.history).toContain('VICTORY');expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(constructionActions).toEqual(['¡Preparemos el terreno!','¡Unamos las dos orillas!','¡El puente está listo!']);await expect(page.locator('.victory-medal-copy')).toContainText('MEDALLA CONSEGUIDA');await expect(page.locator('.result-award')).toHaveAttribute('aria-label',/.+/);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});
+  await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds, three construction buttons and two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,constructionActions,pauses,final,errors},null,2));
   await page.getByRole('button',{name:'¡JUGAR OTRA VEZ!',exact:true}).click();await expect.poll(async()=>(await read(page)).score).toBe(0);const reset=await read(page);expect(reset.elapsed).toBe(0);expect(reset.remaining).toBe(60000);expect(reset.bridgeStage).toBe(0);expect(['MISSION_INTRO','COUNTDOWN']).toContain(reset.missionState);
  }finally{await context.close();await copyFile(await video.path(),`${evidence}/04-complete-round.webm`);}
 });

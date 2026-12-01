@@ -13,5 +13,16 @@
   "public/assets/production/fase4/shield-impact.png": "public/assets/characters/hormigon/source/shield-impact.png",
   "public/assets/production/fase4/star-catch.png": "public/assets/characters/hormigon/source/star-catch.png",
   "public/assets/production/fase4/super-combo.png": "public/assets/characters/hormigon/source/super-combo.png",
-  "public/assets/production/fase4/tired-idle.png": "public/assets/characters/hormigon/source/tired-idle.png"
+  "public/assets/production/fase4/tired-idle.png": "public/assets/characters/hormigon/source/tired-idle.png",
+  "public/assets/bridge42b/environment.json": "public/assets/menu42a/environment.json",
+  "public/assets/bridge42b/environment.webp": "public/assets/menu42a/environment.webp",
+  "public/assets/bridge42b/workers.json": "public/assets/menu42a/workers.json",
+  "public/assets/bridge42b/workers.webp": "public/assets/menu42a/workers.webp",
+  "art-source/bridge42b/Nano-Hoedown.mp3": "public/assets/bridge42b/audio/nano-hoedown.mp3",
+  "art-source/menu42a/Monkeys-Spinning-Monkeys.mp3": "public/assets/menu42a/audio/menu-theme.mp3",
+  "public/assets/bridge42b/audio/combo.ogg": "public/assets/menu42a/audio/start.ogg",
+  "public/assets/bridge42b/audio/correct2.ogg": "public/assets/menu42a/audio/confirm.ogg",
+  "public/assets/bridge42b/audio/go.ogg": "public/assets/menu42a/audio/title.ogg",
+  "public/assets/bridge42b/excavator.json": "public/assets/menu42a/excavator.json",
+  "public/assets/bridge42b/truck.json": "public/assets/menu42a/truck.json"
 }

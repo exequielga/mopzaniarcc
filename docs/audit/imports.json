@@ -1,0 +1,488 @@
+{
+  "entry": "src/main.ts",
+  "external": [
+    "phaser"
+  ],
+  "unreachable": [],
+  "edges": {
+    "src/animation/AnimationStateMachine.ts": [
+      "src/animation/manifest.ts"
+    ],
+    "src/animation/HormigonAnimationController.ts": [
+      "src/animation/AnimationStateMachine.ts",
+      "src/animation/manifest.ts",
+      "src/animation/manifest.ts",
+      "src/gameplay/types.ts"
+    ],
+    "src/animation/manifest.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/art.ts": [
+      "src/phase3-art.ts",
+      "src/phase4-art.ts"
+    ],
+    "src/assets.ts": [],
+    "src/bridge42b/assets.ts": [
+      "src/bridge42b/manifest.generated.json",
+      "src/gameplay/types.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/bridge42b/Crew.ts",
+      "src/bridge42b/CrewStaging.ts",
+      "src/bridge42b/WholeSceneCinema.ts",
+      "src/bridge42b/CinemaAssets.ts"
+    ],
+    "src/bridge42b/BridgeHUD.ts": [
+      "src/ui.ts",
+      "src/gameplay/ScoreSystem.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/bridge42b/assets.ts",
+      "src/bridge42b/bridge.css",
+      "src/education/ObjectCatalog.ts",
+      "src/education/PausePanel.ts"
+    ],
+    "src/bridge42b/BridgePlayer.ts": [
+      "src/animation/AnimationStateMachine.ts",
+      "src/animation/manifest.ts",
+      "src/gameplay/types.ts",
+      "src/bridge42b/assets.ts",
+      "src/bridge42b/HeroGeometry.ts"
+    ],
+    "src/bridge42b/BridgePowerHUD.ts": [
+      "src/education/ObjectCatalog.ts",
+      "src/ui.ts",
+      "src/gameplay/PowerUpSystem.ts",
+      "src/gameplay/RoundEventSystem.ts",
+      "src/gameplay/types.ts",
+      "src/bridge42b/assets.ts"
+    ],
+    "src/bridge42b/BridgeWorld.ts": [
+      "src/bridge42b/UnbuiltBridgeView.ts",
+      "src/world/MissionWorld.ts",
+      "src/settings.ts",
+      "src/bridge42b/assets.ts",
+      "src/bridge42b/HeroGeometry.ts",
+      "src/bridge42b/Crew.ts"
+    ],
+    "src/bridge42b/CinemaAssets.ts": [
+      "src/bridge42b/cinema.generated.json",
+      "src/bridge42b/CinemaClock.ts"
+    ],
+    "src/bridge42b/CinemaBridgeWorld.ts": [
+      "src/world/MissionWorld.ts",
+      "src/settings.ts",
+      "src/bridge42b/assets.ts",
+      "src/bridge42b/HeroGeometry.ts",
+      "src/bridge42b/Crew.ts",
+      "src/bridge42b/CrewStaging.ts",
+      "src/bridge42b/WholeSceneCinema.ts"
+    ],
+    "src/bridge42b/CinemaClock.ts": [],
+    "src/bridge42b/Crew.ts": [
+      "src/bridge42b/crew.generated.json"
+    ],
+    "src/bridge42b/CrewStaging.ts": [
+      "src/bridge42b/staging.generated.json",
+      "src/bridge42b/Crew.ts"
+    ],
+    "src/bridge42b/HeroGeometry.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/bridge42b/ReceiptSystem.ts": [
+      "src/gameplay/types.ts",
+      "src/entities/FallingItem.ts"
+    ],
+    "src/bridge42b/spawn.ts": [
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/SpawnSystem.ts"
+    ],
+    "src/bridge42b/UnbuiltBridgeView.ts": [
+      "src/world/MissionWorld.ts",
+      "src/world/BridgeView.ts"
+    ],
+    "src/bridge42b/WholeSceneCinema.ts": [
+      "src/world/MissionWorld.ts",
+      "src/world/BridgeView.ts",
+      "src/bridge42b/CinemaClock.ts"
+    ],
+    "src/components/GameHUD.ts": [
+      "src/components/Hud.ts",
+      "src/ui.ts",
+      "src/gameplay/ScoreSystem.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/progression/ProgressionSystem.ts",
+      "src/education/PausePanel.ts"
+    ],
+    "src/components/Hud.ts": [
+      "src/ui.ts",
+      "src/gameplay/types.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/components/MissionPresentation.ts": [
+      "src/components/victory.css",
+      "src/gameplay/types.ts",
+      "src/missions/MissionFlow.ts",
+      "src/missions/MissionSystem.ts",
+      "src/missions/MissionSystem.ts",
+      "src/ui.ts",
+      "src/components/GameHUD.ts",
+      "src/settings.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/progression/ProgressionSystem.ts",
+      "src/progression/RecognitionSystem.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/components/PowerUpHUD.ts": [
+      "src/gameplay/PowerUpSystem.ts",
+      "src/gameplay/RoundEventSystem.ts",
+      "src/gameplay/types.ts",
+      "src/ui.ts",
+      "src/settings.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/config.ts": [],
+    "src/construction/ConstructionSystem.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/missions/MissionFlow.ts"
+    ],
+    "src/construction/InteractiveConstruction.ts": [
+      "src/bridge42b/WholeSceneCinema.ts",
+      "src/ui.ts",
+      "src/construction/interactive.css"
+    ],
+    "src/diagnostics/worldSnapshot.ts": [],
+    "src/education/CollectionLearning.ts": [
+      "src/gameplay/types.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/education/ObjectCatalog.ts": [
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/systems/AudioSystem.ts"
+    ],
+    "src/education/PausePanel.ts": [
+      "src/settings.ts",
+      "src/bridge42b/pause.css"
+    ],
+    "src/education/Tutorial.ts": [
+      "src/gameplay/types.ts",
+      "src/gameplay/config.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/education/TutorialPractice.ts",
+      "src/education/tutorial.css"
+    ],
+    "src/education/TutorialPractice.ts": [
+      "src/bridge42b/assets.ts",
+      "src/gameplay/CollisionSystem.ts",
+      "src/gameplay/MovementSystem.ts",
+      "src/gameplay/types.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/bridge42b/HeroGeometry.ts"
+    ],
+    "src/entities/FallingItem.ts": [
+      "src/gameplay/types.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/bridge42b/HeroGeometry.ts"
+    ],
+    "src/gameplay/CollisionSystem.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/config.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/DifficultySystem.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/MovementSystem.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/PowerUpSystem.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/RoundEventSystem.ts": [
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/ScoreSystem.ts": [
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts"
+    ],
+    "src/gameplay/SessionSystem.ts": [],
+    "src/gameplay/SpawnSystem.ts": [
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/PowerUpSystem.ts",
+      "src/gameplay/RoundEventSystem.ts"
+    ],
+    "src/gameplay/types.ts": [],
+    "src/main.ts": [
+      "src/scenes/Boot.ts",
+      "src/scenes/Menu.ts",
+      "src/scenes/Preview.ts",
+      "src/scenes/Error.ts",
+      "src/scenes/Showcase.ts",
+      "src/config.ts",
+      "src/scenes/Preload.ts",
+      "src/scenes/GameScene.ts",
+      "src/scenes/AnimationLab.ts",
+      "src/scenes/MissionLoader.ts",
+      "src/scenes/MissionSelection.ts",
+      "src/style.css"
+    ],
+    "src/menu/assets.ts": [
+      "src/menu/manifest.generated.json"
+    ],
+    "src/menu/MenuAudio.ts": [
+      "src/settings.ts",
+      "src/menu/assets.ts"
+    ],
+    "src/menu/MenuInterface.ts": [
+      "src/settings.ts",
+      "src/ui.ts",
+      "src/menu/assets.ts",
+      "src/menu/MenuAudio.ts",
+      "src/menu/MenuWorld.ts"
+    ],
+    "src/menu/MenuRoad.ts": [],
+    "src/menu/MenuWorld.ts": [
+      "src/settings.ts",
+      "src/menu/assets.ts",
+      "src/menu/MenuRoad.ts"
+    ],
+    "src/missions/events.ts": [
+      "src/missions/MissionFlow.ts"
+    ],
+    "src/missions/MissionFlow.ts": [
+      "src/gameplay/ScoreSystem.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/missions/MissionSystem.ts"
+    ],
+    "src/missions/MissionSelector.ts": [
+      "src/missions/MissionSystem.ts"
+    ],
+    "src/missions/MissionSystem.ts": [
+      "src/gameplay/types.ts",
+      "src/art.ts",
+      "src/missions/MissionValidator.ts",
+      "src/missions/MissionSelector.ts"
+    ],
+    "src/missions/MissionValidator.ts": [
+      "src/missions/MissionSystem.ts"
+    ],
+    "src/phase3-art.ts": [],
+    "src/phase4-art.ts": [],
+    "src/progression/ProgressionSystem.ts": [
+      "src/missions/MissionFlow.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/progression/StorageAdapter.ts",
+      "src/progression/StorageAdapter.ts"
+    ],
+    "src/progression/RecognitionSystem.ts": [
+      "src/missions/MissionFlow.ts"
+    ],
+    "src/progression/StorageAdapter.ts": [],
+    "src/scenes/AnimationLab.ts": [
+      "src/animation/HormigonAnimationController.ts",
+      "src/animation/manifest.ts",
+      "src/animation/manifest.ts",
+      "src/ui.ts"
+    ],
+    "src/scenes/Boot.ts": [
+      "src/assets.ts",
+      "src/art.ts",
+      "src/settings.ts",
+      "src/animation/manifest.ts",
+      "src/gameplay/config.ts",
+      "src/ui.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/scenes/Error.ts": [
+      "src/ui.ts"
+    ],
+    "src/scenes/GameScene.ts": [
+      "src/bridge42b/WholeSceneCinema.ts",
+      "src/construction/InteractiveConstruction.ts",
+      "src/animation/HormigonAnimationController.ts",
+      "src/components/GameHUD.ts",
+      "src/entities/FallingItem.ts",
+      "src/gameplay/config.ts",
+      "src/gameplay/CollisionSystem.ts",
+      "src/gameplay/MovementSystem.ts",
+      "src/gameplay/ScoreSystem.ts",
+      "src/gameplay/SessionSystem.ts",
+      "src/gameplay/SpawnSystem.ts",
+      "src/gameplay/types.ts",
+      "src/gameplay/types.ts",
+      "src/systems/AudioSystem.ts",
+      "src/systems/EffectsSystem.ts",
+      "src/systems/InputSystem.ts",
+      "src/world/MissionWorld.ts",
+      "src/world/MissionWorldFactory.ts",
+      "src/ui.ts",
+      "src/settings.ts",
+      "src/missions/MissionSystem.ts",
+      "src/missions/MissionSystem.ts",
+      "src/missions/MissionFlow.ts",
+      "src/missions/MissionFlow.ts",
+      "src/construction/ConstructionSystem.ts",
+      "src/components/MissionPresentation.ts",
+      "src/gameplay/types.ts",
+      "src/missions/events.ts",
+      "src/gameplay/PowerUpSystem.ts",
+      "src/gameplay/RoundEventSystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/components/PowerUpHUD.ts",
+      "src/progression/ProgressionSystem.ts",
+      "src/diagnostics/worldSnapshot.ts",
+      "src/systems/WorldPauseSystem.ts",
+      "src/bridge42b/BridgePlayer.ts",
+      "src/bridge42b/BridgeHUD.ts",
+      "src/bridge42b/BridgePowerHUD.ts",
+      "src/bridge42b/ReceiptSystem.ts",
+      "src/bridge42b/spawn.ts",
+      "src/bridge42b/assets.ts",
+      "src/education/CollectionLearning.ts",
+      "src/education/ObjectCatalog.ts"
+    ],
+    "src/scenes/Menu.ts": [
+      "src/ui.ts",
+      "src/settings.ts",
+      "src/missions/MissionSystem.ts",
+      "src/menu/assets.ts",
+      "src/menu/MenuWorld.ts",
+      "src/menu/MenuAudio.ts",
+      "src/menu/MenuInterface.ts",
+      "src/menu/menu.css"
+    ],
+    "src/scenes/MissionLoader.ts": [
+      "src/art.ts",
+      "src/missions/MissionSystem.ts",
+      "src/missions/MissionSystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/ui.ts",
+      "src/bridge42b/assets.ts",
+      "src/education/Tutorial.ts"
+    ],
+    "src/scenes/MissionSelection.ts": [
+      "src/art.ts",
+      "src/missions/MissionSystem.ts",
+      "src/progression/ProgressionSystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/gameplay/DifficultySystem.ts",
+      "src/ui.ts"
+    ],
+    "src/scenes/Preload.ts": [
+      "src/animation/manifest.ts",
+      "src/config.ts",
+      "src/ui.ts",
+      "src/systems/AudioSystem.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/bridge42b/assets.ts"
+    ],
+    "src/scenes/Preview.ts": [
+      "src/art.ts",
+      "src/assets.ts",
+      "src/ui.ts",
+      "src/bridge42b/BridgeWorld.ts"
+    ],
+    "src/scenes/Showcase.ts": [
+      "src/components/Hud.ts",
+      "src/ui.ts",
+      "src/settings.ts",
+      "src/world/MissionWorldFactory.ts",
+      "src/world/MissionWorld.ts",
+      "src/missions/MissionSystem.ts",
+      "src/animation/HormigonAnimationController.ts"
+    ],
+    "src/settings.ts": [],
+    "src/systems/AudioSystem.ts": [
+      "src/settings.ts"
+    ],
+    "src/systems/EffectsSystem.ts": [
+      "src/settings.ts"
+    ],
+    "src/systems/InputSystem.ts": [
+      "src/ui.ts"
+    ],
+    "src/systems/WorldPauseSystem.ts": [
+      "src/systems/AudioSystem.ts"
+    ],
+    "src/ui.ts": [
+      "src/settings.ts",
+      "src/education/ObjectCatalog.ts",
+      "src/education/Tutorial.ts"
+    ],
+    "src/world/AirportWorld.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/world/RuralWorld.ts",
+      "src/world/mission-layouts.ts",
+      "src/settings.ts"
+    ],
+    "src/world/BridgeView.ts": [],
+    "src/world/BridgeWorld.ts": [
+      "src/settings.ts",
+      "src/world/BridgeView.ts",
+      "src/world/EnvironmentLayerSystem.ts",
+      "src/world/EnvironmentAnimationSystem.ts",
+      "src/world/MachinerySystem.ts",
+      "src/world/SecondaryCast.ts"
+    ],
+    "src/world/EnvironmentAnimationSystem.ts": [],
+    "src/world/EnvironmentLayerSystem.ts": [],
+    "src/world/MachinerySystem.ts": [
+      "src/world/BridgeView.ts",
+      "src/world/MissionWorld.ts"
+    ],
+    "src/world/mission-layouts.ts": [
+      "src/world/ModularView.ts"
+    ],
+    "src/world/MissionWorld.ts": [
+      "src/world/BridgeView.ts"
+    ],
+    "src/world/MissionWorldFactory.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/world/MissionWorld.ts",
+      "src/world/BridgeWorld.ts",
+      "src/world/RoadWorld.ts",
+      "src/world/WaterWorld.ts",
+      "src/world/AirportWorld.ts",
+      "src/bridge42b/CinemaBridgeWorld.ts",
+      "src/bridge42b/CinemaAssets.ts"
+    ],
+    "src/world/ModularView.ts": [
+      "src/world/MissionWorld.ts",
+      "src/world/BridgeView.ts"
+    ],
+    "src/world/RoadMachinery.ts": [],
+    "src/world/RoadWorld.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/world/RuralWorld.ts",
+      "src/world/mission-layouts.ts"
+    ],
+    "src/world/RuralWorld.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/world/MissionWorld.ts",
+      "src/world/ModularView.ts",
+      "src/world/ModularView.ts",
+      "src/world/EnvironmentAnimationSystem.ts",
+      "src/world/MachinerySystem.ts",
+      "src/world/RoadMachinery.ts",
+      "src/settings.ts",
+      "src/world/SecondaryCast.ts"
+    ],
+    "src/world/SecondaryCast.ts": [
+      "src/settings.ts"
+    ],
+    "src/world/WaterWorld.ts": [
+      "src/missions/MissionSystem.ts",
+      "src/world/RuralWorld.ts",
+      "src/world/mission-layouts.ts",
+      "src/settings.ts"
+    ]
+  }
+}

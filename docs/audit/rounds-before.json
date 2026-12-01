@@ -1,0 +1,41 @@
+[
+  {
+    "mission": "road",
+    "menuLoadMs": 3611,
+    "missionLoadMs": 431,
+    "activeWallMs": 59499,
+    "activeDurationMs": 60000,
+    "medianFPS": 60.183124585528844,
+    "p10FPS": 59.18005929887295,
+    "meanFPS": 60.00645486798231,
+    "errors": [],
+    "complete": true,
+    "constructionCount": 1
+  },
+  {
+    "mission": "water",
+    "menuLoadMs": 3127,
+    "missionLoadMs": 413,
+    "activeWallMs": 59398,
+    "activeDurationMs": 60000,
+    "medianFPS": 60.25784497166613,
+    "p10FPS": 59.613833263516426,
+    "meanFPS": 60.100446141411986,
+    "errors": [],
+    "complete": true,
+    "constructionCount": 1
+  },
+  {
+    "mission": "airport",
+    "menuLoadMs": 3167,
+    "missionLoadMs": 429,
+    "activeWallMs": 59516,
+    "activeDurationMs": 60000,
+    "medianFPS": 60.243365245240966,
+    "p10FPS": 59.60039395093918,
+    "meanFPS": 60.09309088899809,
+    "errors": [],
+    "complete": true,
+    "constructionCount": 1
+  }
+]

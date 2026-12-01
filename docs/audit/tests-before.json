@@ -1,0 +1,728 @@
+{
+  "stats": {
+    "startTime": "2026-12-01T11:56:59.251Z",
+    "duration": 1445507.132,
+    "expected": 55,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "file": "art.spec.ts",
+      "title": "men\u00c3\u00ba arcade, escena Phaser y arte independiente en producci\u00c3\u00b3n",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 13568,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "art.spec.ts",
+      "title": "herramientas internas: terreno sin ensamblaje y recursos conservados",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5956,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "assets-local.spec.ts",
+      "title": "todos los recursos del inventario, atlas y originales se sirven localmente",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1638,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "Bridge UI stays in top tenth, resize keeps controls and pause freezes whole scene",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 16883,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "reduced motion keeps ambient actors still while the playable round continues",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 10564,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "bridge42b.spec.ts",
+      "title": "all new art/audio files load locally; real catch retains movement and physical opening",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 15597,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "cinema42b1.spec.ts",
+      "title": "cinematogr\u00c3\u00a1fica: final missing impide una victoria falsa y permite reintentar",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 17281,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "cinema42b1.spec.ts",
+      "title": "cinematogr\u00c3\u00a1fica: final corrupt impide una victoria falsa y permite reintentar",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 17917,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "crew42b1.spec.ts",
+      "title": "three unique helmeted workers, whole machine on soil and no premature road traffic",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 26387,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "education42b1.spec.ts",
+      "title": "first play teaches the same objects and uses actual controls and capture in practice",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "failed",
+          "durationMs": 12928,
+          "errors": [
+            "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 0\nReceived:    -408\n\n   7 |  await page.goto('./?qa=1&seed=42');await page.locator('#play').click();const tutorial=page.locator('.learning-dialog');await expect(tutorial).toHaveAttribute('data-step','1');await expect(page.locator('#ui')).not.toHaveAttribute('data-screen','game');await page.screenshot({path:`${dir}/tutorial-1.png`});\n   8 |  await page.locator('#tutorial-next').click();await expect(tutorial).toHaveAttribute('data-step','2');const sources=await tutorial.locator('.tutorial-requirements img').evaluateAll(images=>images.map(i=>i.getAttribute('src')));expect(new Set(sources).size).toBe(4);\n>  9 |  for(const size of [{width:1280,height:720},{width:1920,height:1080},{width:844,height:390}]){await page.setViewportSize(size);const b=(await tutorial.boundingBox())!;expect(b.x).toBeGreaterThanOrEqual(0);expect(b.y).toBeGreaterThanOrEqual(0);expect(b.x+b.width).toBeLessThanOrEqual(size.width);expect(b.y+b.height).toBeLessThanOrEqual(size.height);}\n     |                                                                                                                                                                                    ^\n  10 |  await page.setViewportSize({width:1280,height:720});await page.screenshot({path:`${dir}/tutorial-2.png`});\n  11 |  await page.locator('#tutorial-next').click();const canvas=page.locator('.tutorial-practice canvas');await expect(canvas).toHaveAttribute('data-stage','collect');const box=(await canvas.boundingBox())!;\n  12 |  const move=async(x:number)=>page.mouse.move(box.x+x/1920*box.width,box.y+box.height*.78);\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\education42b1.spec.ts:9:180"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "education42b1.spec.ts",
+      "title": "skip starts the game, Escape returns to menu, and manual instructions remain accessible",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 9641,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "men\u00c3\u00ba de producci\u00c3\u00b3n con recursos independientes, sin red externa ni m\u00c3\u00basica antigua",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4590,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "FIT, escala y capturas reales en tres resoluciones y otras proporciones",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6691,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "teclado, instrucciones, selecci\u00c3\u00b3n de obras, foco y cr\u00c3\u00a9ditos de la pista",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5876,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "audio real desbloqueado por gesto; encendido, apagado y persistencia",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7954,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "secuencias completas, escala fija, entrada breve y movimiento reducido",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 18493,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "veinte regresos al men\u00c3\u00ba sin acumulaci\u00c3\u00b3n de texturas, animaciones o m\u00c3\u00basica",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 52510,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "Jugar, controles y pausa de la partida conservados; regreso al nuevo men\u00c3\u00ba",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 15439,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "entrada t\u00c3\u00a1ctil real sobre botones y sonido",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 8535,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "pista ausente permite seguir jugando con efectos; no bloquea el men\u00c3\u00ba",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6131,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "arte obligatorio ausente muestra error y permite reintentar la carga",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7721,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a.spec.ts",
+      "title": "el espacio de m\u00c3\u00basica acepta un OGG local desde la configuraci\u00c3\u00b3n editable",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3363,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 initial reduced motion shows a planted static truck and resumes without repositioning",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4315,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 visible mascot stays prominent, planted and clear of unchanged controls at every requested size",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5443,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "menu42a1.spec.ts",
+      "title": "A.1 road starts off-screen, follows the same logical surface on resize and enables diagnostics only by explicit parameter",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 4373,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "pause42b1.spec.ts",
+      "title": "blue pause freezes the entire world in countdown and play, with independent audio and exact resume",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 20279,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00c3\u00ba accesible a 360x640",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7749,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00c3\u00ba accesible a 844x390",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7811,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00c3\u00ba accesible a 1280x720",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7677,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00c3\u00ba accesible a 1366x768",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7550,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "FIT 1920x1080 y men\u00c3\u00ba accesible a 1920x1080",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 7610,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00c3\u00b3n: assets/environments/common/sky.webp",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5565,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00c3\u00b3n: assets/characters/hormigon/atlas/hormigon-0.webp",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6389,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00c3\u00b3n: assets/audio/music/mopzania-loop.wav",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 6694,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00c3\u00b3n: data/gameplay.json",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5257,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "error y recuperaci\u00c3\u00b3n: data/animations.json",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5358,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase1.spec.ts",
+      "title": "configuraci\u00c3\u00b3n inv\u00c3\u00a1lida muestra error, no inicia el motor",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1213,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners duplicados",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 32960,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "inspector reproduce, pausa, avanza y muestra los 29 clips reales",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 14593,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "rat\u00c3\u00b3n y botones t\u00c3\u00a1ctiles desplazan con aceleraci\u00c3\u00b3n, sin teletransporte",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 11462,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "arrastre t\u00c3\u00a1ctil real conserva el desplazamiento relativo al tocar",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 10668,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "ronda completa REAL de 60 segundos, captura \u00c3\u00banica, categor\u00c3\u00adas, r\u00c3\u00a9cord y v\u00c3\u00addeo",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "failed",
+          "durationMs": 99766,
+          "errors": [
+            "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"RESULTS\"\nReceived: \"CONSTRUCTION\"\n\n  104 |       if(post.missionState==='RESULTS')break;await page.waitForTimeout(90);\n  105 |     }\n> 106 |     const final=await snapshot(page);expect(final.missionState).toBe('RESULTS');expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);\n      |                                                                 ^\n  107 |     expect(final.history).toEqual(['MENU','MISSION_INTRO','COUNTDOWN','PLAYING','ROUND_FINISHED','REQUIREMENT_VALIDATION','REGISTRATION_APPROVED','SIMULATED_AWARD','CONSTRUCTION','VICTORY','RESULTS']);\n  108 |     for(const part of final.components)for(const id of part.dependencies)expect(final.components.find(p=>p.id===id)!.at).toBeLessThan(part.at);\n  109 |     for(const viewport of [{width:1920,height:1080},{width:1366,height:768},{width:1280,height:720},{width:844,height:390}]){await page.setViewportSize(viewport);await page.screenshot({path:`${evidence}/results-${viewport.width}x${viewport.height}.png`});const home=await page.locator('#finish-home').boundingBox();expect(home!.y+home!.height).toBeLessThanOrEqual(viewport.height);}\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase2.spec.ts:106:65"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "grabaci\u00c3\u00b3n real del cat\u00c3\u00a1logo de animaciones y avance por fotograma",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 46733,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase2.spec.ts",
+      "title": "m\u00c3\u00basica y efectos solo comienzan por gesto, con controles independientes",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5781,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "veinte rondas incompletas reproducibles: sin aprobaci\u00c3\u00b3n ni construcci\u00c3\u00b3n y sin acumulaci\u00c3\u00b3n",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 102884,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase3.spec.ts",
+      "title": "salir durante la construcci\u00c3\u00b3n vuelve al men\u00c3\u00ba y libera la secuencia anterior",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 25273,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "veinte reinicios alternando cuatro obras, resultados incompletos y recursos estables",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 102887,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4-regression.spec.ts",
+      "title": "men\u00c3\u00ba, tutorial y cuatro tarjetas accesibles en cuatro resoluciones; selecci\u00c3\u00b3n manual y dificultad",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 14723,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "cuatro escenarios reales, componentes y capas",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 14916,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00c3\u00b3n: MISSION_BRIDGE",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "failed",
+          "durationMs": 99739,
+          "errors": [
+            "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"RESULTS\"\nReceived: \"CONSTRUCTION\"\n\n  38 |   const frozen=JSON.stringify(final.result),postStart=Date.now();\n  39 |   while(Date.now()-postStart<30000){const s=await snapshot(page);expect(JSON.stringify(s.result)).toBe(frozen);const label=s.missionState==='CONSTRUCTION'?`construction-${s.bridgeStage}`:s.missionState;if(!seen.has(label)){seen.add(label);await page.screenshot({path:`${evidence}/${slug}-${label.toLowerCase()}.png`});}if(s.missionState==='RESULTS')break;await page.waitForTimeout(80);}\n> 40 |   const result=await snapshot(page);expect(result.missionState).toBe('RESULTS');expect(result.constructionCount).toBe(1);expect(result.bridgeStage).toBe([6,8,7,8][index]);expect(result.constructionElapsed).toBe([7500,8000,7800,8000][index]);\n     |                                                                 ^\n  41 |   expect(result.history.indexOf('REGISTRATION_APPROVED')).toBeLessThan(result.history.indexOf('SIMULATED_AWARD'));expect(result.history.indexOf('SIMULATED_AWARD')).toBeLessThan(result.history.indexOf('CONSTRUCTION'));\n  42 |   if(index===0){expect(result.components).toEqual([]);expect(result.history).toContain('VICTORY');}\n  43 |   for(const c of result.components)for(const dependency of c.dependencies)expect(result.components.find(p=>p.id===dependency)!.at).toBeLessThan(c.at);\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\phase4.spec.ts:40:65"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00c3\u00b3n: MISSION_ROAD",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 84978,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00c3\u00b3n: MISSION_WATER",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 83881,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "phase4.spec.ts",
+      "title": "ronda REAL exitosa de 60 segundos y construcci\u00c3\u00b3n: MISSION_AIRPORT",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 84136,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "pausa real de cinco segundos congela personaje y mundo; v\u00c3\u00addeo de quince segundos",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 26594,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "reposo real durante diez segundos sin escala acumulativa; v\u00c3\u00addeo 01",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 20623,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "movimiento real durante quince segundos con giros, frenado y l\u00c3\u00admites; v\u00c3\u00addeo 02",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 27922,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "stabilization.spec.ts",
+      "title": "partida completa REAL, pausa con potenciador y construcci\u00c3\u00b3n, audio y reanudaci\u00c3\u00b3n; v\u00c3\u00addeo 04",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "failed",
+          "durationMs": 120498,
+          "errors": [
+            "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"RESULTS\"\nReceived: \"CONSTRUCTION\"\n\n  54 |    if(s.missionState==='RESULTS')break;\n  55 |    if(s.missionState==='PLAYING'){const target=s.items.filter((item:any)=>item.y<s.basket.y).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];if(target){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+target.x/1920*box.width,box.y+box.height*.7);}}\n> 56 |    await page.waitForTimeout(80);\n     |                                  ^\n  57 |   }\n  58 |   const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);expect(final.world.cinema.complete).toBe(true);expect(final.world.cinema.displayedFrames).toHaveLength(45);expect(final.history).toContain('VICTORY');expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(constructionActions).toEqual(['\u00c2\u00a1Preparemos el terreno!','\u00c2\u00a1Unamos las dos orillas!','\u00c2\u00a1El puente est\u00c3\u00a1 listo!']);await expect(page.locator('.victory-medal-copy')).toContainText('MEDALLA CONSEGUIDA');await expect(page.locator('.result-award')).toHaveAttribute('aria-label',/.+/);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});\n  59 |   await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds, three construction buttons and two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,constructionActions,pauses,final,errors},null,2));\n    at C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\tests\\stabilization.spec.ts:56:59"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "video-review.spec.ts",
+      "title": "Chrome decodifica las grabaciones reales y extrae muestras de movimiento",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2948,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "zz-stabilization-video-review.spec.ts",
+      "title": "decodifica los cuatro v\u00c3\u00addeos t\u00c3\u00a9cnicos \u00c3\u00adntegros y extrae fotogramas reales",
+      "expectedStatus": "passed",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 5618,
+          "errors": []
+        }
+      ]
+    }
+  ]
+}

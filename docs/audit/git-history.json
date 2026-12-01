@@ -1,0 +1,64 @@
+{
+  "reachableLogicalBytes": 7171000632,
+  "counts": {
+    "commit": 4,
+    "tree": 236,
+    "blob": 2718
+  },
+  "largeBlobs": [
+    {
+      "oid": "baab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252352185,
+      "path": "RCC.Mopzania_Fase_03.zip"
+    },
+    {
+      "oid": "dcdaa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771704527,
+      "path": "RCC.Mopzania_Fase_04_1_Estabilizacion.zip"
+    },
+    {
+      "oid": "b802c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535640058,
+      "path": "RCC.Mopzania_Fase_04_2A_1_CorreccionesMenu.zip"
+    },
+    {
+      "oid": "884597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 884986199,
+      "path": "RCC.Mopzania_Fase_04_2A_Inicio.zip"
+    },
+    {
+      "oid": "60a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1291892627,
+      "path": "RCC.Mopzania_Fase_04_2B_Partida.zip"
+    }
+  ],
+  "allObjectCount": 4230,
+  "allLogicalObjectBytes": 8493570233,
+  "allObjectsOver100MB": [
+    {
+      "type": "blob",
+      "oid": "60a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1291892627
+    },
+    {
+      "type": "blob",
+      "oid": "884597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 884986199
+    },
+    {
+      "type": "blob",
+      "oid": "b802c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535640058
+    },
+    {
+      "type": "blob",
+      "oid": "baab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252352185
+    },
+    {
+      "type": "blob",
+      "oid": "dcdaa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771704527
+    }
+  ]
+}

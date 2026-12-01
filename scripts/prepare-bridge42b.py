@@ -3,7 +3,7 @@ Sources remain untouched. Uniform helmet registration happens at authoring time;
 runtime uses a constant scale. Asset metadata records every transformation.
 """
 from pathlib import Path
-import ast, json, hashlib, shutil
+import ast, json, hashlib
 import numpy as np
 from PIL import Image, ImageDraw
 from bridge_aperture import measure_aperture
@@ -70,9 +70,15 @@ def pack(name,images,specs,cols=4):
             q=meta['basket'];s=thumb.width/w;draw.line((tx+(q['x']-q['width']/2)*s,ty+q['y']*s,tx+(q['x']+q['width']/2)*s,ty+q['y']*s),fill='#fa0060',width=2)
         draw.text((i%cols*320+8,ty+325),key,fill='#123354')
     page.save(OUT/(name+'.webp'),lossless=True,method=6)
-    (OUT/(name+'.json')).write_text(json.dumps({'frames':entries,'meta':{'image':name+'.webp','size':{'w':page.width,'h':page.height},'scale':'1'}},indent=2),encoding='utf-8')
+    atlas_data={'frames':entries,'meta':{'image':name+'.webp','size':{'w':page.width,'h':page.height},'scale':'1'}}
+    data_path=f'assets/bridge42b/{name}.json'
+    shared=ROOT/f'public/assets/menu42a/{name}.json'
+    if name in ['excavator','truck'] and shared.exists() and json.loads(shared.read_text(encoding='utf-8'))==atlas_data:
+        data_path=f'assets/menu42a/{name}.json'
+    else:
+        (OUT/(name+'.json')).write_text(json.dumps(atlas_data,indent=2),encoding='utf-8')
     review.save(DOC/('contact-'+name+'.jpg'),quality=93)
-    manifest['pages'].append({'key':'bridge42-'+name,'image':'assets/bridge42b/'+name+'.webp','data':'assets/bridge42b/'+name+'.json'})
+    manifest['pages'].append({'key':'bridge42-'+name,'image':'assets/bridge42b/'+name+'.webp','data':data_path})
     for clip,(indices,fps,repeat) in specs.items():manifest['clips'][clip]={'page':'bridge42-'+name,'frames':[f'{name}-{i:02}' for i in indices],'fps':fps,'repeat':repeat}
 
 for name,cols,rows,specs in [
@@ -118,12 +124,10 @@ for im in cells('worker-walk',4,3):
 pack('worker-walk',worker,{'worker-walk':(range(12),6,-1)})
 pack('excavator',[register_machine(im,(512,512),486,490)for im in cells('excavator',4,3)],{'dig':(range(12),4,0)})
 pack('truck',[register_machine(im,(512,320),480,300,False)for im in cells('truck',4,2)[:4]],{'drive':(range(4),8,-1)})
-# Accepted, complete menu entities retain their full-body poses. Copies receive
-# bridge-specific texture/animation keys; approved menu bytes remain untouched.
+# Share the exact accepted menu files, retaining bridge-specific texture keys.
 menu=json.loads((ROOT/'public/assets/menu42a/manifest.json').read_text(encoding='utf-8'))
 for name in ['workers','environment']:
-    for ext in ['json','webp']:shutil.copyfile(ROOT/f'public/assets/menu42a/{name}.{ext}',OUT/f'{name}.{ext}')
-    manifest['pages'].append({'key':'bridge42-'+name,'image':f'assets/bridge42b/{name}.webp','data':f'assets/bridge42b/{name}.json'})
+    manifest['pages'].append({'key':'bridge42-'+name,'image':f'assets/menu42a/{name}.webp','data':f'assets/menu42a/{name}.json'})
     for clip,data in menu['clips'].items():
         if data['page']=='menu42-'+name:manifest['clips'][clip]={**data,'page':'bridge42-'+name}
     for frame in menu['frames']:

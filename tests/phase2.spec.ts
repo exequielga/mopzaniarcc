@@ -1,4 +1,5 @@
 import {returningPlayerStorage} from './helpers/returning-player';
+import {advanceConstruction} from './helpers/construction';
 import { test,expect,type Page } from '@playwright/test';
 import { mkdir,writeFile,copyFile } from 'node:fs/promises';
 
@@ -99,6 +100,7 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
     const frozen=JSON.stringify(result!.result),seen=new Set<string>(),postStart=Date.now();
     while(Date.now()-postStart<30000){
       const post=await snapshot(page);expect(JSON.stringify(post.result)).toBe(frozen);
+      await advanceConstruction(page);
       const label=post.missionState==='CONSTRUCTION'?`construction-${post.bridgeStage}`:post.missionState;
       if(!seen.has(label)){seen.add(label);await page.screenshot({path:`${evidence}/${label.toLowerCase()}.png`});}
       if(post.missionState==='RESULTS')break;await page.waitForTimeout(90);

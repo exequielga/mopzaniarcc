@@ -1,0 +1,1533 @@
+ M .gitignore
+ D PROMPT_CODEX.md
+ D PROMPT_MAESTRO_REFERENCIA.md
+ M README.md
+ D README_FASE.md
+ D art-source/bridge42b/Nano-Hoedown.mp3
+ D art-source/bridge42b/hero-hit-v2.png
+ D art-source/bridge42b/hero-recover-clean.png
+ D art-source/bridge42b/hero-recover-v2.png
+ D art-source/bridge42b/worker-walk-v1.png
+ D art-source/bridge42b1/cinema/excavator-reference.png
+ D art-source/bridge42b1/cinema/final-master-v1.png
+ D art-source/bridge42b1/cinema/final-master-v2.png
+ D art-source/bridge42b1/cinema/frames/frame-001.png
+ D art-source/bridge42b1/cinema/frames/frame-002.png
+ D art-source/bridge42b1/cinema/frames/frame-003.png
+ D art-source/bridge42b1/cinema/frames/frame-004.png
+ D art-source/bridge42b1/cinema/frames/frame-005.png
+ D art-source/bridge42b1/cinema/frames/frame-006.png
+ D art-source/bridge42b1/cinema/frames/frame-007.png
+ D art-source/bridge42b1/cinema/frames/frame-008.png
+ D art-source/bridge42b1/cinema/frames/frame-009.png
+ D art-source/bridge42b1/cinema/frames/frame-010.png
+ D art-source/bridge42b1/cinema/geometry-reference-crop.png
+ D art-source/bridge42b1/cinema/key-03-girders.png
+ D art-source/bridge42b1/cinema/key-04-deck-v1.png
+ D art-source/bridge42b1/cinema/key-05-pavement-v1.png
+ D art-source/bridge42b1/cinema/key-06-finishing.png
+ D art-source/bridge42b1/cinema/native-004-rejected-tall-forms.png
+ D art-source/bridge42b1/cinema/native-004.png
+ D art-source/bridge42b1/cinema/native-013-v2.png
+ D art-source/bridge42b1/cinema/native-013.png
+ D art-source/bridge42b1/cinema/native-014.png
+ D art-source/bridge42b1/cinema/native-015.png
+ D art-source/bridge42b1/cinema/native-016.png
+ D art-source/bridge42b1/cinema/native-quarter-test.png
+ D art-source/bridge42b1/cinema/pair-01-last.png
+ D art-source/bridge42b1/cinema/pair-01-v1.png
+ D art-source/bridge42b1/cinema/pair-01-v2.png
+ D art-source/bridge42b1/cinema/pair-02-v1.png
+ D art-source/bridge42b1/cinema/sequence-01-last.png
+ D art-source/bridge42b1/cinema/sequence-01.png
+ D art-source/bridge42b1/cinema/sequence-02-last.png
+ D art-source/bridge42b1/cinema/sequence-02.png
+ D art-source/bridge42b1/cinema/sequence-03-last.png
+ D art-source/bridge42b1/cinema/sequence-03.png
+ D art-source/bridge42b1/cinema/sequence-04-last.png
+ D art-source/bridge42b1/cinema/sequence-04.png
+ D art-source/bridge42b1/cinema/sequence-05-last.png
+ D art-source/bridge42b1/cinema/sequence-05.png
+ D art-source/bridge42b1/cinema/terrain-v1.png
+ D art-source/bridge42b1/cinema/terrain-v2.png
+ D art-source/bridge42b1/cinema/terrain-v3.png
+ D art-source/bridge42b1/worker-c-turn-v1.png
+ D art-source/fase4/rejected-mattes/recognitions4.png
+ D art-source/fase4/rejected-mattes/shield-impact.png
+ D art-source/fase4/rejected-mattes/super-combo.png
+ D art-source/menu42a/Monkeys-Spinning-Monkeys.mp3
+ D art-source/menu42a/bridge-qa.png
+ D art-source/menu42a/buttons.png
+ D art-source/menu42a/idle-review.jpg
+D  art-source/menu42a/kenney-interface-sounds.zip
+ D art-source/menu42a/water-qa.png
+ M docs/ASSETS.md
+ D docs/FASE_1.md
+ D docs/GDD.md
+ D docs/PLAN_FASES.md
+ M docs/animation/ASSET_MANIFEST.json
+D  docs/animation/basket-calibration.png
+D  docs/animation/basket-review-phase4.png
+D  docs/animation/contact-approval-stamp.jpg
+D  docs/animation/contact-blink.jpg
+D  docs/animation/contact-bonus.jpg
+D  docs/animation/contact-catch.jpg
+D  docs/animation/contact-celebrate.jpg
+D  docs/animation/contact-clap.jpg
+D  docs/animation/contact-encourage.jpg
+D  docs/animation/contact-hit.jpg
+D  docs/animation/contact-idle.jpg
+D  docs/animation/contact-magnet-catch.jpg
+D  docs/animation/contact-mission-complete.jpg
+D  docs/animation/contact-powerup-activate.jpg
+D  docs/animation/contact-record-celebration.jpg
+D  docs/animation/contact-recover.jpg
+D  docs/animation/contact-review-documents.jpg
+D  docs/animation/contact-run-start.jpg
+D  docs/animation/contact-run-stop.jpg
+D  docs/animation/contact-run.jpg
+D  docs/animation/contact-shield-impact.jpg
+D  docs/animation/contact-star-catch.jpg
+D  docs/animation/contact-start-construction.jpg
+D  docs/animation/contact-super-combo.jpg
+D  docs/animation/contact-tired-idle.jpg
+D  docs/animation/contact-trophy.jpg
+D  docs/animation/contact-turn.jpg
+D  docs/animation/contact-victory-jump.jpg
+D  docs/animation/contact-victory.jpg
+D  docs/animation/contact-watch-construction.jpg
+D  docs/animation/contact-wave.jpg
+ M docs/art/ART_BIBLE.md
+ M docs/assets/ASSET_MANIFEST.json
+ M docs/assets/ORIGINAL_CHECKSUMS.json
+ M docs/assets/SOURCE_ALIASES.json
+ M docs/construction/CONSTRUCTION_GUIDE.md
+D  docs/evidencias/fase-1/01-menu.png
+D  docs/evidencias/fase-1/02-personaje.png
+D  docs/evidencias/fase-1/03-objetos.png
+D  docs/evidencias/fase-1/04-fondo.png
+D  docs/evidencias/fase-1/05-puente.png
+D  docs/evidencias/fase-1/06-audio.png
+D  docs/evidencias/fase-1/07-inventario.png
+D  docs/evidencias/fase-1/08-error-carga.png
+D  docs/evidencias/fase-1/resize-1024x768.png
+D  docs/evidencias/fase-1/resize-1920x1080.png
+D  docs/evidencias/fase-1/resize-360x640.png
+ D docs/phases/FASE_01.md
+ D docs/phases/FASE_02.md
+ D docs/phases/FASE_03.md
+ D docs/phases/FASE_04.md
+ D docs/phases/WORK_IN_PROGRESS.md
+D  docs/phases/evidence/phase-01/bridge-stage-0.png
+D  docs/phases/evidence/phase-01/bridge-stage-1.png
+D  docs/phases/evidence/phase-01/bridge-stage-2.png
+D  docs/phases/evidence/phase-01/bridge-stage-3.png
+D  docs/phases/evidence/phase-01/bridge-stage-4.png
+D  docs/phases/evidence/phase-01/bridge-stage-5.png
+D  docs/phases/evidence/phase-01/collectibles.png
+D  docs/phases/evidence/phase-01/hormigon-hd.png
+D  docs/phases/evidence/phase-01/menu-1280x720.png
+D  docs/phases/evidence/phase-01/menu-1366x768.png
+D  docs/phases/evidence/phase-01/menu-1920x1080.png
+D  docs/phases/evidence/phase-01/menu-844x390.png
+D  docs/phases/evidence/phase-01/mission-hud-1920x1080.png
+D  docs/phases/evidence/phase-02/animation-catalog.webm
+D  docs/phases/evidence/phase-02/animation-lab.png
+D  docs/phases/evidence/phase-02/full-round.webm
+D  docs/phases/evidence/phase-02/gameplay-1280x720.png
+D  docs/phases/evidence/phase-02/left-helmet.png
+D  docs/phases/evidence/phase-02/pause.png
+D  docs/phases/evidence/phase-02/performance.json
+D  docs/phases/evidence/phase-02/round-finished.png
+D  docs/phases/evidence/phase-02/touch-844x390.png
+D  docs/phases/evidence/phase-03/animation-catalog.webm
+D  docs/phases/evidence/phase-03/animation-lab.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-0.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-1.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-2.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-3.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-4.png
+D  docs/phases/evidence/phase-03/art-regression/bridge-stage-5.png
+D  docs/phases/evidence/phase-03/art-regression/collectibles.png
+D  docs/phases/evidence/phase-03/art-regression/hormigon-hd.png
+D  docs/phases/evidence/phase-03/art-regression/menu-1280x720.png
+D  docs/phases/evidence/phase-03/art-regression/menu-1366x768.png
+D  docs/phases/evidence/phase-03/art-regression/menu-1920x1080.png
+D  docs/phases/evidence/phase-03/art-regression/menu-844x390.png
+D  docs/phases/evidence/phase-03/art-regression/mission-hud-1920x1080.png
+D  docs/phases/evidence/phase-03/art-regression/world-no-hud-1920x1080.png
+D  docs/phases/evidence/phase-03/construction-0.png
+D  docs/phases/evidence/phase-03/construction-1.png
+D  docs/phases/evidence/phase-03/construction-2.png
+D  docs/phases/evidence/phase-03/construction-3.png
+D  docs/phases/evidence/phase-03/construction-4.png
+D  docs/phases/evidence/phase-03/construction-5.png
+D  docs/phases/evidence/phase-03/construction-6.png
+D  docs/phases/evidence/phase-03/construction-before-cancel.png
+D  docs/phases/evidence/phase-03/full-round.webm
+D  docs/phases/evidence/phase-03/gameplay-1280x720.png
+D  docs/phases/evidence/phase-03/gameplay-1366x768.png
+D  docs/phases/evidence/phase-03/gameplay-1920x1080.png
+D  docs/phases/evidence/phase-03/gameplay-844x390.png
+D  docs/phases/evidence/phase-03/incomplete-results.png
+D  docs/phases/evidence/phase-03/left-helmet.png
+D  docs/phases/evidence/phase-03/pause.png
+D  docs/phases/evidence/phase-03/performance.json
+D  docs/phases/evidence/phase-03/registration_approved.png
+D  docs/phases/evidence/phase-03/requirement_validation.png
+D  docs/phases/evidence/phase-03/results-1280x720.png
+D  docs/phases/evidence/phase-03/results-1366x768.png
+D  docs/phases/evidence/phase-03/results-1920x1080.png
+D  docs/phases/evidence/phase-03/results-844x390.png
+D  docs/phases/evidence/phase-03/results.png
+D  docs/phases/evidence/phase-03/round-finished.png
+D  docs/phases/evidence/phase-03/round_finished.png
+D  docs/phases/evidence/phase-03/simulated_award.png
+D  docs/phases/evidence/phase-03/touch-844x390.png
+D  docs/phases/evidence/phase-03/twenty-rounds.json
+D  docs/phases/evidence/phase-03/victory.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-00.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-01.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-02.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-03.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-04.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-05.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-06.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-07.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-08.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-09.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-10.png
+D  docs/phases/evidence/phase-03/video-review/animation-catalog-11.png
+D  docs/phases/evidence/phase-03/video-review/full-round-00.png
+D  docs/phases/evidence/phase-03/video-review/full-round-01.png
+D  docs/phases/evidence/phase-03/video-review/full-round-02.png
+D  docs/phases/evidence/phase-03/video-review/full-round-03.png
+D  docs/phases/evidence/phase-03/video-review/full-round-04.png
+D  docs/phases/evidence/phase-03/video-review/full-round-05.png
+D  docs/phases/evidence/phase-03/video-review/full-round-06.png
+D  docs/phases/evidence/phase-03/video-review/full-round-07.png
+D  docs/phases/evidence/phase-03/video-review/full-round-08.png
+D  docs/phases/evidence/phase-03/video-review/full-round-09.png
+D  docs/phases/evidence/phase-03/video-review/full-round-10.png
+D  docs/phases/evidence/phase-03/video-review/full-round-11.png
+D  docs/phases/evidence/phase-04/airport-construction-0.png
+D  docs/phases/evidence/phase-04/airport-construction-1.png
+D  docs/phases/evidence/phase-04/airport-construction-2.png
+D  docs/phases/evidence/phase-04/airport-construction-3.png
+D  docs/phases/evidence/phase-04/airport-construction-4.png
+D  docs/phases/evidence/phase-04/airport-construction-5.png
+D  docs/phases/evidence/phase-04/airport-construction-6.png
+D  docs/phases/evidence/phase-04/airport-construction-7.png
+D  docs/phases/evidence/phase-04/airport-construction-8.png
+D  docs/phases/evidence/phase-04/airport-event-final-rush.png
+D  docs/phases/evidence/phase-04/airport-event-star-rain.png
+D  docs/phases/evidence/phase-04/airport-game-1280x720.png
+D  docs/phases/evidence/phase-04/airport-game-1366x768.png
+D  docs/phases/evidence/phase-04/airport-game-1920x1080.png
+D  docs/phases/evidence/phase-04/airport-game-844x390.png
+D  docs/phases/evidence/phase-04/airport-power-power-shield.png
+D  docs/phases/evidence/phase-04/airport-power-power-slow.png
+D  docs/phases/evidence/phase-04/airport-real-round.json
+D  docs/phases/evidence/phase-04/airport-real-round.webm
+D  docs/phases/evidence/phase-04/airport-registration_approved.png
+D  docs/phases/evidence/phase-04/airport-requirement_validation.png
+D  docs/phases/evidence/phase-04/airport-results-1280x720.png
+D  docs/phases/evidence/phase-04/airport-results-1366x768.png
+D  docs/phases/evidence/phase-04/airport-results-1920x1080.png
+D  docs/phases/evidence/phase-04/airport-results-844x390.png
+D  docs/phases/evidence/phase-04/airport-results.png
+D  docs/phases/evidence/phase-04/airport-round_finished.png
+D  docs/phases/evidence/phase-04/airport-simulated_award.png
+D  docs/phases/evidence/phase-04/airport-victory.png
+D  docs/phases/evidence/phase-04/animation-catalog.webm
+D  docs/phases/evidence/phase-04/animation-lab.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-0.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-1.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-2.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-3.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-4.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-5.png
+D  docs/phases/evidence/phase-04/art-regression/bridge-stage-6.png
+D  docs/phases/evidence/phase-04/art-regression/collectibles.png
+D  docs/phases/evidence/phase-04/art-regression/hormigon-hd.png
+D  docs/phases/evidence/phase-04/art-regression/menu-1280x720.png
+D  docs/phases/evidence/phase-04/art-regression/menu-1366x768.png
+D  docs/phases/evidence/phase-04/art-regression/menu-1920x1080.png
+D  docs/phases/evidence/phase-04/art-regression/menu-844x390.png
+D  docs/phases/evidence/phase-04/art-regression/mission-hud-1920x1080.png
+D  docs/phases/evidence/phase-04/art-regression/world-no-hud-1920x1080.png
+D  docs/phases/evidence/phase-04/bridge-construction-0.png
+D  docs/phases/evidence/phase-04/bridge-construction-1.png
+D  docs/phases/evidence/phase-04/bridge-construction-2.png
+D  docs/phases/evidence/phase-04/bridge-construction-3.png
+D  docs/phases/evidence/phase-04/bridge-construction-4.png
+D  docs/phases/evidence/phase-04/bridge-construction-5.png
+D  docs/phases/evidence/phase-04/bridge-construction-6.png
+D  docs/phases/evidence/phase-04/bridge-construction_unavailable.png
+D  docs/phases/evidence/phase-04/bridge-event-final-rush.png
+D  docs/phases/evidence/phase-04/bridge-event-requirement-rush.png
+D  docs/phases/evidence/phase-04/bridge-event-star-rain.png
+D  docs/phases/evidence/phase-04/bridge-game-1280x720.png
+D  docs/phases/evidence/phase-04/bridge-game-1366x768.png
+D  docs/phases/evidence/phase-04/bridge-game-1920x1080.png
+D  docs/phases/evidence/phase-04/bridge-game-844x390.png
+D  docs/phases/evidence/phase-04/bridge-power-power-magnet.png
+D  docs/phases/evidence/phase-04/bridge-power-power-shield.png
+D  docs/phases/evidence/phase-04/bridge-real-round.json
+D  docs/phases/evidence/phase-04/bridge-real-round.webm
+D  docs/phases/evidence/phase-04/bridge-registration_approved.png
+D  docs/phases/evidence/phase-04/bridge-requirement_validation.png
+D  docs/phases/evidence/phase-04/bridge-results-1280x720.png
+D  docs/phases/evidence/phase-04/bridge-results-1366x768.png
+D  docs/phases/evidence/phase-04/bridge-results-1920x1080.png
+D  docs/phases/evidence/phase-04/bridge-results-844x390.png
+D  docs/phases/evidence/phase-04/bridge-results.png
+D  docs/phases/evidence/phase-04/bridge-round_finished.png
+D  docs/phases/evidence/phase-04/bridge-simulated_award.png
+D  docs/phases/evidence/phase-04/bridge-victory.png
+D  docs/phases/evidence/phase-04/construction-0.png
+D  docs/phases/evidence/phase-04/construction-1.png
+D  docs/phases/evidence/phase-04/construction-2.png
+D  docs/phases/evidence/phase-04/construction-3.png
+D  docs/phases/evidence/phase-04/construction-4.png
+D  docs/phases/evidence/phase-04/construction-5.png
+D  docs/phases/evidence/phase-04/construction-6.png
+D  docs/phases/evidence/phase-04/construction-before-cancel.png
+D  docs/phases/evidence/phase-04/construction-before-exit.png
+D  docs/phases/evidence/phase-04/construction-pending-before-exit.png
+D  docs/phases/evidence/phase-04/construction_unavailable.png
+D  docs/phases/evidence/phase-04/full-round.webm
+D  docs/phases/evidence/phase-04/gameplay-1280x720.png
+D  docs/phases/evidence/phase-04/gameplay-1366x768.png
+D  docs/phases/evidence/phase-04/gameplay-1920x1080.png
+D  docs/phases/evidence/phase-04/gameplay-844x390.png
+D  docs/phases/evidence/phase-04/incomplete-results.png
+D  docs/phases/evidence/phase-04/left-helmet.png
+D  docs/phases/evidence/phase-04/menu-1280x720.png
+D  docs/phases/evidence/phase-04/menu-1366x768.png
+D  docs/phases/evidence/phase-04/menu-1920x1080.png
+D  docs/phases/evidence/phase-04/menu-844x390.png
+D  docs/phases/evidence/phase-04/mission_airport-incomplete.png
+D  docs/phases/evidence/phase-04/mission_airport-preview.png
+D  docs/phases/evidence/phase-04/mission_airport-world-no-hud.png
+D  docs/phases/evidence/phase-04/mission_bridge-incomplete.png
+D  docs/phases/evidence/phase-04/mission_bridge-preview.png
+D  docs/phases/evidence/phase-04/mission_bridge-world-no-hud.png
+D  docs/phases/evidence/phase-04/mission_road-incomplete.png
+D  docs/phases/evidence/phase-04/mission_road-preview.png
+D  docs/phases/evidence/phase-04/mission_road-world-no-hud.png
+D  docs/phases/evidence/phase-04/mission_water-incomplete.png
+D  docs/phases/evidence/phase-04/mission_water-preview.png
+D  docs/phases/evidence/phase-04/mission_water-world-no-hud.png
+D  docs/phases/evidence/phase-04/pause.png
+D  docs/phases/evidence/phase-04/performance.json
+D  docs/phases/evidence/phase-04/registration_approved.png
+D  docs/phases/evidence/phase-04/requirement_validation.png
+D  docs/phases/evidence/phase-04/results-1280x720.png
+D  docs/phases/evidence/phase-04/results-1366x768.png
+D  docs/phases/evidence/phase-04/results-1920x1080.png
+D  docs/phases/evidence/phase-04/results-844x390.png
+D  docs/phases/evidence/phase-04/results.png
+D  docs/phases/evidence/phase-04/road-construction-0.png
+D  docs/phases/evidence/phase-04/road-construction-1.png
+D  docs/phases/evidence/phase-04/road-construction-2.png
+D  docs/phases/evidence/phase-04/road-construction-3.png
+D  docs/phases/evidence/phase-04/road-construction-4.png
+D  docs/phases/evidence/phase-04/road-construction-5.png
+D  docs/phases/evidence/phase-04/road-construction-6.png
+D  docs/phases/evidence/phase-04/road-construction-7.png
+D  docs/phases/evidence/phase-04/road-construction-8.png
+D  docs/phases/evidence/phase-04/road-event-final-rush.png
+D  docs/phases/evidence/phase-04/road-event-star-rain.png
+D  docs/phases/evidence/phase-04/road-game-1280x720.png
+D  docs/phases/evidence/phase-04/road-game-1366x768.png
+D  docs/phases/evidence/phase-04/road-game-1920x1080.png
+D  docs/phases/evidence/phase-04/road-game-844x390.png
+D  docs/phases/evidence/phase-04/road-power-power-magnet.png
+D  docs/phases/evidence/phase-04/road-power-power-shield.png
+D  docs/phases/evidence/phase-04/road-power-power-slow.png
+D  docs/phases/evidence/phase-04/road-real-round.json
+D  docs/phases/evidence/phase-04/road-real-round.webm
+D  docs/phases/evidence/phase-04/road-registration_approved.png
+D  docs/phases/evidence/phase-04/road-requirement_validation.png
+D  docs/phases/evidence/phase-04/road-results-1280x720.png
+D  docs/phases/evidence/phase-04/road-results-1366x768.png
+D  docs/phases/evidence/phase-04/road-results-1920x1080.png
+D  docs/phases/evidence/phase-04/road-results-844x390.png
+D  docs/phases/evidence/phase-04/road-results.png
+D  docs/phases/evidence/phase-04/road-round_finished.png
+D  docs/phases/evidence/phase-04/road-simulated_award.png
+D  docs/phases/evidence/phase-04/road-victory.png
+D  docs/phases/evidence/phase-04/round-finished.png
+D  docs/phases/evidence/phase-04/round_finished.png
+D  docs/phases/evidence/phase-04/selection-1280x720.png
+D  docs/phases/evidence/phase-04/selection-1366x768.png
+D  docs/phases/evidence/phase-04/selection-1920x1080.png
+D  docs/phases/evidence/phase-04/selection-844x390.png
+D  docs/phases/evidence/phase-04/simulated_award.png
+D  docs/phases/evidence/phase-04/touch-844x390.png
+D  docs/phases/evidence/phase-04/tutorial-1280x720.png
+D  docs/phases/evidence/phase-04/tutorial-1366x768.png
+D  docs/phases/evidence/phase-04/tutorial-1920x1080.png
+D  docs/phases/evidence/phase-04/tutorial-844x390.png
+D  docs/phases/evidence/phase-04/twenty-alternating-rounds.json
+D  docs/phases/evidence/phase-04/twenty-rounds.json
+D  docs/phases/evidence/phase-04/victory.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-00.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-01.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-02.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-03.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-04.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-05.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-06.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-07.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-08.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-09.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-10.png
+D  docs/phases/evidence/phase-04/video-review/animation-catalog-11.png
+D  docs/phases/evidence/phase-04/video-review/full-round-00.png
+D  docs/phases/evidence/phase-04/video-review/full-round-01.png
+D  docs/phases/evidence/phase-04/video-review/full-round-02.png
+D  docs/phases/evidence/phase-04/video-review/full-round-03.png
+D  docs/phases/evidence/phase-04/video-review/full-round-04.png
+D  docs/phases/evidence/phase-04/video-review/full-round-05.png
+D  docs/phases/evidence/phase-04/video-review/full-round-06.png
+D  docs/phases/evidence/phase-04/video-review/full-round-07.png
+D  docs/phases/evidence/phase-04/video-review/full-round-08.png
+D  docs/phases/evidence/phase-04/video-review/full-round-09.png
+D  docs/phases/evidence/phase-04/video-review/full-round-10.png
+D  docs/phases/evidence/phase-04/video-review/full-round-11.png
+D  docs/phases/evidence/phase-04/water-construction-0.png
+D  docs/phases/evidence/phase-04/water-construction-1.png
+D  docs/phases/evidence/phase-04/water-construction-2.png
+D  docs/phases/evidence/phase-04/water-construction-3.png
+D  docs/phases/evidence/phase-04/water-construction-4.png
+D  docs/phases/evidence/phase-04/water-construction-5.png
+D  docs/phases/evidence/phase-04/water-construction-6.png
+D  docs/phases/evidence/phase-04/water-construction-7.png
+D  docs/phases/evidence/phase-04/water-event-final-rush.png
+D  docs/phases/evidence/phase-04/water-event-star-rain.png
+D  docs/phases/evidence/phase-04/water-game-1280x720.png
+D  docs/phases/evidence/phase-04/water-game-1366x768.png
+D  docs/phases/evidence/phase-04/water-game-1920x1080.png
+D  docs/phases/evidence/phase-04/water-game-844x390.png
+D  docs/phases/evidence/phase-04/water-power-power-double.png
+D  docs/phases/evidence/phase-04/water-power-power-magnet.png
+D  docs/phases/evidence/phase-04/water-real-round.json
+D  docs/phases/evidence/phase-04/water-real-round.webm
+D  docs/phases/evidence/phase-04/water-registration_approved.png
+D  docs/phases/evidence/phase-04/water-requirement_validation.png
+D  docs/phases/evidence/phase-04/water-results-1280x720.png
+D  docs/phases/evidence/phase-04/water-results-1366x768.png
+D  docs/phases/evidence/phase-04/water-results-1920x1080.png
+D  docs/phases/evidence/phase-04/water-results-844x390.png
+D  docs/phases/evidence/phase-04/water-results.png
+D  docs/phases/evidence/phase-04/water-round_finished.png
+D  docs/phases/evidence/phase-04/water-simulated_award.png
+D  docs/phases/evidence/phase-04/water-victory.png
+D  docs/phases/evidence/video-review/animation-catalog-00.png
+D  docs/phases/evidence/video-review/animation-catalog-01.png
+D  docs/phases/evidence/video-review/animation-catalog-02.png
+D  docs/phases/evidence/video-review/animation-catalog-03.png
+D  docs/phases/evidence/video-review/animation-catalog-04.png
+D  docs/phases/evidence/video-review/animation-catalog-05.png
+D  docs/phases/evidence/video-review/animation-catalog-06.png
+D  docs/phases/evidence/video-review/animation-catalog-07.png
+D  docs/phases/evidence/video-review/animation-catalog-08.png
+D  docs/phases/evidence/video-review/animation-catalog-09.png
+D  docs/phases/evidence/video-review/animation-catalog-10.png
+D  docs/phases/evidence/video-review/animation-catalog-11.png
+D  docs/phases/evidence/video-review/animation-catalog-contact.png
+D  docs/phases/evidence/video-review/full-round-00.png
+D  docs/phases/evidence/video-review/full-round-01.png
+D  docs/phases/evidence/video-review/full-round-02.png
+D  docs/phases/evidence/video-review/full-round-03.png
+D  docs/phases/evidence/video-review/full-round-04.png
+D  docs/phases/evidence/video-review/full-round-05.png
+D  docs/phases/evidence/video-review/full-round-06.png
+D  docs/phases/evidence/video-review/full-round-07.png
+D  docs/phases/evidence/video-review/full-round-08.png
+D  docs/phases/evidence/video-review/full-round-09.png
+D  docs/phases/evidence/video-review/full-round-10.png
+D  docs/phases/evidence/video-review/full-round-11.png
+D  docs/phases/evidence/video-review/full-round-contact.png
+ D docs/phases/phase-1-brief.md
+ D docs/phases/phase-2-brief.md
+ D docs/phases/phase-3-brief.md
+ D docs/phases/phase-4-brief.md
+ D docs/reconstruction/ANIMATION_AUDIT.md
+ D docs/reconstruction/FASE_04_1.md
+ D docs/reconstruction/PAUSE_VALIDATION.md
+ D docs/reconstruction/ROOT_CAUSE_ANALYSIS.md
+ D docs/reconstruction/TEST_RESULTS.md
+ M docs/reconstruction/bridge-4-2b-1/ARCHIVOS_Y_PRESERVACION.json
+ D docs/reconstruction/bridge-4-2b-1/ARTE_BLOQUE_A.md
+ D docs/reconstruction/bridge-4-2b-1/BLOQUE_A_VALIDACION.md
+ D docs/reconstruction/bridge-4-2b-1/BLOQUE_B_VALIDACION.md
+ D docs/reconstruction/bridge-4-2b-1/BLOQUE_C_VALIDACION.md
+ D docs/reconstruction/bridge-4-2b-1/BLOQUE_D_LIMITACIONES.md
+ D docs/reconstruction/bridge-4-2b-1/COMPRENSION.md
+ M docs/reconstruction/bridge-4-2b-1/CORRECCION_VICTORIA.md
+ D docs/reconstruction/bridge-4-2b-1/ESTADO_BLOQUE_C.md
+ D docs/reconstruction/bridge-4-2b-1/ESTADO_CORRECCION_VICTORIA.md
+ D docs/reconstruction/bridge-4-2b-1/ESTADO_TRABAJO.md
+ D docs/reconstruction/bridge-4-2b-1/GEN_CRANE-SETUP-01.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_CRANE-SETUP-02.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_KEY-06-FINISHING-V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_MASTERV3.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-015-V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-015.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-016-V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-016.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-017-V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-018.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-019.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-021.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-022.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-023.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-024.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-025.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-027.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-028.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-029.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-030.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-032.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-033.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-034.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-035.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-036.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-038.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-039.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-040.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE-041.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE13V3.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_001.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_002.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_003.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_004.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_004_V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_005.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_008.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_009.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_010.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_011.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_013.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_013_V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_014.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_NATIVE_014_V2.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_SEQUENCE_01.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_SEQUENCE_02.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_SEQUENCE_03.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_SEQUENCE_04.json
+ D docs/reconstruction/bridge-4-2b-1/GEN_SEQUENCE_05.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_ANCHORS_D_01_02.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_A.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_B.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_C.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_WALK_AB.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPTS_WALK_C.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_03.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_03_V2.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_04_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_04_V2.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_05_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_06.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_MASTER_D_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_MASTER_D_V2.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_NATIVE_QUARTER.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_PAIR_D_01_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_PAIR_D_01_V2.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_PAIR_D_02_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_TERRAIN_D_CLEAN.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_TERRAIN_D_V1.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_TERRAIN_D_V2.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_TERRAIN_D_V3.json
+ D docs/reconstruction/bridge-4-2b-1/IMAGEGEN_PROMPT_TURN_C.json
+ D docs/reconstruction/bridge-4-2b-1/SPLIT_SEQUENCE_01.json
+ D docs/reconstruction/bridge-4-2b-1/SPLIT_SEQUENCE_02.json
+ D docs/reconstruction/bridge-4-2b-1/SPLIT_SEQUENCE_03.json
+ D docs/reconstruction/bridge-4-2b-1/SPLIT_SEQUENCE_04.json
+ D docs/reconstruction/bridge-4-2b-1/SPLIT_SEQUENCE_05.json
+ D docs/reconstruction/bridge-4-2b-1/VALIDACION.md
+D  docs/reconstruction/bridge-4-2b-1/audit/pause-before.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-0.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-1.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-2.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-3.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-4.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-5.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-construction-6.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-gameplay.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-playing.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-power.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-registration_approved.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-requirement_validation.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-results.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-round_finished.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-simulated_award.png
+D  docs/reconstruction/bridge-4-2b-1/audit/round-0-victory.png
+D  docs/reconstruction/bridge-4-2b-1/audit/tutorial-before.png
+D  docs/reconstruction/bridge-4-2b-1/contact-canonical-objects.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-cinema-native.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-a-walk-left.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-b-walk-left.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-c-idle.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-c-turn.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-c-walk-left.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-crew-c-walk-right.jpg
+D  docs/reconstruction/bridge-4-2b-1/contact-workers-ab-before.jpg
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/REGRESSION_ATTEMPT_1.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/REGRESSION_CORREGIDA.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/first-use.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/full-round.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/game-canonical-icons.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/meaning-documentos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/meaning-experiencia.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/meaning-profesionales.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/meaning-recursos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/practice-complete.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/results-canonical-icons.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/tutorial-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-a/tutorial-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/REGRESSION_ATTEMPT_1.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/REGRESSION_CORREGIDA.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/full-round.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/hero-and-hud.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/meaning-documentos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/meaning-experiencia.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/meaning-profesionales.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/meaning-recursos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/pause-1280.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/pause-1920.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/pause-844.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/pause-proof.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-b/results-canonical-icons.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-c/REGRESSION_FINAL.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-c/crew-machine-proof.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/block-c/grounded-worksite.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/01-tutorial-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/01-tutorial-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/01-tutorial.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/01-tutorial.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/02-objetos-significados-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/02-objetos-significados-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/02-objetos-significados.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/02-objetos-significados.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/03-trabajadores-maquinaria-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/03-trabajadores-maquinaria-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/03-trabajadores-maquinaria.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/03-trabajadores-maquinaria.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/04-pausa-reanudacion-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/04-pausa-reanudacion-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/04-pausa-reanudacion.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/04-pausa-reanudacion.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/07-menu-resultados-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/07-menu-resultados-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/07-menu-resultados.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/07-menu-resultados.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/CHECKS.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/PLAYWRIGHT_ASSETS_FINAL.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/PLAYWRIGHT_FULL.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/VIDEO_VALIDATION.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/construccion-pendiente.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/01-tutorial-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/01-tutorial-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/01-tutorial-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/02-objetos-significados-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/02-objetos-significados-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/02-objetos-significados-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/03-trabajadores-maquinaria-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/03-trabajadores-maquinaria-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/03-trabajadores-maquinaria-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/04-pausa-reanudacion-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/04-pausa-reanudacion-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/04-pausa-reanudacion-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/07-menu-resultados-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/07-menu-resultados-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/decoded/07-menu-resultados-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/menu.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/mission_airport.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/mission_bridge.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/mission_road.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/mission_water.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/partida.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/pausa.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/potenciador.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/practica-completa.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/resultados-requisitos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/seleccion-obras.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/significado-documentos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/significado-experiencia.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/significado-profesionales.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/significado-recursos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/trabajadores-maquinaria.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/tutorial-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/final/tutorial-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/CANDIDATE_EXTRACTION.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/CLEAN_BROWSER.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/CLEAN_BROWSER_VICTORY_FIX.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/EXTRACTION_VICTORY_FIX.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/REBUILD.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/REBUILD_VICTORY_FIX.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/gameplay.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/normal-menu.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/pause.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/package/requirements-results.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados-audio.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados-video.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.webm
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/PLAYWRIGHT_CORRECCION.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/VIDEO_VALIDATION.json
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/construccion-inicio.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/construccion-intermedia.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/construccion-pausa.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/decoded/07-menu-resultados-0.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/decoded/07-menu-resultados-1.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/decoded/07-menu-resultados-2.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/menu.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/partida.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/potenciador.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/puente-construido.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/resultados-requisitos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/seleccion-obras.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/significado-documentos.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/significado-experiencia.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/significado-profesionales.png
+D  docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/significado-recursos.png
+ D docs/reconstruction/bridge-4-2b-1/historico/BLOQUE_D_SIN_CINEMATICA.md
+ D docs/reconstruction/bridge-4-2b-1/historico/VALIDACION_SIN_CINEMATICA.md
+D  docs/reconstruction/bridge-4-2b-1/railing-detail-v3.png
+ D docs/reconstruction/bridge-4-2b-1/review-crew-c-idle.json
+ D docs/reconstruction/bridge-4-2b-1/review-crew-c-turn.json
+ D docs/reconstruction/bridge-4-2b-1/review-crew-c-walk-left.json
+ D docs/reconstruction/bridge-4-2b-1/review-crew-c-walk-right.json
+ D docs/reconstruction/bridge-4-2b/ESTADO_TRABAJO.md
+ D docs/reconstruction/bridge-4-2b/IMAGEGEN_PROMPTS.json
+ D docs/reconstruction/bridge-4-2b/IMAGEGEN_PROMPTS_FINAL.json
+ D docs/reconstruction/bridge-4-2b/PROPORCIONES.md
+ D docs/reconstruction/bridge-4-2b/TECNICA.md
+ D docs/reconstruction/bridge-4-2b/VALIDACION.md
+D  docs/reconstruction/bridge-4-2b/contact-excavator.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-catch.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-celebrate.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-hit-recover.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-idle.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-left-transitions.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-recover.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-run-left.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-run-right.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-special.jpg
+D  docs/reconstruction/bridge-4-2b/contact-hero-transitions.jpg
+D  docs/reconstruction/bridge-4-2b/contact-objects.jpg
+D  docs/reconstruction/bridge-4-2b/contact-truck.jpg
+D  docs/reconstruction/bridge-4-2b/contact-worker-walk.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/APERTURE_PROPOSAL.json
+D  docs/reconstruction/bridge-4-2b/evidence/APERTURE_REVIEW.json
+D  docs/reconstruction/bridge-4-2b/evidence/BALANCE_FINAL.json
+D  docs/reconstruction/bridge-4-2b/evidence/REGRESSION_COVERAGE.json
+D  docs/reconstruction/bridge-4-2b/evidence/SPRITES_BEFORE_APERTURE_FIX.json
+D  docs/reconstruction/bridge-4-2b/evidence/VIDEO_SYNC.json
+D  docs/reconstruction/bridge-4-2b/evidence/VIDEO_VALIDATION.json
+D  docs/reconstruction/bridge-4-2b/evidence/aperture-hero-catch-00.png
+D  docs/reconstruction/bridge-4-2b/evidence/aperture-hero-catch-03.png
+D  docs/reconstruction/bridge-4-2b/evidence/aperture-hero-catch-05.png
+D  docs/reconstruction/bridge-4-2b/evidence/aperture-hero-idle-07.png
+D  docs/reconstruction/bridge-4-2b/evidence/aperture-hero-run-left-00.png
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-00.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-01.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-02.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-03.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-04.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-05.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-06.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/apertures-07.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/audio-enabled-during-pause-before-fix.json
+D  docs/reconstruction/bridge-4-2b/evidence/audio-enabled-during-pause.json
+D  docs/reconstruction/bridge-4-2b/evidence/audit-seed-43.json
+D  docs/reconstruction/bridge-4-2b/evidence/audit-seed-44.json
+D  docs/reconstruction/bridge-4-2b/evidence/balance-real-rounds.json
+D  docs/reconstruction/bridge-4-2b/evidence/catch-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/catch-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/catch-gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/catch-playing.png
+D  docs/reconstruction/bridge-4-2b/evidence/catch-power.png
+D  docs/reconstruction/bridge-4-2b/evidence/catch-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/catch-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/catch-with-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-10.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-11.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-12.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-13.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-14.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-15.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-16.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-17.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-18.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-19.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-20.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-21.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-22.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-23.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-6.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-7.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-8.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-9.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-contact-review.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/catch-entry-detail.jpg
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/full-round-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/idle-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/idle-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/idle-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/pause-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/pause-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/pause-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/run-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/run-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/run-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/world-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/world-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/decoded/world-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/first-play.png
+D  docs/reconstruction/bridge-4-2b/evidence/first-probe.json
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-construction-6.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-playing.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-power.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-registration_approved.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-requirement_validation.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-results.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-round_finished.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-simulated_award.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-victory.png
+D  docs/reconstruction/bridge-4-2b/evidence/full-round-with-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/geometry-before/SOURCE_FREEZE.json
+D  docs/reconstruction/bridge-4-2b/evidence/geometry-before/balance-real-rounds.json
+D  docs/reconstruction/bridge-4-2b/evidence/geometry-before/round-0.json
+D  docs/reconstruction/bridge-4-2b/evidence/geometry-before/round-1.json
+D  docs/reconstruction/bridge-4-2b/evidence/geometry-before/round-2.json
+D  docs/reconstruction/bridge-4-2b/evidence/idle-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/idle-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/idle-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/idle-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/idle-with-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/manual-hero-celebrate-03.png
+D  docs/reconstruction/bridge-4-2b/evidence/manual-hero-celebrate-06.png
+D  docs/reconstruction/bridge-4-2b/evidence/manual-hero-celebrate-09.png
+D  docs/reconstruction/bridge-4-2b/evidence/manual-hero-left-transitions-06.png
+D  docs/reconstruction/bridge-4-2b/evidence/manual-hero-left-transitions-08.png
+D  docs/reconstruction/bridge-4-2b/evidence/menu-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/menu.png
+D  docs/reconstruction/bridge-4-2b/evidence/mouth-measurement-review.png
+D  docs/reconstruction/bridge-4-2b/evidence/pace-before/balance-real-rounds.json
+D  docs/reconstruction/bridge-4-2b/evidence/pace-before/round-0.json
+D  docs/reconstruction/bridge-4-2b/evidence/pace-before/round-1.json
+D  docs/reconstruction/bridge-4-2b/evidence/pace-before/round-2.json
+D  docs/reconstruction/bridge-4-2b/evidence/package-extraction-draft.json
+D  docs/reconstruction/bridge-4-2b/evidence/package-extraction-final.json
+D  docs/reconstruction/bridge-4-2b/evidence/package/CLEAN_BROWSER.json
+D  docs/reconstruction/bridge-4-2b/evidence/package/INSTALL_BUILD.json
+D  docs/reconstruction/bridge-4-2b/evidence/package/gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/package/menu.png
+D  docs/reconstruction/bridge-4-2b/evidence/package/pause.png
+D  docs/reconstruction/bridge-4-2b/evidence/pause-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/pause-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/pause-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/pause-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/pause-with-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/pause.png
+D  docs/reconstruction/bridge-4-2b/evidence/production-pause-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/regression-aperture-final.json
+D  docs/reconstruction/bridge-4-2b/evidence/regression-attempt-1.json
+D  docs/reconstruction/bridge-4-2b/evidence/regression-attempt-2.json
+D  docs/reconstruction/bridge-4-2b/evidence/regression-attempt-3.json
+D  docs/reconstruction/bridge-4-2b/evidence/regression-attempt-4.json
+D  docs/reconstruction/bridge-4-2b/evidence/regression-reduced-motion.json
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-construction-6.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-playing.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-power.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-registration_approved.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-requirement_validation.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-results.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-round_finished.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-simulated_award.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0-victory.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-0.json
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-construction-6.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-playing.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-power.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-registration_approved.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-requirement_validation.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-results.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-round_finished.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-simulated_award.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1-victory.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-1.json
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-0.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-1.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-2.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-3.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-4.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-5.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-construction-6.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-gameplay.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-playing.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-power.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-registration_approved.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-requirement_validation.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-results.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-round_finished.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-simulated_award.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2-victory.png
+D  docs/reconstruction/bridge-4-2b/evidence/round-2.json
+D  docs/reconstruction/bridge-4-2b/evidence/run-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/run-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/run-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/run-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/run-with-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/selection-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/world-direct-audio.webm
+D  docs/reconstruction/bridge-4-2b/evidence/world-final.png
+D  docs/reconstruction/bridge-4-2b/evidence/world-recording.json
+D  docs/reconstruction/bridge-4-2b/evidence/world-silent-original.webm
+D  docs/reconstruction/bridge-4-2b/evidence/world-with-audio.webm
+D  docs/reconstruction/evidence/after/01-idle.webm
+D  docs/reconstruction/evidence/after/02-movement.webm
+D  docs/reconstruction/evidence/after/03-pause.webm
+D  docs/reconstruction/evidence/after/04-complete-round.webm
+D  docs/reconstruction/evidence/after/active-power-paused.png
+D  docs/reconstruction/evidence/after/animation-audit.json
+D  docs/reconstruction/evidence/after/complete-results.png
+D  docs/reconstruction/evidence/after/complete-round.json
+D  docs/reconstruction/evidence/after/construction-paused.png
+D  docs/reconstruction/evidence/after/construction-pending-paused.png
+D  docs/reconstruction/evidence/after/idle-ten-seconds.json
+D  docs/reconstruction/evidence/after/idle.png
+D  docs/reconstruction/evidence/after/movement-fifteen-seconds.json
+D  docs/reconstruction/evidence/after/movement.png
+D  docs/reconstruction/evidence/after/pause-after-five-seconds.png
+D  docs/reconstruction/evidence/after/pause-five-seconds.json
+D  docs/reconstruction/evidence/after/pause-initial.png
+D  docs/reconstruction/evidence/after/regression-29.json
+D  docs/reconstruction/evidence/after/stabilization-final-5.json
+D  docs/reconstruction/evidence/after/video-review/01-idle-0.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-1.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-2.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-3.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-4.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-5.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-6.png
+D  docs/reconstruction/evidence/after/video-review/01-idle-7.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-0.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-1.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-2.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-3.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-4.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-5.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-6.png
+D  docs/reconstruction/evidence/after/video-review/02-movement-7.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-0.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-1.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-2.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-3.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-4.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-5.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-6.png
+D  docs/reconstruction/evidence/after/video-review/03-pause-7.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-0.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-1.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-2.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-3.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-4.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-5.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-6.png
+D  docs/reconstruction/evidence/after/video-review/04-complete-round-7.png
+D  docs/reconstruction/evidence/after/video-validation.json
+D  docs/reconstruction/evidence/before/03-pause.webm
+D  docs/reconstruction/evidence/before/animation-audit.json
+D  docs/reconstruction/evidence/before/animation-catalog.webm
+D  docs/reconstruction/evidence/before/frames/approval-stamp/000.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/001.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/002.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/003.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/004.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/005.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/006.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/007.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/008.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/009.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/010.png
+D  docs/reconstruction/evidence/before/frames/approval-stamp/011.png
+D  docs/reconstruction/evidence/before/frames/blink/000.png
+D  docs/reconstruction/evidence/before/frames/blink/001.png
+D  docs/reconstruction/evidence/before/frames/blink/002.png
+D  docs/reconstruction/evidence/before/frames/blink/003.png
+D  docs/reconstruction/evidence/before/frames/bonus/000.png
+D  docs/reconstruction/evidence/before/frames/bonus/001.png
+D  docs/reconstruction/evidence/before/frames/bonus/002.png
+D  docs/reconstruction/evidence/before/frames/bonus/003.png
+D  docs/reconstruction/evidence/before/frames/bonus/004.png
+D  docs/reconstruction/evidence/before/frames/bonus/005.png
+D  docs/reconstruction/evidence/before/frames/bonus/006.png
+D  docs/reconstruction/evidence/before/frames/bonus/007.png
+D  docs/reconstruction/evidence/before/frames/bonus/008.png
+D  docs/reconstruction/evidence/before/frames/bonus/009.png
+D  docs/reconstruction/evidence/before/frames/catch/000.png
+D  docs/reconstruction/evidence/before/frames/catch/001.png
+D  docs/reconstruction/evidence/before/frames/catch/002.png
+D  docs/reconstruction/evidence/before/frames/catch/003.png
+D  docs/reconstruction/evidence/before/frames/catch/004.png
+D  docs/reconstruction/evidence/before/frames/catch/005.png
+D  docs/reconstruction/evidence/before/frames/catch/006.png
+D  docs/reconstruction/evidence/before/frames/catch/007.png
+D  docs/reconstruction/evidence/before/frames/celebrate/000.png
+D  docs/reconstruction/evidence/before/frames/celebrate/001.png
+D  docs/reconstruction/evidence/before/frames/celebrate/002.png
+D  docs/reconstruction/evidence/before/frames/celebrate/003.png
+D  docs/reconstruction/evidence/before/frames/celebrate/004.png
+D  docs/reconstruction/evidence/before/frames/celebrate/005.png
+D  docs/reconstruction/evidence/before/frames/celebrate/006.png
+D  docs/reconstruction/evidence/before/frames/celebrate/007.png
+D  docs/reconstruction/evidence/before/frames/celebrate/008.png
+D  docs/reconstruction/evidence/before/frames/celebrate/009.png
+D  docs/reconstruction/evidence/before/frames/celebrate/010.png
+D  docs/reconstruction/evidence/before/frames/celebrate/011.png
+D  docs/reconstruction/evidence/before/frames/clap/000.png
+D  docs/reconstruction/evidence/before/frames/clap/001.png
+D  docs/reconstruction/evidence/before/frames/clap/002.png
+D  docs/reconstruction/evidence/before/frames/clap/003.png
+D  docs/reconstruction/evidence/before/frames/clap/004.png
+D  docs/reconstruction/evidence/before/frames/clap/005.png
+D  docs/reconstruction/evidence/before/frames/clap/006.png
+D  docs/reconstruction/evidence/before/frames/clap/007.png
+D  docs/reconstruction/evidence/before/frames/clap/008.png
+D  docs/reconstruction/evidence/before/frames/clap/009.png
+D  docs/reconstruction/evidence/before/frames/clap/010.png
+D  docs/reconstruction/evidence/before/frames/clap/011.png
+D  docs/reconstruction/evidence/before/frames/encourage/000.png
+D  docs/reconstruction/evidence/before/frames/encourage/001.png
+D  docs/reconstruction/evidence/before/frames/encourage/002.png
+D  docs/reconstruction/evidence/before/frames/encourage/003.png
+D  docs/reconstruction/evidence/before/frames/encourage/004.png
+D  docs/reconstruction/evidence/before/frames/encourage/005.png
+D  docs/reconstruction/evidence/before/frames/encourage/006.png
+D  docs/reconstruction/evidence/before/frames/encourage/007.png
+D  docs/reconstruction/evidence/before/frames/hit/000.png
+D  docs/reconstruction/evidence/before/frames/hit/001.png
+D  docs/reconstruction/evidence/before/frames/hit/002.png
+D  docs/reconstruction/evidence/before/frames/hit/003.png
+D  docs/reconstruction/evidence/before/frames/hit/004.png
+D  docs/reconstruction/evidence/before/frames/hit/005.png
+D  docs/reconstruction/evidence/before/frames/hit/006.png
+D  docs/reconstruction/evidence/before/frames/hit/007.png
+D  docs/reconstruction/evidence/before/frames/hit/008.png
+D  docs/reconstruction/evidence/before/frames/hit/009.png
+D  docs/reconstruction/evidence/before/frames/idle/000.png
+D  docs/reconstruction/evidence/before/frames/idle/001.png
+D  docs/reconstruction/evidence/before/frames/idle/002.png
+D  docs/reconstruction/evidence/before/frames/idle/003.png
+D  docs/reconstruction/evidence/before/frames/idle/004.png
+D  docs/reconstruction/evidence/before/frames/idle/005.png
+D  docs/reconstruction/evidence/before/frames/idle/006.png
+D  docs/reconstruction/evidence/before/frames/idle/007.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/000.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/001.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/002.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/003.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/004.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/005.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/006.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/007.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/008.png
+D  docs/reconstruction/evidence/before/frames/magnet-catch/009.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/000.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/001.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/002.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/003.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/004.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/005.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/006.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/007.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/008.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/009.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/010.png
+D  docs/reconstruction/evidence/before/frames/mission-complete/011.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/000.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/001.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/002.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/003.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/004.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/005.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/006.png
+D  docs/reconstruction/evidence/before/frames/powerup-activate/007.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/000.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/001.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/002.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/003.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/004.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/005.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/006.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/007.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/008.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/009.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/010.png
+D  docs/reconstruction/evidence/before/frames/record-celebration/011.png
+D  docs/reconstruction/evidence/before/frames/recover/000.png
+D  docs/reconstruction/evidence/before/frames/recover/001.png
+D  docs/reconstruction/evidence/before/frames/recover/002.png
+D  docs/reconstruction/evidence/before/frames/recover/003.png
+D  docs/reconstruction/evidence/before/frames/recover/004.png
+D  docs/reconstruction/evidence/before/frames/recover/005.png
+D  docs/reconstruction/evidence/before/frames/review-documents/000.png
+D  docs/reconstruction/evidence/before/frames/review-documents/001.png
+D  docs/reconstruction/evidence/before/frames/review-documents/002.png
+D  docs/reconstruction/evidence/before/frames/review-documents/003.png
+D  docs/reconstruction/evidence/before/frames/review-documents/004.png
+D  docs/reconstruction/evidence/before/frames/review-documents/005.png
+D  docs/reconstruction/evidence/before/frames/review-documents/006.png
+D  docs/reconstruction/evidence/before/frames/review-documents/007.png
+D  docs/reconstruction/evidence/before/frames/review-documents/008.png
+D  docs/reconstruction/evidence/before/frames/review-documents/009.png
+D  docs/reconstruction/evidence/before/frames/review-documents/010.png
+D  docs/reconstruction/evidence/before/frames/review-documents/011.png
+D  docs/reconstruction/evidence/before/frames/run-start/000.png
+D  docs/reconstruction/evidence/before/frames/run-start/001.png
+D  docs/reconstruction/evidence/before/frames/run-start/002.png
+D  docs/reconstruction/evidence/before/frames/run-start/003.png
+D  docs/reconstruction/evidence/before/frames/run-start/004.png
+D  docs/reconstruction/evidence/before/frames/run-stop/000.png
+D  docs/reconstruction/evidence/before/frames/run-stop/001.png
+D  docs/reconstruction/evidence/before/frames/run-stop/002.png
+D  docs/reconstruction/evidence/before/frames/run-stop/003.png
+D  docs/reconstruction/evidence/before/frames/run-stop/004.png
+D  docs/reconstruction/evidence/before/frames/run/000.png
+D  docs/reconstruction/evidence/before/frames/run/001.png
+D  docs/reconstruction/evidence/before/frames/run/002.png
+D  docs/reconstruction/evidence/before/frames/run/003.png
+D  docs/reconstruction/evidence/before/frames/run/004.png
+D  docs/reconstruction/evidence/before/frames/run/005.png
+D  docs/reconstruction/evidence/before/frames/run/006.png
+D  docs/reconstruction/evidence/before/frames/run/007.png
+D  docs/reconstruction/evidence/before/frames/run/008.png
+D  docs/reconstruction/evidence/before/frames/run/009.png
+D  docs/reconstruction/evidence/before/frames/run/010.png
+D  docs/reconstruction/evidence/before/frames/run/011.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/000.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/001.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/002.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/003.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/004.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/005.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/006.png
+D  docs/reconstruction/evidence/before/frames/shield-impact/007.png
+D  docs/reconstruction/evidence/before/frames/star-catch/000.png
+D  docs/reconstruction/evidence/before/frames/star-catch/001.png
+D  docs/reconstruction/evidence/before/frames/star-catch/002.png
+D  docs/reconstruction/evidence/before/frames/star-catch/003.png
+D  docs/reconstruction/evidence/before/frames/star-catch/004.png
+D  docs/reconstruction/evidence/before/frames/star-catch/005.png
+D  docs/reconstruction/evidence/before/frames/star-catch/006.png
+D  docs/reconstruction/evidence/before/frames/star-catch/007.png
+D  docs/reconstruction/evidence/before/frames/start-construction/000.png
+D  docs/reconstruction/evidence/before/frames/start-construction/001.png
+D  docs/reconstruction/evidence/before/frames/start-construction/002.png
+D  docs/reconstruction/evidence/before/frames/start-construction/003.png
+D  docs/reconstruction/evidence/before/frames/start-construction/004.png
+D  docs/reconstruction/evidence/before/frames/start-construction/005.png
+D  docs/reconstruction/evidence/before/frames/start-construction/006.png
+D  docs/reconstruction/evidence/before/frames/start-construction/007.png
+D  docs/reconstruction/evidence/before/frames/start-construction/008.png
+D  docs/reconstruction/evidence/before/frames/start-construction/009.png
+D  docs/reconstruction/evidence/before/frames/super-combo/000.png
+D  docs/reconstruction/evidence/before/frames/super-combo/001.png
+D  docs/reconstruction/evidence/before/frames/super-combo/002.png
+D  docs/reconstruction/evidence/before/frames/super-combo/003.png
+D  docs/reconstruction/evidence/before/frames/super-combo/004.png
+D  docs/reconstruction/evidence/before/frames/super-combo/005.png
+D  docs/reconstruction/evidence/before/frames/super-combo/006.png
+D  docs/reconstruction/evidence/before/frames/super-combo/007.png
+D  docs/reconstruction/evidence/before/frames/super-combo/008.png
+D  docs/reconstruction/evidence/before/frames/super-combo/009.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/000.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/001.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/002.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/003.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/004.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/005.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/006.png
+D  docs/reconstruction/evidence/before/frames/tired-idle/007.png
+D  docs/reconstruction/evidence/before/frames/trophy/000.png
+D  docs/reconstruction/evidence/before/frames/trophy/001.png
+D  docs/reconstruction/evidence/before/frames/trophy/002.png
+D  docs/reconstruction/evidence/before/frames/trophy/003.png
+D  docs/reconstruction/evidence/before/frames/trophy/004.png
+D  docs/reconstruction/evidence/before/frames/trophy/005.png
+D  docs/reconstruction/evidence/before/frames/trophy/006.png
+D  docs/reconstruction/evidence/before/frames/trophy/007.png
+D  docs/reconstruction/evidence/before/frames/trophy/008.png
+D  docs/reconstruction/evidence/before/frames/trophy/009.png
+D  docs/reconstruction/evidence/before/frames/turn/000.png
+D  docs/reconstruction/evidence/before/frames/turn/001.png
+D  docs/reconstruction/evidence/before/frames/turn/002.png
+D  docs/reconstruction/evidence/before/frames/turn/003.png
+D  docs/reconstruction/evidence/before/frames/turn/004.png
+D  docs/reconstruction/evidence/before/frames/turn/005.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/000.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/001.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/002.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/003.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/004.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/005.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/006.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/007.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/008.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/009.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/010.png
+D  docs/reconstruction/evidence/before/frames/victory-jump/011.png
+D  docs/reconstruction/evidence/before/frames/victory/000.png
+D  docs/reconstruction/evidence/before/frames/victory/001.png
+D  docs/reconstruction/evidence/before/frames/victory/002.png
+D  docs/reconstruction/evidence/before/frames/victory/003.png
+D  docs/reconstruction/evidence/before/frames/victory/004.png
+D  docs/reconstruction/evidence/before/frames/victory/005.png
+D  docs/reconstruction/evidence/before/frames/victory/006.png
+D  docs/reconstruction/evidence/before/frames/victory/007.png
+D  docs/reconstruction/evidence/before/frames/victory/008.png
+D  docs/reconstruction/evidence/before/frames/victory/009.png
+D  docs/reconstruction/evidence/before/frames/victory/010.png
+D  docs/reconstruction/evidence/before/frames/victory/011.png
+D  docs/reconstruction/evidence/before/frames/victory/012.png
+D  docs/reconstruction/evidence/before/frames/victory/013.png
+D  docs/reconstruction/evidence/before/frames/victory/014.png
+D  docs/reconstruction/evidence/before/frames/victory/015.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/000.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/001.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/002.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/003.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/004.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/005.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/006.png
+D  docs/reconstruction/evidence/before/frames/watch-construction/007.png
+D  docs/reconstruction/evidence/before/frames/wave/000.png
+D  docs/reconstruction/evidence/before/frames/wave/001.png
+D  docs/reconstruction/evidence/before/frames/wave/002.png
+D  docs/reconstruction/evidence/before/frames/wave/003.png
+D  docs/reconstruction/evidence/before/frames/wave/004.png
+D  docs/reconstruction/evidence/before/frames/wave/005.png
+D  docs/reconstruction/evidence/before/frames/wave/006.png
+D  docs/reconstruction/evidence/before/frames/wave/007.png
+D  docs/reconstruction/evidence/before/full-round.webm
+D  docs/reconstruction/evidence/before/pause-after-five-seconds.png
+D  docs/reconstruction/evidence/before/pause-five-seconds.json
+D  docs/reconstruction/evidence/before/pause-initial.png
+D  docs/reconstruction/evidence/before/performance.json
+D  docs/reconstruction/evidence/before/regression-27.json
+D  docs/reconstruction/evidence/before/source-normalization-audit.json
+D  docs/reconstruction/evidence/contact-scale-comparison.png
+D  docs/reconstruction/evidence/package-extraction.json
+ D docs/reconstruction/menu-4-2a-1/ACEPTACION_ANTES_RESTAURACION.md
+ D docs/reconstruction/menu-4-2a-1/AUDITORIA.md
+ D docs/reconstruction/menu-4-2a-1/ESTADO_TRABAJO.md
+ D docs/reconstruction/menu-4-2a-1/IMAGEGEN_PROMPTS.json
+ D docs/reconstruction/menu-4-2a-1/IMAGEGEN_PROMPTS_FINAL.json
+ D docs/reconstruction/menu-4-2a-1/VALIDACION.md
+D  docs/reconstruction/menu-4-2a-1/contact-hormigon-celebrate.jpg
+D  docs/reconstruction/menu-4-2a-1/contact-hormigon-idle.jpg
+D  docs/reconstruction/menu-4-2a-1/contact-hormigon-invite.jpg
+D  docs/reconstruction/menu-4-2a-1/contact-hormigon-wave.jpg
+D  docs/reconstruction/menu-4-2a-1/evidence/AUDIO_SYNC.json
+D  docs/reconstruction/menu-4-2a-1/evidence/BEFORE.json
+D  docs/reconstruction/menu-4-2a-1/evidence/GAMEPLAY_PRESERVED.json
+D  docs/reconstruction/menu-4-2a-1/evidence/LAYOUT.json
+D  docs/reconstruction/menu-4-2a-1/evidence/PERFORMANCE.json
+D  docs/reconstruction/menu-4-2a-1/evidence/PIXEL_VERIFICATION.json
+D  docs/reconstruction/menu-4-2a-1/evidence/RECORDING.json
+D  docs/reconstruction/menu-4-2a-1/evidence/RECORDING_BEFORE_REDUCED_COMPATIBILITY.json
+D  docs/reconstruction/menu-4-2a-1/evidence/REGRESSION_ATTEMPT_1.json
+D  docs/reconstruction/menu-4-2a-1/evidence/REGRESSION_COVERAGE.json
+D  docs/reconstruction/menu-4-2a-1/evidence/REGRESSION_FINAL_MENU.json
+D  docs/reconstruction/menu-4-2a-1/evidence/ROAD_SURVEY.json
+D  docs/reconstruction/menu-4-2a-1/evidence/VIDEO_VALIDATION.json
+D  docs/reconstruction/menu-4-2a-1/evidence/before-15s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/before-1s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/before-26s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/before-30s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/AUDIO_SYNC.json
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/RECORDING.json
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/VIDEO_VALIDATION.json
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/menu-continuous-direct-audio.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/menu-continuous-silent-original.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/menu-continuous-with-audio.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/before-final-curve/occlusion-decoded-review.jpg
+D  docs/reconstruction/menu-4-2a-1/evidence/debug-1280x720.png
+D  docs/reconstruction/menu-4-2a-1/evidence/debug-1366x768.png
+D  docs/reconstruction/menu-4-2a-1/evidence/debug-1920x1080.png
+D  docs/reconstruction/menu-4-2a-1/evidence/debug-invitation.png
+D  docs/reconstruction/menu-4-2a-1/evidence/invitation-final.png
+D  docs/reconstruction/menu-4-2a-1/evidence/left-road-detail.png
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-1280x720.png
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-1366x768.png
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-1920x1080.png
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-continuous-direct-audio.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-continuous-silent-original.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-continuous-with-audio.webm
+D  docs/reconstruction/menu-4-2a-1/evidence/menu-final.png
+D  docs/reconstruction/menu-4-2a-1/evidence/occlusion-decoded-review.jpg
+D  docs/reconstruction/menu-4-2a-1/evidence/package-extraction-draft.json
+D  docs/reconstruction/menu-4-2a-1/evidence/package-extraction-final.json
+D  docs/reconstruction/menu-4-2a-1/evidence/package/CLEAN_BROWSER.json
+D  docs/reconstruction/menu-4-2a-1/evidence/package/INSTALL_BUILD.json
+D  docs/reconstruction/menu-4-2a-1/evidence/package/normal-menu.png
+D  docs/reconstruction/menu-4-2a-1/evidence/package/preserved-gameplay.png
+D  docs/reconstruction/menu-4-2a-1/evidence/package/returned-menu.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-0-bridge.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-0-hidden-reset.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-0-left-curve.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-0-occlusion.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-0-right-entry.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-1-bridge.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-1-hidden-reset.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-1-left-curve.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-1-occlusion.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-1-right-entry.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-2-bridge.png
+D  docs/reconstruction/menu-4-2a-1/evidence/record-2-right-entry.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-10s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-15s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-20s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-24s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-26s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-28s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-31s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-4s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/road-native-grid.png
+D  docs/reconstruction/menu-4-2a-1/evidence/truck-detail.png
+D  docs/reconstruction/menu-4-2a-1/evidence/upscaled-old-frames-rejected.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-14s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-20s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-25s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-27s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-29.5s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-2s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-30.4s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-30.8s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-30s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-31.2s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-31.6s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-34s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-40s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-48s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-54s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-58s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-61s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-62s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-63s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-65s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-70s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-74.739s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-76.64s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-77.08s.png
+D  docs/reconstruction/menu-4-2a-1/evidence/video-decoded-8s.png
+D  docs/reconstruction/menu-4-2a-1/references/celebrate-0.png
+D  docs/reconstruction/menu-4-2a-1/references/celebrate-1.png
+D  docs/reconstruction/menu-4-2a-1/references/celebrate-2.png
+D  docs/reconstruction/menu-4-2a-1/references/idle-0.png
+D  docs/reconstruction/menu-4-2a-1/references/idle-1.png
+D  docs/reconstruction/menu-4-2a-1/references/idle-2.png
+D  docs/reconstruction/menu-4-2a-1/references/invite-0.png
+D  docs/reconstruction/menu-4-2a-1/references/invite-1.png
+D  docs/reconstruction/menu-4-2a-1/references/invite-2.png
+D  docs/reconstruction/menu-4-2a-1/references/wave-0.png
+D  docs/reconstruction/menu-4-2a-1/references/wave-1.png
+D  docs/reconstruction/menu-4-2a-1/references/wave-2.png
+D  docs/reconstruction/menu-4-2a-1/references/wave-3.png
+ D docs/reconstruction/menu-4-2a/ESTADO.md
+ D docs/reconstruction/menu-4-2a/ESTADO_PROTEGIDO.json
+ D docs/reconstruction/menu-4-2a/MUSICA_PROPUESTAS.md
+ D docs/reconstruction/menu-4-2a/PROPUESTA.md
+D  docs/reconstruction/menu-4-2a/composicion-maestra-v3-propuesta.png
+ D docs/reconstruction/menu-4-2a/implementation/AUDIO.md
+ D docs/reconstruction/menu-4-2a/implementation/IMAGEGEN_PROMPTS.json
+ D docs/reconstruction/menu-4-2a/implementation/TECNICA.md
+ D docs/reconstruction/menu-4-2a/implementation/VALIDACION.md
+D  docs/reconstruction/menu-4-2a/implementation/contact-environment.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-excavator.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-hormigon-celebrate.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-hormigon-idle.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-hormigon-invite.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-hormigon-wave.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-truck.jpg
+D  docs/reconstruction/menu-4-2a/implementation/contact-workers.jpg
+D  docs/reconstruction/menu-4-2a/implementation/evidence/AUDIO_SYNC.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/VIDEO_VALIDATION.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/animation-samples.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/audio.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/capture-probe-direct-audio.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/capture-probe-road-and-machinery.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/capture-probe-silent-original.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/capture-probe-with-audio.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/capture-probe.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/first-run.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/first-run.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/game-real.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/game-regression.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/instructions.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/keyboard-focus.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/local-loading.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-1280x720.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-1366x768.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-1920x1080.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-390x844.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-844x390.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-direct-audio.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-road-and-machinery.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-silent-original.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous-with-audio.webm
+D  docs/reconstruction/menu-4-2a/implementation/evidence/menu-continuous.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/music-loop.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/performance.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/selection-real.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/twenty-menu-returns.json
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-18s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-30s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-48s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-4s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-65s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-84s.png
+D  docs/reconstruction/menu-4-2a/implementation/evidence/video-decoded-8s.png
+D  docs/reconstruction/menu-4-2a/master-v1-no-aprobada.png
+D  docs/reconstruction/menu-4-2a/master-v2-no-aprobada.png
+ D docs/reconstruction/phase-4-1-brief.md
+D  docs/testing/DISTRIBUTION.json
+ D docs/testing/FASE_02_TEST_RESULTS.md
+ D docs/testing/FASE_03_TEST_RESULTS.md
+D  docs/testing/PACKAGE_03.json
+D  docs/testing/PACKAGE_04_1_Estabilizacion.json
+D  docs/testing/PACKAGE_04_2A_1_CorreccionesMenu.json
+D  docs/testing/PACKAGE_04_2A_Inicio.json
+D  docs/testing/PACKAGE_04_2B_1_Reconstruccion.json
+D  docs/testing/PACKAGE_04_2B_Partida.json
+ D docs/testing/PERFORMANCE_REPORT.md
+ D docs/testing/VISUAL_REVIEW.md
+D  docs/testing/ZIP_04_2A_BROWSER.json
+D  docs/testing/ZIP_04_2A_BUILD_CHECK.json
+D  docs/testing/ZIP_04_2A_SOURCE_CHECK.json
+ M playwright.config.ts
+ D public/assets/bridge42b/audio/combo.ogg
+ D public/assets/bridge42b/audio/correct2.ogg
+ D public/assets/bridge42b/audio/go.ogg
+ D public/assets/bridge42b/environment.json
+ D public/assets/bridge42b/environment.webp
+ D public/assets/bridge42b/excavator.json
+ M public/assets/bridge42b/manifest.json
+ D public/assets/bridge42b/truck.json
+ D public/assets/bridge42b/workers.json
+ D public/assets/bridge42b/workers.webp
+ D public/assets/production/fase3/clap.png
+ D public/assets/production/fase3/jump.png
+ D public/assets/production/fase3/review.png
+ D public/assets/production/fase3/stamp.png
+ D public/assets/production/fase3/start.png
+ D public/assets/production/fase3/trophy.png
+ D public/assets/production/fase3/watch.png
+ D public/assets/production/fase4/magnet-catch.png
+ D public/assets/production/fase4/mission-complete.png
+ D public/assets/production/fase4/powerup-activate.png
+ D public/assets/production/fase4/record-celebration.png
+ D public/assets/production/fase4/shield-impact.png
+ D public/assets/production/fase4/star-catch.png
+ D public/assets/production/fase4/super-combo.png
+ D public/assets/production/fase4/tired-idle.png
+ M public/data/asset-manifest.json
+ M scripts/build-manifest.mjs
+ D scripts/check-bridge42b1-package.py
+ D scripts/cinema-plan.mjs
+ D scripts/extract-release.py
+ M scripts/finalize-bridge42b1-inventory.mjs
+ D scripts/package-release.py
+ M scripts/prepare-bridge42b.py
+ D scripts/smoke-bridge42b1-package.mjs
+ D scripts/smoke-menu42a1-package.mjs
+ D scripts/smoke-package42b.mjs
+ D scripts/split-cinema-pair.py
+ M src/bridge42b/assets.ts
+ M src/bridge42b/manifest.generated.json
+ M tests/education42b1.spec.ts
+ M tests/phase2.spec.ts
+ M tests/phase4.spec.ts
+ M tests/stabilization.spec.ts
+?? AGENTS.md
+?? docs/AUDITORIA.md
+?? docs/MANTENIMIENTO.md
+?? docs/audit/after-files.json
+?? docs/audit/after.json
+?? docs/audit/asset-classification.json
+?? docs/audit/asset-hashes.json
+?? docs/audit/before-files.json
+?? docs/audit/before.json
+?? docs/audit/browser-after.json
+?? docs/audit/browser-before.json
+?? docs/audit/change-summary.json
+?? docs/audit/deletion-plan.json
+?? docs/audit/duplicates-after.json
+?? docs/audit/duplicates.json
+?? docs/audit/git-diff-stat.txt
+?? docs/audit/git-history.json
+?? docs/audit/git-status.txt
+?? docs/audit/imports.json
+?? docs/audit/index-removals.json
+?? docs/audit/media-analysis.json
+?? docs/audit/preservation.json
+?? docs/audit/removed-directories.json
+?? docs/audit/retired-document-checksums.json
+?? docs/audit/rounds-after.json
+?? docs/audit/rounds-before.json
+?? docs/audit/similarity.json
+?? docs/audit/tests-after.json
+?? docs/audit/tests-before.json
+?? scripts/audit-browser.mjs
+?? scripts/audit-imports.mjs
+?? scripts/audit-media.py
+?? scripts/audit-repository.py
+?? scripts/audit-similarity.py
+?? scripts/classify-assets.py
+?? scripts/finish-audit.py
+?? scripts/plan-cleanup.py
+?? scripts/summarize-tests.py
+?? scripts/verify-cleanup.py
+?? tests/helpers/construction.ts

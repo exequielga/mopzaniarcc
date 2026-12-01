@@ -24,9 +24,11 @@ for(const name of ['menu','construction','victory','results'])entries.push({id:`
 for(const name of ['bridge','road','water','airport'])entries.push({id:`music-game-${name}`,path:`assets/audio/music/game-${name}.wav`,format:'PCM WAV mono22050Hz',dimensions:null,frames:0,pivot:null,use:`Partida ${name}; carga selectiva`,origin:'scripts/compose-phase4-audio.py',license:'Composición original del proyecto',approval});
 for(const name of ['wind','power-magnet','power-slow','power-double','power-shield','shield-impact','star-rain','super-combo'])entries.push({id:`sfx-${name}`,path:`assets/audio/sfx/${name}.wav`,format:'PCM WAV mono22050Hz',dimensions:null,frames:0,pivot:null,use:name,origin:'scripts/compose-phase4-audio.py',license:'Síntesis original del proyecto',approval});
 for (const name of ['inicio','acierto','error','combo','sello','victoria']) entries.push({ id: name, path: `assets/audio/${name}.wav`, format: 'PCM WAV', dimensions: null, frames: 0, pivot: null, use: 'Efecto original aportado; sello/victoria reservados para integración posterior', origin: 'Mopzania_Fase_01.zip', license: 'Original sintético según documentación aportada; autorización de publicación por revisar', approval: 'Origen conservado, sin certificación institucional' });
-const manifest = { version: 2, logicalResolution: { width: 1920, height: 1080 }, approvalPolicy: 'Verificación técnica y revisión visual no constituyen aprobación institucional.', animationManifest: 'data/animations.json', entries, originals: ['referencias/hormigon_frontal.png', 'referencias/hormigon_pala.png'], conceptualImagesUsedAsTextures: false };
+// Keep current menu/bridge provenance when refreshing the shared art inventory.
+const previous=JSON.parse(await readFile('public/data/asset-manifest.json','utf8'));
+const manifest = { ...previous, version: 2, logicalResolution: { width: 1920, height: 1080 }, approvalPolicy: 'Verificación técnica y revisión visual no constituyen aprobación institucional.', animationManifest: 'data/animations.json', entries, originals: ['referencias/hormigon_frontal.png', 'referencias/hormigon_pala.png'], conceptualImagesUsedAsTextures: false };
 manifest.version=4;
-const layout=JSON.parse(await readFile('docs/phases/evidence/phase-03/performance.json','utf8')).final.components;
+const layout=JSON.parse(await readFile('docs/construction/COMPONENT_LAYOUT.json','utf8'));
 const layersModule=ts.transpileModule(await readFile('src/world/EnvironmentLayerSystem.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
 const {ENVIRONMENT_LAYERS}=await import(`data:text/javascript;base64,${Buffer.from(layersModule).toString('base64')}`);
 await mkdir('docs/environment',{recursive:true});await mkdir('docs/construction',{recursive:true});
@@ -40,6 +42,8 @@ for(const entry of entries){
   if(entry.id==='bridge-parts'){entry.installationPoints=layout;entry.dependencies=['MISSION_BRIDGE','SIMULATED_AWARD'];}
   if(entry.subframes)for(const frame of entry.subframes){frame.installationPoints=entry.id==='bridge-parts'?layout.filter(p=>p.id.startsWith(frame.id+'-')):[];frame.dependencies=frame.installationPoints.flatMap(p=>p.dependencies);}
 }
+const currentIds=new Set(entries.map(entry=>entry.id));
+entries.push(...previous.entries.filter(entry=>!currentIds.has(entry.id)));
 await writeFile('public/data/asset-manifest.json', JSON.stringify(manifest, null, 2) + '\n');
 await mkdir('docs/assets',{recursive:true});
 await writeFile('docs/assets/ASSET_MANIFEST.json',JSON.stringify(manifest,null,2)+'\n');

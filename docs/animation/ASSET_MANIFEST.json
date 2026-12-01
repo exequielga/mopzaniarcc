@@ -4965,11 +4965,1510 @@
       "status": "Origen conservado, sin certificación institucional",
       "dependencies": [],
       "installationPoints": []
+    },
+    {
+      "id": "bridge42b-background.webp",
+      "path": "assets/bridge42b/background.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 624040,
+      "sha256": "ea07829d849a98b58cdb84a6d13f7aa78d00cf5ff07b269623aec4c6344d01f6"
+    },
+    {
+      "id": "bridge42b-banana.webp",
+      "path": "assets/bridge42b/banana.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 13326,
+      "sha256": "40e65e49eb6f39a4915cc9ed940d57bf755f9cdb91b3db2a625af120ed4d383b"
+    },
+    {
+      "id": "bridge42b-blue.webp",
+      "path": "assets/bridge42b/blue.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 117320,
+      "sha256": "3091cc0f2782b252ba77c49501acb10b08ff7f81b26eb690e548ea041ad090c5"
+    },
+    {
+      "id": "bridge42b-board.webp",
+      "path": "assets/bridge42b/board.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 161402,
+      "sha256": "d98e04c67c9a555c27f2a620c7a8a183d09ee77687e7fd970c2a66b0e2f82649"
+    },
+    {
+      "id": "bridge42b-calcetin.webp",
+      "path": "assets/bridge42b/calcetin.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 14998,
+      "sha256": "e9ab51125d0fb87a6d274128a1e36b70363b437f305cc9da883f0454d2184e75"
+    },
+    {
+      "id": "bridge42b-count1.webp",
+      "path": "assets/bridge42b/count1.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 102322,
+      "sha256": "2f3ddf7d9027dfcfd3d98eda3aa5fe62c483bcdf6a304aec5f613c55e4d01fca"
+    },
+    {
+      "id": "bridge42b-count2.webp",
+      "path": "assets/bridge42b/count2.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 127026,
+      "sha256": "83e92cecc9e13f591093f9df8a8734f161e3a73c0e265d7db045349f9272b7be"
+    },
+    {
+      "id": "bridge42b-count3.webp",
+      "path": "assets/bridge42b/count3.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 124486,
+      "sha256": "cf413a6fc81d2ec12d93a5cae25666e9dabdd6e5be048245946c2ab967c2b9ce"
+    },
+    {
+      "id": "bridge42b-documentos.webp",
+      "path": "assets/bridge42b/documentos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 21164,
+      "sha256": "d14e6eb62aa3e889bb0d74e916b6026ef365c780f690496ec24269da4f5dfeba"
+    },
+    {
+      "id": "bridge42b-environment.json",
+      "path": "assets/menu42a/environment.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4521,
+      "sha256": "5056f83a25baa367c9d0dc0f8e0265af56e3271e0dc7e3d68198240ee5acef6f"
+    },
+    {
+      "id": "bridge42b-environment.webp",
+      "path": "assets/menu42a/environment.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 372156,
+      "sha256": "a0cd9f7e7a204cd9fe8e8a251e58b1ddf1cf552831b3afd86228d3d6b22bca40"
+    },
+    {
+      "id": "bridge42b-estrella.webp",
+      "path": "assets/bridge42b/estrella.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15312,
+      "sha256": "13e46e094ce7721b241e6e2b8519960f521677ef82e6223ad0f6e13543a076a7"
+    },
+    {
+      "id": "bridge42b-excavator.json",
+      "path": "assets/menu42a/excavator.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4502,
+      "sha256": "e2a546e876a45816b8429246078d9053e0d7712c5aad46a2b0041f5c5ad92db1"
+    },
+    {
+      "id": "bridge42b-excavator.webp",
+      "path": "assets/bridge42b/excavator.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1905734,
+      "sha256": "21b2c654336c7ae048cef873be49ec053cf5e2573e8f5a80352f03cbf04800c8"
+    },
+    {
+      "id": "bridge42b-experiencia.webp",
+      "path": "assets/bridge42b/experiencia.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 20212,
+      "sha256": "ebe6f41e74f9791762ba5e98931b109b92cd671b4e8000e17754f8c4f3390aa1"
+    },
+    {
+      "id": "bridge42b-gold.webp",
+      "path": "assets/bridge42b/gold.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 115784,
+      "sha256": "913c3edbf430fea4fed1156d2843857afbb06bc1b9f15c0082b662f74f694bb6"
+    },
+    {
+      "id": "bridge42b-hero-catch.json",
+      "path": "assets/bridge42b/hero-catch.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4508,
+      "sha256": "c5e371abe78a94808efcb595fa19e46a61e4bd1a1d7eefaf173b7be5fc5e61aa"
+    },
+    {
+      "id": "bridge42b-hero-catch.webp",
+      "path": "assets/bridge42b/hero-catch.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 429048,
+      "sha256": "4514a8b77690d97c1c38631b26594380c01049ae87c7e1e425c5b7d9cdce65c5"
+    },
+    {
+      "id": "bridge42b-hero-celebrate.json",
+      "path": "assets/bridge42b/hero-celebrate.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 6035,
+      "sha256": "c3e15f45eb58dfa77afc2d28cf574f2f6d8f74e95849b4cca93481e983ed2c49"
+    },
+    {
+      "id": "bridge42b-hero-celebrate.webp",
+      "path": "assets/bridge42b/hero-celebrate.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 582622,
+      "sha256": "db9f1b414267e55de4c190f84818b5e757bdd171bf8e9d3c14333f2084ec7ac6"
+    },
+    {
+      "id": "bridge42b-hero-hit-recover.json",
+      "path": "assets/bridge42b/hero-hit-recover.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 3106,
+      "sha256": "ae4d352ac30c157a6c6194cbeabcd1198463590be45ca226b6cdfff67600a3cb"
+    },
+    {
+      "id": "bridge42b-hero-hit-recover.webp",
+      "path": "assets/bridge42b/hero-hit-recover.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 284546,
+      "sha256": "ea133d00f0ad2e48f5184bad510eddc4c3f8d0673d292c447de7a7a12f77ce3a"
+    },
+    {
+      "id": "bridge42b-hero-idle.json",
+      "path": "assets/bridge42b/hero-idle.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4495,
+      "sha256": "d8a1601d840a8a3309ab0b12ca1def4c2a3ae9e97992a6c66351ae3b391b9073"
+    },
+    {
+      "id": "bridge42b-hero-idle.webp",
+      "path": "assets/bridge42b/hero-idle.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 442298,
+      "sha256": "3d50334680125c389c359b924df4642af4ad94290864548b2b2fc368ff9e4153"
+    },
+    {
+      "id": "bridge42b-hero-left-transitions.json",
+      "path": "assets/bridge42b/hero-left-transitions.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4651,
+      "sha256": "ff40d53f88604497f7cb1b909478b4c5fd75d12ca736151d864a78587ad0cba8"
+    },
+    {
+      "id": "bridge42b-hero-left-transitions.webp",
+      "path": "assets/bridge42b/hero-left-transitions.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 469158,
+      "sha256": "cf43968a37d4d2c5ec8368779f824ad59d8f02597a41f934938f92b1c2c4cdfa"
+    },
+    {
+      "id": "bridge42b-hero-recover.json",
+      "path": "assets/bridge42b/hero-recover.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 3070,
+      "sha256": "0a458e0a028fa0a8eb9d97a584f3d9da2dda508866364eaa00245088f01e9c70"
+    },
+    {
+      "id": "bridge42b-hero-recover.webp",
+      "path": "assets/bridge42b/hero-recover.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 283214,
+      "sha256": "fa0a09a89667cc605154955792e982d24938ce63e143a857385dcac7c03bdacc"
+    },
+    {
+      "id": "bridge42b-hero-run-left.json",
+      "path": "assets/bridge42b/hero-run-left.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4547,
+      "sha256": "625116e15c5933d160275829478d866dcf979294ed2a0ddd38e9c3f0517c22bf"
+    },
+    {
+      "id": "bridge42b-hero-run-left.webp",
+      "path": "assets/bridge42b/hero-run-left.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 489640,
+      "sha256": "59193cc2c6e8af8f18b79cbe1366a85538981751868e313fdcad76571d5ece5d"
+    },
+    {
+      "id": "bridge42b-hero-run-right.json",
+      "path": "assets/bridge42b/hero-run-right.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4560,
+      "sha256": "04996569efc2b5a84b909362675a9d82a4161bd6c3c2e077c9c17510284b09bb"
+    },
+    {
+      "id": "bridge42b-hero-run-right.webp",
+      "path": "assets/bridge42b/hero-run-right.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 479566,
+      "sha256": "2d6aa88d73d40f1e93ecc18647de49623ab4485bffcf3d62c124c6d8b8e7dc07"
+    },
+    {
+      "id": "bridge42b-hero-special.json",
+      "path": "assets/bridge42b/hero-special.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4534,
+      "sha256": "3b6ab69ed5121fd9769e0513efe018f635e4ae46d12e98fc8068aea787b5402b"
+    },
+    {
+      "id": "bridge42b-hero-special.webp",
+      "path": "assets/bridge42b/hero-special.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 443196,
+      "sha256": "b9b0825fb978eecb86db2d31199c45afbf36acf0668754b404dcd82aede7a12e"
+    },
+    {
+      "id": "bridge42b-hero-transitions.json",
+      "path": "assets/bridge42b/hero-transitions.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 6808,
+      "sha256": "4410014d6f413b1271e600409bc9019b4f06c5d0f70e0bd724db2b31d8a3ba9e"
+    },
+    {
+      "id": "bridge42b-hero-transitions.webp",
+      "path": "assets/bridge42b/hero-transitions.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 718474,
+      "sha256": "d21fbf4a3560fb63727811e4eec8eccecc42edb33f640cc4c9762373b9a68b19"
+    },
+    {
+      "id": "bridge42b-lata.webp",
+      "path": "assets/bridge42b/lata.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 19200,
+      "sha256": "8cf18745e156d84f4aec9d7191aa306d268a2af1395844fca03c315525033637"
+    },
+    {
+      "id": "bridge42b-manifest.json",
+      "path": "assets/bridge42b/manifest.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 160705,
+      "sha256": "0e4fe49f45abe45de70006e97b1c3b7ec48f81c89588352bfb4337a1a65a4bdd"
+    },
+    {
+      "id": "bridge42b-objects.json",
+      "path": "assets/bridge42b/objects.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 5906,
+      "sha256": "5c4aa90502f077a7072ec6dea61f658aef11745bb38257d143acc6f9e8f33781"
+    },
+    {
+      "id": "bridge42b-objects.webp",
+      "path": "assets/bridge42b/objects.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 273280,
+      "sha256": "9d78ccfaac105eeb301ebb7c701aa750d7424f7042dddfcda5f64ab65cf5dad8"
+    },
+    {
+      "id": "bridge42b-pause.webp",
+      "path": "assets/bridge42b/pause.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 99476,
+      "sha256": "d1257977517d93a87f8ac58d13a46786d652d989974a921b92ce7107aec3083c"
+    },
+    {
+      "id": "bridge42b-pez.webp",
+      "path": "assets/bridge42b/pez.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15570,
+      "sha256": "cbbf2408b2f74ac0c573e94ed4444ab211394b70e0f522515b38a0f0c8c00ee5"
+    },
+    {
+      "id": "bridge42b-power-double.webp",
+      "path": "assets/bridge42b/power-double.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 22612,
+      "sha256": "4a9c152222666045bff35676bf7e6ec8f38a8d5570bc9c95abe7e484b4eb76c1"
+    },
+    {
+      "id": "bridge42b-power-magnet.webp",
+      "path": "assets/bridge42b/power-magnet.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17844,
+      "sha256": "3ffb045af3c2406f2defb0f19f5bb15f97b4525f52d1b487d184ded609951a8b"
+    },
+    {
+      "id": "bridge42b-power-shield.webp",
+      "path": "assets/bridge42b/power-shield.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17846,
+      "sha256": "eb396d0738d00f6152321e85ec775311d6cef34081dbf075f294249f43d11d18"
+    },
+    {
+      "id": "bridge42b-power-slow.webp",
+      "path": "assets/bridge42b/power-slow.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 19258,
+      "sha256": "d47c1c80e0677f3f613beab5129625d4e5756cb510e6017aa8c4b90641d5a769"
+    },
+    {
+      "id": "bridge42b-profesionales.webp",
+      "path": "assets/bridge42b/profesionales.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 20490,
+      "sha256": "cc3c92a5052070976eca081e64faaf2ee46fda3c1d054e5be6892d422fd89cfa"
+    },
+    {
+      "id": "bridge42b-recursos.webp",
+      "path": "assets/bridge42b/recursos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 17794,
+      "sha256": "a0c341104dc99157cf298b88bddb2499a15c759740f464316b396d70efb9497c"
+    },
+    {
+      "id": "bridge42b-truck.json",
+      "path": "assets/menu42a/truck.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1573,
+      "sha256": "30e948df7e26d609e1ea723dbf2021d4e4264f9923515522c5406b649994a15e"
+    },
+    {
+      "id": "bridge42b-truck.webp",
+      "path": "assets/bridge42b/truck.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 605060,
+      "sha256": "fba995890592658a60ee644250706eaedcbc34df418c014ff4ccae55a74c3a66"
+    },
+    {
+      "id": "bridge42b-vamos.webp",
+      "path": "assets/bridge42b/vamos.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 140836,
+      "sha256": "f7c764002fc5adad41c6425b1c13e691e92847048dfdd61818a9f04628f19e53"
+    },
+    {
+      "id": "bridge42b-worker-walk.json",
+      "path": "assets/bridge42b/worker-walk.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4521,
+      "sha256": "c6ee7d0ad4d61150b140dd7b3a6471cc5b3200710b9ebbad32da0c31b02b2602"
+    },
+    {
+      "id": "bridge42b-worker-walk.webp",
+      "path": "assets/bridge42b/worker-walk.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 842222,
+      "sha256": "98a8d45ce4a056ad3fe74e3194904eeb46e99e029d19a2b5bf918506c390efe7"
+    },
+    {
+      "id": "bridge42b-workers.json",
+      "path": "assets/menu42a/workers.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4469,
+      "sha256": "ba566f3b842ebf8e13ddf20d3f6248cad3ebf55ed0cd2b6888488759e315a81e"
+    },
+    {
+      "id": "bridge42b-workers.webp",
+      "path": "assets/menu42a/workers.webp",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 730066,
+      "sha256": "d28fdc4310ccb0e5eb7aee365d65a8f56b3dd8f7290b9030a5c4554fec3b19b5"
+    },
+    {
+      "id": "bridge42b-audio-bad1.ogg",
+      "path": "assets/bridge42b/audio/bad1.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 7369,
+      "sha256": "76810ec365f41078fd0507101da5bb7b8730fe011dde43908329fdabd8575e79"
+    },
+    {
+      "id": "bridge42b-audio-bad2.ogg",
+      "path": "assets/bridge42b/audio/bad2.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 12256,
+      "sha256": "885b28175c7b511118bcffab95675b48bbac9005cf6514656ebdad979276b3ab"
+    },
+    {
+      "id": "bridge42b-audio-combo.ogg",
+      "path": "assets/menu42a/audio/start.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 12391,
+      "sha256": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661"
+    },
+    {
+      "id": "bridge42b-audio-correct1.ogg",
+      "path": "assets/bridge42b/audio/correct1.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 8968,
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+    },
+    {
+      "id": "bridge42b-audio-correct2.ogg",
+      "path": "assets/menu42a/audio/confirm.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 14169,
+      "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+    },
+    {
+      "id": "bridge42b-audio-correct3.ogg",
+      "path": "assets/bridge42b/audio/correct3.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9535,
+      "sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022"
+    },
+    {
+      "id": "bridge42b-audio-countdown.ogg",
+      "path": "assets/bridge42b/audio/countdown.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4497,
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+    },
+    {
+      "id": "bridge42b-audio-CREDITS.json",
+      "path": "assets/bridge42b/audio/CREDITS.json",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 1135,
+      "sha256": "316a672342461536d76b89c54bf6edb7eaca5b80dccbbd73760854e3b7f451c6"
+    },
+    {
+      "id": "bridge42b-audio-go.ogg",
+      "path": "assets/menu42a/audio/title.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4848,
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+    },
+    {
+      "id": "bridge42b-audio-KENNEY_LICENSE.txt",
+      "path": "assets/bridge42b/audio/KENNEY_LICENSE.txt",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 574,
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+    },
+    {
+      "id": "bridge42b-audio-nano-hoedown.mp3",
+      "path": "assets/bridge42b/audio/nano-hoedown.mp3",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4919151,
+      "sha256": "da28f1a327489e0307bccf8fe2aa31d3278baaf5729349aeceb4b62a35d81053"
+    },
+    {
+      "id": "bridge42b-audio-pause.ogg",
+      "path": "assets/bridge42b/audio/pause.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 11739,
+      "sha256": "400e1041499de85ec8b5529a35ff36787288175c4696cf2018ecff24a3a3fd29"
+    },
+    {
+      "id": "bridge42b-audio-power.ogg",
+      "path": "assets/bridge42b/audio/power.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 11748,
+      "sha256": "df16f25d45189f5d44d6a482ab20d5067350ca8525a9affa1f8ce599e31a20a5"
+    },
+    {
+      "id": "bridge42b-audio-requirement.ogg",
+      "path": "assets/bridge42b/audio/requirement.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 15046,
+      "sha256": "bcdca6b5c9c33aa15ca3fb18a1fa8d98a01b528b85be08c5a610e57c75fc022d"
+    },
+    {
+      "id": "bridge42b-audio-resume.ogg",
+      "path": "assets/bridge42b/audio/resume.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9915,
+      "sha256": "cc51162cb4506158b953b121bf479aad070056533ade5c5cd2f980183127ceb4"
+    },
+    {
+      "id": "bridge42b-audio-tick.ogg",
+      "path": "assets/bridge42b/audio/tick.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 4514,
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+    },
+    {
+      "id": "bridge42b-audio-victory.ogg",
+      "path": "assets/bridge42b/audio/victory.ogg",
+      "use": "Bridge mission presentation 4.2-B",
+      "origin": "ImageGen whole entities or licensed audio; see assets/bridge42b/manifest.json and audio/CREDITS.json",
+      "approval": "Integrated candidate; personal artistic approval pending",
+      "bytes": 9085,
+      "sha256": "57c074e600e193a303ce781c04c0ccc191c6030f9f106594fd94a65e55435c17"
+    },
+    {
+      "id": "menu42a1-hormigon-celebrate.json",
+      "path": "assets/menu42a1/hormigon-celebrate.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4619,
+      "sha256": "944464c924271bccbf70be494dcd988024cac852e9e7a6fbff2fd138808a0ee7"
+    },
+    {
+      "id": "menu42a1-hormigon-celebrate.webp",
+      "path": "assets/menu42a1/hormigon-celebrate.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1068574,
+      "sha256": "74466d5bee6c152ff6e3ecc74ee0a74e1f2aa777facf63ded9ce1093126c4f4b"
+    },
+    {
+      "id": "menu42a1-hormigon-idle.json",
+      "path": "assets/menu42a1/hormigon-idle.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4554,
+      "sha256": "7c54ee2def0798acde2665c823680c2ee1d0e2745ab579946f2961bbe562836a"
+    },
+    {
+      "id": "menu42a1-hormigon-idle.webp",
+      "path": "assets/menu42a1/hormigon-idle.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1016510,
+      "sha256": "b95cf3757c50941884f86e78130dd82609cb6d5c3824fe28e2acd17e7688b88f"
+    },
+    {
+      "id": "menu42a1-hormigon-invite.json",
+      "path": "assets/menu42a1/hormigon-invite.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 4580,
+      "sha256": "0d1e8e57e5364575005d93396b3cec28be22ee7d8d98b59b80ab65d92badb525"
+    },
+    {
+      "id": "menu42a1-hormigon-invite.webp",
+      "path": "assets/menu42a1/hormigon-invite.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1064612,
+      "sha256": "83fd39bf028fc56ccccbcf9f2bf470b356c9c587cd1eec08981878e293811d89"
+    },
+    {
+      "id": "menu42a1-hormigon-wave.json",
+      "path": "assets/menu42a1/hormigon-wave.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 6026,
+      "sha256": "7952cb3169a815886c70aca3168b623c8928914659e04583b73e8b008e6143b5"
+    },
+    {
+      "id": "menu42a1-hormigon-wave.webp",
+      "path": "assets/menu42a1/hormigon-wave.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 1396412,
+      "sha256": "3bd1cf90e12c359d1a37619a22ff30acac7025c2d3df98ee764db811e9feb8db"
+    },
+    {
+      "id": "menu42a1-tree-front.webp",
+      "path": "assets/menu42a1/tree-front.webp",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 65428,
+      "sha256": "a2be65a3642825aa748985c22f8347ea99509ab43d6022839ec34322b6f8dc49"
+    },
+    {
+      "id": "menu42a1-manifest.json",
+      "path": "assets/menu42a/manifest.json",
+      "use": "Menu-only correction 4.2-A.1",
+      "origin": "Whole-character ImageGen regeneration or exact original environmental foreground; sources in docs/reconstruction/menu-4-2a-1",
+      "approval": "Integrated candidate, personal review pending",
+      "bytes": 62266,
+      "sha256": "6191254eecfc87ce02a6a4f0fbc4b848533624eeb6d04ccc4951a4bb0486a4f1"
+    },
+    {
+      "id": "object-profesionales",
+      "path": "assets/bridge42b1/items/profesionales.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 66368,
+      "sha256": "3db155da454e9912d6960198a46d432524cd818b6d3fbd6677e88a9e9f928ce8",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-experiencia",
+      "path": "assets/bridge42b1/items/experiencia.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 111808,
+      "sha256": "ffee69cedd2b60184bab7dc792b6557ecdafc82a04770597860f63a6401c85ed",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-recursos",
+      "path": "assets/bridge42b1/items/recursos.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 86136,
+      "sha256": "a3d68b2c2441d505b78b7dd305a91d16c8617e630e1b379e42b0a6a0743b62f4",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-documentos",
+      "path": "assets/bridge42b1/items/documentos.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/requirements.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 84884,
+      "sha256": "48501320c832ae453993669fe1e62fc3ffca2f6518948678cee6f85220f2d90b",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-banana",
+      "path": "assets/bridge42b1/items/banana.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 67026,
+      "sha256": "4222ed9ab098dc3717d8d1bc10f9f0f769eeffcff92896a95a6fc789779622db",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-calcetin",
+      "path": "assets/bridge42b1/items/calcetin.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 87136,
+      "sha256": "bf5dc573cbfe515d9086aa4b53a0df8cf44578861fbe9c0e935038d51718f232",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-lata",
+      "path": "assets/bridge42b1/items/lata.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 78864,
+      "sha256": "3def9329e80353323ef7a2e4fc90d0af5e4f7f1ccfcae1807b36b8effcb7a39d",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "object-pez",
+      "path": "assets/bridge42b1/items/pez.webp",
+      "use": "Canonical object across tutorial, HUD, falling item, results; data/object-catalog.json",
+      "source": "art-source/bridge42b1/distractors.png",
+      "origin": "Integrated ImageGen; whole object extraction only",
+      "format": "WebP lossless",
+      "dimensions": {
+        "width": 320,
+        "height": 320
+      },
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "bytes": 77720,
+      "sha256": "e17e7a66f5ce5f583f84924e2dfe7beefa6eaedd04b39a582b6c5a5bb2eb90b7",
+      "approval": "Internal visual review; personal and institutional approval pending",
+      "license": "Generated for this project; institutional authorization to be reviewed"
+    },
+    {
+      "id": "bridge42b1-pause-panel",
+      "path": "assets/bridge42b1/pause-panel.webp",
+      "source": "art-source/bridge42b1/pause-panel.png",
+      "sha256": "2dcfbdfe72f0b74c0734768cfba0f5593ec90d60f76c791c17ba4b86d9cd8ac2",
+      "dimensions": {
+        "width": 850,
+        "height": 1047
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "use": "Original blue/gold pause panel, all missions",
+      "origin": "Integrated ImageGen; crop and uniform downsample only",
+      "approval": "Internal visual review; personal approval pending",
+      "bytes": 562420
+    },
+    {
+      "id": "bridge42b1-crew-c-idle",
+      "path": "assets/bridge42b1/crew-c-idle.webp",
+      "source": "art-source/bridge42b1/worker-c-idle.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 229674
+    },
+    {
+      "id": "bridge42b1-crew-c-walk-right",
+      "path": "assets/bridge42b1/crew-c-walk-right.webp",
+      "source": "art-source/bridge42b1/worker-c-walk-right.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 713380
+    },
+    {
+      "id": "bridge42b1-crew-c-walk-left",
+      "path": "assets/bridge42b1/crew-c-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-c-walk-left.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 720892
+    },
+    {
+      "id": "bridge42b1-crew-c-turn",
+      "path": "assets/bridge42b1/crew-c-turn.webp",
+      "source": "art-source/bridge42b1/worker-c-turn.png",
+      "use": "Complete worker C atlas",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 299850
+    },
+    {
+      "id": "bridge42b1-worksite",
+      "path": "assets/bridge42b1/worksite.webp",
+      "source": "art-source/bridge42b1/worksite.png",
+      "use": "Empty full landscape with graded real soil",
+      "format": "WebP lossless",
+      "origin": "Integrated ImageGen, complete-frame registration only",
+      "approval": "Internal visual/PPE review; personal review pending",
+      "bytes": 2158876
+    },
+    {
+      "id": "bridge42b1-crew-a-walk-left",
+      "path": "assets/bridge42b1/crew-a-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "format": "WebP lossless",
+      "use": "Complete A/B walking poses integrated for crane staging",
+      "approval": "PPE and alpha internally inspected; personal artistic approval pending",
+      "bytes": 650776
+    },
+    {
+      "id": "bridge42b1-crew-b-walk-left",
+      "path": "assets/bridge42b1/crew-b-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "format": "WebP lossless",
+      "use": "Complete A/B walking poses integrated for crane staging",
+      "approval": "PPE and alpha internally inspected; personal artistic approval pending",
+      "bytes": 578104
     }
   ],
   "originals": [
     "referencias/hormigon_frontal.png",
     "referencias/hormigon_pala.png"
   ],
-  "conceptualImagesUsedAsTextures": false
+  "conceptualImagesUsedAsTextures": false,
+  "reconstruction42b1": {
+    "status": "A-D-integrated-personal-approval-pending-E-F-incomplete",
+    "cinemaRuntimeEnabled": true,
+    "cinemaFrames": 45,
+    "cinemaDurationMs": 8940,
+    "cinemaManifest": "assets/bridge42b1/cinema/manifest.json",
+    "trafficRuntimeEnabled": false,
+    "assembledBridgePartsInBridgeMission": 0,
+    "cinemaSources": [
+      {
+        "path": "art-source/bridge42b1/cinema/crane-setup-01.png",
+        "bytes": 2750705,
+        "sha256": "623819301fe445e1ae7b4c7c6bcee1afa2586760f59fdc81ccf79e0cd61cf964",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/crane-setup-02.png",
+        "bytes": 2758469,
+        "sha256": "72e542fb500b505cb4b333f8c3f4dca42442d80dcca9916281a5b0cf09a3718b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+        "bytes": 2747630,
+        "sha256": "1cd12b4f2a7ba64e891da9d2070cfdfb0f84895acad1a1b1579a8fab0d532afd",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-01-foundations.png",
+        "bytes": 2727966,
+        "sha256": "d001ed57c0ab218b88f71a36df43c89e62c46d6066959801c6dc5eca964a5be9",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-02-piers.png",
+        "bytes": 2758814,
+        "sha256": "da42d0866e32b87d6b761962a0627080b9d3aa9bb0e74e1ca902f6fca55e34c8",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-03-girders-v2.png",
+        "bytes": 2710479,
+        "sha256": "625f74d40e5555f21eaa5f99dfc320b89de12541fd594ba358ce354b046ce137",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-04-deck-v2.png",
+        "bytes": 2665380,
+        "sha256": "0c9e92a59c542ce00c8c027454b1dfe39b83820fb3b51ae0f061b0ad351e0fc6",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-05-pavement-v2.png",
+        "bytes": 2669608,
+        "sha256": "a79e44dff4d196b6ae93e81bf21974512943ae4d82316fef3dffb9e025910438",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-06-finishing-v2.png",
+        "bytes": 2741644,
+        "sha256": "d12d2e7d16bdb34c813bdd4711d634c05696f1e29bfcc0e217cda6f6d00f9998",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-001.png",
+        "bytes": 2703935,
+        "sha256": "bb969e8734cbc03271ce56810e8690e84c6e6f3f3304f4be1328ecd430c63f73",
+        "dimensions": [
+          1670,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-002.png",
+        "bytes": 2672664,
+        "sha256": "a513f7a3415744014300cfb9a4fbfcbcacb8961e5918ae502a47f101294059df",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-003.png",
+        "bytes": 2684344,
+        "sha256": "d3d5a010bc77d70552e7a52457aa860fe2fa8c0a5693b2eb3820e973d9fa6a26",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-004-v2.png",
+        "bytes": 2726464,
+        "sha256": "c292518790ce5fefd19078e544a731548326381087b8c1a977503435b0e25112",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-005.png",
+        "bytes": 2682361,
+        "sha256": "fff8a81fd2736308d8cfd1e4ab236cc7bb532c753426d3b3811e8cff6f97e1de",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-007.png",
+        "bytes": 2688283,
+        "sha256": "fc0f9f57767713a7ce8df5076447be199b1fb5c008a74fd49d42b31c20e02164",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-008.png",
+        "bytes": 2719017,
+        "sha256": "bc338e505593104e1acc52e61e0d478c00a11ec3be75802c09ebd33c4263fb31",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-009.png",
+        "bytes": 2709368,
+        "sha256": "fcd315767823f89de9c03bc4f66d14258694b678af71383b5f9995ad20c21f46",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-010.png",
+        "bytes": 2690149,
+        "sha256": "2835d4ebbc60967a9f793ec9a9bfc5439816cc2f42cd5231d9e1c1b31cec5a0c",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-011.png",
+        "bytes": 2687718,
+        "sha256": "6ba4797f2cf6ee6b0fe5ba08a52e9d5e78afabf03184c7a662752d1c09e1c8b4",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-013-v3.png",
+        "bytes": 2712905,
+        "sha256": "2ef687df67f6080dea068a966076d9425ad2ecdbaf8594277cb1908e82723a5f",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-014-v2.png",
+        "bytes": 2741085,
+        "sha256": "2e343adbb4dc55ee96fbb9480bc3a3691e2598faee9eaa3ae51ba514cea85a68",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-015-v2.png",
+        "bytes": 2783554,
+        "sha256": "661d8584ecd742535169bbf377c2f3f0d656df8aa470c11559d4cfce8bf6f93b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-016-v2.png",
+        "bytes": 2710087,
+        "sha256": "ad11fa4cd47143c3396a9cbeff05d078bf0f2943c838b96c0037ef6af87dabae",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-017-v2.png",
+        "bytes": 2700603,
+        "sha256": "2320fc53925993e4843baf777a0a22369812faadf8dbaa19361bd9715e5e66d9",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-018.png",
+        "bytes": 2711683,
+        "sha256": "0309ba9fecb2a3d53653763af096b5ed51fe8962ab4fde1427f41ccd5421d207",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-019.png",
+        "bytes": 2727631,
+        "sha256": "5d1057029040dc708ab091a3b63c171705971f3823bb2344d0480751daa47572",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-021.png",
+        "bytes": 2686771,
+        "sha256": "6d3488c7fbaf21a0b8d3fd5fabb090d979c77cccf12a74cfbf14131469dcad27",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-022.png",
+        "bytes": 2713030,
+        "sha256": "95bb33f7c5fe5fa5dcfe7bfea0cb3953686f4c0143b70d12fe14b58476cdd299",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-023.png",
+        "bytes": 2748478,
+        "sha256": "674a0ce33aa1db54fb86507bcb8e605b6dcb29d363ee0c1275e895843a2ae0f1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-024.png",
+        "bytes": 2747441,
+        "sha256": "e56f9e73d38ef5880c3803350c83ad20f327456ffbf095f5c3fb725b869f1b1e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-025.png",
+        "bytes": 2755088,
+        "sha256": "114f21596c2a4e5254f2132a8f353d4d8004b8afd05f16d0be93572d8f8ba6a1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-027.png",
+        "bytes": 2716674,
+        "sha256": "76123cb369cf22bfe8e0a755a90c6ad183f95322400858dc7e06553e259a3fc4",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-028.png",
+        "bytes": 2707885,
+        "sha256": "364c75ade2dfe3332800705a8bc3ad36f1d74d8b77b91f2010fd3f2c8b860a35",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-029.png",
+        "bytes": 2711172,
+        "sha256": "e4c8d86a2c083d9817b3ed0d640b5421c93f119964190352aacea11ec102a6ff",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-030.png",
+        "bytes": 2650137,
+        "sha256": "0e9347f0d76eefe3525ecb4c5a441dbf4c6b3ba53b097b18a9a29d9ca80eb50a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-032.png",
+        "bytes": 2770620,
+        "sha256": "c29be60e82bc0c7bc1523f6f8856742995d6a40463e3578a33a25eeba54c81d5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-033.png",
+        "bytes": 2732301,
+        "sha256": "5c3fb8d6ee66f074ae5c2427b45f93b2139390d7fcdf4589fd8ce54d2b551744",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-034.png",
+        "bytes": 2753440,
+        "sha256": "4c8fbd206e7082f01402021f16529be38b0bfb018f7dfe3358afd282b72601b6",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-035.png",
+        "bytes": 2734495,
+        "sha256": "af573d36a19350d6765af362b9d94a2a0a7cf51eefd51d75ea1a18d79b42a07e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-036.png",
+        "bytes": 2718178,
+        "sha256": "a876e88a32fd47b12f89d78ee7f494815ceaadcb0596f11b0b5bc89b3d03b73d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-038.png",
+        "bytes": 2734365,
+        "sha256": "fcb7b78cf2b6bee6de6fedaf092565753ca5c7fccbd147d915ff6ef7b7d9265d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-039.png",
+        "bytes": 2739971,
+        "sha256": "e3faa0680c0a336ce6d688cba055d2e20090a4f96a1b341bc34d14fdb6955e86",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-040.png",
+        "bytes": 2735016,
+        "sha256": "004340a8f7d3d4d276af8f7b961c52dbc51b4e711605d533e9f2d19366217026",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-041.png",
+        "bytes": 2740852,
+        "sha256": "f06dae6fa15ff6d22df4580527eb31ac4eba50a5527f9bd6a5de5da097df71f5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/terrain-clean.png",
+        "bytes": 2671599,
+        "sha256": "20cb99e0415f662ad719412ff377bbd4b34ffbe097f9d26aa044801d9ad4abc7",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      }
+    ],
+    "sourceFileCount": 45,
+    "uniqueSourceHashes": 45,
+    "report": "docs/reconstruction/bridge-4-2b-1/CORRECCION_VICTORIA.md"
+  }
 }

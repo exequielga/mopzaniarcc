@@ -1,43 +1,58 @@
+# Dependencias y compilaciones regenerables
 node_modules/
-dist/
-test-results/
-playwright-report/
-*.local
-
-# Paquetes de respaldo del proyecto
-/RCC.Mopzania_Fase_*.zip
-
-# Dependencias
-node_modules/
-
-# Compilaciones
-dist/
+/dist/
 .vite/
-
-# Resultados de pruebas
-test-results/
-playwright-report/
-coverage/
-
-# Cache Python
+.cache/
 __pycache__/
-*.pyc
+*.py[cod]
+*.tsbuildinfo
 
-# Archivos temporales
-*.log
-*.tmp
+# Pruebas y evidencias regenerables; conservar las atribuciones y fixture
+/test-results/
+/playwright-report/
+/coverage/
+/docs/evidencias/
+/docs/phases/evidence/
+/docs/reconstruction/evidence/*
+!/docs/reconstruction/evidence/before/
+/docs/reconstruction/evidence/before/*
+!/docs/reconstruction/evidence/before/SOURCE_SHEET_HASHES.json
+/docs/reconstruction/bridge-4-2b/evidence/*
+!/docs/reconstruction/bridge-4-2b/evidence/CREDITS.txt
+/docs/reconstruction/bridge-4-2b-1/evidence/
+/docs/reconstruction/menu-4-2a/implementation/evidence/*
+!/docs/reconstruction/menu-4-2a/implementation/evidence/AUDIO_CREDITS.txt
+/docs/reconstruction/menu-4-2a-1/evidence/
+/docs/testing/DISTRIBUTION.json
+/docs/testing/PACKAGE_*.json
+/docs/testing/ZIP_*.json
+/docs/animation/contact-*.jpg
+/docs/animation/basket-*.png
+/docs/reconstruction/**/contact-*.jpg
 
-# Configuraciones sensibles
-.env
-.env.*
-!.env.example
-
-# Sistema operativo
-Thumbs.db
-.DS_Store
-
-
-# Respaldos innecesarios
+# Entregables acumulativos y respaldos
 *.zip
 *.rar
 *.7z
+
+# Temporales y registros
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Configuracion local y secretos
+*.local
+.env
+.env.*
+!.env.example
+/.vscode/
+/.idea/
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store

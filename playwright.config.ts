@@ -15,7 +15,8 @@ export default defineConfig({
     // Existing regression cases model a returning player. First-use tutorial
     // cases explicitly start with empty storage; no runtime QA bypass exists.
     storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]},
-    trace: 'retain-on-failure',
+    // Keep validation free of compressed trace archives; compact outcomes are recorded separately.
+    trace: 'off',
   },
   webServer: {
     command: 'node tests/server.mjs',

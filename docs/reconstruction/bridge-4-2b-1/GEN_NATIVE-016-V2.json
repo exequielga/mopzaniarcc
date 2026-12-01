@@ -1,9 +1,0 @@
-{
-  "source": "native-016-v2.png",
-  "refs": [
-    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/bridge42b1/cinema/key-03-girders-v2.png",
-    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/bridge42b1/cinema/key-02-piers.png"
-  ],
-  "prompt": "LOCAL SUBTRACTIVE EDIT of image1. The bridge has THREE spans and EXACTLY TWO river piers. Keep ONLY the EXISTING RIGHT-SPAN girder between the RIGHT central pier at native x825 and the right abutment at x1010. That existing right piece must be UNCHANGED in its exact native x825..1010 length, position, y-bearing height, depth and perspective, already seated on its two bearings. REMOVE ONLY the left and middle girder portions in native x420..825,y470..495, restoring the open river gap as image2. Do not make a new long beam starting at x710: the retained right girder starts EXACTLY on the x825 pier cap and ends at the x1010 abutment. Both original piers, caps, footing bases, banks and original abutments remain pixel-stable; do NOT invent extra freestanding bank columns or narrow/redesign caps. The complete crane remains on its exact original lower-soil chassis/cabin/outrigger anchors; articulate its connected boom so hook is vertically above the retained RIGHT girder midpoint x915. Add two visible attached lifting slings from hook to that retained whole185px girder, still checking its seated placement. NO deck/asphalt/rails. Full parked truck/excavator and all landscape/camera unchanged. ONE1672x941 complete scene, no words/people/UI/panels. This is the first seated right-span girder, with the other TWO spans visibly OPEN.",
-  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-7a784b43-4aec-49d4-b007-8a1324bdd1f0.png"
-}

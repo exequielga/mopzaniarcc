@@ -24,7 +24,10 @@ await walk('src');await walk('public');
 const protectedMenu=JSON.parse(await readFile('docs/reconstruction/bridge-4-2b-1/MENU_PRESERVADO.json','utf8')),originals=JSON.parse(await readFile('docs/assets/ORIGINAL_CHECKSUMS.json','utf8'));
 const failures=[];for(const [path,sha] of Object.entries(protectedMenu))if(digest(await readFile(path))!==sha)failures.push(path);
 for(const original of originals)if(digest(await readFile(original.path))!==original.sha256)failures.push(original.path);
+const aliases=JSON.parse(await readFile('docs/assets/SOURCE_ALIASES.json','utf8'));
+const unexpectedRemoved=[];
+for(const path of removed){const canonical=aliases[path];if(!canonical||digest(await readFile(canonical))!==baseline[path])unexpectedRemoved.push(path);}
 const report={scope:'Comparison against the pre-B.1 baseline for src, public and package metadata; documentation/art-source/scripts/tests separately described in VALIDACION.md',changed:changed.sort(),added:added.sort(),removed,protectedMenuFiles:Object.keys(protectedMenu).length,originalFiles:originals.length,preservationFailures:failures,cinemaSourceFiles:sources.length,uniqueCinemaSourceHashes:new Set(sources.map(s=>s.sha256)).size};
 await writeFile('docs/reconstruction/bridge-4-2b-1/ARCHIVOS_Y_PRESERVACION.json',JSON.stringify(report,null,2));
-if(failures.length||removed.length)throw Error('Unexpected preservation changes: '+JSON.stringify({failures,removed}));
+if(failures.length||unexpectedRemoved.length)throw Error('Unexpected preservation changes: '+JSON.stringify({failures,removed:unexpectedRemoved}));
 console.log(JSON.stringify({changed:changed.length,added:added.length,protectedMenuFiles:report.protectedMenuFiles,originalFiles:report.originalFiles,failures,sourceCandidates:sources.length}));

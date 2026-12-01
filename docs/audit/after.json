@@ -1,0 +1,438 @@
+{
+  "label": "after",
+  "totalBytes": 9400899968,
+  "fileCount": 9257,
+  "directoryCount": 961,
+  "trackedBytes": 522087062,
+  "trackedFileCount": 990,
+  "untrackedBytesExcludingGit": 437030923,
+  "publicBytes": 322400637,
+  "distBytes": 203757866,
+  "nodeModulesBytes": 227967186,
+  "gitBytes": 8441781983,
+  "graphicsBytes": 503044983,
+  "audioBytes": 14672253,
+  "archiveBytesOutsideGitAndDependencies": 0,
+  "top30Files": [
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": "node_modules/phaser/types/phaser.json",
+      "bytes": 47298654,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/fb/60b47619782188d53407254f38e61feff868f2",
+      "bytes": 14162915,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/31/6a837900311fe1c42341e3fe13a4d07231428d",
+      "bytes": 13548945,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/21/2292577749315077ac9b83ea82b0cd4a666bdc",
+      "bytes": 12885392,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/06/18d16cca4b7a2019a812a83c80a9952e719a14",
+      "bytes": 12341096,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/30/a71f21444e9b2075eb8f61e0ef051ebc30a8bb",
+      "bytes": 12236473,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/2e/58c95a5c3038855f92007653259ed374bd3a2e",
+      "bytes": 12158456,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/8a/e2ecf07f5441faa248a0db20cc48e3b975c2b7",
+      "bytes": 11757759,
+      "tracked": false
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64/esbuild.exe",
+      "bytes": 11694592,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/da/b3454787a62865bfc842c5b03679e0a094438e",
+      "bytes": 11657336,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/e1/ca492b0f1142218dbcf8517d6d248df6c81d9a",
+      "bytes": 11638099,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/8c/c0dddcc3deecf55080d5f427d017e00191a3a9",
+      "bytes": 11440285,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/26/7ab02ba901e9600d96754313a8685d67c88b8d",
+      "bytes": 11352411,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/5b/46ec0b109a415cd1712c2ba4214ce6526632ff",
+      "bytes": 11315782,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/86/f32f57011d5e9da76123de5c285c98d53274df",
+      "bytes": 11149325,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/cc/4970cf57c8dd4a595417a09e57d2e5ed7400f1",
+      "bytes": 11065606,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/0a/7d6b018a4e8b7fc90717e51e72f3cc28395802",
+      "bytes": 11064747,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/df/842f7736120aca9a9e7bd9a41807fa0009c88e",
+      "bytes": 11056708,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/f3/bfcd620ae1156e456a01d98785e8033222468b",
+      "bytes": 10932019,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/1c/e45132a4f79da21bc51f989c1311fbd84749e0",
+      "bytes": 10908192,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/15/778c88d49c2385dce6427710cb42e6e6b981c0",
+      "bytes": 10900760,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/5c/635df04147906a500a422091cb6d83197b437b",
+      "bytes": 10888269,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/12/af984d31993ffa52e04f16942a0ac44e0c849d",
+      "bytes": 10785887,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ae/d188e6a6391362eb61a8721a07cd6c1410204b",
+      "bytes": 10743714,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/c8/1c7553817f9def871414fc1dc65a93d7194d6d",
+      "bytes": 10737226,
+      "tracked": false
+    }
+  ],
+  "top20Directories": [
+    [
+      ".git",
+      8441781983
+    ],
+    [
+      ".git/objects",
+      8441613421
+    ],
+    [
+      ".git/objects/b8",
+      1554754805
+    ],
+    [
+      ".git/objects/60",
+      1311920302
+    ],
+    [
+      ".git/objects/88",
+      890193333
+    ],
+    [
+      ".git/objects/dc",
+      792136350
+    ],
+    [
+      "public",
+      322400637
+    ],
+    [
+      "public/assets",
+      321829278
+    ],
+    [
+      ".git/objects/ba",
+      261587672
+    ],
+    [
+      "node_modules",
+      227967186
+    ],
+    [
+      "dist",
+      203757866
+    ],
+    [
+      "dist/assets",
+      203185550
+    ],
+    [
+      "art-source",
+      190609909
+    ],
+    [
+      "node_modules/phaser",
+      146876558
+    ],
+    [
+      "art-source/bridge42b1",
+      137119372
+    ],
+    [
+      "art-source/bridge42b1/cinema",
+      122350059
+    ],
+    [
+      "dist/assets/bridge42b1",
+      108291295
+    ],
+    [
+      "public/assets/bridge42b1",
+      108291295
+    ],
+    [
+      "dist/assets/bridge42b1/cinema",
+      101653051
+    ],
+    [
+      "public/assets/bridge42b1/cinema",
+      101653051
+    ]
+  ],
+  "extensions": {
+    "(none)": [
+      4344,
+      8442597248
+    ],
+    ".webp": [
+      312,
+      372005948
+    ],
+    ".png": [
+      449,
+      321047691
+    ],
+    ".js": [
+      2842,
+      112246600
+    ],
+    ".json": [
+      238,
+      61171567
+    ],
+    ".map": [
+      52,
+      26459643
+    ],
+    ".mp3": [
+      4,
+      19848716
+    ],
+    ".ts": [
+      393,
+      14362625
+    ],
+    ".exe": [
+      1,
+      11694592
+    ],
+    ".wav": [
+      80,
+      9199684
+    ],
+    ".node": [
+      2,
+      5056512
+    ],
+    ".md": [
+      199,
+      1867582
+    ],
+    ".ttf": [
+      6,
+      770728
+    ],
+    ".txt": [
+      17,
+      677171
+    ],
+    ".html": [
+      8,
+      521120
+    ],
+    ".css": [
+      15,
+      365868
+    ],
+    ".mjs": [
+      47,
+      299486
+    ],
+    ".ogg": [
+      32,
+      296106
+    ],
+    ".py": [
+      36,
+      124109
+    ],
+    ".cjs": [
+      14,
+      77326
+    ],
+    ".mts": [
+      20,
+      53335
+    ],
+    ".cts": [
+      19,
+      27836
+    ],
+    ".svg": [
+      34,
+      26958
+    ],
+    ".sample": [
+      14,
+      25827
+    ],
+    ".frag": [
+      27,
+      23736
+    ],
+    ".pyc": [
+      4,
+      19661
+    ],
+    ".ps1": [
+      17,
+      14277
+    ],
+    ".sh": [
+      10,
+      9091
+    ],
+    ".vert": [
+      7,
+      3405
+    ],
+    ".cmd": [
+      10,
+      3257
+    ],
+    ".cff": [
+      1,
+      1246
+    ],
+    ".bat": [
+      1,
+      661
+    ],
+    ".tag": [
+      2,
+      356
+    ]
+  },
+  "over50MB": [
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    }
+  ],
+  "over100MB": [
+    {
+      "path": ".git/objects/60/a8fdeaf933cc0bf8f405edee7a8df47df7ad1a",
+      "bytes": 1292090008,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/88/4597206ca5be7f86d24e7273902a8f1244c5fc",
+      "bytes": 885089081,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/b8/02c337fcdde0bdc25b932dd94f7fdf59461cdf",
+      "bytes": 1535893825,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/ba/ab0eca46547e3f16581ac6cbcdc18f9d461fed",
+      "bytes": 252383506,
+      "tracked": false
+    },
+    {
+      "path": ".git/objects/dc/daa8d438e0c3e3ee743b2d6a9e93e2da63c273",
+      "bytes": 771789946,
+      "tracked": false
+    }
+  ]
+}

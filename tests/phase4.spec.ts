@@ -1,4 +1,5 @@
 import {returningPlayerStorage} from './helpers/returning-player';
+import {advanceConstruction} from './helpers/construction';
 import{test,expect,type Page}from'@playwright/test';
 import{mkdir,writeFile,copyFile}from'node:fs/promises';
 const evidence='docs/phases/evidence/phase-04';
@@ -36,7 +37,7 @@ for(const [index,id]of missions.entries())test(`ronda REAL exitosa de 60 segundo
   const activeWallMs=Date.now()-start;expect(activeWallMs).toBeGreaterThanOrEqual(59000);expect(final.elapsed).toBe(60000);expect(final.result.complete).toBe(true);expect(Object.values(final.requirements)).toEqual([3,3,3,3]);
   expect(new Set(final.collections.map(c=>c.id)).size).toBe(final.collections.length);expect(final.collections.reduce((n,c)=>n+c.points,0)).toBe(final.score);expect(final.power).toBeNull();expect(final.roundEvents).toHaveLength(2);
   const frozen=JSON.stringify(final.result),postStart=Date.now();
-  while(Date.now()-postStart<30000){const s=await snapshot(page);expect(JSON.stringify(s.result)).toBe(frozen);const label=s.missionState==='CONSTRUCTION'?`construction-${s.bridgeStage}`:s.missionState;if(!seen.has(label)){seen.add(label);await page.screenshot({path:`${evidence}/${slug}-${label.toLowerCase()}.png`});}if(s.missionState==='RESULTS')break;await page.waitForTimeout(80);}
+  while(Date.now()-postStart<30000){const s=await snapshot(page);expect(JSON.stringify(s.result)).toBe(frozen);await advanceConstruction(page);const label=s.missionState==='CONSTRUCTION'?`construction-${s.bridgeStage}`:s.missionState;if(!seen.has(label)){seen.add(label);await page.screenshot({path:`${evidence}/${slug}-${label.toLowerCase()}.png`});}if(s.missionState==='RESULTS')break;await page.waitForTimeout(80);}
   const result=await snapshot(page);expect(result.missionState).toBe('RESULTS');expect(result.constructionCount).toBe(1);expect(result.bridgeStage).toBe([6,8,7,8][index]);expect(result.constructionElapsed).toBe([7500,8000,7800,8000][index]);
   expect(result.history.indexOf('REGISTRATION_APPROVED')).toBeLessThan(result.history.indexOf('SIMULATED_AWARD'));expect(result.history.indexOf('SIMULATED_AWARD')).toBeLessThan(result.history.indexOf('CONSTRUCTION'));
   if(index===0){expect(result.components).toEqual([]);expect(result.history).toContain('VICTORY');}

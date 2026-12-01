@@ -1,5 +1,0 @@
-{
-  "prompt": "Remove ONLY the three workers from this full landscape scene: the blue-helmet green-vest man, the man holding plans and the purple-shirt woman. Restore their small former silhouettes and shadows with the natural packed-earth soil already around them. Keep EVERYTHING ELSE unchanged: the full yellow excavator exactly where it is with tracks on soil, the full yellow truck parked on the right road, camera/framing, sky, trees, mountains, river, original road gap, lower foreground and lighting. NO people or characters anywhere. No bridge, UI, text or collectibles. Return one complete1672x941 scene. This is the initial full-scene construction animation frame; the game's reviewed animated worker actors will render independently over it, so do not draw any replacement people.",
-  "source": "art-source/bridge42b1/cinema/terrain-clean.png",
-  "review": "Full-scene initial machinery frame, no embedded workers; game retains validated full-body animated crew. Not yet integrated, final cinematic sequence pending production and playback QC."
-}

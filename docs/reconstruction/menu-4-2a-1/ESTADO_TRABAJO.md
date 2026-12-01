@@ -1,3 +1,0 @@
-# A.1 cerrada técnicamente; pendiente sello final de ZIP
-
-Código/arte/53unitarias/53casos de navegador por último intento/grabación77.64s completos. Candidato bda81cc5d8bd limpio ci/build224archivos idénticos/smoke352respuestas sin errores. Final repackage solo docs en curso; comparar executableTreeSHA0e4e9a12ba52965afcc5eba1f2ae7ea67500fc94e20afe2c085a4992f1d8423e y CRC tras extraer. Mantener5173. Usuario pidió además nueva4.2B1: continuar despuésde sellarA1, no acabarturno. Detalle de B1 en test-results/PHASE_42B1_ACTIVE.md; auditread-onlyB1ya hecho y exitoso en test-results/bridge42b1-audit. AúnSINcambiosB1deejecución.

@@ -1,0 +1,1494 @@
+ .gitignore                                         |     73 +-
+ PROMPT_CODEX.md                                    |     13 -
+ PROMPT_MAESTRO_REFERENCIA.md                       |     13 -
+ README.md                                          |     36 +-
+ README_FASE.md                                     |      7 -
+ art-source/bridge42b/Nano-Hoedown.mp3              |    Bin 4919151 -> 0 bytes
+ art-source/bridge42b/hero-hit-v2.png               |    Bin 1169847 -> 0 bytes
+ art-source/bridge42b/hero-recover-clean.png        |    Bin 1768628 -> 0 bytes
+ art-source/bridge42b/hero-recover-v2.png           |    Bin 1851837 -> 0 bytes
+ art-source/bridge42b/worker-walk-v1.png            |    Bin 1812527 -> 0 bytes
+ .../bridge42b1/cinema/excavator-reference.png      |    Bin 219227 -> 0 bytes
+ art-source/bridge42b1/cinema/final-master-v1.png   |    Bin 2625049 -> 0 bytes
+ art-source/bridge42b1/cinema/final-master-v2.png   |    Bin 2670435 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-001.png  |    Bin 1446312 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-002.png  |    Bin 1443766 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-003.png  |    Bin 1409759 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-004.png  |    Bin 1409843 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-005.png  |    Bin 1398791 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-006.png  |    Bin 1400971 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-007.png  |    Bin 1413121 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-008.png  |    Bin 1403456 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-009.png  |    Bin 1396423 -> 0 bytes
+ art-source/bridge42b1/cinema/frames/frame-010.png  |    Bin 1390505 -> 0 bytes
+ .../bridge42b1/cinema/geometry-reference-crop.png  |    Bin 260620 -> 0 bytes
+ art-source/bridge42b1/cinema/key-03-girders.png    |    Bin 2706331 -> 0 bytes
+ art-source/bridge42b1/cinema/key-04-deck-v1.png    |    Bin 2669470 -> 0 bytes
+ .../bridge42b1/cinema/key-05-pavement-v1.png       |    Bin 2695020 -> 0 bytes
+ art-source/bridge42b1/cinema/key-06-finishing.png  |    Bin 2800070 -> 0 bytes
+ .../cinema/native-004-rejected-tall-forms.png      |    Bin 2720492 -> 0 bytes
+ art-source/bridge42b1/cinema/native-004.png        |    Bin 2720492 -> 0 bytes
+ art-source/bridge42b1/cinema/native-013-v2.png     |    Bin 2747996 -> 0 bytes
+ art-source/bridge42b1/cinema/native-013.png        |    Bin 2730298 -> 0 bytes
+ art-source/bridge42b1/cinema/native-014.png        |    Bin 2666035 -> 0 bytes
+ art-source/bridge42b1/cinema/native-015.png        |    Bin 2736516 -> 0 bytes
+ art-source/bridge42b1/cinema/native-016.png        |    Bin 2685141 -> 0 bytes
+ .../bridge42b1/cinema/native-quarter-test.png      |    Bin 2688283 -> 0 bytes
+ art-source/bridge42b1/cinema/pair-01-last.png      |    Bin 1366948 -> 0 bytes
+ art-source/bridge42b1/cinema/pair-01-v1.png        |    Bin 2975715 -> 0 bytes
+ art-source/bridge42b1/cinema/pair-01-v2.png        |    Bin 2815956 -> 0 bytes
+ art-source/bridge42b1/cinema/pair-02-v1.png        |    Bin 2991071 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-01-last.png  |    Bin 1443766 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-01.png       |    Bin 3047546 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-02-last.png  |    Bin 1409843 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-02.png       |    Bin 2960115 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-03-last.png  |    Bin 1400971 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-03.png       |    Bin 2944104 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-04-last.png  |    Bin 1403456 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-04.png       |    Bin 2959564 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-05-last.png  |    Bin 1390505 -> 0 bytes
+ art-source/bridge42b1/cinema/sequence-05.png       |    Bin 2896584 -> 0 bytes
+ art-source/bridge42b1/cinema/terrain-v1.png        |    Bin 2718888 -> 0 bytes
+ art-source/bridge42b1/cinema/terrain-v2.png        |    Bin 2647781 -> 0 bytes
+ art-source/bridge42b1/cinema/terrain-v3.png        |    Bin 2654587 -> 0 bytes
+ art-source/bridge42b1/worker-c-turn-v1.png         |    Bin 1699699 -> 0 bytes
+ art-source/fase4/rejected-mattes/recognitions4.png |    Bin 2818778 -> 0 bytes
+ art-source/fase4/rejected-mattes/shield-impact.png |    Bin 2178200 -> 0 bytes
+ art-source/fase4/rejected-mattes/super-combo.png   |    Bin 2356163 -> 0 bytes
+ art-source/menu42a/Monkeys-Spinning-Monkeys.mp3    |    Bin 5005207 -> 0 bytes
+ art-source/menu42a/bridge-qa.png                   |    Bin 360053 -> 0 bytes
+ art-source/menu42a/buttons.png                     |    Bin 957791 -> 0 bytes
+ art-source/menu42a/idle-review.jpg                 |    Bin 54914 -> 0 bytes
+ art-source/menu42a/kenney-interface-sounds.zip     |    Bin 834536 -> 0 bytes
+ art-source/menu42a/water-qa.png                    |    Bin 385289 -> 0 bytes
+ docs/ASSETS.md                                     |     20 +-
+ docs/FASE_1.md                                     |     94 -
+ docs/GDD.md                                        |     14 -
+ docs/PLAN_FASES.md                                 |      6 -
+ docs/animation/ASSET_MANIFEST.json                 |   1501 +-
+ docs/animation/basket-calibration.png              |    Bin 567937 -> 0 bytes
+ docs/animation/basket-review-phase4.png            |    Bin 1406136 -> 0 bytes
+ docs/animation/contact-approval-stamp.jpg          |    Bin 98594 -> 0 bytes
+ docs/animation/contact-blink.jpg                   |    Bin 26994 -> 0 bytes
+ docs/animation/contact-bonus.jpg                   |    Bin 65825 -> 0 bytes
+ docs/animation/contact-catch.jpg                   |    Bin 55646 -> 0 bytes
+ docs/animation/contact-celebrate.jpg               |    Bin 83290 -> 0 bytes
+ docs/animation/contact-clap.jpg                    |    Bin 85971 -> 0 bytes
+ docs/animation/contact-encourage.jpg               |    Bin 59768 -> 0 bytes
+ docs/animation/contact-hit.jpg                     |    Bin 65642 -> 0 bytes
+ docs/animation/contact-idle.jpg                    |    Bin 56505 -> 0 bytes
+ docs/animation/contact-magnet-catch.jpg            |    Bin 77100 -> 0 bytes
+ docs/animation/contact-mission-complete.jpg        |    Bin 95333 -> 0 bytes
+ docs/animation/contact-powerup-activate.jpg        |    Bin 61466 -> 0 bytes
+ docs/animation/contact-record-celebration.jpg      |    Bin 90825 -> 0 bytes
+ docs/animation/contact-recover.jpg                 |    Bin 44341 -> 0 bytes
+ docs/animation/contact-review-documents.jpg        |    Bin 93532 -> 0 bytes
+ docs/animation/contact-run-start.jpg               |    Bin 32237 -> 0 bytes
+ docs/animation/contact-run-stop.jpg                |    Bin 32913 -> 0 bytes
+ docs/animation/contact-run.jpg                     |    Bin 83139 -> 0 bytes
+ docs/animation/contact-shield-impact.jpg           |    Bin 60754 -> 0 bytes
+ docs/animation/contact-star-catch.jpg              |    Bin 63620 -> 0 bytes
+ docs/animation/contact-start-construction.jpg      |    Bin 73370 -> 0 bytes
+ docs/animation/contact-super-combo.jpg             |    Bin 73136 -> 0 bytes
+ docs/animation/contact-tired-idle.jpg              |    Bin 57150 -> 0 bytes
+ docs/animation/contact-trophy.jpg                  |    Bin 73730 -> 0 bytes
+ docs/animation/contact-turn.jpg                    |    Bin 43810 -> 0 bytes
+ docs/animation/contact-victory-jump.jpg            |    Bin 90561 -> 0 bytes
+ docs/animation/contact-victory.jpg                 |    Bin 118777 -> 0 bytes
+ docs/animation/contact-watch-construction.jpg      |    Bin 61209 -> 0 bytes
+ docs/animation/contact-wave.jpg                    |    Bin 56243 -> 0 bytes
+ docs/art/ART_BIBLE.md                              |      6 +-
+ docs/assets/ASSET_MANIFEST.json                    |    385 +-
+ docs/assets/ORIGINAL_CHECKSUMS.json                |     26 +-
+ docs/assets/SOURCE_ALIASES.json                    |     15 +-
+ docs/construction/CONSTRUCTION_GUIDE.md            |      2 +
+ docs/evidencias/fase-1/01-menu.png                 |    Bin 109291 -> 0 bytes
+ docs/evidencias/fase-1/02-personaje.png            |    Bin 100363 -> 0 bytes
+ docs/evidencias/fase-1/03-objetos.png              |    Bin 67636 -> 0 bytes
+ docs/evidencias/fase-1/04-fondo.png                |    Bin 58921 -> 0 bytes
+ docs/evidencias/fase-1/05-puente.png               |    Bin 59878 -> 0 bytes
+ docs/evidencias/fase-1/06-audio.png                |    Bin 48623 -> 0 bytes
+ docs/evidencias/fase-1/07-inventario.png           |    Bin 62466 -> 0 bytes
+ docs/evidencias/fase-1/08-error-carga.png          |    Bin 27257 -> 0 bytes
+ docs/evidencias/fase-1/resize-1024x768.png         |    Bin 88860 -> 0 bytes
+ docs/evidencias/fase-1/resize-1920x1080.png        |    Bin 216820 -> 0 bytes
+ docs/evidencias/fase-1/resize-360x640.png          |    Bin 22298 -> 0 bytes
+ docs/phases/FASE_01.md                             |     29 -
+ docs/phases/FASE_02.md                             |     62 -
+ docs/phases/FASE_03.md                             |     13 -
+ docs/phases/FASE_04.md                             |      5 -
+ docs/phases/WORK_IN_PROGRESS.md                    |     31 -
+ docs/phases/evidence/phase-01/bridge-stage-0.png   |    Bin 2379028 -> 0 bytes
+ docs/phases/evidence/phase-01/bridge-stage-1.png   |    Bin 2378546 -> 0 bytes
+ docs/phases/evidence/phase-01/bridge-stage-2.png   |    Bin 2403161 -> 0 bytes
+ docs/phases/evidence/phase-01/bridge-stage-3.png   |    Bin 2374801 -> 0 bytes
+ docs/phases/evidence/phase-01/bridge-stage-4.png   |    Bin 2357558 -> 0 bytes
+ docs/phases/evidence/phase-01/bridge-stage-5.png   |    Bin 2342695 -> 0 bytes
+ docs/phases/evidence/phase-01/collectibles.png     |    Bin 532104 -> 0 bytes
+ docs/phases/evidence/phase-01/hormigon-hd.png      |    Bin 376596 -> 0 bytes
+ docs/phases/evidence/phase-01/menu-1280x720.png    |    Bin 1241127 -> 0 bytes
+ docs/phases/evidence/phase-01/menu-1366x768.png    |    Bin 1412323 -> 0 bytes
+ docs/phases/evidence/phase-01/menu-1920x1080.png   |    Bin 2513452 -> 0 bytes
+ docs/phases/evidence/phase-01/menu-844x390.png     |    Bin 449309 -> 0 bytes
+ .../evidence/phase-01/mission-hud-1920x1080.png    |    Bin 2414361 -> 0 bytes
+ .../evidence/phase-02/animation-catalog.webm       |    Bin 2196190 -> 0 bytes
+ docs/phases/evidence/phase-02/animation-lab.png    |    Bin 133492 -> 0 bytes
+ docs/phases/evidence/phase-02/full-round.webm      |    Bin 8037913 -> 0 bytes
+ .../phases/evidence/phase-02/gameplay-1280x720.png |    Bin 1287083 -> 0 bytes
+ docs/phases/evidence/phase-02/left-helmet.png      |    Bin 118175 -> 0 bytes
+ docs/phases/evidence/phase-02/pause.png            |    Bin 816241 -> 0 bytes
+ docs/phases/evidence/phase-02/performance.json     |    453 -
+ docs/phases/evidence/phase-02/round-finished.png   |    Bin 815328 -> 0 bytes
+ docs/phases/evidence/phase-02/touch-844x390.png    |    Bin 453225 -> 0 bytes
+ .../evidence/phase-03/animation-catalog.webm       |    Bin 3674244 -> 0 bytes
+ docs/phases/evidence/phase-03/animation-lab.png    |    Bin 121491 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-0.png     |    Bin 2378298 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-1.png     |    Bin 2378312 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-2.png     |    Bin 2402626 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-3.png     |    Bin 2375175 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-4.png     |    Bin 2358602 -> 0 bytes
+ .../phase-03/art-regression/bridge-stage-5.png     |    Bin 2314784 -> 0 bytes
+ .../phase-03/art-regression/collectibles.png       |    Bin 532104 -> 0 bytes
+ .../phase-03/art-regression/hormigon-hd.png        |    Bin 376596 -> 0 bytes
+ .../phase-03/art-regression/menu-1280x720.png      |    Bin 1238563 -> 0 bytes
+ .../phase-03/art-regression/menu-1366x768.png      |    Bin 1413636 -> 0 bytes
+ .../phase-03/art-regression/menu-1920x1080.png     |    Bin 2501217 -> 0 bytes
+ .../phase-03/art-regression/menu-844x390.png       |    Bin 448559 -> 0 bytes
+ .../art-regression/mission-hud-1920x1080.png       |    Bin 2414081 -> 0 bytes
+ .../art-regression/world-no-hud-1920x1080.png      |    Bin 2417929 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-0.png   |    Bin 1209375 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-1.png   |    Bin 1211016 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-2.png   |    Bin 1226619 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-3.png   |    Bin 1217285 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-4.png   |    Bin 1206292 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-5.png   |    Bin 1200499 -> 0 bytes
+ docs/phases/evidence/phase-03/construction-6.png   |    Bin 1165965 -> 0 bytes
+ .../phase-03/construction-before-cancel.png        |    Bin 1207941 -> 0 bytes
+ docs/phases/evidence/phase-03/full-round.webm      |    Bin 10100732 -> 0 bytes
+ .../phases/evidence/phase-03/gameplay-1280x720.png |    Bin 1192701 -> 0 bytes
+ .../phases/evidence/phase-03/gameplay-1366x768.png |    Bin 1336443 -> 0 bytes
+ .../evidence/phase-03/gameplay-1920x1080.png       |    Bin 2427690 -> 0 bytes
+ docs/phases/evidence/phase-03/gameplay-844x390.png |    Bin 423805 -> 0 bytes
+ .../evidence/phase-03/incomplete-results.png       |    Bin 1051337 -> 0 bytes
+ docs/phases/evidence/phase-03/left-helmet.png      |    Bin 118212 -> 0 bytes
+ docs/phases/evidence/phase-03/pause.png            |    Bin 776874 -> 0 bytes
+ docs/phases/evidence/phase-03/performance.json     |    889 -
+ .../evidence/phase-03/registration_approved.png    |    Bin 1204894 -> 0 bytes
+ .../evidence/phase-03/requirement_validation.png   |    Bin 1195210 -> 0 bytes
+ docs/phases/evidence/phase-03/results-1280x720.png |    Bin 1056025 -> 0 bytes
+ docs/phases/evidence/phase-03/results-1366x768.png |    Bin 1185983 -> 0 bytes
+ .../phases/evidence/phase-03/results-1920x1080.png |    Bin 2128505 -> 0 bytes
+ docs/phases/evidence/phase-03/results-844x390.png  |    Bin 378884 -> 0 bytes
+ docs/phases/evidence/phase-03/results.png          |    Bin 1046956 -> 0 bytes
+ docs/phases/evidence/phase-03/round-finished.png   |    Bin 378140 -> 0 bytes
+ docs/phases/evidence/phase-03/round_finished.png   |    Bin 1190599 -> 0 bytes
+ docs/phases/evidence/phase-03/simulated_award.png  |    Bin 1202330 -> 0 bytes
+ docs/phases/evidence/phase-03/touch-844x390.png    |    Bin 421826 -> 0 bytes
+ docs/phases/evidence/phase-03/twenty-rounds.json   |  10286 --
+ docs/phases/evidence/phase-03/victory.png          |    Bin 1161927 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-00.png |    Bin 121963 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-01.png |    Bin 123210 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-02.png |    Bin 124342 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-03.png |    Bin 125030 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-04.png |    Bin 126088 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-05.png |    Bin 125696 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-06.png |    Bin 126266 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-07.png |    Bin 125420 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-08.png |    Bin 127617 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-09.png |    Bin 123201 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-10.png |    Bin 123428 -> 0 bytes
+ .../phase-03/video-review/animation-catalog-11.png |    Bin 123794 -> 0 bytes
+ .../phase-03/video-review/full-round-00.png        |    Bin 529878 -> 0 bytes
+ .../phase-03/video-review/full-round-01.png        |    Bin 530158 -> 0 bytes
+ .../phase-03/video-review/full-round-02.png        |    Bin 530486 -> 0 bytes
+ .../phase-03/video-review/full-round-03.png        |    Bin 530318 -> 0 bytes
+ .../phase-03/video-review/full-round-04.png        |    Bin 445042 -> 0 bytes
+ .../phase-03/video-review/full-round-05.png        |    Bin 475559 -> 0 bytes
+ .../phase-03/video-review/full-round-06.png        |    Bin 479229 -> 0 bytes
+ .../phase-03/video-review/full-round-07.png        |    Bin 479496 -> 0 bytes
+ .../phase-03/video-review/full-round-08.png        |    Bin 479542 -> 0 bytes
+ .../phase-03/video-review/full-round-09.png        |    Bin 502361 -> 0 bytes
+ .../phase-03/video-review/full-round-10.png        |    Bin 502175 -> 0 bytes
+ .../phase-03/video-review/full-round-11.png        |    Bin 503890 -> 0 bytes
+ .../evidence/phase-04/airport-construction-0.png   |    Bin 1357383 -> 0 bytes
+ .../evidence/phase-04/airport-construction-1.png   |    Bin 1363236 -> 0 bytes
+ .../evidence/phase-04/airport-construction-2.png   |    Bin 1368025 -> 0 bytes
+ .../evidence/phase-04/airport-construction-3.png   |    Bin 1365970 -> 0 bytes
+ .../evidence/phase-04/airport-construction-4.png   |    Bin 1371845 -> 0 bytes
+ .../evidence/phase-04/airport-construction-5.png   |    Bin 1356902 -> 0 bytes
+ .../evidence/phase-04/airport-construction-6.png   |    Bin 1353613 -> 0 bytes
+ .../evidence/phase-04/airport-construction-7.png   |    Bin 1357774 -> 0 bytes
+ .../evidence/phase-04/airport-construction-8.png   |    Bin 1361946 -> 0 bytes
+ .../evidence/phase-04/airport-event-final-rush.png |    Bin 1361968 -> 0 bytes
+ .../evidence/phase-04/airport-event-star-rain.png  |    Bin 1367682 -> 0 bytes
+ .../evidence/phase-04/airport-game-1280x720.png    |    Bin 1354101 -> 0 bytes
+ .../evidence/phase-04/airport-game-1366x768.png    |    Bin 1525063 -> 0 bytes
+ .../evidence/phase-04/airport-game-1920x1080.png   |    Bin 2770846 -> 0 bytes
+ .../evidence/phase-04/airport-game-844x390.png     |    Bin 472776 -> 0 bytes
+ .../phase-04/airport-power-power-shield.png        |    Bin 1361248 -> 0 bytes
+ .../evidence/phase-04/airport-power-power-slow.png |    Bin 1358845 -> 0 bytes
+ .../evidence/phase-04/airport-real-round.json      |   4036 -
+ .../evidence/phase-04/airport-real-round.webm      |    Bin 10747346 -> 0 bytes
+ .../phase-04/airport-registration_approved.png     |    Bin 1366124 -> 0 bytes
+ .../phase-04/airport-requirement_validation.png    |    Bin 1359849 -> 0 bytes
+ .../evidence/phase-04/airport-results-1280x720.png |    Bin 1223010 -> 0 bytes
+ .../evidence/phase-04/airport-results-1366x768.png |    Bin 1373741 -> 0 bytes
+ .../phase-04/airport-results-1920x1080.png         |    Bin 2468237 -> 0 bytes
+ .../evidence/phase-04/airport-results-844x390.png  |    Bin 431142 -> 0 bytes
+ docs/phases/evidence/phase-04/airport-results.png  |    Bin 1221367 -> 0 bytes
+ .../evidence/phase-04/airport-round_finished.png   |    Bin 1354955 -> 0 bytes
+ .../evidence/phase-04/airport-simulated_award.png  |    Bin 1364734 -> 0 bytes
+ docs/phases/evidence/phase-04/airport-victory.png  |    Bin 1357826 -> 0 bytes
+ .../evidence/phase-04/animation-catalog.webm       |    Bin 5331866 -> 0 bytes
+ docs/phases/evidence/phase-04/animation-lab.png    |    Bin 121882 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-0.png     |    Bin 2987051 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-1.png     |    Bin 2369768 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-2.png     |    Bin 2396940 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-3.png     |    Bin 2369619 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-4.png     |    Bin 2354414 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-5.png     |    Bin 2308110 -> 0 bytes
+ .../phase-04/art-regression/bridge-stage-6.png     |    Bin 2316911 -> 0 bytes
+ .../phase-04/art-regression/collectibles.png       |    Bin 531610 -> 0 bytes
+ .../phase-04/art-regression/hormigon-hd.png        |    Bin 376874 -> 0 bytes
+ .../phase-04/art-regression/menu-1280x720.png      |    Bin 1783752 -> 0 bytes
+ .../phase-04/art-regression/menu-1366x768.png      |    Bin 1999277 -> 0 bytes
+ .../phase-04/art-regression/menu-1920x1080.png     |    Bin 3639060 -> 0 bytes
+ .../phase-04/art-regression/menu-844x390.png       |    Bin 614340 -> 0 bytes
+ .../art-regression/mission-hud-1920x1080.png       |    Bin 2996440 -> 0 bytes
+ .../art-regression/world-no-hud-1920x1080.png      |    Bin 2997588 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-0.png    |    Bin 1534367 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-1.png    |    Bin 1535166 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-2.png    |    Bin 1536727 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-3.png    |    Bin 1533104 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-4.png    |    Bin 1530082 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-5.png    |    Bin 1530142 -> 0 bytes
+ .../evidence/phase-04/bridge-construction-6.png    |    Bin 1527436 -> 0 bytes
+ .../phase-04/bridge-construction_unavailable.png   |    Bin 1558469 -> 0 bytes
+ .../evidence/phase-04/bridge-event-final-rush.png  |    Bin 1626968 -> 0 bytes
+ .../phase-04/bridge-event-requirement-rush.png     |    Bin 1633538 -> 0 bytes
+ .../evidence/phase-04/bridge-event-star-rain.png   |    Bin 1210709 -> 0 bytes
+ .../evidence/phase-04/bridge-game-1280x720.png     |    Bin 1605263 -> 0 bytes
+ .../evidence/phase-04/bridge-game-1366x768.png     |    Bin 1793165 -> 0 bytes
+ .../evidence/phase-04/bridge-game-1920x1080.png    |    Bin 3248719 -> 0 bytes
+ .../evidence/phase-04/bridge-game-844x390.png      |    Bin 559085 -> 0 bytes
+ .../phase-04/bridge-power-power-magnet.png         |    Bin 1627887 -> 0 bytes
+ .../phase-04/bridge-power-power-shield.png         |    Bin 1622287 -> 0 bytes
+ .../evidence/phase-04/bridge-real-round.json       |   4593 -
+ .../evidence/phase-04/bridge-real-round.webm       |    Bin 9826849 -> 0 bytes
+ .../phase-04/bridge-registration_approved.png      |    Bin 1563628 -> 0 bytes
+ .../phase-04/bridge-requirement_validation.png     |    Bin 1559974 -> 0 bytes
+ .../evidence/phase-04/bridge-results-1280x720.png  |    Bin 1343638 -> 0 bytes
+ .../evidence/phase-04/bridge-results-1366x768.png  |    Bin 1505385 -> 0 bytes
+ .../evidence/phase-04/bridge-results-1920x1080.png |    Bin 2694788 -> 0 bytes
+ .../evidence/phase-04/bridge-results-844x390.png   |    Bin 477952 -> 0 bytes
+ docs/phases/evidence/phase-04/bridge-results.png   |    Bin 1342964 -> 0 bytes
+ .../evidence/phase-04/bridge-round_finished.png    |    Bin 1556800 -> 0 bytes
+ .../evidence/phase-04/bridge-simulated_award.png   |    Bin 1562459 -> 0 bytes
+ docs/phases/evidence/phase-04/bridge-victory.png   |    Bin 1526227 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-0.png   |    Bin 1534411 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-1.png   |    Bin 1535086 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-2.png   |    Bin 1536126 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-3.png   |    Bin 1533006 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-4.png   |    Bin 1530063 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-5.png   |    Bin 1530131 -> 0 bytes
+ docs/phases/evidence/phase-04/construction-6.png   |    Bin 1528170 -> 0 bytes
+ .../phase-04/construction-before-cancel.png        |    Bin 1534685 -> 0 bytes
+ .../evidence/phase-04/construction-before-exit.png |    Bin 1576157 -> 0 bytes
+ .../phase-04/construction-pending-before-exit.png  |    Bin 1559085 -> 0 bytes
+ .../evidence/phase-04/construction_unavailable.png |    Bin 1559305 -> 0 bytes
+ docs/phases/evidence/phase-04/full-round.webm      |    Bin 9796481 -> 0 bytes
+ .../phases/evidence/phase-04/gameplay-1280x720.png |    Bin 1607009 -> 0 bytes
+ .../phases/evidence/phase-04/gameplay-1366x768.png |    Bin 1791971 -> 0 bytes
+ .../evidence/phase-04/gameplay-1920x1080.png       |    Bin 3247388 -> 0 bytes
+ docs/phases/evidence/phase-04/gameplay-844x390.png |    Bin 558202 -> 0 bytes
+ .../evidence/phase-04/incomplete-results.png       |    Bin 1339306 -> 0 bytes
+ docs/phases/evidence/phase-04/left-helmet.png      |    Bin 119568 -> 0 bytes
+ docs/phases/evidence/phase-04/menu-1280x720.png    |    Bin 275652 -> 0 bytes
+ docs/phases/evidence/phase-04/menu-1366x768.png    |    Bin 316466 -> 0 bytes
+ docs/phases/evidence/phase-04/menu-1920x1080.png   |    Bin 3640302 -> 0 bytes
+ docs/phases/evidence/phase-04/menu-844x390.png     |    Bin 120447 -> 0 bytes
+ .../phase-04/mission_airport-incomplete.png        |    Bin 1208450 -> 0 bytes
+ .../evidence/phase-04/mission_airport-preview.png  |    Bin 2696431 -> 0 bytes
+ .../phase-04/mission_airport-world-no-hud.png      |    Bin 2827758 -> 0 bytes
+ .../phase-04/mission_bridge-incomplete.png         |    Bin 1326097 -> 0 bytes
+ .../evidence/phase-04/mission_bridge-preview.png   |    Bin 2997077 -> 0 bytes
+ .../phase-04/mission_bridge-world-no-hud.png       |    Bin 3219802 -> 0 bytes
+ .../evidence/phase-04/mission_road-incomplete.png  |    Bin 1221829 -> 0 bytes
+ .../evidence/phase-04/mission_road-preview.png     |    Bin 2707182 -> 0 bytes
+ .../phase-04/mission_road-world-no-hud.png         |    Bin 2840456 -> 0 bytes
+ .../evidence/phase-04/mission_water-incomplete.png |    Bin 1240011 -> 0 bytes
+ .../evidence/phase-04/mission_water-preview.png    |    Bin 2913259 -> 0 bytes
+ .../phase-04/mission_water-world-no-hud.png        |    Bin 3052214 -> 0 bytes
+ docs/phases/evidence/phase-04/pause.png            |    Bin 1018992 -> 0 bytes
+ docs/phases/evidence/phase-04/performance.json     |   1451 -
+ .../evidence/phase-04/registration_approved.png    |    Bin 1563692 -> 0 bytes
+ .../evidence/phase-04/requirement_validation.png   |    Bin 1559961 -> 0 bytes
+ docs/phases/evidence/phase-04/results-1280x720.png |    Bin 1343660 -> 0 bytes
+ docs/phases/evidence/phase-04/results-1366x768.png |    Bin 1505352 -> 0 bytes
+ .../phases/evidence/phase-04/results-1920x1080.png |    Bin 2694809 -> 0 bytes
+ docs/phases/evidence/phase-04/results-844x390.png  |    Bin 477971 -> 0 bytes
+ docs/phases/evidence/phase-04/results.png          |    Bin 1342976 -> 0 bytes
+ .../evidence/phase-04/road-construction-0.png      |    Bin 1362953 -> 0 bytes
+ .../evidence/phase-04/road-construction-1.png      |    Bin 1365436 -> 0 bytes
+ .../evidence/phase-04/road-construction-2.png      |    Bin 1373270 -> 0 bytes
+ .../evidence/phase-04/road-construction-3.png      |    Bin 1373474 -> 0 bytes
+ .../evidence/phase-04/road-construction-4.png      |    Bin 1376558 -> 0 bytes
+ .../evidence/phase-04/road-construction-5.png      |    Bin 1365435 -> 0 bytes
+ .../evidence/phase-04/road-construction-6.png      |    Bin 1361041 -> 0 bytes
+ .../evidence/phase-04/road-construction-7.png      |    Bin 1360784 -> 0 bytes
+ .../evidence/phase-04/road-construction-8.png      |    Bin 1356969 -> 0 bytes
+ .../evidence/phase-04/road-event-final-rush.png    |    Bin 1369234 -> 0 bytes
+ .../evidence/phase-04/road-event-star-rain.png     |    Bin 1365407 -> 0 bytes
+ .../evidence/phase-04/road-game-1280x720.png       |    Bin 1362233 -> 0 bytes
+ .../evidence/phase-04/road-game-1366x768.png       |    Bin 1524601 -> 0 bytes
+ .../evidence/phase-04/road-game-1920x1080.png      |    Bin 2788733 -> 0 bytes
+ .../phases/evidence/phase-04/road-game-844x390.png |    Bin 472827 -> 0 bytes
+ .../evidence/phase-04/road-power-power-magnet.png  |    Bin 1358419 -> 0 bytes
+ .../evidence/phase-04/road-power-power-shield.png  |    Bin 1358913 -> 0 bytes
+ .../evidence/phase-04/road-power-power-slow.png    |    Bin 1365723 -> 0 bytes
+ docs/phases/evidence/phase-04/road-real-round.json |   4318 -
+ docs/phases/evidence/phase-04/road-real-round.webm |    Bin 10512549 -> 0 bytes
+ .../phase-04/road-registration_approved.png        |    Bin 1373180 -> 0 bytes
+ .../phase-04/road-requirement_validation.png       |    Bin 1366439 -> 0 bytes
+ .../evidence/phase-04/road-results-1280x720.png    |    Bin 1229731 -> 0 bytes
+ .../evidence/phase-04/road-results-1366x768.png    |    Bin 1381844 -> 0 bytes
+ .../evidence/phase-04/road-results-1920x1080.png   |    Bin 2489352 -> 0 bytes
+ .../evidence/phase-04/road-results-844x390.png     |    Bin 431312 -> 0 bytes
+ docs/phases/evidence/phase-04/road-results.png     |    Bin 1227945 -> 0 bytes
+ .../evidence/phase-04/road-round_finished.png      |    Bin 1356671 -> 0 bytes
+ .../evidence/phase-04/road-simulated_award.png     |    Bin 1372068 -> 0 bytes
+ docs/phases/evidence/phase-04/road-victory.png     |    Bin 1356281 -> 0 bytes
+ docs/phases/evidence/phase-04/round-finished.png   |    Bin 477956 -> 0 bytes
+ docs/phases/evidence/phase-04/round_finished.png   |    Bin 1556158 -> 0 bytes
+ .../evidence/phase-04/selection-1280x720.png       |    Bin 298334 -> 0 bytes
+ .../evidence/phase-04/selection-1366x768.png       |    Bin 337942 -> 0 bytes
+ .../evidence/phase-04/selection-1920x1080.png      |    Bin 596573 -> 0 bytes
+ .../phases/evidence/phase-04/selection-844x390.png |    Bin 106836 -> 0 bytes
+ docs/phases/evidence/phase-04/simulated_award.png  |    Bin 1562460 -> 0 bytes
+ docs/phases/evidence/phase-04/touch-844x390.png    |    Bin 559239 -> 0 bytes
+ .../phases/evidence/phase-04/tutorial-1280x720.png |    Bin 776767 -> 0 bytes
+ .../phases/evidence/phase-04/tutorial-1366x768.png |    Bin 702181 -> 0 bytes
+ .../evidence/phase-04/tutorial-1920x1080.png       |    Bin 1517842 -> 0 bytes
+ docs/phases/evidence/phase-04/tutorial-844x390.png |    Bin 282974 -> 0 bytes
+ .../phase-04/twenty-alternating-rounds.json        |   8096 --
+ docs/phases/evidence/phase-04/twenty-rounds.json   |   4306 -
+ docs/phases/evidence/phase-04/victory.png          |    Bin 1526516 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-00.png |    Bin 119785 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-01.png |    Bin 118530 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-02.png |    Bin 118045 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-03.png |    Bin 118279 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-04.png |    Bin 119082 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-05.png |    Bin 119182 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-06.png |    Bin 119552 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-07.png |    Bin 120702 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-08.png |    Bin 121699 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-09.png |    Bin 122088 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-10.png |    Bin 122128 -> 0 bytes
+ .../phase-04/video-review/animation-catalog-11.png |    Bin 123157 -> 0 bytes
+ .../phase-04/video-review/full-round-00.png        |    Bin 584933 -> 0 bytes
+ .../phase-04/video-review/full-round-01.png        |    Bin 584933 -> 0 bytes
+ .../phase-04/video-review/full-round-02.png        |    Bin 585007 -> 0 bytes
+ .../phase-04/video-review/full-round-03.png        |    Bin 584526 -> 0 bytes
+ .../phase-04/video-review/full-round-04.png        |    Bin 528536 -> 0 bytes
+ .../phase-04/video-review/full-round-05.png        |    Bin 560499 -> 0 bytes
+ .../phase-04/video-review/full-round-06.png        |    Bin 560237 -> 0 bytes
+ .../phase-04/video-review/full-round-07.png        |    Bin 560237 -> 0 bytes
+ .../phase-04/video-review/full-round-08.png        |    Bin 560464 -> 0 bytes
+ .../phase-04/video-review/full-round-09.png        |    Bin 575092 -> 0 bytes
+ .../phase-04/video-review/full-round-10.png        |    Bin 575307 -> 0 bytes
+ .../phase-04/video-review/full-round-11.png        |    Bin 575398 -> 0 bytes
+ .../evidence/phase-04/water-construction-0.png     |    Bin 1442939 -> 0 bytes
+ .../evidence/phase-04/water-construction-1.png     |    Bin 1443722 -> 0 bytes
+ .../evidence/phase-04/water-construction-2.png     |    Bin 1440376 -> 0 bytes
+ .../evidence/phase-04/water-construction-3.png     |    Bin 1437151 -> 0 bytes
+ .../evidence/phase-04/water-construction-4.png     |    Bin 1434421 -> 0 bytes
+ .../evidence/phase-04/water-construction-5.png     |    Bin 1447591 -> 0 bytes
+ .../evidence/phase-04/water-construction-6.png     |    Bin 1441642 -> 0 bytes
+ .../evidence/phase-04/water-construction-7.png     |    Bin 1408807 -> 0 bytes
+ .../evidence/phase-04/water-event-final-rush.png   |    Bin 1409753 -> 0 bytes
+ .../evidence/phase-04/water-event-star-rain.png    |    Bin 1419465 -> 0 bytes
+ .../evidence/phase-04/water-game-1280x720.png      |    Bin 1405793 -> 0 bytes
+ .../evidence/phase-04/water-game-1366x768.png      |    Bin 1583945 -> 0 bytes
+ .../evidence/phase-04/water-game-1920x1080.png     |    Bin 2889351 -> 0 bytes
+ .../evidence/phase-04/water-game-844x390.png       |    Bin 485458 -> 0 bytes
+ .../evidence/phase-04/water-power-power-double.png |    Bin 1407998 -> 0 bytes
+ .../evidence/phase-04/water-power-power-magnet.png |    Bin 1403878 -> 0 bytes
+ .../phases/evidence/phase-04/water-real-round.json |   3851 -
+ .../phases/evidence/phase-04/water-real-round.webm |    Bin 10736685 -> 0 bytes
+ .../phase-04/water-registration_approved.png       |    Bin 1413437 -> 0 bytes
+ .../phase-04/water-requirement_validation.png      |    Bin 1407596 -> 0 bytes
+ .../evidence/phase-04/water-results-1280x720.png   |    Bin 1238905 -> 0 bytes
+ .../evidence/phase-04/water-results-1366x768.png   |    Bin 1391456 -> 0 bytes
+ .../evidence/phase-04/water-results-1920x1080.png  |    Bin 2538063 -> 0 bytes
+ .../evidence/phase-04/water-results-844x390.png    |    Bin 435224 -> 0 bytes
+ docs/phases/evidence/phase-04/water-results.png    |    Bin 1238059 -> 0 bytes
+ .../evidence/phase-04/water-round_finished.png     |    Bin 1405191 -> 0 bytes
+ .../evidence/phase-04/water-simulated_award.png    |    Bin 1412602 -> 0 bytes
+ docs/phases/evidence/phase-04/water-victory.png    |    Bin 1408309 -> 0 bytes
+ .../evidence/video-review/animation-catalog-00.png |    Bin 128955 -> 0 bytes
+ .../evidence/video-review/animation-catalog-01.png |    Bin 130022 -> 0 bytes
+ .../evidence/video-review/animation-catalog-02.png |    Bin 130877 -> 0 bytes
+ .../evidence/video-review/animation-catalog-03.png |    Bin 130249 -> 0 bytes
+ .../evidence/video-review/animation-catalog-04.png |    Bin 129740 -> 0 bytes
+ .../evidence/video-review/animation-catalog-05.png |    Bin 130146 -> 0 bytes
+ .../evidence/video-review/animation-catalog-06.png |    Bin 130579 -> 0 bytes
+ .../evidence/video-review/animation-catalog-07.png |    Bin 130227 -> 0 bytes
+ .../evidence/video-review/animation-catalog-08.png |    Bin 130169 -> 0 bytes
+ .../evidence/video-review/animation-catalog-09.png |    Bin 130586 -> 0 bytes
+ .../evidence/video-review/animation-catalog-10.png |    Bin 131199 -> 0 bytes
+ .../evidence/video-review/animation-catalog-11.png |    Bin 130291 -> 0 bytes
+ .../video-review/animation-catalog-contact.png     |    Bin 294000 -> 0 bytes
+ .../phases/evidence/video-review/full-round-00.png |    Bin 559827 -> 0 bytes
+ .../phases/evidence/video-review/full-round-01.png |    Bin 559968 -> 0 bytes
+ .../phases/evidence/video-review/full-round-02.png |    Bin 560105 -> 0 bytes
+ .../phases/evidence/video-review/full-round-03.png |    Bin 560701 -> 0 bytes
+ .../phases/evidence/video-review/full-round-04.png |    Bin 487201 -> 0 bytes
+ .../phases/evidence/video-review/full-round-05.png |    Bin 507080 -> 0 bytes
+ .../phases/evidence/video-review/full-round-06.png |    Bin 508686 -> 0 bytes
+ .../phases/evidence/video-review/full-round-07.png |    Bin 509018 -> 0 bytes
+ .../phases/evidence/video-review/full-round-08.png |    Bin 510780 -> 0 bytes
+ .../phases/evidence/video-review/full-round-09.png |    Bin 529845 -> 0 bytes
+ .../phases/evidence/video-review/full-round-10.png |    Bin 529749 -> 0 bytes
+ .../phases/evidence/video-review/full-round-11.png |    Bin 529309 -> 0 bytes
+ .../evidence/video-review/full-round-contact.png   |    Bin 1406675 -> 0 bytes
+ docs/phases/phase-1-brief.md                       |    807 -
+ docs/phases/phase-2-brief.md                       |    953 -
+ docs/phases/phase-3-brief.md                       |   2158 -
+ docs/phases/phase-4-brief.md                       |   2925 -
+ docs/reconstruction/ANIMATION_AUDIT.md             |     43 -
+ docs/reconstruction/FASE_04_1.md                   |     15 -
+ docs/reconstruction/PAUSE_VALIDATION.md            |     11 -
+ docs/reconstruction/ROOT_CAUSE_ANALYSIS.md         |     29 -
+ docs/reconstruction/TEST_RESULTS.md                |     70 -
+ .../bridge-4-2b-1/ARCHIVOS_Y_PRESERVACION.json     |     34 +-
+ docs/reconstruction/bridge-4-2b-1/ARTE_BLOQUE_A.md |     11 -
+ .../bridge-4-2b-1/BLOQUE_A_VALIDACION.md           |     19 -
+ .../bridge-4-2b-1/BLOQUE_B_VALIDACION.md           |     20 -
+ .../bridge-4-2b-1/BLOQUE_C_VALIDACION.md           |     20 -
+ .../bridge-4-2b-1/BLOQUE_D_LIMITACIONES.md         |     11 -
+ docs/reconstruction/bridge-4-2b-1/COMPRENSION.md   |     29 -
+ .../bridge-4-2b-1/CORRECCION_VICTORIA.md           |     39 +-
+ .../bridge-4-2b-1/ESTADO_BLOQUE_C.md               |     13 -
+ .../bridge-4-2b-1/ESTADO_CORRECCION_VICTORIA.md    |     31 -
+ .../reconstruction/bridge-4-2b-1/ESTADO_TRABAJO.md |     32 -
+ .../bridge-4-2b-1/GEN_CRANE-SETUP-01.json          |     10 -
+ .../bridge-4-2b-1/GEN_CRANE-SETUP-02.json          |     10 -
+ .../bridge-4-2b-1/GEN_KEY-06-FINISHING-V2.json     |      9 -
+ .../reconstruction/bridge-4-2b-1/GEN_MASTERV3.json |      8 -
+ .../bridge-4-2b-1/GEN_NATIVE-015-V2.json           |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-015.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE-016-V2.json           |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-016.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE-017-V2.json           |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-018.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-019.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-021.json              |     13 -
+ .../bridge-4-2b-1/GEN_NATIVE-022.json              |     13 -
+ .../bridge-4-2b-1/GEN_NATIVE-023.json              |     13 -
+ .../bridge-4-2b-1/GEN_NATIVE-024.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-025.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-027.json              |     13 -
+ .../bridge-4-2b-1/GEN_NATIVE-028.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-029.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-030.json              |      8 -
+ .../bridge-4-2b-1/GEN_NATIVE-032.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-033.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-034.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE-035.json              |      8 -
+ .../bridge-4-2b-1/GEN_NATIVE-036.json              |      8 -
+ .../bridge-4-2b-1/GEN_NATIVE-038.json              |     10 -
+ .../bridge-4-2b-1/GEN_NATIVE-039.json              |     10 -
+ .../bridge-4-2b-1/GEN_NATIVE-040.json              |     10 -
+ .../bridge-4-2b-1/GEN_NATIVE-041.json              |     10 -
+ .../bridge-4-2b-1/GEN_NATIVE13V3.json              |      9 -
+ .../bridge-4-2b-1/GEN_NATIVE_001.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_002.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_003.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_004.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_004_V2.json           |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_005.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_008.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_009.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_010.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_011.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_013.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_013_V2.json           |     13 -
+ .../bridge-4-2b-1/GEN_NATIVE_014.json              |     12 -
+ .../bridge-4-2b-1/GEN_NATIVE_014_V2.json           |     13 -
+ .../bridge-4-2b-1/GEN_SEQUENCE_01.json             |     21 -
+ .../bridge-4-2b-1/GEN_SEQUENCE_02.json             |     21 -
+ .../bridge-4-2b-1/GEN_SEQUENCE_03.json             |     21 -
+ .../bridge-4-2b-1/GEN_SEQUENCE_04.json             |     21 -
+ .../bridge-4-2b-1/GEN_SEQUENCE_05.json             |     21 -
+ .../IMAGEGEN_PROMPTS_ANCHORS_D_01_02.json          |     17 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_A.json    |     12 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_B.json    |      8 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPTS_BLOCK_C.json    |     10 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPTS_WALK_AB.json    |     12 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPTS_WALK_C.json     |     10 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_03.json |      5 -
+ .../IMAGEGEN_PROMPT_ANCHOR_D_03_V2.json            |      5 -
+ .../IMAGEGEN_PROMPT_ANCHOR_D_04_V1.json            |      5 -
+ .../IMAGEGEN_PROMPT_ANCHOR_D_04_V2.json            |      5 -
+ .../IMAGEGEN_PROMPT_ANCHOR_D_05_V1.json            |      5 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPT_ANCHOR_D_06.json |      5 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPT_MASTER_D_V1.json |      5 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPT_MASTER_D_V2.json |      5 -
+ .../IMAGEGEN_PROMPT_NATIVE_QUARTER.json            |      5 -
+ .../IMAGEGEN_PROMPT_PAIR_D_01_V1.json              |      5 -
+ .../IMAGEGEN_PROMPT_PAIR_D_01_V2.json              |      5 -
+ .../IMAGEGEN_PROMPT_PAIR_D_02_V1.json              |      5 -
+ .../IMAGEGEN_PROMPT_TERRAIN_D_CLEAN.json           |      5 -
+ .../IMAGEGEN_PROMPT_TERRAIN_D_V1.json              |      5 -
+ .../IMAGEGEN_PROMPT_TERRAIN_D_V2.json              |      5 -
+ .../IMAGEGEN_PROMPT_TERRAIN_D_V3.json              |      5 -
+ .../bridge-4-2b-1/IMAGEGEN_PROMPT_TURN_C.json      |      4 -
+ .../bridge-4-2b-1/SPLIT_SEQUENCE_01.json           |     34 -
+ .../bridge-4-2b-1/SPLIT_SEQUENCE_02.json           |     34 -
+ .../bridge-4-2b-1/SPLIT_SEQUENCE_03.json           |     34 -
+ .../bridge-4-2b-1/SPLIT_SEQUENCE_04.json           |     34 -
+ .../bridge-4-2b-1/SPLIT_SEQUENCE_05.json           |     34 -
+ docs/reconstruction/bridge-4-2b-1/VALIDACION.md    |     13 -
+ .../bridge-4-2b-1/audit/pause-before.png           |    Bin 3146575 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-0.png |    Bin 3086355 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-1.png |    Bin 3089680 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-2.png |    Bin 3097592 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-3.png |    Bin 3098481 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-4.png |    Bin 3099139 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-5.png |    Bin 3104733 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-construction-6.png |    Bin 3101424 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-gameplay.png       |    Bin 3197272 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-playing.png        |    Bin 3180501 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-power.png          |    Bin 3198044 -> 0 bytes
+ .../audit/round-0-registration_approved.png        |    Bin 3092279 -> 0 bytes
+ .../audit/round-0-requirement_validation.png       |    Bin 3089653 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-results.png        |    Bin 2615162 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-round_finished.png |    Bin 3083549 -> 0 bytes
+ .../audit/round-0-simulated_award.png              |    Bin 3092168 -> 0 bytes
+ .../bridge-4-2b-1/audit/round-0-victory.png        |    Bin 3100843 -> 0 bytes
+ .../bridge-4-2b-1/audit/tutorial-before.png        |    Bin 1061566 -> 0 bytes
+ .../bridge-4-2b-1/contact-canonical-objects.jpg    |    Bin 184643 -> 0 bytes
+ .../bridge-4-2b-1/contact-cinema-native.jpg        |    Bin 2177073 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-a-walk-left.jpg     |    Bin 278597 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-b-walk-left.jpg     |    Bin 273128 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-c-idle.jpg          |    Bin 111731 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-c-turn.jpg          |    Bin 141402 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-c-walk-left.jpg     |    Bin 306538 -> 0 bytes
+ .../bridge-4-2b-1/contact-crew-c-walk-right.jpg    |    Bin 303554 -> 0 bytes
+ .../bridge-4-2b-1/contact-workers-ab-before.jpg    |    Bin 158844 -> 0 bytes
+ .../evidence/block-a/REGRESSION_ATTEMPT_1.json     |    559 -
+ .../evidence/block-a/REGRESSION_CORREGIDA.json     |    192 -
+ .../bridge-4-2b-1/evidence/block-a/first-use.json  |     18 -
+ .../bridge-4-2b-1/evidence/block-a/full-round.json |   7519 --
+ .../evidence/block-a/game-canonical-icons.png      |    Bin 1613927 -> 0 bytes
+ .../evidence/block-a/meaning-documentos.png        |    Bin 1572303 -> 0 bytes
+ .../evidence/block-a/meaning-experiencia.png       |    Bin 1583934 -> 0 bytes
+ .../evidence/block-a/meaning-profesionales.png     |    Bin 1578718 -> 0 bytes
+ .../evidence/block-a/meaning-recursos.png          |    Bin 1574626 -> 0 bytes
+ .../evidence/block-a/practice-complete.png         |    Bin 865439 -> 0 bytes
+ .../evidence/block-a/results-canonical-icons.png   |    Bin 1305395 -> 0 bytes
+ .../bridge-4-2b-1/evidence/block-a/tutorial-1.png  |    Bin 458153 -> 0 bytes
+ .../bridge-4-2b-1/evidence/block-a/tutorial-2.png  |    Bin 358681 -> 0 bytes
+ .../evidence/block-b/REGRESSION_ATTEMPT_1.json     |    227 -
+ .../evidence/block-b/REGRESSION_CORREGIDA.json     |    310 -
+ .../bridge-4-2b-1/evidence/block-b/full-round.json |   8131 --
+ .../evidence/block-b/hero-and-hud.png              |    Bin 1611431 -> 0 bytes
+ .../evidence/block-b/meaning-documentos.png        |    Bin 1583882 -> 0 bytes
+ .../evidence/block-b/meaning-experiencia.png       |    Bin 1595546 -> 0 bytes
+ .../evidence/block-b/meaning-profesionales.png     |    Bin 1589343 -> 0 bytes
+ .../evidence/block-b/meaning-recursos.png          |    Bin 1589675 -> 0 bytes
+ .../bridge-4-2b-1/evidence/block-b/pause-1280.png  |    Bin 1022181 -> 0 bytes
+ .../bridge-4-2b-1/evidence/block-b/pause-1920.png  |    Bin 2025221 -> 0 bytes
+ .../bridge-4-2b-1/evidence/block-b/pause-844.png   |    Bin 372893 -> 0 bytes
+ .../evidence/block-b/pause-proof.json              |   3070 -
+ .../evidence/block-b/results-canonical-icons.png   |    Bin 1305977 -> 0 bytes
+ .../evidence/block-c/REGRESSION_FINAL.json         |    200 -
+ .../evidence/block-c/crew-machine-proof.json       |  18718 ---
+ .../evidence/block-c/grounded-worksite.png         |    Bin 1625517 -> 0 bytes
+ .../evidence/final/01-tutorial-audio.webm          |    Bin 126819 -> 0 bytes
+ .../evidence/final/01-tutorial-video.webm          |    Bin 3327199 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/01-tutorial.json  |   2917 -
+ .../bridge-4-2b-1/evidence/final/01-tutorial.webm  |    Bin 3453897 -> 0 bytes
+ .../final/02-objetos-significados-audio.webm       |    Bin 1135067 -> 0 bytes
+ .../final/02-objetos-significados-video.webm       |    Bin 9977744 -> 0 bytes
+ .../evidence/final/02-objetos-significados.json    |   9580 --
+ .../evidence/final/02-objetos-significados.webm    |    Bin 11111620 -> 0 bytes
+ .../final/03-trabajadores-maquinaria-audio.webm    |    Bin 303773 -> 0 bytes
+ .../final/03-trabajadores-maquinaria-video.webm    |    Bin 3135554 -> 0 bytes
+ .../evidence/final/03-trabajadores-maquinaria.json |   3643 -
+ .../evidence/final/03-trabajadores-maquinaria.webm |    Bin 3439040 -> 0 bytes
+ .../evidence/final/04-pausa-reanudacion-audio.webm |    Bin 238746 -> 0 bytes
+ .../evidence/final/04-pausa-reanudacion-video.webm |    Bin 2976012 -> 0 bytes
+ .../evidence/final/04-pausa-reanudacion.json       |   3182 -
+ .../evidence/final/04-pausa-reanudacion.webm       |    Bin 3214429 -> 0 bytes
+ .../evidence/final/07-menu-resultados-audio.webm   |    Bin 1138557 -> 0 bytes
+ .../evidence/final/07-menu-resultados-video.webm   |    Bin 10260615 -> 0 bytes
+ .../evidence/final/07-menu-resultados.json         |   9578 --
+ .../evidence/final/07-menu-resultados.webm         |    Bin 11397988 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/CHECKS.json       |     27 -
+ .../evidence/final/PLAYWRIGHT_ASSETS_FINAL.json    |    116 -
+ .../evidence/final/PLAYWRIGHT_FULL.json            |   2147 -
+ .../evidence/final/VIDEO_VALIDATION.json           |    155 -
+ .../evidence/final/construccion-pendiente.png      |    Bin 3152213 -> 0 bytes
+ .../evidence/final/decoded/01-tutorial-0.png       |    Bin 1783232 -> 0 bytes
+ .../evidence/final/decoded/01-tutorial-1.png       |    Bin 581545 -> 0 bytes
+ .../evidence/final/decoded/01-tutorial-2.png       |    Bin 1572742 -> 0 bytes
+ .../final/decoded/02-objetos-significados-0.png    |    Bin 1480897 -> 0 bytes
+ .../final/decoded/02-objetos-significados-1.png    |    Bin 1559017 -> 0 bytes
+ .../final/decoded/02-objetos-significados-2.png    |    Bin 1291575 -> 0 bytes
+ .../final/decoded/03-trabajadores-maquinaria-0.png |    Bin 1822164 -> 0 bytes
+ .../final/decoded/03-trabajadores-maquinaria-1.png |    Bin 1556489 -> 0 bytes
+ .../final/decoded/03-trabajadores-maquinaria-2.png |    Bin 1557995 -> 0 bytes
+ .../final/decoded/04-pausa-reanudacion-0.png       |    Bin 1834467 -> 0 bytes
+ .../final/decoded/04-pausa-reanudacion-1.png       |    Bin 1540616 -> 0 bytes
+ .../final/decoded/04-pausa-reanudacion-2.png       |    Bin 1608040 -> 0 bytes
+ .../final/decoded/07-menu-resultados-0.png         |    Bin 109610 -> 0 bytes
+ .../final/decoded/07-menu-resultados-1.png         |    Bin 1482950 -> 0 bytes
+ .../final/decoded/07-menu-resultados-2.png         |    Bin 1317769 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/menu.png          |    Bin 3639542 -> 0 bytes
+ .../evidence/final/mission_airport.png             |    Bin 2770846 -> 0 bytes
+ .../evidence/final/mission_bridge.png              |    Bin 3248719 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/mission_road.png  |    Bin 2788733 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/mission_water.png |    Bin 2889351 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/partida.png       |    Bin 3270560 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/pausa.png         |    Bin 2024953 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/potenciador.png   |    Bin 3284070 -> 0 bytes
+ .../evidence/final/practica-completa.png           |    Bin 1728005 -> 0 bytes
+ .../evidence/final/resultados-requisitos.png       |    Bin 2680466 -> 0 bytes
+ .../evidence/final/seleccion-obras.png             |    Bin 3420584 -> 0 bytes
+ .../evidence/final/significado-documentos.png      |    Bin 3251490 -> 0 bytes
+ .../evidence/final/significado-experiencia.png     |    Bin 3275866 -> 0 bytes
+ .../evidence/final/significado-profesionales.png   |    Bin 3259279 -> 0 bytes
+ .../evidence/final/significado-recursos.png        |    Bin 3256708 -> 0 bytes
+ .../evidence/final/trabajadores-maquinaria.png     |    Bin 3291941 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/tutorial-1.png    |    Bin 881937 -> 0 bytes
+ .../bridge-4-2b-1/evidence/final/tutorial-2.png    |    Bin 456600 -> 0 bytes
+ .../evidence/package/CANDIDATE_EXTRACTION.json     |     14 -
+ .../evidence/package/CLEAN_BROWSER.json            |   8269 --
+ .../package/CLEAN_BROWSER_VICTORY_FIX.json         |   8270 --
+ .../evidence/package/EXTRACTION_VICTORY_FIX.json   |     16 -
+ .../bridge-4-2b-1/evidence/package/REBUILD.json    |      9 -
+ .../evidence/package/REBUILD_VICTORY_FIX.json      |     10 -
+ .../bridge-4-2b-1/evidence/package/gameplay.png    |    Bin 1613668 -> 0 bytes
+ .../bridge-4-2b-1/evidence/package/normal-menu.png |    Bin 1785003 -> 0 bytes
+ .../bridge-4-2b-1/evidence/package/pause.png       |    Bin 1024995 -> 0 bytes
+ .../evidence/package/requirements-results.png      |    Bin 1370201 -> 0 bytes
+ .../victory-fix/07-menu-resultados-audio.webm      |    Bin 1315241 -> 0 bytes
+ .../victory-fix/07-menu-resultados-video.webm      |    Bin 12292666 -> 0 bytes
+ .../evidence/victory-fix/07-menu-resultados.json   |  13109 ---
+ .../evidence/victory-fix/07-menu-resultados.webm   |    Bin 13606480 -> 0 bytes
+ .../victory-fix/PLAYWRIGHT_CORRECCION.json         |    268 -
+ .../evidence/victory-fix/VIDEO_VALIDATION.json     |     36 -
+ .../evidence/victory-fix/construccion-inicio.png   |    Bin 3165528 -> 0 bytes
+ .../victory-fix/construccion-intermedia.png        |    Bin 3217665 -> 0 bytes
+ .../evidence/victory-fix/construccion-pausa.png    |    Bin 1975265 -> 0 bytes
+ .../victory-fix/decoded/07-menu-resultados-0.png   |    Bin 106953 -> 0 bytes
+ .../victory-fix/decoded/07-menu-resultados-1.png   |    Bin 1552949 -> 0 bytes
+ .../victory-fix/decoded/07-menu-resultados-2.png   |    Bin 1347337 -> 0 bytes
+ .../bridge-4-2b-1/evidence/victory-fix/menu.png    |    Bin 3640797 -> 0 bytes
+ .../bridge-4-2b-1/evidence/victory-fix/partida.png |    Bin 3270560 -> 0 bytes
+ .../evidence/victory-fix/potenciador.png           |    Bin 3284999 -> 0 bytes
+ .../evidence/victory-fix/puente-construido.png     |    Bin 3259515 -> 0 bytes
+ .../evidence/victory-fix/resultados-requisitos.png |    Bin 2721839 -> 0 bytes
+ .../evidence/victory-fix/seleccion-obras.png       |    Bin 3284838 -> 0 bytes
+ .../victory-fix/significado-documentos.png         |    Bin 3254169 -> 0 bytes
+ .../victory-fix/significado-experiencia.png        |    Bin 3273911 -> 0 bytes
+ .../victory-fix/significado-profesionales.png      |    Bin 3257368 -> 0 bytes
+ .../evidence/victory-fix/significado-recursos.png  |    Bin 3260631 -> 0 bytes
+ .../historico/BLOQUE_D_SIN_CINEMATICA.md           |     23 -
+ .../historico/VALIDACION_SIN_CINEMATICA.md         |     97 -
+ .../bridge-4-2b-1/railing-detail-v3.png            |    Bin 373681 -> 0 bytes
+ .../bridge-4-2b-1/review-crew-c-idle.json          |      9 -
+ .../bridge-4-2b-1/review-crew-c-turn.json          |      9 -
+ .../bridge-4-2b-1/review-crew-c-walk-left.json     |      9 -
+ .../bridge-4-2b-1/review-crew-c-walk-right.json    |      9 -
+ docs/reconstruction/bridge-4-2b/ESTADO_TRABAJO.md  |      3 -
+ .../bridge-4-2b/IMAGEGEN_PROMPTS.json              |     62 -
+ .../bridge-4-2b/IMAGEGEN_PROMPTS_FINAL.json        |     94 -
+ docs/reconstruction/bridge-4-2b/PROPORCIONES.md    |     11 -
+ docs/reconstruction/bridge-4-2b/TECNICA.md         |     28 -
+ docs/reconstruction/bridge-4-2b/VALIDACION.md      |    128 -
+ .../bridge-4-2b/contact-excavator.jpg              |    Bin 287953 -> 0 bytes
+ .../bridge-4-2b/contact-hero-catch.jpg             |    Bin 150188 -> 0 bytes
+ .../bridge-4-2b/contact-hero-celebrate.jpg         |    Bin 197854 -> 0 bytes
+ .../bridge-4-2b/contact-hero-hit-recover.jpg       |    Bin 100069 -> 0 bytes
+ .../bridge-4-2b/contact-hero-idle.jpg              |    Bin 153360 -> 0 bytes
+ .../bridge-4-2b/contact-hero-left-transitions.jpg  |    Bin 162088 -> 0 bytes
+ .../bridge-4-2b/contact-hero-recover.jpg           |    Bin 100587 -> 0 bytes
+ .../bridge-4-2b/contact-hero-run-left.jpg          |    Bin 158495 -> 0 bytes
+ .../bridge-4-2b/contact-hero-run-right.jpg         |    Bin 160264 -> 0 bytes
+ .../bridge-4-2b/contact-hero-special.jpg           |    Bin 153129 -> 0 bytes
+ .../bridge-4-2b/contact-hero-transitions.jpg       |    Bin 232251 -> 0 bytes
+ .../reconstruction/bridge-4-2b/contact-objects.jpg |    Bin 136080 -> 0 bytes
+ docs/reconstruction/bridge-4-2b/contact-truck.jpg  |    Bin 93889 -> 0 bytes
+ .../bridge-4-2b/contact-worker-walk.jpg            |    Bin 196283 -> 0 bytes
+ .../bridge-4-2b/evidence/APERTURE_PROPOSAL.json    |   2234 -
+ .../bridge-4-2b/evidence/APERTURE_REVIEW.json      |   2173 -
+ .../bridge-4-2b/evidence/BALANCE_FINAL.json        |     44 -
+ .../bridge-4-2b/evidence/REGRESSION_COVERAGE.json  |    308 -
+ .../evidence/SPRITES_BEFORE_APERTURE_FIX.json      |    234 -
+ .../bridge-4-2b/evidence/VIDEO_SYNC.json           |     83 -
+ .../bridge-4-2b/evidence/VIDEO_VALIDATION.json     |    324 -
+ .../evidence/aperture-hero-catch-00.png            |    Bin 149209 -> 0 bytes
+ .../evidence/aperture-hero-catch-03.png            |    Bin 144586 -> 0 bytes
+ .../evidence/aperture-hero-catch-05.png            |    Bin 153905 -> 0 bytes
+ .../bridge-4-2b/evidence/aperture-hero-idle-07.png |    Bin 155033 -> 0 bytes
+ .../evidence/aperture-hero-run-left-00.png         |    Bin 170691 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-00.jpg          |    Bin 245827 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-01.jpg          |    Bin 234149 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-02.jpg          |    Bin 237068 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-03.jpg          |    Bin 248634 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-04.jpg          |    Bin 232437 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-05.jpg          |    Bin 239208 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-06.jpg          |    Bin 234460 -> 0 bytes
+ .../bridge-4-2b/evidence/apertures-07.jpg          |    Bin 146390 -> 0 bytes
+ .../audio-enabled-during-pause-before-fix.json     |     17 -
+ .../evidence/audio-enabled-during-pause.json       |     17 -
+ .../bridge-4-2b/evidence/audit-seed-43.json        |   6215 -
+ .../bridge-4-2b/evidence/audit-seed-44.json        |   6170 -
+ .../bridge-4-2b/evidence/balance-real-rounds.json  |     17 -
+ .../bridge-4-2b/evidence/catch-direct-audio.webm   |    Bin 450435 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-final.png           |    Bin 3191927 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-gameplay.png        |    Bin 3190238 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-playing.png         |    Bin 3180627 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-power.png           |    Bin 3196639 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-recording.json      |  12683 ---
+ .../evidence/catch-silent-original.webm            |    Bin 5431152 -> 0 bytes
+ .../bridge-4-2b/evidence/catch-with-audio.webm     |    Bin 5881150 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-0.png       |    Bin 1442026 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-1.png       |    Bin 1442118 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-10.png      |    Bin 1444585 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-11.png      |    Bin 1445114 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-12.png      |    Bin 1444573 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-13.png      |    Bin 1444965 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-14.png      |    Bin 1444891 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-15.png      |    Bin 1446168 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-16.png      |    Bin 1447406 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-17.png      |    Bin 1447313 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-18.png      |    Bin 1446618 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-19.png      |    Bin 1446899 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-2.png       |    Bin 1442511 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-20.png      |    Bin 1446151 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-21.png      |    Bin 1447177 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-22.png      |    Bin 1446077 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-23.png      |    Bin 1445406 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-3.png       |    Bin 1446320 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-4.png       |    Bin 1444713 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-5.png       |    Bin 1444931 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-6.png       |    Bin 1443932 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-7.png       |    Bin 1444165 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-8.png       |    Bin 1443796 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/catch-9.png       |    Bin 1444495 -> 0 bytes
+ .../evidence/decoded/catch-contact-review.jpg      |    Bin 821389 -> 0 bytes
+ .../evidence/decoded/catch-entry-detail.jpg        |    Bin 309490 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-0.png  |    Bin 1439851 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-1.png  |    Bin 1439572 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-2.png  |    Bin 1457767 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-3.png  |    Bin 1427195 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-4.png  |    Bin 1415438 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/full-round-5.png  |    Bin 1335498 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/idle-0.png        |    Bin 1419416 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/idle-1.png        |    Bin 1312858 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/idle-2.png        |    Bin 1277984 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/pause-0.png       |    Bin 1438046 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/pause-1.png       |    Bin 1458954 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/pause-2.png       |    Bin 1451329 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/run-0.png         |    Bin 1430753 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/run-1.png         |    Bin 1442157 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/run-2.png         |    Bin 1413009 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/world-0.png       |    Bin 1423775 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/world-1.png       |    Bin 1346162 -> 0 bytes
+ .../bridge-4-2b/evidence/decoded/world-2.png       |    Bin 1285093 -> 0 bytes
+ .../bridge-4-2b/evidence/first-play.png            |    Bin 1581839 -> 0 bytes
+ .../bridge-4-2b/evidence/first-probe.json          |   2106 -
+ .../evidence/full-round-construction-0.png         |    Bin 3085233 -> 0 bytes
+ .../evidence/full-round-construction-1.png         |    Bin 3088246 -> 0 bytes
+ .../evidence/full-round-construction-2.png         |    Bin 3096509 -> 0 bytes
+ .../evidence/full-round-construction-3.png         |    Bin 3097235 -> 0 bytes
+ .../evidence/full-round-construction-4.png         |    Bin 3097437 -> 0 bytes
+ .../evidence/full-round-construction-5.png         |    Bin 3101961 -> 0 bytes
+ .../evidence/full-round-construction-6.png         |    Bin 3100507 -> 0 bytes
+ .../evidence/full-round-direct-audio.webm          |    Bin 1279458 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-final.png      |    Bin 2626593 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-gameplay.png   |    Bin 3190424 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-playing.png    |    Bin 3180518 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-power.png      |    Bin 3197874 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-recording.json |  38428 -------
+ .../evidence/full-round-registration_approved.png  |    Bin 3091353 -> 0 bytes
+ .../evidence/full-round-requirement_validation.png |    Bin 3088550 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-results.png    |    Bin 2614136 -> 0 bytes
+ .../evidence/full-round-round_finished.png         |    Bin 3081054 -> 0 bytes
+ .../evidence/full-round-silent-original.webm       |    Bin 12906627 -> 0 bytes
+ .../evidence/full-round-simulated_award.png        |    Bin 3090940 -> 0 bytes
+ .../bridge-4-2b/evidence/full-round-victory.png    |    Bin 3099506 -> 0 bytes
+ .../evidence/full-round-with-audio.webm            |    Bin 14184802 -> 0 bytes
+ .../evidence/geometry-before/SOURCE_FREEZE.json    |    639 -
+ .../geometry-before/balance-real-rounds.json       |     23 -
+ .../evidence/geometry-before/round-0.json          |   6160 -
+ .../evidence/geometry-before/round-1.json          |   6215 -
+ .../evidence/geometry-before/round-2.json          |   6132 -
+ .../bridge-4-2b/evidence/idle-direct-audio.webm    |    Bin 269931 -> 0 bytes
+ .../bridge-4-2b/evidence/idle-final.png            |    Bin 3180831 -> 0 bytes
+ .../bridge-4-2b/evidence/idle-recording.json       |   6360 --
+ .../bridge-4-2b/evidence/idle-silent-original.webm |    Bin 3405634 -> 0 bytes
+ .../bridge-4-2b/evidence/idle-with-audio.webm      |    Bin 3675302 -> 0 bytes
+ .../evidence/manual-hero-celebrate-03.png          |    Bin 172285 -> 0 bytes
+ .../evidence/manual-hero-celebrate-06.png          |    Bin 169706 -> 0 bytes
+ .../evidence/manual-hero-celebrate-09.png          |    Bin 165971 -> 0 bytes
+ .../evidence/manual-hero-left-transitions-06.png   |    Bin 183602 -> 0 bytes
+ .../evidence/manual-hero-left-transitions-08.png   |    Bin 181318 -> 0 bytes
+ .../bridge-4-2b/evidence/menu-final.png            |    Bin 3645571 -> 0 bytes
+ docs/reconstruction/bridge-4-2b/evidence/menu.png  |    Bin 1754293 -> 0 bytes
+ .../evidence/mouth-measurement-review.png          |    Bin 250452 -> 0 bytes
+ .../evidence/pace-before/balance-real-rounds.json  |     23 -
+ .../bridge-4-2b/evidence/pace-before/round-0.json  |   6269 -
+ .../bridge-4-2b/evidence/pace-before/round-1.json  |   6305 -
+ .../bridge-4-2b/evidence/pace-before/round-2.json  |   6311 -
+ .../evidence/package-extraction-draft.json         |     13 -
+ .../evidence/package-extraction-final.json         |     16 -
+ .../evidence/package/CLEAN_BROWSER.json            |   9275 --
+ .../evidence/package/INSTALL_BUILD.json            |     20 -
+ .../bridge-4-2b/evidence/package/gameplay.png      |    Bin 1581685 -> 0 bytes
+ .../bridge-4-2b/evidence/package/menu.png          |    Bin 1786391 -> 0 bytes
+ .../bridge-4-2b/evidence/package/pause.png         |    Bin 1573363 -> 0 bytes
+ .../bridge-4-2b/evidence/pause-direct-audio.webm   |    Bin 241491 -> 0 bytes
+ .../bridge-4-2b/evidence/pause-final.png           |    Bin 3191275 -> 0 bytes
+ .../bridge-4-2b/evidence/pause-recording.json      |   8914 --
+ .../evidence/pause-silent-original.webm            |    Bin 3566121 -> 0 bytes
+ .../bridge-4-2b/evidence/pause-with-audio.webm     |    Bin 3807303 -> 0 bytes
+ docs/reconstruction/bridge-4-2b/evidence/pause.png |    Bin 1573029 -> 0 bytes
+ .../evidence/production-pause-final.png            |    Bin 1017855 -> 0 bytes
+ .../evidence/regression-aperture-final.json        |    150 -
+ .../bridge-4-2b/evidence/regression-attempt-1.json |   1986 -
+ .../bridge-4-2b/evidence/regression-attempt-2.json |    444 -
+ .../bridge-4-2b/evidence/regression-attempt-3.json |    230 -
+ .../bridge-4-2b/evidence/regression-attempt-4.json |    116 -
+ .../evidence/regression-reduced-motion.json        |    116 -
+ .../evidence/round-0-construction-0.png            |    Bin 1534680 -> 0 bytes
+ .../evidence/round-0-construction-1.png            |    Bin 1535154 -> 0 bytes
+ .../evidence/round-0-construction-2.png            |    Bin 1536776 -> 0 bytes
+ .../evidence/round-0-construction-3.png            |    Bin 1533247 -> 0 bytes
+ .../evidence/round-0-construction-4.png            |    Bin 1530437 -> 0 bytes
+ .../evidence/round-0-construction-5.png            |    Bin 1530229 -> 0 bytes
+ .../evidence/round-0-construction-6.png            |    Bin 1528183 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0-gameplay.png      |    Bin 1586953 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0-playing.png       |    Bin 1582142 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0-power.png         |    Bin 1593588 -> 0 bytes
+ .../evidence/round-0-registration_approved.png     |    Bin 1539631 -> 0 bytes
+ .../evidence/round-0-requirement_validation.png    |    Bin 1537319 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0-results.png       |    Bin 1306795 -> 0 bytes
+ .../evidence/round-0-round_finished.png            |    Bin 1533112 -> 0 bytes
+ .../evidence/round-0-simulated_award.png           |    Bin 1538592 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0-victory.png       |    Bin 1528166 -> 0 bytes
+ .../bridge-4-2b/evidence/round-0.json              |   6160 -
+ .../evidence/round-1-construction-0.png            |    Bin 1534578 -> 0 bytes
+ .../evidence/round-1-construction-1.png            |    Bin 1534958 -> 0 bytes
+ .../evidence/round-1-construction-2.png            |    Bin 1536477 -> 0 bytes
+ .../evidence/round-1-construction-3.png            |    Bin 1533142 -> 0 bytes
+ .../evidence/round-1-construction-4.png            |    Bin 1530237 -> 0 bytes
+ .../evidence/round-1-construction-5.png            |    Bin 1530139 -> 0 bytes
+ .../evidence/round-1-construction-6.png            |    Bin 1527761 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1-gameplay.png      |    Bin 1585078 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1-playing.png       |    Bin 1582230 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1-power.png         |    Bin 1588261 -> 0 bytes
+ .../evidence/round-1-registration_approved.png     |    Bin 1539467 -> 0 bytes
+ .../evidence/round-1-requirement_validation.png    |    Bin 1537081 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1-results.png       |    Bin 1305064 -> 0 bytes
+ .../evidence/round-1-round_finished.png            |    Bin 1532136 -> 0 bytes
+ .../evidence/round-1-simulated_award.png           |    Bin 1538676 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1-victory.png       |    Bin 1527068 -> 0 bytes
+ .../bridge-4-2b/evidence/round-1.json              |   6215 -
+ .../evidence/round-2-construction-0.png            |    Bin 1534704 -> 0 bytes
+ .../evidence/round-2-construction-1.png            |    Bin 1535280 -> 0 bytes
+ .../evidence/round-2-construction-2.png            |    Bin 1536628 -> 0 bytes
+ .../evidence/round-2-construction-3.png            |    Bin 1533255 -> 0 bytes
+ .../evidence/round-2-construction-4.png            |    Bin 1530409 -> 0 bytes
+ .../evidence/round-2-construction-5.png            |    Bin 1529646 -> 0 bytes
+ .../evidence/round-2-construction-6.png            |    Bin 1528108 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2-gameplay.png      |    Bin 1587319 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2-playing.png       |    Bin 1582276 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2-power.png         |    Bin 1588304 -> 0 bytes
+ .../evidence/round-2-registration_approved.png     |    Bin 1539639 -> 0 bytes
+ .../evidence/round-2-requirement_validation.png    |    Bin 1537281 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2-results.png       |    Bin 1307503 -> 0 bytes
+ .../evidence/round-2-round_finished.png            |    Bin 1533051 -> 0 bytes
+ .../evidence/round-2-simulated_award.png           |    Bin 1538726 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2-victory.png       |    Bin 1528191 -> 0 bytes
+ .../bridge-4-2b/evidence/round-2.json              |   6132 -
+ .../bridge-4-2b/evidence/run-direct-audio.webm     |    Bin 239655 -> 0 bytes
+ .../bridge-4-2b/evidence/run-final.png             |    Bin 3187991 -> 0 bytes
+ .../bridge-4-2b/evidence/run-recording.json        |   6305 -
+ .../bridge-4-2b/evidence/run-silent-original.webm  |    Bin 3242018 -> 0 bytes
+ .../bridge-4-2b/evidence/run-with-audio.webm       |    Bin 3481425 -> 0 bytes
+ .../bridge-4-2b/evidence/selection-final.png       |    Bin 598337 -> 0 bytes
+ .../bridge-4-2b/evidence/world-direct-audio.webm   |    Bin 276709 -> 0 bytes
+ .../bridge-4-2b/evidence/world-final.png           |    Bin 3198154 -> 0 bytes
+ .../bridge-4-2b/evidence/world-recording.json      |   7164 --
+ .../evidence/world-silent-original.webm            |    Bin 3619881 -> 0 bytes
+ .../bridge-4-2b/evidence/world-with-audio.webm     |    Bin 3896312 -> 0 bytes
+ docs/reconstruction/evidence/after/01-idle.webm    |    Bin 2600589 -> 0 bytes
+ .../reconstruction/evidence/after/02-movement.webm |    Bin 3432237 -> 0 bytes
+ docs/reconstruction/evidence/after/03-pause.webm   |    Bin 3002343 -> 0 bytes
+ .../evidence/after/04-complete-round.webm          |    Bin 12197495 -> 0 bytes
+ .../evidence/after/active-power-paused.png         |    Bin 1033117 -> 0 bytes
+ .../evidence/after/animation-audit.json            |   8457 --
+ .../evidence/after/complete-results.png            |    Bin 1373358 -> 0 bytes
+ .../evidence/after/complete-round.json             |   8984 --
+ .../evidence/after/construction-paused.png         |    Bin 1006802 -> 0 bytes
+ .../evidence/after/construction-pending-paused.png |    Bin 1017310 -> 0 bytes
+ .../evidence/after/idle-ten-seconds.json           |   2063 -
+ docs/reconstruction/evidence/after/idle.png        |    Bin 1618923 -> 0 bytes
+ .../evidence/after/movement-fifteen-seconds.json   |   3065 -
+ docs/reconstruction/evidence/after/movement.png    |    Bin 1619916 -> 0 bytes
+ .../evidence/after/pause-after-five-seconds.png    |    Bin 1031562 -> 0 bytes
+ .../evidence/after/pause-five-seconds.json         |  11626 --
+ .../evidence/after/pause-initial.png               |    Bin 1031562 -> 0 bytes
+ .../evidence/after/regression-29.json              |   1147 -
+ .../evidence/after/stabilization-final-5.json      |    260 -
+ .../evidence/after/video-review/01-idle-0.png      |    Bin 572672 -> 0 bytes
+ .../evidence/after/video-review/01-idle-1.png      |    Bin 572446 -> 0 bytes
+ .../evidence/after/video-review/01-idle-2.png      |    Bin 572517 -> 0 bytes
+ .../evidence/after/video-review/01-idle-3.png      |    Bin 572341 -> 0 bytes
+ .../evidence/after/video-review/01-idle-4.png      |    Bin 572532 -> 0 bytes
+ .../evidence/after/video-review/01-idle-5.png      |    Bin 580564 -> 0 bytes
+ .../evidence/after/video-review/01-idle-6.png      |    Bin 580415 -> 0 bytes
+ .../evidence/after/video-review/01-idle-7.png      |    Bin 580296 -> 0 bytes
+ .../evidence/after/video-review/02-movement-0.png  |    Bin 578043 -> 0 bytes
+ .../evidence/after/video-review/02-movement-1.png  |    Bin 578062 -> 0 bytes
+ .../evidence/after/video-review/02-movement-2.png  |    Bin 578114 -> 0 bytes
+ .../evidence/after/video-review/02-movement-3.png  |    Bin 578011 -> 0 bytes
+ .../evidence/after/video-review/02-movement-4.png  |    Bin 578070 -> 0 bytes
+ .../evidence/after/video-review/02-movement-5.png  |    Bin 578562 -> 0 bytes
+ .../evidence/after/video-review/02-movement-6.png  |    Bin 578554 -> 0 bytes
+ .../evidence/after/video-review/02-movement-7.png  |    Bin 578236 -> 0 bytes
+ .../evidence/after/video-review/03-pause-0.png     |    Bin 418843 -> 0 bytes
+ .../evidence/after/video-review/03-pause-1.png     |    Bin 420844 -> 0 bytes
+ .../evidence/after/video-review/03-pause-2.png     |    Bin 438078 -> 0 bytes
+ .../evidence/after/video-review/03-pause-3.png     |    Bin 438103 -> 0 bytes
+ .../evidence/after/video-review/03-pause-4.png     |    Bin 438138 -> 0 bytes
+ .../evidence/after/video-review/03-pause-5.png     |    Bin 438139 -> 0 bytes
+ .../evidence/after/video-review/03-pause-6.png     |    Bin 439334 -> 0 bytes
+ .../evidence/after/video-review/03-pause-7.png     |    Bin 439309 -> 0 bytes
+ .../after/video-review/04-complete-round-0.png     |    Bin 580167 -> 0 bytes
+ .../after/video-review/04-complete-round-1.png     |    Bin 580172 -> 0 bytes
+ .../after/video-review/04-complete-round-2.png     |    Bin 580371 -> 0 bytes
+ .../after/video-review/04-complete-round-3.png     |    Bin 581526 -> 0 bytes
+ .../after/video-review/04-complete-round-4.png     |    Bin 587546 -> 0 bytes
+ .../after/video-review/04-complete-round-5.png     |    Bin 392723 -> 0 bytes
+ .../after/video-review/04-complete-round-6.png     |    Bin 392828 -> 0 bytes
+ .../after/video-review/04-complete-round-7.png     |    Bin 395231 -> 0 bytes
+ .../evidence/after/video-validation.json           |     81 -
+ docs/reconstruction/evidence/before/03-pause.webm  |    Bin 2777543 -> 0 bytes
+ .../evidence/before/animation-audit.json           |   7107 --
+ .../evidence/before/animation-catalog.webm         |    Bin 5281510 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/000.png  |    Bin 132656 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/001.png  |    Bin 137433 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/002.png  |    Bin 126932 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/003.png  |    Bin 122849 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/004.png  |    Bin 123420 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/005.png  |    Bin 134704 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/006.png  |    Bin 136414 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/007.png  |    Bin 128879 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/008.png  |    Bin 141021 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/009.png  |    Bin 137991 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/010.png  |    Bin 131839 -> 0 bytes
+ .../evidence/before/frames/approval-stamp/011.png  |    Bin 136666 -> 0 bytes
+ .../evidence/before/frames/blink/000.png           |    Bin 97234 -> 0 bytes
+ .../evidence/before/frames/blink/001.png           |    Bin 97502 -> 0 bytes
+ .../evidence/before/frames/blink/002.png           |    Bin 98022 -> 0 bytes
+ .../evidence/before/frames/blink/003.png           |    Bin 97081 -> 0 bytes
+ .../evidence/before/frames/bonus/000.png           |    Bin 119763 -> 0 bytes
+ .../evidence/before/frames/bonus/001.png           |    Bin 124354 -> 0 bytes
+ .../evidence/before/frames/bonus/002.png           |    Bin 125628 -> 0 bytes
+ .../evidence/before/frames/bonus/003.png           |    Bin 120316 -> 0 bytes
+ .../evidence/before/frames/bonus/004.png           |    Bin 118273 -> 0 bytes
+ .../evidence/before/frames/bonus/005.png           |    Bin 123290 -> 0 bytes
+ .../evidence/before/frames/bonus/006.png           |    Bin 119712 -> 0 bytes
+ .../evidence/before/frames/bonus/007.png           |    Bin 117282 -> 0 bytes
+ .../evidence/before/frames/bonus/008.png           |    Bin 112822 -> 0 bytes
+ .../evidence/before/frames/bonus/009.png           |    Bin 112694 -> 0 bytes
+ .../evidence/before/frames/catch/000.png           |    Bin 118845 -> 0 bytes
+ .../evidence/before/frames/catch/001.png           |    Bin 127098 -> 0 bytes
+ .../evidence/before/frames/catch/002.png           |    Bin 125948 -> 0 bytes
+ .../evidence/before/frames/catch/003.png           |    Bin 126040 -> 0 bytes
+ .../evidence/before/frames/catch/004.png           |    Bin 124430 -> 0 bytes
+ .../evidence/before/frames/catch/005.png           |    Bin 121984 -> 0 bytes
+ .../evidence/before/frames/catch/006.png           |    Bin 117979 -> 0 bytes
+ .../evidence/before/frames/catch/007.png           |    Bin 117152 -> 0 bytes
+ .../evidence/before/frames/celebrate/000.png       |    Bin 122779 -> 0 bytes
+ .../evidence/before/frames/celebrate/001.png       |    Bin 119336 -> 0 bytes
+ .../evidence/before/frames/celebrate/002.png       |    Bin 117959 -> 0 bytes
+ .../evidence/before/frames/celebrate/003.png       |    Bin 116416 -> 0 bytes
+ .../evidence/before/frames/celebrate/004.png       |    Bin 122408 -> 0 bytes
+ .../evidence/before/frames/celebrate/005.png       |    Bin 119756 -> 0 bytes
+ .../evidence/before/frames/celebrate/006.png       |    Bin 121107 -> 0 bytes
+ .../evidence/before/frames/celebrate/007.png       |    Bin 120392 -> 0 bytes
+ .../evidence/before/frames/celebrate/008.png       |    Bin 123816 -> 0 bytes
+ .../evidence/before/frames/celebrate/009.png       |    Bin 118976 -> 0 bytes
+ .../evidence/before/frames/celebrate/010.png       |    Bin 119517 -> 0 bytes
+ .../evidence/before/frames/celebrate/011.png       |    Bin 122835 -> 0 bytes
+ .../evidence/before/frames/clap/000.png            |    Bin 125019 -> 0 bytes
+ .../evidence/before/frames/clap/001.png            |    Bin 118802 -> 0 bytes
+ .../evidence/before/frames/clap/002.png            |    Bin 96282 -> 0 bytes
+ .../evidence/before/frames/clap/003.png            |    Bin 85177 -> 0 bytes
+ .../evidence/before/frames/clap/004.png            |    Bin 99167 -> 0 bytes
+ .../evidence/before/frames/clap/005.png            |    Bin 107585 -> 0 bytes
+ .../evidence/before/frames/clap/006.png            |    Bin 98583 -> 0 bytes
+ .../evidence/before/frames/clap/007.png            |    Bin 86428 -> 0 bytes
+ .../evidence/before/frames/clap/008.png            |    Bin 100089 -> 0 bytes
+ .../evidence/before/frames/clap/009.png            |    Bin 97949 -> 0 bytes
+ .../evidence/before/frames/clap/010.png            |    Bin 109151 -> 0 bytes
+ .../evidence/before/frames/clap/011.png            |    Bin 125495 -> 0 bytes
+ .../evidence/before/frames/encourage/000.png       |    Bin 132365 -> 0 bytes
+ .../evidence/before/frames/encourage/001.png       |    Bin 138971 -> 0 bytes
+ .../evidence/before/frames/encourage/002.png       |    Bin 138287 -> 0 bytes
+ .../evidence/before/frames/encourage/003.png       |    Bin 140259 -> 0 bytes
+ .../evidence/before/frames/encourage/004.png       |    Bin 136160 -> 0 bytes
+ .../evidence/before/frames/encourage/005.png       |    Bin 137357 -> 0 bytes
+ .../evidence/before/frames/encourage/006.png       |    Bin 135167 -> 0 bytes
+ .../evidence/before/frames/encourage/007.png       |    Bin 129944 -> 0 bytes
+ .../evidence/before/frames/hit/000.png             |    Bin 107361 -> 0 bytes
+ .../evidence/before/frames/hit/001.png             |    Bin 108980 -> 0 bytes
+ .../evidence/before/frames/hit/002.png             |    Bin 106303 -> 0 bytes
+ .../evidence/before/frames/hit/003.png             |    Bin 107156 -> 0 bytes
+ .../evidence/before/frames/hit/004.png             |    Bin 109364 -> 0 bytes
+ .../evidence/before/frames/hit/005.png             |    Bin 108590 -> 0 bytes
+ .../evidence/before/frames/hit/006.png             |    Bin 110671 -> 0 bytes
+ .../evidence/before/frames/hit/007.png             |    Bin 112864 -> 0 bytes
+ .../evidence/before/frames/hit/008.png             |    Bin 108599 -> 0 bytes
+ .../evidence/before/frames/hit/009.png             |    Bin 112865 -> 0 bytes
+ .../evidence/before/frames/idle/000.png            |    Bin 123604 -> 0 bytes
+ .../evidence/before/frames/idle/001.png            |    Bin 116565 -> 0 bytes
+ .../evidence/before/frames/idle/002.png            |    Bin 111879 -> 0 bytes
+ .../evidence/before/frames/idle/003.png            |    Bin 103691 -> 0 bytes
+ .../evidence/before/frames/idle/004.png            |    Bin 109022 -> 0 bytes
+ .../evidence/before/frames/idle/005.png            |    Bin 115040 -> 0 bytes
+ .../evidence/before/frames/idle/006.png            |    Bin 123098 -> 0 bytes
+ .../evidence/before/frames/idle/007.png            |    Bin 123176 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/000.png    |    Bin 123694 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/001.png    |    Bin 139550 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/002.png    |    Bin 145587 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/003.png    |    Bin 138045 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/004.png    |    Bin 125762 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/005.png    |    Bin 133522 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/006.png    |    Bin 148479 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/007.png    |    Bin 137459 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/008.png    |    Bin 129383 -> 0 bytes
+ .../evidence/before/frames/magnet-catch/009.png    |    Bin 126718 -> 0 bytes
+ .../before/frames/mission-complete/000.png         |    Bin 121684 -> 0 bytes
+ .../before/frames/mission-complete/001.png         |    Bin 135249 -> 0 bytes
+ .../before/frames/mission-complete/002.png         |    Bin 141243 -> 0 bytes
+ .../before/frames/mission-complete/003.png         |    Bin 133237 -> 0 bytes
+ .../before/frames/mission-complete/004.png         |    Bin 139235 -> 0 bytes
+ .../before/frames/mission-complete/005.png         |    Bin 124297 -> 0 bytes
+ .../before/frames/mission-complete/006.png         |    Bin 125663 -> 0 bytes
+ .../before/frames/mission-complete/007.png         |    Bin 148825 -> 0 bytes
+ .../before/frames/mission-complete/008.png         |    Bin 145229 -> 0 bytes
+ .../before/frames/mission-complete/009.png         |    Bin 144407 -> 0 bytes
+ .../before/frames/mission-complete/010.png         |    Bin 137192 -> 0 bytes
+ .../before/frames/mission-complete/011.png         |    Bin 125858 -> 0 bytes
+ .../before/frames/powerup-activate/000.png         |    Bin 131695 -> 0 bytes
+ .../before/frames/powerup-activate/001.png         |    Bin 138980 -> 0 bytes
+ .../before/frames/powerup-activate/002.png         |    Bin 140583 -> 0 bytes
+ .../before/frames/powerup-activate/003.png         |    Bin 131824 -> 0 bytes
+ .../before/frames/powerup-activate/004.png         |    Bin 129514 -> 0 bytes
+ .../before/frames/powerup-activate/005.png         |    Bin 142691 -> 0 bytes
+ .../before/frames/powerup-activate/006.png         |    Bin 135573 -> 0 bytes
+ .../before/frames/powerup-activate/007.png         |    Bin 130255 -> 0 bytes
+ .../before/frames/record-celebration/000.png       |    Bin 129833 -> 0 bytes
+ .../before/frames/record-celebration/001.png       |    Bin 125416 -> 0 bytes
+ .../before/frames/record-celebration/002.png       |    Bin 128195 -> 0 bytes
+ .../before/frames/record-celebration/003.png       |    Bin 132179 -> 0 bytes
+ .../before/frames/record-celebration/004.png       |    Bin 140684 -> 0 bytes
+ .../before/frames/record-celebration/005.png       |    Bin 143045 -> 0 bytes
+ .../before/frames/record-celebration/006.png       |    Bin 131645 -> 0 bytes
+ .../before/frames/record-celebration/007.png       |    Bin 124753 -> 0 bytes
+ .../before/frames/record-celebration/008.png       |    Bin 135292 -> 0 bytes
+ .../before/frames/record-celebration/009.png       |    Bin 134774 -> 0 bytes
+ .../before/frames/record-celebration/010.png       |    Bin 136045 -> 0 bytes
+ .../before/frames/record-celebration/011.png       |    Bin 135390 -> 0 bytes
+ .../evidence/before/frames/recover/000.png         |    Bin 112397 -> 0 bytes
+ .../evidence/before/frames/recover/001.png         |    Bin 110446 -> 0 bytes
+ .../evidence/before/frames/recover/002.png         |    Bin 108394 -> 0 bytes
+ .../evidence/before/frames/recover/003.png         |    Bin 108125 -> 0 bytes
+ .../evidence/before/frames/recover/004.png         |    Bin 106484 -> 0 bytes
+ .../evidence/before/frames/recover/005.png         |    Bin 106020 -> 0 bytes
+ .../before/frames/review-documents/000.png         |    Bin 119472 -> 0 bytes
+ .../before/frames/review-documents/001.png         |    Bin 123802 -> 0 bytes
+ .../before/frames/review-documents/002.png         |    Bin 134614 -> 0 bytes
+ .../before/frames/review-documents/003.png         |    Bin 136173 -> 0 bytes
+ .../before/frames/review-documents/004.png         |    Bin 139744 -> 0 bytes
+ .../before/frames/review-documents/005.png         |    Bin 137674 -> 0 bytes
+ .../before/frames/review-documents/006.png         |    Bin 137276 -> 0 bytes
+ .../before/frames/review-documents/007.png         |    Bin 129120 -> 0 bytes
+ .../before/frames/review-documents/008.png         |    Bin 129790 -> 0 bytes
+ .../before/frames/review-documents/009.png         |    Bin 128749 -> 0 bytes
+ .../before/frames/review-documents/010.png         |    Bin 123527 -> 0 bytes
+ .../before/frames/review-documents/011.png         |    Bin 120343 -> 0 bytes
+ .../evidence/before/frames/run-start/000.png       |    Bin 112182 -> 0 bytes
+ .../evidence/before/frames/run-start/001.png       |    Bin 113669 -> 0 bytes
+ .../evidence/before/frames/run-start/002.png       |    Bin 111694 -> 0 bytes
+ .../evidence/before/frames/run-start/003.png       |    Bin 110572 -> 0 bytes
+ .../evidence/before/frames/run-start/004.png       |    Bin 115839 -> 0 bytes
+ .../evidence/before/frames/run-stop/000.png        |    Bin 111410 -> 0 bytes
+ .../evidence/before/frames/run-stop/001.png        |    Bin 112989 -> 0 bytes
+ .../evidence/before/frames/run-stop/002.png        |    Bin 114269 -> 0 bytes
+ .../evidence/before/frames/run-stop/003.png        |    Bin 114279 -> 0 bytes
+ .../evidence/before/frames/run-stop/004.png        |    Bin 112479 -> 0 bytes
+ .../evidence/before/frames/run/000.png             |    Bin 122011 -> 0 bytes
+ .../evidence/before/frames/run/001.png             |    Bin 117553 -> 0 bytes
+ .../evidence/before/frames/run/002.png             |    Bin 103116 -> 0 bytes
+ .../evidence/before/frames/run/003.png             |    Bin 101046 -> 0 bytes
+ .../evidence/before/frames/run/004.png             |    Bin 111003 -> 0 bytes
+ .../evidence/before/frames/run/005.png             |    Bin 114659 -> 0 bytes
+ .../evidence/before/frames/run/006.png             |    Bin 116143 -> 0 bytes
+ .../evidence/before/frames/run/007.png             |    Bin 115751 -> 0 bytes
+ .../evidence/before/frames/run/008.png             |    Bin 118493 -> 0 bytes
+ .../evidence/before/frames/run/009.png             |    Bin 115784 -> 0 bytes
+ .../evidence/before/frames/run/010.png             |    Bin 115531 -> 0 bytes
+ .../evidence/before/frames/run/011.png             |    Bin 111517 -> 0 bytes
+ .../evidence/before/frames/shield-impact/000.png   |    Bin 129412 -> 0 bytes
+ .../evidence/before/frames/shield-impact/001.png   |    Bin 135092 -> 0 bytes
+ .../evidence/before/frames/shield-impact/002.png   |    Bin 124412 -> 0 bytes
+ .../evidence/before/frames/shield-impact/003.png   |    Bin 135275 -> 0 bytes
+ .../evidence/before/frames/shield-impact/004.png   |    Bin 139688 -> 0 bytes
+ .../evidence/before/frames/shield-impact/005.png   |    Bin 131722 -> 0 bytes
+ .../evidence/before/frames/shield-impact/006.png   |    Bin 142777 -> 0 bytes
+ .../evidence/before/frames/shield-impact/007.png   |    Bin 129733 -> 0 bytes
+ .../evidence/before/frames/star-catch/000.png      |    Bin 140865 -> 0 bytes
+ .../evidence/before/frames/star-catch/001.png      |    Bin 145820 -> 0 bytes
+ .../evidence/before/frames/star-catch/002.png      |    Bin 149011 -> 0 bytes
+ .../evidence/before/frames/star-catch/003.png      |    Bin 171530 -> 0 bytes
+ .../evidence/before/frames/star-catch/004.png      |    Bin 184218 -> 0 bytes
+ .../evidence/before/frames/star-catch/005.png      |    Bin 140704 -> 0 bytes
+ .../evidence/before/frames/star-catch/006.png      |    Bin 135585 -> 0 bytes
+ .../evidence/before/frames/star-catch/007.png      |    Bin 138037 -> 0 bytes
+ .../before/frames/start-construction/000.png       |    Bin 115304 -> 0 bytes
+ .../before/frames/start-construction/001.png       |    Bin 115328 -> 0 bytes
+ .../before/frames/start-construction/002.png       |    Bin 118816 -> 0 bytes
+ .../before/frames/start-construction/003.png       |    Bin 101274 -> 0 bytes
+ .../before/frames/start-construction/004.png       |    Bin 85993 -> 0 bytes
+ .../before/frames/start-construction/005.png       |    Bin 105135 -> 0 bytes
+ .../before/frames/start-construction/006.png       |    Bin 97547 -> 0 bytes
+ .../before/frames/start-construction/007.png       |    Bin 110950 -> 0 bytes
+ .../before/frames/start-construction/008.png       |    Bin 119473 -> 0 bytes
+ .../before/frames/start-construction/009.png       |    Bin 115584 -> 0 bytes
+ .../evidence/before/frames/super-combo/000.png     |    Bin 129485 -> 0 bytes
+ .../evidence/before/frames/super-combo/001.png     |    Bin 129362 -> 0 bytes
+ .../evidence/before/frames/super-combo/002.png     |    Bin 130880 -> 0 bytes
+ .../evidence/before/frames/super-combo/003.png     |    Bin 133837 -> 0 bytes
+ .../evidence/before/frames/super-combo/004.png     |    Bin 135038 -> 0 bytes
+ .../evidence/before/frames/super-combo/005.png     |    Bin 131528 -> 0 bytes
+ .../evidence/before/frames/super-combo/006.png     |    Bin 136209 -> 0 bytes
+ .../evidence/before/frames/super-combo/007.png     |    Bin 129682 -> 0 bytes
+ .../evidence/before/frames/super-combo/008.png     |    Bin 130636 -> 0 bytes
+ .../evidence/before/frames/super-combo/009.png     |    Bin 129571 -> 0 bytes
+ .../evidence/before/frames/tired-idle/000.png      |    Bin 121913 -> 0 bytes
+ .../evidence/before/frames/tired-idle/001.png      |    Bin 126349 -> 0 bytes
+ .../evidence/before/frames/tired-idle/002.png      |    Bin 130052 -> 0 bytes
+ .../evidence/before/frames/tired-idle/003.png      |    Bin 125385 -> 0 bytes
+ .../evidence/before/frames/tired-idle/004.png      |    Bin 121854 -> 0 bytes
+ .../evidence/before/frames/tired-idle/005.png      |    Bin 131910 -> 0 bytes
+ .../evidence/before/frames/tired-idle/006.png      |    Bin 124023 -> 0 bytes
+ .../evidence/before/frames/tired-idle/007.png      |    Bin 125095 -> 0 bytes
+ .../evidence/before/frames/trophy/000.png          |    Bin 119197 -> 0 bytes
+ .../evidence/before/frames/trophy/001.png          |    Bin 122757 -> 0 bytes
+ .../evidence/before/frames/trophy/002.png          |    Bin 121598 -> 0 bytes
+ .../evidence/before/frames/trophy/003.png          |    Bin 122714 -> 0 bytes
+ .../evidence/before/frames/trophy/004.png          |    Bin 80817 -> 0 bytes
+ .../evidence/before/frames/trophy/005.png          |    Bin 84528 -> 0 bytes
+ .../evidence/before/frames/trophy/006.png          |    Bin 73678 -> 0 bytes
+ .../evidence/before/frames/trophy/007.png          |    Bin 80221 -> 0 bytes
+ .../evidence/before/frames/trophy/008.png          |    Bin 124353 -> 0 bytes
+ .../evidence/before/frames/trophy/009.png          |    Bin 114030 -> 0 bytes
+ .../evidence/before/frames/turn/000.png            |    Bin 117598 -> 0 bytes
+ .../evidence/before/frames/turn/001.png            |    Bin 117427 -> 0 bytes
+ .../evidence/before/frames/turn/002.png            |    Bin 115824 -> 0 bytes
+ .../evidence/before/frames/turn/003.png            |    Bin 114341 -> 0 bytes
+ .../evidence/before/frames/turn/004.png            |    Bin 116074 -> 0 bytes
+ .../evidence/before/frames/turn/005.png            |    Bin 116369 -> 0 bytes
+ .../evidence/before/frames/victory-jump/000.png    |    Bin 116531 -> 0 bytes
+ .../evidence/before/frames/victory-jump/001.png    |    Bin 125243 -> 0 bytes
+ .../evidence/before/frames/victory-jump/002.png    |    Bin 118259 -> 0 bytes
+ .../evidence/before/frames/victory-jump/003.png    |    Bin 112584 -> 0 bytes
+ .../evidence/before/frames/victory-jump/004.png    |    Bin 115703 -> 0 bytes
+ .../evidence/before/frames/victory-jump/005.png    |    Bin 92584 -> 0 bytes
+ .../evidence/before/frames/victory-jump/006.png    |    Bin 123931 -> 0 bytes
+ .../evidence/before/frames/victory-jump/007.png    |    Bin 89981 -> 0 bytes
+ .../evidence/before/frames/victory-jump/008.png    |    Bin 128698 -> 0 bytes
+ .../evidence/before/frames/victory-jump/009.png    |    Bin 114190 -> 0 bytes
+ .../evidence/before/frames/victory-jump/010.png    |    Bin 88722 -> 0 bytes
+ .../evidence/before/frames/victory-jump/011.png    |    Bin 121326 -> 0 bytes
+ .../evidence/before/frames/victory/000.png         |    Bin 119955 -> 0 bytes
+ .../evidence/before/frames/victory/001.png         |    Bin 123402 -> 0 bytes
+ .../evidence/before/frames/victory/002.png         |    Bin 121312 -> 0 bytes
+ .../evidence/before/frames/victory/003.png         |    Bin 105365 -> 0 bytes
+ .../evidence/before/frames/victory/004.png         |    Bin 104638 -> 0 bytes
+ .../evidence/before/frames/victory/005.png         |    Bin 122365 -> 0 bytes
+ .../evidence/before/frames/victory/006.png         |    Bin 123613 -> 0 bytes
+ .../evidence/before/frames/victory/007.png         |    Bin 123111 -> 0 bytes
+ .../evidence/before/frames/victory/008.png         |    Bin 122472 -> 0 bytes
+ .../evidence/before/frames/victory/009.png         |    Bin 110915 -> 0 bytes
+ .../evidence/before/frames/victory/010.png         |    Bin 127457 -> 0 bytes
+ .../evidence/before/frames/victory/011.png         |    Bin 128349 -> 0 bytes
+ .../evidence/before/frames/victory/012.png         |    Bin 123305 -> 0 bytes
+ .../evidence/before/frames/victory/013.png         |    Bin 122640 -> 0 bytes
+ .../evidence/before/frames/victory/014.png         |    Bin 122541 -> 0 bytes
+ .../evidence/before/frames/victory/015.png         |    Bin 105624 -> 0 bytes
+ .../before/frames/watch-construction/000.png       |    Bin 137623 -> 0 bytes
+ .../before/frames/watch-construction/001.png       |    Bin 121314 -> 0 bytes
+ .../before/frames/watch-construction/002.png       |    Bin 134920 -> 0 bytes
+ .../before/frames/watch-construction/003.png       |    Bin 115804 -> 0 bytes
+ .../before/frames/watch-construction/004.png       |    Bin 134753 -> 0 bytes
+ .../before/frames/watch-construction/005.png       |    Bin 133294 -> 0 bytes
+ .../before/frames/watch-construction/006.png       |    Bin 118086 -> 0 bytes
+ .../before/frames/watch-construction/007.png       |    Bin 126240 -> 0 bytes
+ .../evidence/before/frames/wave/000.png            |    Bin 132667 -> 0 bytes
+ .../evidence/before/frames/wave/001.png            |    Bin 132720 -> 0 bytes
+ .../evidence/before/frames/wave/002.png            |    Bin 135034 -> 0 bytes
+ .../evidence/before/frames/wave/003.png            |    Bin 133874 -> 0 bytes
+ .../evidence/before/frames/wave/004.png            |    Bin 134234 -> 0 bytes
+ .../evidence/before/frames/wave/005.png            |    Bin 133987 -> 0 bytes
+ .../evidence/before/frames/wave/006.png            |    Bin 132086 -> 0 bytes
+ .../evidence/before/frames/wave/007.png            |    Bin 125986 -> 0 bytes
+ .../reconstruction/evidence/before/full-round.webm |    Bin 10522727 -> 0 bytes
+ .../evidence/before/pause-after-five-seconds.png   |    Bin 779091 -> 0 bytes
+ .../evidence/before/pause-five-seconds.json        |  28821 -----
+ .../evidence/before/pause-initial.png              |    Bin 781053 -> 0 bytes
+ .../evidence/before/performance.json               |    942 -
+ .../evidence/before/regression-27.json             |   1063 -
+ .../before/source-normalization-audit.json         |   1892 -
+ .../evidence/contact-scale-comparison.png          |    Bin 394751 -> 0 bytes
+ .../evidence/package-extraction.json               |     17 -
+ .../menu-4-2a-1/ACEPTACION_ANTES_RESTAURACION.md   |     14 -
+ docs/reconstruction/menu-4-2a-1/AUDITORIA.md       |     23 -
+ docs/reconstruction/menu-4-2a-1/ESTADO_TRABAJO.md  |      3 -
+ .../menu-4-2a-1/IMAGEGEN_PROMPTS.json              |     18 -
+ .../menu-4-2a-1/IMAGEGEN_PROMPTS_FINAL.json        |     54 -
+ docs/reconstruction/menu-4-2a-1/VALIDACION.md      |     58 -
+ .../menu-4-2a-1/contact-hormigon-celebrate.jpg     |    Bin 223988 -> 0 bytes
+ .../menu-4-2a-1/contact-hormigon-idle.jpg          |    Bin 207950 -> 0 bytes
+ .../menu-4-2a-1/contact-hormigon-invite.jpg        |    Bin 219393 -> 0 bytes
+ .../menu-4-2a-1/contact-hormigon-wave.jpg          |    Bin 285437 -> 0 bytes
+ .../menu-4-2a-1/evidence/AUDIO_SYNC.json           |     57 -
+ .../menu-4-2a-1/evidence/BEFORE.json               |    684 -
+ .../menu-4-2a-1/evidence/GAMEPLAY_PRESERVED.json   |     13 -
+ .../menu-4-2a-1/evidence/LAYOUT.json               |    576 -
+ .../menu-4-2a-1/evidence/PERFORMANCE.json          |     11 -
+ .../menu-4-2a-1/evidence/PIXEL_VERIFICATION.json   |   4009 -
+ .../menu-4-2a-1/evidence/RECORDING.json            | 106748 -----------------
+ .../RECORDING_BEFORE_REDUCED_COMPATIBILITY.json    | 105941 -----------------
+ .../menu-4-2a-1/evidence/REGRESSION_ATTEMPT_1.json |   1988 -
+ .../menu-4-2a-1/evidence/REGRESSION_COVERAGE.json  |    325 -
+ .../evidence/REGRESSION_FINAL_MENU.json            |    608 -
+ .../menu-4-2a-1/evidence/ROAD_SURVEY.json          |   2283 -
+ .../menu-4-2a-1/evidence/VIDEO_VALIDATION.json     |    170 -
+ .../menu-4-2a-1/evidence/before-15s.png            |    Bin 3649768 -> 0 bytes
+ .../menu-4-2a-1/evidence/before-1s.png             |    Bin 3647395 -> 0 bytes
+ .../menu-4-2a-1/evidence/before-26s.png            |    Bin 3651726 -> 0 bytes
+ .../menu-4-2a-1/evidence/before-30s.png            |    Bin 3649805 -> 0 bytes
+ .../evidence/before-final-curve/AUDIO_SYNC.json    |     57 -
+ .../evidence/before-final-curve/RECORDING.json     | 107707 ------------------
+ .../before-final-curve/VIDEO_VALIDATION.json       |    170 -
+ .../menu-continuous-direct-audio.webm              |    Bin 1159207 -> 0 bytes
+ .../menu-continuous-silent-original.webm           |    Bin 10694001 -> 0 bytes
+ .../menu-continuous-with-audio.webm                |    Bin 11852305 -> 0 bytes
+ .../occlusion-decoded-review.jpg                   |    Bin 380103 -> 0 bytes
+ .../menu-4-2a-1/evidence/debug-1280x720.png        |    Bin 1785375 -> 0 bytes
+ .../menu-4-2a-1/evidence/debug-1366x768.png        |    Bin 2001330 -> 0 bytes
+ .../menu-4-2a-1/evidence/debug-1920x1080.png       |    Bin 3632452 -> 0 bytes
+ .../menu-4-2a-1/evidence/debug-invitation.png      |    Bin 3627505 -> 0 bytes
+ .../menu-4-2a-1/evidence/invitation-final.png      |    Bin 3635356 -> 0 bytes
+ .../menu-4-2a-1/evidence/left-road-detail.png      |    Bin 709100 -> 0 bytes
+ .../menu-4-2a-1/evidence/menu-1280x720.png         |    Bin 1783764 -> 0 bytes
+ .../menu-4-2a-1/evidence/menu-1366x768.png         |    Bin 1999581 -> 0 bytes
+ .../menu-4-2a-1/evidence/menu-1920x1080.png        |    Bin 3641819 -> 0 bytes
+ .../evidence/menu-continuous-direct-audio.webm     |    Bin 1159521 -> 0 bytes
+ .../evidence/menu-continuous-silent-original.webm  |    Bin 10387494 -> 0 bytes
+ .../evidence/menu-continuous-with-audio.webm       |    Bin 11546111 -> 0 bytes
+ .../menu-4-2a-1/evidence/menu-final.png            |    Bin 3649073 -> 0 bytes
+ .../evidence/occlusion-decoded-review.jpg          |    Bin 375300 -> 0 bytes
+ .../evidence/package-extraction-draft.json         |     12 -
+ .../evidence/package-extraction-final.json         |     14 -
+ .../evidence/package/CLEAN_BROWSER.json            |  10043 --
+ .../evidence/package/INSTALL_BUILD.json            |     17 -
+ .../menu-4-2a-1/evidence/package/normal-menu.png   |    Bin 3641920 -> 0 bytes
+ .../evidence/package/preserved-gameplay.png        |    Bin 3181341 -> 0 bytes
+ .../menu-4-2a-1/evidence/package/returned-menu.png |    Bin 3660825 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-0-bridge.png       |    Bin 3648931 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-0-hidden-reset.png |    Bin 3642831 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-0-left-curve.png   |    Bin 3644579 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-0-occlusion.png    |    Bin 3645098 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-0-right-entry.png  |    Bin 3662104 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-1-bridge.png       |    Bin 3643614 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-1-hidden-reset.png |    Bin 3641889 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-1-left-curve.png   |    Bin 3644266 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-1-occlusion.png    |    Bin 3644076 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-1-right-entry.png  |    Bin 3643544 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-2-bridge.png       |    Bin 3644242 -> 0 bytes
+ .../menu-4-2a-1/evidence/record-2-right-entry.png  |    Bin 3642512 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-10s.png              |    Bin 3635289 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-15s.png              |    Bin 3638339 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-20s.png              |    Bin 3634220 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-24s.png              |    Bin 3633454 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-26s.png              |    Bin 3633011 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-28s.png              |    Bin 3632214 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-31s.png              |    Bin 3635237 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-4s.png               |    Bin 3632541 -> 0 bytes
+ .../menu-4-2a-1/evidence/road-native-grid.png      |    Bin 1217738 -> 0 bytes
+ .../menu-4-2a-1/evidence/truck-detail.png          |    Bin 416048 -> 0 bytes
+ .../evidence/upscaled-old-frames-rejected.png      |    Bin 3639011 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-14s.png     |    Bin 1683834 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-20s.png     |    Bin 1694887 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-25s.png     |    Bin 1684675 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-27s.png     |    Bin 1628636 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-29.5s.png   |    Bin 1669382 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-2s.png      |    Bin 122732 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-30.4s.png   |    Bin 1674564 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-30.8s.png   |    Bin 1560544 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-30s.png     |    Bin 1668183 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-31.2s.png   |    Bin 1631239 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-31.6s.png   |    Bin 1676585 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-34s.png     |    Bin 1679218 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-40s.png     |    Bin 1679980 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-48s.png     |    Bin 1674092 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-54s.png     |    Bin 1668340 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-58s.png     |    Bin 1672965 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-61s.png     |    Bin 1686032 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-62s.png     |    Bin 1578844 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-63s.png     |    Bin 1665117 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-65s.png     |    Bin 1672799 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-70s.png     |    Bin 1690674 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-74.739s.png |    Bin 1676725 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-76.64s.png  |    Bin 1676739 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-77.08s.png  |    Bin 1561483 -> 0 bytes
+ .../menu-4-2a-1/evidence/video-decoded-8s.png      |    Bin 1701312 -> 0 bytes
+ .../menu-4-2a-1/references/celebrate-0.png         |    Bin 374613 -> 0 bytes
+ .../menu-4-2a-1/references/celebrate-1.png         |    Bin 391784 -> 0 bytes
+ .../menu-4-2a-1/references/celebrate-2.png         |    Bin 374577 -> 0 bytes
+ .../menu-4-2a-1/references/idle-0.png              |    Bin 402692 -> 0 bytes
+ .../menu-4-2a-1/references/idle-1.png              |    Bin 407009 -> 0 bytes
+ .../menu-4-2a-1/references/idle-2.png              |    Bin 411446 -> 0 bytes
+ .../menu-4-2a-1/references/invite-0.png            |    Bin 385061 -> 0 bytes
+ .../menu-4-2a-1/references/invite-1.png            |    Bin 410925 -> 0 bytes
+ .../menu-4-2a-1/references/invite-2.png            |    Bin 408446 -> 0 bytes
+ .../menu-4-2a-1/references/wave-0.png              |    Bin 254669 -> 0 bytes
+ .../menu-4-2a-1/references/wave-1.png              |    Bin 266979 -> 0 bytes
+ .../menu-4-2a-1/references/wave-2.png              |    Bin 259859 -> 0 bytes
+ .../menu-4-2a-1/references/wave-3.png              |    Bin 255361 -> 0 bytes
+ docs/reconstruction/menu-4-2a/ESTADO.md            |      9 -
+ .../reconstruction/menu-4-2a/ESTADO_PROTEGIDO.json |    512 -
+ docs/reconstruction/menu-4-2a/MUSICA_PROPUESTAS.md |     33 -
+ docs/reconstruction/menu-4-2a/PROPUESTA.md         |     45 -
+ .../menu-4-2a/composicion-maestra-v3-propuesta.png |    Bin 2872583 -> 0 bytes
+ .../menu-4-2a/implementation/AUDIO.md              |     44 -
+ .../menu-4-2a/implementation/IMAGEGEN_PROMPTS.json |     53 -
+ .../menu-4-2a/implementation/TECNICA.md            |     64 -
+ .../menu-4-2a/implementation/VALIDACION.md         |    100 -
+ .../implementation/contact-environment.jpg         |    Bin 61369 -> 0 bytes
+ .../menu-4-2a/implementation/contact-excavator.jpg |    Bin 165315 -> 0 bytes
+ .../implementation/contact-hormigon-celebrate.jpg  |    Bin 126137 -> 0 bytes
+ .../implementation/contact-hormigon-idle.jpg       |    Bin 111552 -> 0 bytes
+ .../implementation/contact-hormigon-invite.jpg     |    Bin 116430 -> 0 bytes
+ .../implementation/contact-hormigon-wave.jpg       |    Bin 151154 -> 0 bytes
+ .../menu-4-2a/implementation/contact-truck.jpg     |    Bin 55759 -> 0 bytes
+ .../menu-4-2a/implementation/contact-workers.jpg   |    Bin 114979 -> 0 bytes
+ .../implementation/evidence/AUDIO_SYNC.json        |     57 -
+ .../implementation/evidence/VIDEO_VALIDATION.json  |     58 -
+ .../implementation/evidence/animation-samples.json |  22251 ----
+ .../menu-4-2a/implementation/evidence/audio.json   |    172 -
+ .../evidence/capture-probe-direct-audio.webm       |    Bin 235137 -> 0 bytes
+ .../evidence/capture-probe-road-and-machinery.png  |    Bin 1784667 -> 0 bytes
+ .../evidence/capture-probe-silent-original.webm    |    Bin 2345298 -> 0 bytes
+ .../evidence/capture-probe-with-audio.webm         |    Bin 2580212 -> 0 bytes
+ .../implementation/evidence/capture-probe.json     |   5068 -
+ .../implementation/evidence/first-run.json         |    156 -
+ .../implementation/evidence/first-run.png          |    Bin 3647203 -> 0 bytes
+ .../implementation/evidence/game-real.png          |    Bin 1192749 -> 0 bytes
+ .../implementation/evidence/game-regression.json   |   4074 -
+ .../implementation/evidence/instructions.png       |    Bin 777498 -> 0 bytes
+ .../implementation/evidence/keyboard-focus.png     |    Bin 1778140 -> 0 bytes
+ .../implementation/evidence/local-loading.json     |    309 -
+ .../implementation/evidence/menu-1280x720.png      |    Bin 1784221 -> 0 bytes
+ .../implementation/evidence/menu-1366x768.png      |    Bin 1999460 -> 0 bytes
+ .../implementation/evidence/menu-1920x1080.png     |    Bin 3641773 -> 0 bytes
+ .../implementation/evidence/menu-390x844.png       |    Bin 213571 -> 0 bytes
+ .../implementation/evidence/menu-844x390.png       |    Bin 614446 -> 0 bytes
+ .../evidence/menu-continuous-direct-audio.webm     |    Bin 1315088 -> 0 bytes
+ .../menu-continuous-road-and-machinery.png         |    Bin 1786044 -> 0 bytes
+ .../evidence/menu-continuous-silent-original.webm  |    Bin 11102252 -> 0 bytes
+ .../evidence/menu-continuous-with-audio.webm       |    Bin 12386313 -> 0 bytes
+ .../implementation/evidence/menu-continuous.json   |  27126 -----
+ .../implementation/evidence/music-loop.json        |   2921 -
+ .../implementation/evidence/performance.json       |     32 -
+ .../implementation/evidence/selection-real.png     |    Bin 299432 -> 0 bytes
+ .../evidence/twenty-menu-returns.json              |   3491 -
+ .../implementation/evidence/video-decoded-18s.png  |    Bin 1723614 -> 0 bytes
+ .../implementation/evidence/video-decoded-30s.png  |    Bin 1742264 -> 0 bytes
+ .../implementation/evidence/video-decoded-48s.png  |    Bin 1746927 -> 0 bytes
+ .../implementation/evidence/video-decoded-4s.png   |    Bin 1721179 -> 0 bytes
+ .../implementation/evidence/video-decoded-65s.png  |    Bin 1745482 -> 0 bytes
+ .../implementation/evidence/video-decoded-84s.png  |    Bin 827084 -> 0 bytes
+ .../implementation/evidence/video-decoded-8s.png   |    Bin 1742439 -> 0 bytes
+ .../menu-4-2a/master-v1-no-aprobada.png            |    Bin 3077792 -> 0 bytes
+ .../menu-4-2a/master-v2-no-aprobada.png            |    Bin 2953386 -> 0 bytes
+ docs/reconstruction/phase-4-1-brief.md             |    457 -
+ docs/testing/DISTRIBUTION.json                     |      8 -
+ docs/testing/FASE_02_TEST_RESULTS.md               |      9 -
+ docs/testing/FASE_03_TEST_RESULTS.md               |     15 -
+ docs/testing/PACKAGE_03.json                       |     16 -
+ docs/testing/PACKAGE_04_1_Estabilizacion.json      |     49 -
+ docs/testing/PACKAGE_04_2A_1_CorreccionesMenu.json |     33 -
+ docs/testing/PACKAGE_04_2A_Inicio.json             |     79 -
+ docs/testing/PACKAGE_04_2B_1_Reconstruccion.json   |     75 -
+ docs/testing/PACKAGE_04_2B_Partida.json            |     42 -
+ docs/testing/PERFORMANCE_REPORT.md                 |      7 -
+ docs/testing/VISUAL_REVIEW.md                      |      7 -
+ docs/testing/ZIP_04_2A_BROWSER.json                |    150 -
+ docs/testing/ZIP_04_2A_BUILD_CHECK.json            |      7 -
+ docs/testing/ZIP_04_2A_SOURCE_CHECK.json           |      8 -
+ playwright.config.ts                               |      3 +-
+ public/assets/bridge42b/audio/combo.ogg            |    Bin 12391 -> 0 bytes
+ public/assets/bridge42b/audio/correct2.ogg         |    Bin 14169 -> 0 bytes
+ public/assets/bridge42b/audio/go.ogg               |    Bin 4848 -> 0 bytes
+ public/assets/bridge42b/environment.json           |    252 -
+ public/assets/bridge42b/environment.webp           |    Bin 372156 -> 0 bytes
+ public/assets/bridge42b/excavator.json             |    252 -
+ public/assets/bridge42b/manifest.json              |     14 +-
+ public/assets/bridge42b/truck.json                 |     92 -
+ public/assets/bridge42b/workers.json               |    252 -
+ public/assets/bridge42b/workers.webp               |    Bin 730066 -> 0 bytes
+ public/assets/production/fase3/clap.png            |    Bin 1394402 -> 0 bytes
+ public/assets/production/fase3/jump.png            |    Bin 1268161 -> 0 bytes
+ public/assets/production/fase3/review.png          |    Bin 1405656 -> 0 bytes
+ public/assets/production/fase3/stamp.png           |    Bin 1559135 -> 0 bytes
+ public/assets/production/fase3/start.png           |    Bin 1004860 -> 0 bytes
+ public/assets/production/fase3/trophy.png          |    Bin 1128535 -> 0 bytes
+ public/assets/production/fase3/watch.png           |    Bin 1090481 -> 0 bytes
+ public/assets/production/fase4/magnet-catch.png    |    Bin 1958037 -> 0 bytes
+ .../assets/production/fase4/mission-complete.png   |    Bin 1394205 -> 0 bytes
+ .../assets/production/fase4/powerup-activate.png   |    Bin 1010750 -> 0 bytes
+ .../assets/production/fase4/record-celebration.png |    Bin 1462184 -> 0 bytes
+ public/assets/production/fase4/shield-impact.png   |    Bin 948739 -> 0 bytes
+ public/assets/production/fase4/star-catch.png      |    Bin 966159 -> 0 bytes
+ public/assets/production/fase4/super-combo.png     |    Bin 985097 -> 0 bytes
+ public/assets/production/fase4/tired-idle.png      |    Bin 1011280 -> 0 bytes
+ public/data/asset-manifest.json                    |    385 +-
+ scripts/build-manifest.mjs                         |      8 +-
+ scripts/check-bridge42b1-package.py                |     48 -
+ scripts/cinema-plan.mjs                            |     55 -
+ scripts/extract-release.py                         |     27 -
+ scripts/finalize-bridge42b1-inventory.mjs          |      5 +-
+ scripts/package-release.py                         |     43 -
+ scripts/prepare-bridge42b.py                       |     18 +-
+ scripts/smoke-bridge42b1-package.mjs               |     30 -
+ scripts/smoke-menu42a1-package.mjs                 |     16 -
+ scripts/smoke-package42b.mjs                       |     19 -
+ scripts/split-cinema-pair.py                       |     12 -
+ src/bridge42b/assets.ts                            |      6 +-
+ src/bridge42b/manifest.generated.json              |     14 +-
+ tests/education42b1.spec.ts                        |      2 +-
+ tests/phase2.spec.ts                               |      2 +
+ tests/phase4.spec.ts                               |      3 +-
+ tests/stabilization.spec.ts                        |      8 +-
+ 1493 files changed, 1700 insertions(+), 806854 deletions(-)

@@ -1,0 +1,98 @@
+{
+  "rounds": [
+    {
+      "mission": "bridge",
+      "menuLoadMs": 2490,
+      "missionLoadMs": 2930,
+      "activeWallMs": 59147,
+      "activeDurationMs": 60000,
+      "medianFPS": 60.24888378919933,
+      "p10FPS": 59.763613992370665,
+      "meanFPS": 60.07541392869152,
+      "errors": [],
+      "complete": true,
+      "constructionCount": 1,
+      "displayedCinemaFrames": 45
+    },
+    {
+      "mission": "road",
+      "menuLoadMs": 3249,
+      "missionLoadMs": 420,
+      "activeWallMs": 59497,
+      "activeDurationMs": 60000,
+      "medianFPS": 60.3366943025665,
+      "p10FPS": 59.75840073823929,
+      "meanFPS": 60.21449826072054,
+      "errors": [],
+      "complete": true,
+      "constructionCount": 1,
+      "displayedCinemaFrames": 0
+    },
+    {
+      "mission": "water",
+      "menuLoadMs": 3616,
+      "missionLoadMs": 410,
+      "activeWallMs": 59399,
+      "activeDurationMs": 60000,
+      "medianFPS": 60.33416295013535,
+      "p10FPS": 59.54047292098403,
+      "meanFPS": 60.181682179337045,
+      "errors": [],
+      "complete": true,
+      "constructionCount": 1,
+      "displayedCinemaFrames": 0
+    },
+    {
+      "mission": "airport",
+      "menuLoadMs": 3096,
+      "missionLoadMs": 416,
+      "activeWallMs": 59504,
+      "activeDurationMs": 60000,
+      "medianFPS": 60.28365767897622,
+      "p10FPS": 59.8262694478035,
+      "meanFPS": 60.158952780331866,
+      "errors": [],
+      "complete": true,
+      "constructionCount": 1,
+      "displayedCinemaFrames": 0
+    }
+  ],
+  "bridgePauseAndInteraction": {
+    "method": "Real-time browser input; 60 active seconds, three construction buttons and two real pauses of at least five seconds. No score injection.",
+    "constructionActions": [
+      "\u00c2\u00a1Preparemos el terreno!",
+      "\u00c2\u00a1Unamos las dos orillas!",
+      "\u00c2\u00a1El puente est\u00c3\u00a1 listo!"
+    ],
+    "realDurationMs": 87956,
+    "displayedCinemaFrames": 45,
+    "pauses": [
+      {
+        "label": "active-power",
+        "realPauseMs": 5501
+      },
+      {
+        "label": "construction",
+        "realPauseMs": 5498
+      }
+    ],
+    "history": [
+      "MENU",
+      "MISSION_INTRO",
+      "COUNTDOWN",
+      "PLAYING",
+      "PAUSED",
+      "PLAYING",
+      "PAUSED",
+      "PLAYING",
+      "ROUND_FINISHED",
+      "REQUIREMENT_VALIDATION",
+      "REGISTRATION_APPROVED",
+      "SIMULATED_AWARD",
+      "CONSTRUCTION",
+      "VICTORY",
+      "RESULTS"
+    ],
+    "errors": []
+  }
+}

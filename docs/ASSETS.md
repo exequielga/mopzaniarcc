@@ -2,31 +2,31 @@
 
 ## Partida del puente4.2-B
 
-Inventario independiente: [assets/bridge42b/manifest.json](../public/assets/bridge42b/manifest.json),16 atlas y190 celdas completas,122 de ellas corporales nuevas con canasto integrado. Hay fondo propio, objetos, cuenta regresiva y pausa, vehículos completos y caminante nuevos. Planos, conversación y ambiente reutilizan entidades completas V3 aceptadas, con claves separadas. Las fuentes rechazadas no se cargan. [Transformaciones, tamaños nativos y límites](reconstruction/bridge-4-2b/TECNICA.md); [prompts](reconstruction/bridge-4-2b/IMAGEGEN_PROMPTS_FINAL.json); créditos en public/assets/bridge42b/audio/CREDITS.json. Los originales oficiales prevalecen. Aprobación personal e institucional pendiente.
+Inventario base: [assets/bridge42b/manifest.json](../public/assets/bridge42b/manifest.json), con 122 poses corporales y canasto integrado. La revisión B.1 añade tres trabajadores, caminatas, fondo, pausa y catálogo de objetos en `assets/bridge42b1/`. La construcción utiliza 45 escenas completas vinculadas a sus fuentes mediante [D_MANIFEST_REVIEW.json](reconstruction/bridge-4-2b-1/D_MANIFEST_REVIEW.json). Ambiente, trabajadores y tres efectos idénticos al menú comparten archivos con claves separadas. [Guía vigente de carga y autoría](MANTENIMIENTO.md). Créditos en `public/assets/bridge42b/audio/CREDITS.json`. Los originales oficiales prevalecen; aprobación artística e institucional pendiente.
 
 ## Menú 4.2-A
 
-El inicio reconstruido tiene un inventario separado en [assets/menu42a/manifest.json](../public/assets/menu42a/manifest.json): ocho atlas con 92 celdas de entidades completas y ambiente, fondo limpio, capa de oclusión del puente, logo y botones independientes. La configuración y procedencia del audio están en [audio.json](../public/assets/menu42a/audio.json). Fuentes PNG, hojas de contacto, resoluciones nativas, registro de poses y limitaciones se documentan en [la implementación](reconstruction/menu-4-2a/implementation/TECNICA.md). La aprobación artística final permanece pendiente del usuario. Los recursos de partida descritos abajo se conservan.
+El inicio tiene un inventario separado en [assets/menu42a/manifest.json](../public/assets/menu42a/manifest.json): entidades completas, ambiente, fondo limpio, capas de oclusión, logo y botones independientes. El protagonista usa los cuatro atlas corregidos de `menu42a1/`, con 52 poses completas. La configuración, procedencia y licencia del audio están en [audio.json](../public/assets/menu42a/audio.json). La [guía técnica](MANTENIMIENTO.md) documenta fuentes y secuencia de autoría. Los atlas anteriores del protagonista se conservan por contratos de integridad y regeneración, y no se cargan para el protagonista actual.
 
 El manifiesto completo está en [public/data/asset-manifest.json](../public/data/asset-manifest.json); documenta identificador, ruta, dimensiones, formato, frames, pivote, uso, origen, licencia y estado de aprobación. Se genera con `node scripts/build-manifest.mjs`. Los detalles de cada pose están en [FRAME_MANIFEST.json](animation/FRAME_MANIFEST.json).
 
 ## Arte integrado
 
-Actualización de Fase 3: el manifiesto vigente contiene 61 recursos de ejecución. Hay 194 fotogramas en 21 clips y trece páginas de animación; las nuevas piezas modulares, maquinaria articulada, bosque, ambiente y reconocimientos están en `assets/production/fase3/`. Las cifras de Fase 2 de la tabla siguiente se conservan como procedencia histórica, no como inventario vigente. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
+Las otras obras y el inspector mantienen 270 fotogramas y 29 clips. Maquinaria, ambiente, paisajes y reconocimientos están en `assets/production/fase3/` y `fase4/`; comparten componentes con carretera, agua y aeropuerto. El kit antiguo del puente conserva dependencias de inventario, maquinaria y compatibilidad, pero no sustituye la cinemática pública. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
 
 | Ubicación | Contenido | Uso |
 | --- | --- | --- |
 | `assets/environments/common/` | Cielo ilustrado y atlas de maquinaria/vegetación | Cielo, camión, excavadora, conos, barreras, materiales y primer plano |
 | `assets/environments/bridge/` | Cordillera, bosque, río y terreno | Capas independientes; nunca una referencia conceptual completa |
 | `assets/construction/bridge-kit.webp` | Fundaciones, pilares, vigas, tablero, barandas y grúa | Componentes con encuadre común; inspección de estados 0–5 |
-| `assets/collectibles/collectibles-atlas.webp` | 4 requisitos, 4 distractores y 4 especiales | Solo estrella entre los especiales tiene mecánica activa en Fase 2 |
+| `assets/collectibles/collectibles-atlas.webp` | Requisitos, distractores y especiales | Inventario compartido; el puente utiliza el catálogo canónico de objetos B.1 |
 | `assets/characters/hormigon/` | Restauración HD y pose con canasto | Comparación de identidad y referencia visual interna |
-| `assets/characters/hormigon/source/` | Ocho láminas de poses generadas | Fuentes de producción, no cargas de la partida |
-| `assets/characters/hormigon/frames/` | 118 PNG individuales, catorce clips | Producción y revisión; no se cargan junto con los atlas |
-| `assets/characters/hormigon/atlas/` | Ocho páginas WebP | Únicas texturas cargadas para la animación por fotogramas |
+| `assets/characters/hormigon/source/` | Planchas canónicas de poses | Fuentes de producción y regeneración |
+| `assets/characters/hormigon/frames/` | 270 PNG individuales, 29 clips | Calibración y anotación; no se cargan junto con los atlas |
+| `assets/characters/hormigon/atlas/` | Páginas WebP y manifiesto | Texturas de animación para otras obras e inspector |
 | `assets/effects/` | Polvo, destellos, confeti, hoja e impacto | Efectos ilustrados; emisores limitados |
-| `assets/audio/music/` | Bucle original sintetizado | Solo después de interacción y con sonido activado |
-| `assets/audio/sfx/` | Ocho tonos originales | Inicio, cuenta, botones, pausa, reanudación, final, estrella y reloj |
+| `assets/audio/music/` | Música sintetizada de obras y estados | Reproducción por interacción y controles independientes |
+| `assets/audio/sfx/` | Efectos sintetizados | Controles, recolección, potenciadores, construcción y ambiente |
 | `assets/fonts/` | Lilita One y Nunito, más licencias | Tipografía local, sin CDN |
 
 Las diez texturas iniciales de reconstrucción se codificaron en WebP sin pérdida de píxeles visibles ni alpha; se conservan los PNG fuente. Los atlas de personaje contienen poses diferentes, no copias transformadas para simular carrera. Los componentes lógicos del puente y los objetos son frames independientes de atlas de producción nuevos; la lámina conceptual aportada no se reutilizó como atlas.
@@ -45,4 +45,4 @@ Todos los recursos artísticos nuevos son **candidatos integrados para revisión
 
 ## Corrección del menú4.2-A.1
 
-public/assets/menu42a1 contiene cuatro atlas de512px por celda con52 dibujos completos nuevos (12reposo,16saludo,12invitación,12celebración), sus JSON y una oclusión ambiental del árbol existente. Las13 fuentes PNG originales de ImageGen están en art-source/menu42a1; prompts y procedencia en docs/reconstruction/menu-4-2a-1. Siluetas nativas532–578px, mostradas389,81–409,26px. No se ensamblan miembros ni se altera la escala en ejecución. Los antiguos atlas permanecen para trazabilidad y no se usan para el protagonista del menú corregido. El fondo, logo, botones, camión, excavadora, personal, agua y audio permanecen idénticos. tree-front.webp conserva los mismos RGB del fondo dentro de un contorno de vegetación, sin repintarlo. Referencias oficiales prevalecen; aprobación personal pendiente.
+`public/assets/menu42a1` contiene cuatro atlas de 512px por celda con 52 dibujos completos (12 reposo, 16 saludo, 12 invitación, 12 celebración), JSON y una oclusión del árbol. Sus 13 fuentes PNG están en `art-source/menu42a1`. Siluetas nativas 532–578px, mostradas 389,81–409,26px. Escala constante y cuerpos completos. Fondo, logo, botones, vehículos, personal, agua y audio mantienen sus bytes. Referencias oficiales prevalecen; aprobación personal pendiente.
