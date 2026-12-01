@@ -48,12 +48,12 @@ test('partida completa REAL, pausa con potenciador y construcción, audio y rean
  try{await start(page);await page.keyboard.press('p');await page.getByRole('button',{name:'Activar música',exact:true}).click();await page.keyboard.press('p');const began=Date.now();
   while(Date.now()-began<110000){const s=await read(page);frames.add(s.frame);expect(s.shadow.x).toBe(s.player.x);expect(s.player.scaleX).toBe(HERO_GEOMETRY.scale);expect(s.player.scaleY).toBe(HERO_GEOMETRY.scale);expect(s.player.originX).toBe(.5);expect(s.player.originY).toBe(1);
    if(s.power&&!powerPaused){powerPaused=true;await pauseCheck('active-power');}
-   if(s.missionState==='CONSTRUCTION'&&s.constructionElapsed>1400&&!buildPaused){buildPaused=true;await pauseCheck('construction');}
+   if(s.missionState==='CONSTRUCTION'&&s.world.cinema.frameIndex>5&&!buildPaused){buildPaused=true;await pauseCheck('construction');}
    if(s.missionState==='RESULTS')break;
    if(s.missionState==='PLAYING'){const target=s.items.filter((item:any)=>item.y<s.basket.y).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];if(target){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+target.x/1920*box.width,box.y+box.height*.7);}}
    await page.waitForTimeout(80);
   }
-  const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});
+  const final=await read(page);expect(final.missionState).toBe('RESULTS');expect(final.result.complete).toBe(true);expect(final.elapsed).toBe(60000);expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);expect(final.world.cinema.complete).toBe(true);expect(final.world.cinema.displayedFrames).toHaveLength(45);expect(final.history).toContain('VICTORY');expect(powerPaused).toBe(true);expect(buildPaused).toBe(true);expect(errors).toEqual([]);await page.screenshot({path:`${evidence}/complete-results.png`});
   await writeFile(`${evidence}/complete-round.json`,JSON.stringify({method:'Real-time browser input; 60 active seconds plus two real pauses of at least five seconds. No score injection.',realDurationMs:Date.now()-began,uniqueFrames:frames.size,pauses,final,errors},null,2));
   await page.getByRole('button',{name:'¡JUGAR OTRA VEZ!',exact:true}).click();await expect.poll(async()=>(await read(page)).score).toBe(0);const reset=await read(page);expect(reset.elapsed).toBe(0);expect(reset.remaining).toBe(60000);expect(reset.bridgeStage).toBe(0);expect(['MISSION_INTRO','COUNTDOWN']).toContain(reset.missionState);
  }finally{await context.close();await copyFile(await video.path(),`${evidence}/04-complete-round.webm`);}

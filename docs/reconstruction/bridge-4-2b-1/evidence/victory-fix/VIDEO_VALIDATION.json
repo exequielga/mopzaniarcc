@@ -1,0 +1,36 @@
+{
+  "method": "Chrome decodes each real continuous recording and its contemporaneous direct WebAudio stream. FFmpeg only copies the streams with a timestamp offset: no cuts, speed changes, generated frames or added sound.",
+  "syncLimit": "Approximate wall-clock alignment from the same recording process; not sample-accurate or hardware timecode.",
+  "scope": "Only the named recordings were decoded in this run. Construction evidence is in evidence/victory-fix; road traffic remains pending.",
+  "videos": [
+    {
+      "name": "07-menu-resultados",
+      "file": "docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.webm",
+      "duration": 98.2,
+      "audioOffsetSeconds": 4.503,
+      "audibleSamples": 762,
+      "audioDecodedBytes": 281946,
+      "samples": [
+        {
+          "at": 8,
+          "width": 1280,
+          "height": 720,
+          "decodedFrames": 80
+        },
+        {
+          "at": 49.1,
+          "width": 1280,
+          "height": 720,
+          "decodedFrames": 159
+        },
+        {
+          "at": 97.2,
+          "width": 1280,
+          "height": 720,
+          "decodedFrames": 289
+        }
+      ],
+      "streamMetadata": "[libvpx @ 00000252db2f2500] v1.14.1\r\n[aist#0:1/opus @ 00000252db2f8c40] Guessed Channel Layout: stereo\r\nInput #0, matroska,webm, from 'docs/reconstruction/bridge-4-2b-1/evidence/victory-fix/07-menu-resultados.webm':\r\n  Metadata:\r\n    ENCODER         : Lavf61.1.100\r\n  Duration: 00:01:38.20, start: 0.000000, bitrate: 1108 kb/s\r\n  Stream #0:0: Video: vp8 (libvpx), yuv420p(tv, progressive), 1280x720, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn\r\n      Metadata:\r\n        ENCODER         : Lavc61.3.100 libvpx\r\n        DURATION        : 00:01:38.200000000\r\n  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo (default)\r\n      Metadata:\r\n        DURATION        : 00:01:37.934000000\r\nAt least one output file must be specified\r\n"
+    }
+  ]
+}

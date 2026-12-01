@@ -1,0 +1,139 @@
+{
+  "method": "Read-only color/template matching; heuristic observations, not structural or artistic approval",
+  "frames": [
+    {
+      "frame": 1,
+      "nativeSourceSize": [
+        1182,
+        665
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 672
+    },
+    {
+      "frame": 2,
+      "nativeSourceSize": [
+        1182,
+        665
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 670
+    },
+    {
+      "frame": 3,
+      "nativeSourceSize": [
+        1179,
+        659
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 672
+    },
+    {
+      "frame": 4,
+      "nativeSourceSize": [
+        1179,
+        661
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 669
+    },
+    {
+      "frame": 5,
+      "nativeSourceSize": [
+        1176,
+        658
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 675
+    },
+    {
+      "frame": 6,
+      "nativeSourceSize": [
+        1176,
+        658
+      ],
+      "footingOffsetsFromMaster": [],
+      "excavatorSupportY": 673
+    },
+    {
+      "frame": 7,
+      "nativeSourceSize": [
+        1176,
+        658
+      ],
+      "footingOffsetsFromMaster": [
+        {
+          "overlapScore": 0.668,
+          "dx": 6,
+          "dy": 15
+        },
+        {
+          "overlapScore": 0.686,
+          "dx": 24,
+          "dy": 15
+        }
+      ],
+      "excavatorSupportY": 672
+    },
+    {
+      "frame": 8,
+      "nativeSourceSize": [
+        1176,
+        658
+      ],
+      "footingOffsetsFromMaster": [
+        {
+          "overlapScore": 0.715,
+          "dx": 6,
+          "dy": 7
+        },
+        {
+          "overlapScore": 0.688,
+          "dx": 23,
+          "dy": 7
+        }
+      ],
+      "excavatorSupportY": 671
+    },
+    {
+      "frame": 9,
+      "nativeSourceSize": [
+        1182,
+        661
+      ],
+      "footingOffsetsFromMaster": [
+        {
+          "overlapScore": 0.736,
+          "dx": 11,
+          "dy": 6
+        },
+        {
+          "overlapScore": 0.691,
+          "dx": 23,
+          "dy": 5
+        }
+      ],
+      "excavatorSupportY": 671
+    },
+    {
+      "frame": 10,
+      "nativeSourceSize": [
+        1182,
+        662
+      ],
+      "footingOffsetsFromMaster": [
+        {
+          "overlapScore": 0.713,
+          "dx": 11,
+          "dy": 4
+        },
+        {
+          "overlapScore": 0.71,
+          "dx": 23,
+          "dy": 3
+        }
+      ],
+      "excavatorSupportY": 669
+    }
+  ]
+}

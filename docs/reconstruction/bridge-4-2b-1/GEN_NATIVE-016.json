@@ -1,0 +1,12 @@
+{
+  "id": 16,
+  "stage": 3,
+  "label": "Vigas",
+  "source": "native-016.png",
+  "anchor": false,
+  "prompt": "Precise LOCAL EDIT of this ONE complete native1672x941 scene. Image1 is the fixed camera and structural geometry authority. Keep every existing footing BASE exactly unchanged in pixel position/size/perspective; piers stay fixed whenever retained. Keep mountain/riverbank/tree/road-end coordinates and lighting absolutely unchanged. Full excavator chassis/TRACKS and parked truck keep the exact same scale and ground contacts unless the requested final departure explicitly moves them. Preserve complete coherent machines, hydraulic connections and grounded wheels/outriggers. No people, mascot, collectibles, UI, words, multiple panels, camera movement, fog, optical warps or pasted structural sprites. ONE FULL opaque scene, same dimensions and crop. Change ONLY the following progress state: Only the RIGHT-span girder exists, suspended a little above its final bearings from TWO visible slings connected to the crane cable. Left and middle spans remain OPEN. Exact existing piers fixed. Keep the crane chassis/cabin/outriggers fixed; telescope/rotate its connected boom so the hook is vertically above the right-span load midpoint around native x915. Both slings genuinely connect that hook to the lifted whole girder; no sideways impossible cable.",
+  "refs": [
+    "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\art-source\\bridge42b1\\cinema\\key-03-girders-v2.png"
+  ],
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-62878743-905d-438d-89f9-46802ef97e3a.png"
+}

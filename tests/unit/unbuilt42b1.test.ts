@@ -1,0 +1,8 @@
+import {describe,it,expect} from 'vitest';
+import {UnbuiltBridgeView} from '../../src/bridge42b/UnbuiltBridgeView';
+import {MissionFlow,type RoundResult} from '../../src/missions/MissionFlow';
+const result:RoundResult={missionId:'MISSION_BRIDGE',score:1000,maxCombo:8,catches:8,mistakes:0,requirements:{profesionales:2,experiencia:2,recursos:2,documentos:2},targets:{profesionales:2,experiencia:2,recursos:2,documentos:2},complete:true,durationMs:60000,seed:42,powerUpsUsed:[],protectedHits:0,events:[]};
+describe('an unverified film cannot grant bridge completion or construction victory',()=>{
+ it('never assembles parts or finishes from elapsed time or logical stage',()=>{const v=new UnbuiltBridgeView();for(const t of [0,1000,7500,90000,Number.MAX_SAFE_INTEGER]){v.construct(t);v.setStage(6);expect(v.stage).toBe(0);expect(v.complete).toBe(false);expect(v.components).toEqual([]);expect(v.parts).toEqual([]);expect(v.manifest()).toEqual([]);}expect(v.availability).toBe('pending');});
+ it('can return to results after collecting requirements without granting victory or creating a construction',()=>{const f=new MissionFlow();for(const s of ['MISSION_INTRO','COUNTDOWN','PLAYING'] as const)expect(f.advance(s)).toBe(true);expect(f.finish(result)).toBe(true);for(const s of ['REQUIREMENT_VALIDATION','REGISTRATION_APPROVED','SIMULATED_AWARD','CONSTRUCTION_UNAVAILABLE'] as const)expect(f.advance(s)).toBe(true);expect(f.advance('VICTORY')).toBe(false);expect(f.advance('RESULTS')).toBe(true);expect(f.constructionCount).toBe(0);expect(f.history).not.toContain('CONSTRUCTION');expect(f.history).not.toContain('VICTORY');});
+});

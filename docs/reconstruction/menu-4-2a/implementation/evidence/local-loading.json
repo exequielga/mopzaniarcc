@@ -1,9 +1,9 @@
 {
   "urls": [
     "/mopzania/",
-    "/mopzania/assets/index-BR1cVtcN.js",
+    "/mopzania/assets/index--AYl0zyB.js",
     "/mopzania/assets/phaser-DFK5Ua9d.js",
-    "/mopzania/assets/index-6PFmjgN9.css",
+    "/mopzania/assets/index-CsEGDTOC.css",
     "/mopzania/assets/fonts/LilitaOne-Regular.ttf",
     "/mopzania/assets/fonts/Nunito-Variable.ttf",
     "/mopzania/data/game.json",
@@ -50,6 +50,7 @@
     "/mopzania/assets/bridge42b/power-slow.webp",
     "/mopzania/assets/bridge42b/power-double.webp",
     "/mopzania/assets/bridge42b/power-shield.webp",
+    "/mopzania/assets/bridge42b1/pause-panel.webp",
     "/mopzania/assets/characters/hormigon/atlas/hormigon-0.webp",
     "/mopzania/assets/characters/hormigon/atlas/hormigon-1.webp",
     "/mopzania/assets/characters/hormigon/atlas/hormigon-2.webp",
@@ -131,9 +132,9 @@
   "errors": [],
   "state": {
     "world": {
-      "elapsed": 1737.8200000000002,
+      "elapsed": 1297.2033333333336,
       "hormigon": {
-        "frame": "hormigon-wave-14",
+        "frame": "hormigon-wave-09",
         "animation": "menu42-wave",
         "x": 255,
         "y": 995,
@@ -146,11 +147,11 @@
         "height": 512
       },
       "hormigonVisibleBounds": {
-        "left": 130,
-        "top": 604.2592592592592,
-        "right": 359.6296296296296,
-        "bottom": 994.074074074074,
-        "height": 389.81481481481484
+        "left": 129.07407407407408,
+        "top": 599.6296296296296,
+        "right": 358.7037037037037,
+        "bottom": 995,
+        "height": 395.3703703703704
       },
       "excavator": {
         "frame": "excavator-00",
@@ -166,10 +167,10 @@
         "height": 512
       },
       "truck": {
-        "frame": "truck-01",
+        "frame": "truck-02",
         "animation": "menu42-drive",
-        "x": 1994.0966044837814,
-        "y": 448.24420114645574,
+        "x": 2027.1306950318642,
+        "y": 449.14034495717493,
         "scaleX": 0.3,
         "scaleY": 0.3,
         "rotation": 0,
@@ -181,11 +182,11 @@
       },
       "road": {
         "point": {
-          "x": 1994.0966044837814,
-          "y": 448.24420114645574
+          "x": 2027.1306950318642,
+          "y": 449.14034495717493
         },
         "scale": 0.3,
-        "travel": 1737.8200000000002,
+        "travel": 1297.2033333333336,
         "cycle": 0,
         "waiting": false,
         "speed": 75,
@@ -198,7 +199,7 @@
         "debug": false
       },
       "man": {
-        "frame": "workers-04",
+        "frame": "workers-03",
         "animation": "menu42-worker-man",
         "x": 1200,
         "y": 930,
@@ -211,7 +212,7 @@
         "height": 384
       },
       "woman": {
-        "frame": "workers-09",
+        "frame": "workers-08",
         "animation": "menu42-worker-woman",
         "x": 1308,
         "y": 930,
@@ -225,7 +226,7 @@
       },
       "water": [
         {
-          "frame": "environment-04",
+          "frame": "environment-06",
           "animation": "menu42-river",
           "x": 260,
           "y": 790,
@@ -238,7 +239,7 @@
           "height": 384
         },
         {
-          "frame": "environment-05",
+          "frame": "environment-07",
           "animation": "menu42-river",
           "x": 690,
           "y": 700,
@@ -251,7 +252,7 @@
           "height": 384
         },
         {
-          "frame": "environment-06",
+          "frame": "environment-04",
           "animation": "menu42-river",
           "x": 960,
           "y": 660,
@@ -277,12 +278,7 @@
         "hormigon-wave-06",
         "hormigon-wave-07",
         "hormigon-wave-08",
-        "hormigon-wave-09",
-        "hormigon-wave-10",
-        "hormigon-wave-11",
-        "hormigon-wave-12",
-        "hormigon-wave-13",
-        "hormigon-wave-14"
+        "hormigon-wave-09"
       ],
       "title": {
         "x": 650,
@@ -304,10 +300,10 @@
       "ownedCues": 0,
       "source": "Monkeys Spinning Monkeys"
     },
-    "textures": 60,
+    "textures": 61,
     "menuAnimations": 10,
     "ownedMenuSounds": 1,
-    "fps": 47.625,
+    "fps": 46.78125,
     "leaving": false
   }
 }

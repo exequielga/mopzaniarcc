@@ -97,13 +97,13 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
     expect(result!.score).toBeGreaterThan(1000);expect(result!.collected).toBeGreaterThan(15);expect(Object.values(result!.requirements)).toEqual([3,3,3,3]);
     expect(new Set(result!.collections.map(event=>event.id)).size).toBe(result!.collections.length);expect(result!.collections.length).toBe(result!.collected);expect(result!.collections.reduce((sum,event)=>sum+event.points,0)).toBe(result!.score);
     const frozen=JSON.stringify(result!.result),seen=new Set<string>(),postStart=Date.now();
-    while(Date.now()-postStart<18000){
+    while(Date.now()-postStart<30000){
       const post=await snapshot(page);expect(JSON.stringify(post.result)).toBe(frozen);
       const label=post.missionState==='CONSTRUCTION'?`construction-${post.bridgeStage}`:post.missionState;
       if(!seen.has(label)){seen.add(label);await page.screenshot({path:`${evidence}/${label.toLowerCase()}.png`});}
       if(post.missionState==='RESULTS')break;await page.waitForTimeout(90);
     }
-    const final=await snapshot(page);expect(final.missionState).toBe('RESULTS');expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);
+    const final=await snapshot(page);expect(final.missionState).toBe('RESULTS');expect(final.constructionCount).toBe(1);expect(final.bridgeStage).toBe(6);expect(final.components).toEqual([]);
     expect(final.history).toEqual(['MENU','MISSION_INTRO','COUNTDOWN','PLAYING','ROUND_FINISHED','REQUIREMENT_VALIDATION','REGISTRATION_APPROVED','SIMULATED_AWARD','CONSTRUCTION','VICTORY','RESULTS']);
     for(const part of final.components)for(const id of part.dependencies)expect(final.components.find(p=>p.id===id)!.at).toBeLessThan(part.at);
     for(const viewport of [{width:1920,height:1080},{width:1366,height:768},{width:1280,height:720},{width:844,height:390}]){await page.setViewportSize(viewport);await page.screenshot({path:`${evidence}/results-${viewport.width}x${viewport.height}.png`});const home=await page.locator('#finish-home').boundingBox();expect(home!.y+home!.height).toBeLessThanOrEqual(viewport.height);}

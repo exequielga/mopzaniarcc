@@ -2,7 +2,7 @@ import Phaser from 'phaser';
 import { ART, COLLECTIBLES, LABELS, SOUNDS } from '../art';
 import { ASSETS, CONFIG_PATH, localUrl } from '../assets';
 import { button, screen, ui } from '../ui';
-import { BridgeWorld } from '../world/BridgeWorld';
+import { BridgeWorld42 } from '../bridge42b/BridgeWorld';
 
 type Tab = 'world' | 'objects' | 'character' | 'audio' | 'inventory';
 const tabs: readonly [Tab, string][] = [['world', 'Escenario y puente'], ['objects', 'Objetos'], ['character', 'Hormigón'], ['audio', 'Audio'], ['inventory', 'Inventario']];
@@ -10,8 +10,7 @@ const tabs: readonly [Tab, string][] = [['world', 'Escenario y puente'], ['objec
 /** Explicit opt-in developer tool at ?dev=assets; never linked by the public menu. */
 export class Preview extends Phaser.Scene {
   private tab: Tab = 'world';
-  private stage = 6;
-  private world: BridgeWorld | undefined;
+  private world: BridgeWorld42 | undefined;
   constructor() { super('Preview'); }
   create(): void {
     this.tab = 'world';
@@ -29,12 +28,8 @@ export class Preview extends Phaser.Scene {
     const panel = ui.querySelector<HTMLElement>('#dev-content');
     if (!panel) return;
     if (this.tab === 'world') {
-      this.world = new BridgeWorld(this);
-      this.world.bridge.setStage(this.stage);
-      panel.innerHTML = `<div class="dev-world-control"><label for="bridge-stage">Etapa estructural</label><select id="bridge-stage">${Array.from({ length: 7 }, (_, i) => `<option value="${i}">${i} · ${['Zona de intervención', 'Fundaciones', 'Pilares', 'Vigas', 'Tablero', 'Pavimento y seguridad','Inauguración'][i]}</option>`).join('')}</select><p>Inspección estática de componentes.<br>Ver otras obras: ?dev=visual&amp;mission=MISSION_ROAD / MISSION_WATER / MISSION_AIRPORT.</p></div>`;
-      const select = panel.querySelector<HTMLSelectElement>('select')!;
-      select.value = String(this.stage);
-      select.addEventListener('change', () => { this.stage = Number(select.value); this.world?.bridge.setStage(this.stage); });
+      this.world = new BridgeWorld42(this);
+      panel.innerHTML = '<div class="dev-world-control"><label for="bridge-stage">Etapa estructural</label><select id="bridge-stage"><option value="0">0 · Terreno sin construir</option></select><p>Secuencia cinematográfica pendiente de continuidad visual.<br>El ensamblaje antiguo fue retirado; no hay una obra final aprobada.</p></div>';
     } else if (this.tab === 'objects') {
       COLLECTIBLES.forEach((name, i) => {
         this.add.image(290 + (i % 4) * 445, 366 + Math.floor(i / 4) * 276, 'collectibles', name).setDisplaySize(190, 190);

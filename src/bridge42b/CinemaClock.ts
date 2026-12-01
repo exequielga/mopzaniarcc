@@ -1,0 +1,40 @@
+export interface CinemaFrame {readonly id:string;readonly path:string;readonly sha256:string;readonly holdMs:number;readonly stage:number;readonly label:string;readonly complete:boolean}
+export interface CinemaManifest {readonly version:1;readonly width:1672;readonly height:941;readonly frames:readonly CinemaFrame[];readonly finalFrameId:string;readonly finalGeometryVerified:boolean}
+
+export function validateCinemaManifest(raw:unknown):CinemaManifest {
+ const m=raw as CinemaManifest|null;
+ if(!m||m.version!==1||m.width!==1672||m.height!==941||!Array.isArray(m.frames)||m.frames.length<42||m.finalGeometryVerified!==true)throw new Error('La secuencia completa todavía no está verificada');
+ const ids=new Set<string>(),hashes=new Set<string>(),stages=new Set<number>();let prior=-1,total=0;
+ for(const f of m.frames){
+  if(!f||typeof f.id!=='string'||ids.has(f.id)||!/^assets\/bridge42b1\/[a-z0-9/_-]+\.webp$/.test(f.path)||!/^[a-f0-9]{64}$/.test(f.sha256)||hashes.has(f.sha256)||!Number.isFinite(f.holdMs)||f.holdMs<50||f.holdMs>2000||!Number.isInteger(f.stage)||f.stage<0||f.stage<prior||f.stage>7||typeof f.label!=='string'||typeof f.complete!=='boolean')throw new Error('Fotograma cinematográfico inválido');
+  ids.add(f.id);hashes.add(f.sha256);stages.add(f.stage);prior=f.stage;total+=f.holdMs;
+ }
+ const last=m.frames.at(-1)!;if(last.id!==m.finalFrameId||!last.complete||last.stage!==7||m.frames.slice(0,-1).some(f=>f.complete)||stages.size!==8||total<8000||total>12000)throw new Error('La secuencia no llega a una obra final comprobada');
+ return m;
+}
+
+/** Advances only after each real frame has been drawn and held on screen.
+ * Large time deltas, missing decodes and logical construction stages cannot
+ * skip a frame or grant completion. Scene pause simply stops these ticks. */
+export class CinemaClock {
+ private requested=0;private visible=-1;private held=0;private finished=false;
+ private readonly drawn:string[]=[];
+ constructor(private readonly frames:readonly CinemaFrame[],private readonly finalId:string){
+  if(!frames.length||frames.at(-1)!.id!==finalId||!frames.at(-1)!.complete||new Set(frames.map(f=>f.id)).size!==frames.length)throw new Error('Final cinematográfico no autorizado');
+ }
+ get requestedIndex():number{return this.requested;}
+ get displayedIndex():number{return this.visible;}
+ get done():boolean{return this.finished;}
+ get frame():CinemaFrame|undefined{return this.frames[this.visible];}
+ get displayedFrames():readonly string[]{return [...this.drawn];}
+ acknowledgeDraw(index:number):void{
+  if(this.finished||index!==this.requested||index!==this.visible+1)throw new Error('Orden de dibujo cinematográfico incorrecto');
+  this.visible=index;this.held=0;this.drawn.push(this.frames[index]!.id);
+ }
+ update(delta:number):void {
+  if(this.finished||this.visible<0||this.visible!==this.requested)return;
+  this.held+=Math.max(0,delta);if(this.held<this.frames[this.visible]!.holdMs)return;
+  if(this.visible===this.frames.length-1){this.finished=this.frame!.id===this.finalId&&this.frame!.complete&&this.drawn.length===this.frames.length;}
+  else this.requested=this.visible+1;
+ }
+}

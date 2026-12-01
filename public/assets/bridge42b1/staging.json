@@ -1,0 +1,658 @@
+{
+  "pages": [
+    {
+      "key": "crew-a-walk-left",
+      "image": "assets/bridge42b1/crew-a-walk-left.webp",
+      "data": "assets/bridge42b1/crew-a-walk-left.json",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceSHA256": "5335e507e0aa88a45bc3ccea4596a8be56d49ce3597d38db657c9b4b2a93c25c"
+    },
+    {
+      "key": "crew-b-walk-left",
+      "image": "assets/bridge42b1/crew-b-walk-left.webp",
+      "data": "assets/bridge42b1/crew-b-walk-left.json",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceSHA256": "3078d9f0ea67610cacdf25e15181536ad8a51996e208006d85cbaf1d7dc0ce05"
+    }
+  ],
+  "clips": {
+    "a": {
+      "page": "crew-a-walk-left",
+      "frames": [
+        "crew-a-walk-left-00",
+        "crew-a-walk-left-01",
+        "crew-a-walk-left-02",
+        "crew-a-walk-left-03",
+        "crew-a-walk-left-04",
+        "crew-a-walk-left-05",
+        "crew-a-walk-left-06",
+        "crew-a-walk-left-07",
+        "crew-a-walk-left-08",
+        "crew-a-walk-left-09",
+        "crew-a-walk-left-10",
+        "crew-a-walk-left-11"
+      ],
+      "fps": 12
+    },
+    "b": {
+      "page": "crew-b-walk-left",
+      "frames": [
+        "crew-b-walk-left-00",
+        "crew-b-walk-left-01",
+        "crew-b-walk-left-02",
+        "crew-b-walk-left-03",
+        "crew-b-walk-left-04",
+        "crew-b-walk-left-05",
+        "crew-b-walk-left-06",
+        "crew-b-walk-left-07",
+        "crew-b-walk-left-08",
+        "crew-b-walk-left-09",
+        "crew-b-walk-left-10",
+        "crew-b-walk-left-11"
+      ],
+      "fps": 12
+    }
+  },
+  "frames": [
+    {
+      "key": "crew-a-walk-left-00",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        88,
+        34,
+        286,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2568,
+        "vestPixels": 2481,
+        "bootPixels": 2546
+      },
+      "sha256RGBA": "fd9a248608591f8735577c1be3951d82d49bbd7b69d10faafdfd050b7f01dea7"
+    },
+    {
+      "key": "crew-a-walk-left-01",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        104,
+        36,
+        275,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2543,
+        "vestPixels": 2142,
+        "bootPixels": 2435
+      },
+      "sha256RGBA": "d2594c156ada25d7fe9ec85ec7fec3955f463731b77bdaf530440f887d91602c"
+    },
+    {
+      "key": "crew-a-walk-left-02",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        109,
+        35,
+        251,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2518,
+        "vestPixels": 2279,
+        "bootPixels": 2230
+      },
+      "sha256RGBA": "c7ca67ef55112995d0cfc7e1731b76c0f35fc50f983b98e3c92a9f56152688ea"
+    },
+    {
+      "key": "crew-a-walk-left-03",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        107,
+        36,
+        252,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2476,
+        "vestPixels": 2068,
+        "bootPixels": 2221
+      },
+      "sha256RGBA": "8d0df7a5cb9789ba4de7831121f22d67922e39f73d93bc6fd1aba7cad65fa50b"
+    },
+    {
+      "key": "crew-a-walk-left-04",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        95,
+        35,
+        279,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2503,
+        "vestPixels": 1947,
+        "bootPixels": 2495
+      },
+      "sha256RGBA": "9d170f374777cc60ce1c8b73d980b94cf9617faaaeb4ed63294413e3ec37a52c"
+    },
+    {
+      "key": "crew-a-walk-left-05",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        106,
+        41,
+        262,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2483,
+        "vestPixels": 2106,
+        "bootPixels": 2305
+      },
+      "sha256RGBA": "3ad6749fceffe3d83fe5c99ad77a4ecad3b0d7aa334877d4fb11d495743283cc"
+    },
+    {
+      "key": "crew-a-walk-left-06",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        111,
+        35,
+        256,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2453,
+        "vestPixels": 1973,
+        "bootPixels": 1774
+      },
+      "sha256RGBA": "d39d25421cc552643ec37bdf3d34c447473c5ef86b7366efd7170788c7a65542"
+    },
+    {
+      "key": "crew-a-walk-left-07",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        112,
+        35,
+        281,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2477,
+        "vestPixels": 1989,
+        "bootPixels": 2260
+      },
+      "sha256RGBA": "4bb9254d3e0d6c07be158718593421ac78a8712a11d874fd27c93e523f1a20e4"
+    },
+    {
+      "key": "crew-a-walk-left-08",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        82,
+        30,
+        300,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2446,
+        "vestPixels": 2183,
+        "bootPixels": 2746
+      },
+      "sha256RGBA": "c87ad102959f40c43f485007def6bd96f9bd2f6f11bcf0e1b2e74d9ea6db8d18"
+    },
+    {
+      "key": "crew-a-walk-left-09",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        110,
+        31,
+        270,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2399,
+        "vestPixels": 2062,
+        "bootPixels": 2366
+      },
+      "sha256RGBA": "9ae4857f6e9b14dc32378dc0b45c56cf2a35d7e14a80533017be46f230e4c475"
+    },
+    {
+      "key": "crew-a-walk-left-10",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        111,
+        31,
+        260,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2395,
+        "vestPixels": 2219,
+        "bootPixels": 2321
+      },
+      "sha256RGBA": "cb00c27b6ec577c65d8d328aa905810bafa53f60da4398a2c614f240e6cc0d86"
+    },
+    {
+      "key": "crew-a-walk-left-11",
+      "role": "a",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "sourceCell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniformScale": 0.9836065573770492,
+      "baseline": 365,
+      "visibleBounds": [
+        112,
+        30,
+        262,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2399,
+        "vestPixels": 2346,
+        "bootPixels": 2219
+      },
+      "sha256RGBA": "f40fd21f9219b9a6f233ccf8f30df16b8223435fae50be84f8503ca6004aab85"
+    },
+    {
+      "key": "crew-b-walk-left-00",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        97,
+        34,
+        274,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2463,
+        "vestPixels": 3100,
+        "bootPixels": 2535
+      },
+      "sha256RGBA": "0ce2c413abc9b37664d3e4cba1a7a604a0a0b086f43f14c3e634e61555b47d8b"
+    },
+    {
+      "key": "crew-b-walk-left-01",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        128,
+        35,
+        267,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2489,
+        "vestPixels": 2550,
+        "bootPixels": 2464
+      },
+      "sha256RGBA": "c2025a79c4218a9bc469c3da8c495b93359c33b24e4bb6c56000d3b836119f70"
+    },
+    {
+      "key": "crew-b-walk-left-02",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        136,
+        35,
+        258,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2405,
+        "vestPixels": 2313,
+        "bootPixels": 2382
+      },
+      "sha256RGBA": "9d179bd3ac0dd0a82a07efcae756dee4a4b116fe2a818f8eb5ee3edef5e4c2ad"
+    },
+    {
+      "key": "crew-b-walk-left-03",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        122,
+        36,
+        257,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2355,
+        "vestPixels": 2647,
+        "bootPixels": 1991
+      },
+      "sha256RGBA": "a86e44fd914a0451e4e1db9c35b0dbe290bbd7e633887d1f5a752121a0c0f394"
+    },
+    {
+      "key": "crew-b-walk-left-04",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        104,
+        34,
+        277,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2362,
+        "vestPixels": 3097,
+        "bootPixels": 2425
+      },
+      "sha256RGBA": "3ba4f369d9a14196e3a90583c598c468bffbfd7aec0a0161206fcc4854c636a6"
+    },
+    {
+      "key": "crew-b-walk-left-05",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        117,
+        35,
+        261,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2293,
+        "vestPixels": 3161,
+        "bootPixels": 2430
+      },
+      "sha256RGBA": "a8e8e03de22ae3f8a6467eadebf78a03b9a0d5e6130f5458eadb350d258979a9"
+    },
+    {
+      "key": "crew-b-walk-left-06",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        138,
+        35,
+        264,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2218,
+        "vestPixels": 2792,
+        "bootPixels": 1825
+      },
+      "sha256RGBA": "95eef6b5e2f78627406912a1b015063d629b57293daf3afe6129be1123e4cff6"
+    },
+    {
+      "key": "crew-b-walk-left-07",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        117,
+        33,
+        257,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2148,
+        "vestPixels": 3126,
+        "bootPixels": 2563
+      },
+      "sha256RGBA": "b499c5a4a9db182e98261b07be77a7f2bc967ce675ad146b7fac38c183e7ab76"
+    },
+    {
+      "key": "crew-b-walk-left-08",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        98,
+        35,
+        283,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2407,
+        "vestPixels": 2676,
+        "bootPixels": 2568
+      },
+      "sha256RGBA": "09ad9c2c2c03cb1e186369b4f31dd6e282cfeb477061cd43d20531c25a607334"
+    },
+    {
+      "key": "crew-b-walk-left-09",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        135,
+        36,
+        261,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2387,
+        "vestPixels": 2862,
+        "bootPixels": 2170
+      },
+      "sha256RGBA": "f6a397b826298f18c41dbc8cfc0bfa5a9eb5acc9469185b434b678d9d943850d"
+    },
+    {
+      "key": "crew-b-walk-left-10",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        142,
+        37,
+        265,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2384,
+        "vestPixels": 2331,
+        "bootPixels": 2242
+      },
+      "sha256RGBA": "fb1fcab1059d57f3fcd9c75249df50abc5137b87dac2c295e6ef7ee9ca22c918"
+    },
+    {
+      "key": "crew-b-walk-left-11",
+      "role": "b",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "sourceCell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniformScale": 1.0,
+      "baseline": 365,
+      "visibleBounds": [
+        107,
+        37,
+        261,
+        365
+      ],
+      "ppe": {
+        "helmetPixels": 2393,
+        "vestPixels": 2870,
+        "bootPixels": 2592
+      },
+      "sha256RGBA": "73f55547281be6275d04a9b69ada4b1e4aeabff95434ffcce9008d64dce3ad58"
+    }
+  ]
+}

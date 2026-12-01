@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/Santiago",
+  "version": "0.4.2-b.1",
+  "scope": "Partial A-C implementation; construction D, traffic E and new musical direction F remain pending",
+  "activeWorkspace": {
+    "npm install --offline --no-audit --fund=false": {"exitCode": 0, "result": "up to date"},
+    "npm test": {"exitCode": 0, "passed": 67, "files": 12},
+    "npm run build": {"exitCode": 0, "strictTypecheck": "passed", "distBytes": 103196411, "warning": "Phaser chunk exceeds 500 kB"},
+    "npx playwright test": {"exitCode": 0, "passed": 57, "durationMinutes": 20.8, "report": "PLAYWRIGHT_FULL.json"},
+    "npx playwright test tests/assets-local.spec.ts": {"exitCode": 0, "passed": 1, "purpose": "Final inventory metadata and additional prepared atlas files", "report": "PLAYWRIGHT_ASSETS_FINAL.json"},
+    "node scripts/start-game.mjs --check": {"exitCode": 0, "node": "22.17.0", "dependencies": "verified"}
+  },
+  "cleanPackageCandidate": {
+    "sha256": "c02d3baf597e960e93f5b3743899021d0eafc3721d4a77d5d800cfcbfccd3c44",
+    "npm ci --offline --no-audit --fund=false": {"exitCode": 0, "packagesAdded": 39},
+    "npm test": {"exitCode": 0, "passed": 67},
+    "npm run build": {"exitCode": 0, "strictTypecheck": "passed", "identicalDistributionFiles": 249},
+    "browser": {"requests": 384, "errors": [], "activeRoundMs": 60000, "score": 6700, "requirementsComplete": true, "constructedBridge": false, "trafficEnabled": false, "pauseClockDeltaMs": 0},
+    "executableTreeSHA256": "4feecc9a8e219d52ff2c697ff1a6bada7686283ff12d51cec141d4b9ae04fa4d",
+    "executableFiles": 981
+  },
+  "artisticAcceptance": "pending personal and institutional review; automated tests are not artistic approval",
+  "humanChildComprehensionPilot": "not performed",
+  "phase5": false,
+  "automaticCommitsOrPush": false
+}

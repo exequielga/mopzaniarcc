@@ -1,0 +1,13 @@
+{
+  "id": 13,
+  "stage": 3,
+  "label": "Vigas",
+  "source": "native-013-v2.png",
+  "anchor": false,
+  "prompt": "EDIT TARGET is image1, the complete scene with two finished piers and NO bridge span. Keep image1's entire existing landscape, mountains, river, banks, abutments, completed piers, foundations, parked truck and excavator absolutely unchanged. Image2 is ONLY the identity/scale reference for the COMPLETE blue/yellow mobile crane; do not transfer its girders or mountains. Add this whole crane entering from the far right on the LOWER soil apron; crane front faces LEFT, only the front half has entered the image, wheels touch ground around native y765. Boom fully retracted in horizontal travel pose and ALL outriggers fully stowed, no deployed feet while travelling. No girders, deck, asphalt span, posts, dowels, new concrete or railings. Do not redraw or resize piers or bases. Single full opaque1672x941 scene, same crop/camera as image1, no people/UI/text/extra panels.",
+  "refs": [
+    "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\art-source\\bridge42b1\\cinema\\key-02-piers.png",
+    "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\art-source\\bridge42b1\\cinema\\key-03-girders-v2.png"
+  ],
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-f2c3fab9-ca83-4600-ab37-6f7b3c80cecc.png"
+}

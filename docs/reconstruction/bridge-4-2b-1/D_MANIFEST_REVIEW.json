@@ -1,0 +1,864 @@
+{
+  "method": "Every complete native scene preserved; lossless conversion verified by exact decoded RGB equality. No optical warps, fades, structural part sprites or interpolated artwork.",
+  "nominalDurationMs": 8940,
+  "frameCount": 45,
+  "geometryReference": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+  "personalApproval": "pending",
+  "frames": [
+    {
+      "id": "frame-000",
+      "path": "assets/bridge42b1/cinema/frame-000-20cb99e041.webp",
+      "sha256": "2b35628c5ae09306ddaa1a1b1e1da89d95906615bfd95c1b0f7f67965ba76eff",
+      "holdMs": 300,
+      "stage": 0,
+      "label": "Terreno",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/terrain-clean.png",
+      "sourceSHA256": "20cb99e0415f662ad719412ff377bbd4b34ffbe097f9d26aa044801d9ad4abc7",
+      "pixelsSHA256": "27a5bd60df28e36ece2c87837bc9baa80a47d84fd6d5e973d38e46c4d2c183e1",
+      "bytes": 2168548,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-001",
+      "path": "assets/bridge42b1/cinema/frame-001-bb969e8734.webp",
+      "sha256": "94bfbf9e3bb61a82bade94586ddcab312b633e68288ed39570661969d8f4b8c7",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-001.png",
+      "sourceSHA256": "bb969e8734cbc03271ce56810e8690e84c6e6f3f3304f4be1328ecd430c63f73",
+      "pixelsSHA256": "9ca15180865d942ae54c9c2427e2e41739bec56f23c7a9a6f8fabfb5c6e9aa34",
+      "bytes": 2235870,
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "rightEdgePadding": 2,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-002",
+      "path": "assets/bridge42b1/cinema/frame-002-a513f7a341.webp",
+      "sha256": "75d57dadffce2960ca1704653515b9e7b15e24c7ff945e8630dd8f8716cdd85a",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-002.png",
+      "sourceSHA256": "a513f7a3415744014300cfb9a4fbfcbcacb8961e5918ae502a47f101294059df",
+      "pixelsSHA256": "37912831f3c265e6eb00e171c1373101ba6d0aa3fbb4bc3995cdf78bce87f6c9",
+      "bytes": 2205772,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-003",
+      "path": "assets/bridge42b1/cinema/frame-003-d3d5a010bc.webp",
+      "sha256": "c5d7a2d3b280e3a19010f774433c7172b69babedbba627dc321ca8aadef36c7c",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-003.png",
+      "sourceSHA256": "d3d5a010bc77d70552e7a52457aa860fe2fa8c0a5693b2eb3820e973d9fa6a26",
+      "pixelsSHA256": "319c3dd84dda9f06b9fc782b3960bcb7ab6137d0693a7ad8a19f714b5de606ce",
+      "bytes": 2221636,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-004",
+      "path": "assets/bridge42b1/cinema/frame-004-c292518790.webp",
+      "sha256": "6ecf1d9108878a0305e5821ce9e59d12614b4a957edfdbce81c66777ff9b28cc",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-004-v2.png",
+      "sourceSHA256": "c292518790ce5fefd19078e544a731548326381087b8c1a977503435b0e25112",
+      "pixelsSHA256": "ba87008efaef3830aefa7d8839278ad785d5d82d17f54e19f2099c4279717266",
+      "bytes": 2254116,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-005",
+      "path": "assets/bridge42b1/cinema/frame-005-fff8a81fd2.webp",
+      "sha256": "7ebf7680b854e98dfff7097a51957f800d04258165334d5ddd4d7da89a265abd",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-005.png",
+      "sourceSHA256": "fff8a81fd2736308d8cfd1e4ab236cc7bb532c753426d3b3811e8cff6f97e1de",
+      "pixelsSHA256": "584dbc5174299953c2e95edb0c68a0659a04d47d4811aa0554eda8d26f46c1e8",
+      "bytes": 2219174,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-006",
+      "path": "assets/bridge42b1/cinema/frame-006-d001ed57c0.webp",
+      "sha256": "1d5b227750d8418b324e53ab05cd8491d72cc052e63e1e954d88aab2b8ab0117",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-01-foundations.png",
+      "sourceSHA256": "d001ed57c0ab218b88f71a36df43c89e62c46d6066959801c6dc5eca964a5be9",
+      "pixelsSHA256": "79ac8da0efb73b203574f93a25857f9d45ac44da83fc3c3b166a23425401c647",
+      "bytes": 2253138,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-007",
+      "path": "assets/bridge42b1/cinema/frame-007-fc0f9f5776.webp",
+      "sha256": "bbc780078635e670a1a2c40040bff37822f449ef30879a209e232bffe8a62885",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-007.png",
+      "sourceSHA256": "fc0f9f57767713a7ce8df5076447be199b1fb5c008a74fd49d42b31c20e02164",
+      "pixelsSHA256": "b31624b504bbfe66c1b6aa5d7d6e51d3d86a3244d8bc9ab7a273b1643b4e0bcd",
+      "bytes": 2203788,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-008",
+      "path": "assets/bridge42b1/cinema/frame-008-bc338e5055.webp",
+      "sha256": "fb83db548fb88e797831612a4504b3e55723337a83575389cc8173974015378c",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-008.png",
+      "sourceSHA256": "bc338e505593104e1acc52e61e0d478c00a11ec3be75802c09ebd33c4263fb31",
+      "pixelsSHA256": "c584997d9ab7af8bae38b6bf38cf555f82f7aa2ca4c4d6492aa7bf4f0000811e",
+      "bytes": 2238502,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-009",
+      "path": "assets/bridge42b1/cinema/frame-009-fcd3157678.webp",
+      "sha256": "68b18784e85e84663c2f3590c4f4412d485e832e1c6d28b72ec82c3036f5bd26",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-009.png",
+      "sourceSHA256": "fcd315767823f89de9c03bc4f66d14258694b678af71383b5f9995ad20c21f46",
+      "pixelsSHA256": "7ac28e67bfcc59ed47dd2a4738af2dad1c657e22d254281e94a74951ca1aaf0e",
+      "bytes": 2230560,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-010",
+      "path": "assets/bridge42b1/cinema/frame-010-2835d4ebbc.webp",
+      "sha256": "a0d10f58a0e6d61c7f1fccb4ff88e1eb0e5a70b80ee5de914eff889496e7b022",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-010.png",
+      "sourceSHA256": "2835d4ebbc60967a9f793ec9a9bfc5439816cc2f42cd5231d9e1c1b31cec5a0c",
+      "pixelsSHA256": "7955a4c98b3063471d58153e1caa5eb95a4cc431ca67951b0d2422d2eb3877bc",
+      "bytes": 2206378,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-011",
+      "path": "assets/bridge42b1/cinema/frame-011-6ba4797f2c.webp",
+      "sha256": "5f6b8cb176572844c866478e40bb039359ead207071c0cf92d45bb6f9833ff23",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-011.png",
+      "sourceSHA256": "6ba4797f2cf6ee6b0fe5ba08a52e9d5e78afabf03184c7a662752d1c09e1c8b4",
+      "pixelsSHA256": "3b375083614451f5d908c3d4c87200658492e41cb3e9279ffbdfa3529cde0e67",
+      "bytes": 2198078,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-012",
+      "path": "assets/bridge42b1/cinema/frame-012-da42d0866e.webp",
+      "sha256": "2a77a4134a38e4ecb10105f32f8a2d1e3cf9500dbcb53690f57c02a93c85f731",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-02-piers.png",
+      "sourceSHA256": "da42d0866e32b87d6b761962a0627080b9d3aa9bb0e74e1ca902f6fca55e34c8",
+      "pixelsSHA256": "9e5a36bbd9c2d8f0be5fcd6f8546c9b2052cf29ef6e247cae7746f1531cee35d",
+      "bytes": 2270086,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-013",
+      "path": "assets/bridge42b1/cinema/frame-013-2ef687df67.webp",
+      "sha256": "0b8132632dea909f50f5128d8b2dd2437f4979852ee139a1860ef45988fad4b0",
+      "holdMs": 260,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-013-v3.png",
+      "sourceSHA256": "2ef687df67f6080dea068a966076d9425ad2ecdbaf8594277cb1908e82723a5f",
+      "pixelsSHA256": "bf6c9dde3bf49faf8eab786c6b2487ae79226d50f3317682a2565999f7ae26bb",
+      "bytes": 2262378,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-014",
+      "path": "assets/bridge42b1/cinema/frame-014-2e343adbb4.webp",
+      "sha256": "26aaf84e4335cbcac211a7b1d6366a1861a0c8e5d1eb345bff3bcc8dd72f8163",
+      "holdMs": 260,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-014-v2.png",
+      "sourceSHA256": "2e343adbb4dc55ee96fbb9480bc3a3691e2598faee9eaa3ae51ba514cea85a68",
+      "pixelsSHA256": "88ba724cdeb47c9e5f1e677c4b24889e5e2c671aef6917e9d8a9e63eead5a3e9",
+      "bytes": 2282288,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-015",
+      "path": "assets/bridge42b1/cinema/frame-015-623819301f.webp",
+      "sha256": "2a15429bac3ddf8527d155ae6ce70fabc133cd3ae6f89fc689bcd249ee91fcd6",
+      "holdMs": 200,
+      "stage": 3,
+      "label": "Preparando la grúa",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/crane-setup-01.png",
+      "sourceSHA256": "623819301fe445e1ae7b4c7c6bcee1afa2586760f59fdc81ccf79e0cd61cf964",
+      "pixelsSHA256": "b6c2ee647141a9d00a4cccaee79830de38ed1d01b4372e0bf11187c5a01677c4",
+      "bytes": 2294108,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-016",
+      "path": "assets/bridge42b1/cinema/frame-016-72e542fb50.webp",
+      "sha256": "2b2000bc55df9019534033a5950ec9cf36045a0327353f19b841fac2410af950",
+      "holdMs": 200,
+      "stage": 3,
+      "label": "Preparando la grúa",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/crane-setup-02.png",
+      "sourceSHA256": "72e542fb500b505cb4b333f8c3f4dca42442d80dcca9916281a5b0cf09a3718b",
+      "pixelsSHA256": "6211188dc38e3b307235e8a5b5924a500720ade133c446a7fa2549c5d5de05e0",
+      "bytes": 2291834,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-017",
+      "path": "assets/bridge42b1/cinema/frame-017-661d8584ec.webp",
+      "sha256": "637120ee2dcd53e8d89ba6f8928bebba234648fa8021ebf4830e13d2f22d7fe2",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-015-v2.png",
+      "sourceSHA256": "661d8584ecd742535169bbf377c2f3f0d656df8aa470c11559d4cfce8bf6f93b",
+      "pixelsSHA256": "445105833e29d4ceb2ef816e528adc2d4a5acf0379c36e8b1a7660ace10b4893",
+      "bytes": 2335234,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-018",
+      "path": "assets/bridge42b1/cinema/frame-018-ad11fa4cd4.webp",
+      "sha256": "2bba29004ef29436e1645ab7f1368847656ee07bad966befa774e86910e104f4",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-016-v2.png",
+      "sourceSHA256": "ad11fa4cd47143c3396a9cbeff05d078bf0f2943c838b96c0037ef6af87dabae",
+      "pixelsSHA256": "d14c130d8179780e4c5bd39194770a6d39ef25ab813ec342ef86773edb38f196",
+      "bytes": 2232804,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-019",
+      "path": "assets/bridge42b1/cinema/frame-019-2320fc5392.webp",
+      "sha256": "63f6e64799b079451b699dc8ce8f16868ac02b209ab33bcc3f29a52ae1620620",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-017-v2.png",
+      "sourceSHA256": "2320fc53925993e4843baf777a0a22369812faadf8dbaa19361bd9715e5e66d9",
+      "pixelsSHA256": "34cce2694b7e8ef66675943070a07f19004765d23fd72ffce7155e7d8b7765cf",
+      "bytes": 2231190,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-020",
+      "path": "assets/bridge42b1/cinema/frame-020-0309ba9fec.webp",
+      "sha256": "c94effbf5550a0118d17621f3dc1d67a32382e11e20e5ab75fe9358f46bb355b",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-018.png",
+      "sourceSHA256": "0309ba9fecb2a3d53653763af096b5ed51fe8962ab4fde1427f41ccd5421d207",
+      "pixelsSHA256": "53575d6b966e070ea6099a969a1597002442ebb7f790900733e108c184685847",
+      "bytes": 2239818,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-021",
+      "path": "assets/bridge42b1/cinema/frame-021-5d10570290.webp",
+      "sha256": "d532222eb84e914dbb11ec910e85a2d9cd27c055b40c3286553539d17afea248",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-019.png",
+      "sourceSHA256": "5d1057029040dc708ab091a3b63c171705971f3823bb2344d0480751daa47572",
+      "pixelsSHA256": "851933b6d061f949fcd076c942fbe6e03f31fcdad682815f5d8c2db9f803a0f6",
+      "bytes": 2251944,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-022",
+      "path": "assets/bridge42b1/cinema/frame-022-625f74d40e.webp",
+      "sha256": "4adb1a8bcefa4e1198d0f1205d5762ed4757a1cef574fb1f6660d8c8ca66f0d1",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-03-girders-v2.png",
+      "sourceSHA256": "625f74d40e5555f21eaa5f99dfc320b89de12541fd594ba358ce354b046ce137",
+      "pixelsSHA256": "cda248830006250ae1bc9d2528d4b9aa0ef21d8f2a4704f6ebcaa05c438a5bfc",
+      "bytes": 2237016,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-023",
+      "path": "assets/bridge42b1/cinema/frame-023-6d3488c7fb.webp",
+      "sha256": "510594c10a5ce9a1d953fa798c814181018a1c6c17f267f68cd4d42f79aeb1ef",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-021.png",
+      "sourceSHA256": "6d3488c7fbaf21a0b8d3fd5fabb090d979c77cccf12a74cfbf14131469dcad27",
+      "pixelsSHA256": "c00bee0fcda05db7f7d7ef0b831a8476e33b799f50b18ad1816dd4beec10e9eb",
+      "bytes": 2230730,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-024",
+      "path": "assets/bridge42b1/cinema/frame-024-95bb33f7c5.webp",
+      "sha256": "84cf21343e1b383371aec18b491694e1fd3e8dd77dd4b49540d6cf6b722e36ba",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-022.png",
+      "sourceSHA256": "95bb33f7c5fe5fa5dcfe7bfea0cb3953686f4c0143b70d12fe14b58476cdd299",
+      "pixelsSHA256": "e357e6989db426fe787d9c0e94529d809a12e39720a9f9f77b1c5e962ee0023c",
+      "bytes": 2253008,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-025",
+      "path": "assets/bridge42b1/cinema/frame-025-674a0ce33a.webp",
+      "sha256": "c38097f44bb855e3320c1d2735be69bdff2d46ea95beb2b2902d9ef3e4b91589",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-023.png",
+      "sourceSHA256": "674a0ce33aa1db54fb86507bcb8e605b6dcb29d363ee0c1275e895843a2ae0f1",
+      "pixelsSHA256": "52f4f918b0899e43780e617cc6a2d56754f23ffb374be416b0f79e840f4ab40c",
+      "bytes": 2281504,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-026",
+      "path": "assets/bridge42b1/cinema/frame-026-e56f9e73d3.webp",
+      "sha256": "9a75825dfaaea55736d9ae6dc09a07e229c5eb95e6a310d7848a0579590874e1",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-024.png",
+      "sourceSHA256": "e56f9e73d38ef5880c3803350c83ad20f327456ffbf095f5c3fb725b869f1b1e",
+      "pixelsSHA256": "ba9c32bb2fc3e5e7e50bb1606c37659cc435533e077c57bc9410a7f561e1be46",
+      "bytes": 2293140,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-027",
+      "path": "assets/bridge42b1/cinema/frame-027-114f21596c.webp",
+      "sha256": "635caa0d809119d6c6cf8441d78f1610734604e88cf2a301b64af513ea314be3",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-025.png",
+      "sourceSHA256": "114f21596c2a4e5254f2132a8f353d4d8004b8afd05f16d0be93572d8f8ba6a1",
+      "pixelsSHA256": "99383ed58beb8b349cad8a94e43b94ab18ef79bc7cc04b5acdd5d1c02a5b438e",
+      "bytes": 2301438,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-028",
+      "path": "assets/bridge42b1/cinema/frame-028-0c9e92a59c.webp",
+      "sha256": "95949b0a95f58ad9c73aed49343428f40f37984a2ea6e77e8e63fe76d6a4cd75",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-04-deck-v2.png",
+      "sourceSHA256": "0c9e92a59c542ce00c8c027454b1dfe39b83820fb3b51ae0f061b0ad351e0fc6",
+      "pixelsSHA256": "8440e14f6d77a4f19de97de8443e300ba0510503bce73feec695c8d1fcea2d33",
+      "bytes": 2204270,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-029",
+      "path": "assets/bridge42b1/cinema/frame-029-76123cb369.webp",
+      "sha256": "dbc83eb4f66a886d68c09a5a6c448a811eca9ddb3d9ca0df65a2089989839563",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-027.png",
+      "sourceSHA256": "76123cb369cf22bfe8e0a755a90c6ad183f95322400858dc7e06553e259a3fc4",
+      "pixelsSHA256": "0148a78bab28c714fbb7e1daaa7fc96e95f58bb7ad9825674972fed46e1afa77",
+      "bytes": 2270342,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-030",
+      "path": "assets/bridge42b1/cinema/frame-030-364c75ade2.webp",
+      "sha256": "b5eec4647b22b0a07fea06f699db1a0fd1d013463d90860b126024a782502f6d",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-028.png",
+      "sourceSHA256": "364c75ade2dfe3332800705a8bc3ad36f1d74d8b77b91f2010fd3f2c8b860a35",
+      "pixelsSHA256": "00c9ee1d736135883669dfd2216e7798d8dff513b7d63f049a2cbafce8d795ef",
+      "bytes": 2257038,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-031",
+      "path": "assets/bridge42b1/cinema/frame-031-e4c8d86a2c.webp",
+      "sha256": "f4183c908c9a3ffacdeac722a84565946ce4c390d33b2440c9eb0dcd82438c25",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-029.png",
+      "sourceSHA256": "e4c8d86a2c083d9817b3ed0d640b5421c93f119964190352aacea11ec102a6ff",
+      "pixelsSHA256": "bb2702cbbb3581cc0cb2a9ffc9fec700a44ac5cecba9aa096161dc0580df878e",
+      "bytes": 2256030,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-032",
+      "path": "assets/bridge42b1/cinema/frame-032-0e9347f0d7.webp",
+      "sha256": "992b8189053185ada5ef30b0cdd1f3c5083dbbe4b0e4b6947f885b0f101fc05e",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-030.png",
+      "sourceSHA256": "0e9347f0d76eefe3525ecb4c5a441dbf4c6b3ba53b097b18a9a29d9ca80eb50a",
+      "pixelsSHA256": "477d038c986af6851b1457aeb4393affc574de17e7eca4733bbe6cba82230e24",
+      "bytes": 2208938,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-033",
+      "path": "assets/bridge42b1/cinema/frame-033-a79e44dff4.webp",
+      "sha256": "f500fb8007b8e846b6cc36e5226238ff1f206b52715016f4863da5f372fa610d",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-05-pavement-v2.png",
+      "sourceSHA256": "a79e44dff4d196b6ae93e81bf21974512943ae4d82316fef3dffb9e025910438",
+      "pixelsSHA256": "71c09583c8de76e084560e32edfc1e9030f47e96ae9818dc8355e402cc03d88e",
+      "bytes": 2231038,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-034",
+      "path": "assets/bridge42b1/cinema/frame-034-c29be60e82.webp",
+      "sha256": "4cb61ad2c3e0a93c829189a62b68d24f94be4c78b957637bcefa48a9e08775ef",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-032.png",
+      "sourceSHA256": "c29be60e82bc0c7bc1523f6f8856742995d6a40463e3578a33a25eeba54c81d5",
+      "pixelsSHA256": "f4bd0914557dafc017f32de66b5fe914515eef4546805a44a32f922e799d3447",
+      "bytes": 2339926,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-035",
+      "path": "assets/bridge42b1/cinema/frame-035-5c3fb8d6ee.webp",
+      "sha256": "f3669aa93ede6bece7520e1130f3975b36145314d2548513f6433bd6592e759a",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-033.png",
+      "sourceSHA256": "5c3fb8d6ee66f074ae5c2427b45f93b2139390d7fcdf4589fd8ce54d2b551744",
+      "pixelsSHA256": "2f98125032eb778e0b11a7ded45a95e3ed9f660325eb5827e40d77daa953835c",
+      "bytes": 2304508,
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "rightEdgePadding": 1,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-036",
+      "path": "assets/bridge42b1/cinema/frame-036-4c8fbd206e.webp",
+      "sha256": "5c6636278231ee61493352e9a99cdb1800cf78e6a70b01e003394d540fce8330",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-034.png",
+      "sourceSHA256": "4c8fbd206e7082f01402021f16529be38b0bfb018f7dfe3358afd282b72601b6",
+      "pixelsSHA256": "e312e29196cc559e0f106f67932e5de3e6f4b622d8ebef072826282f8f739082",
+      "bytes": 2320148,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-037",
+      "path": "assets/bridge42b1/cinema/frame-037-af573d36a1.webp",
+      "sha256": "f7f0208549d7393e2ba5de579af835d0db1f3cab375d002357e56f6e8c710743",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-035.png",
+      "sourceSHA256": "af573d36a19350d6765af362b9d94a2a0a7cf51eefd51d75ea1a18d79b42a07e",
+      "pixelsSHA256": "f25a02d97494aaff0064c4b35349eb2618414b1ec52333e8331a33cdc26f1695",
+      "bytes": 2263336,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-038",
+      "path": "assets/bridge42b1/cinema/frame-038-a876e88a32.webp",
+      "sha256": "c2cbaab9328ecf0d3130b3465e35242ec2a5553a7f4e885d567c90de15ae2f1f",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-036.png",
+      "sourceSHA256": "a876e88a32fd47b12f89d78ee7f494815ceaadcb0596f11b0b5bc89b3d03b73d",
+      "pixelsSHA256": "dfbc22a90d092f9ca537dc8a36cf7a28d07e1c4e40f1e1895fe74b8429668bca",
+      "bytes": 2280626,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-039",
+      "path": "assets/bridge42b1/cinema/frame-039-d12d2e7d16.webp",
+      "sha256": "a3227161f02e66dec1bd7f9d45c463045d5aa75756a552391acf0499bc864372",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/key-06-finishing-v2.png",
+      "sourceSHA256": "d12d2e7d16bdb34c813bdd4711d634c05696f1e29bfcc0e217cda6f6d00f9998",
+      "pixelsSHA256": "813a25843b9d6a09d72060e93387ed3d628bb10ca989e76a812cf1f9488fc89d",
+      "bytes": 2305500,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-040",
+      "path": "assets/bridge42b1/cinema/frame-040-fcb7b78cf2.webp",
+      "sha256": "61c429fde66602219c965a900b34855f48c554c2f8f24b6eccbbf25c757e1e26",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-038.png",
+      "sourceSHA256": "fcb7b78cf2b6bee6de6fedaf092565753ca5c7fccbd147d915ff6ef7b7d9265d",
+      "pixelsSHA256": "653180022c3d2a968fe21b18d613c241eaecab82445fc4b7e24ed34498e47bb9",
+      "bytes": 2285978,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-041",
+      "path": "assets/bridge42b1/cinema/frame-041-e3faa0680c.webp",
+      "sha256": "aa22380f1b38bb5dce24a07208c72904cd33e9a686b09112e0b790d289d1d740",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-039.png",
+      "sourceSHA256": "e3faa0680c0a336ce6d688cba055d2e20090a4f96a1b341bc34d14fdb6955e86",
+      "pixelsSHA256": "1036ab20db603d049231f8e4d83147d53ca2b114bac0fdc8bfa9d73b98fabd1b",
+      "bytes": 2298226,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-042",
+      "path": "assets/bridge42b1/cinema/frame-042-004340a8f7.webp",
+      "sha256": "6e7ad3cdde4560952f0c1fe3b74a992757909c6639cf07d11d2210d399629244",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-040.png",
+      "sourceSHA256": "004340a8f7d3d4d276af8f7b961c52dbc51b4e711605d533e9f2d19366217026",
+      "pixelsSHA256": "5048bc7b8887623e4631a5c124d8044d5feab32f8b528d2ad0cb5477e1f5f11a",
+      "bytes": 2294756,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-043",
+      "path": "assets/bridge42b1/cinema/frame-043-f06dae6fa1.webp",
+      "sha256": "05db32b3a496c75c0e042e39a12db253aaa46b00e2256dd496d7fd7f6534d210",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false,
+      "source": "art-source/bridge42b1/cinema/native-041.png",
+      "sourceSHA256": "f06dae6fa15ff6d22df4580527eb31ac4eba50a5527f9bd6a5de5da097df71f5",
+      "pixelsSHA256": "3c0c856c593bbab78f06c615be528ba17c1ad2c4e1a49666acb26c77e574add5",
+      "bytes": 2306862,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    },
+    {
+      "id": "frame-044",
+      "path": "assets/bridge42b1/cinema/frame-044-1cd12b4f2a.webp",
+      "sha256": "abbfdb175123df96f412db19807149118deb41cfdb3ad69d661dfe9c34706875",
+      "holdMs": 700,
+      "stage": 7,
+      "label": "Puente terminado",
+      "complete": true,
+      "source": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+      "sourceSHA256": "1cd12b4f2a7ba64e891da9d2070cfdfb0f84895acad1a1b1579a8fab0d532afd",
+      "pixelsSHA256": "c20d0b6a7785296df599b8d6a555c4dc83e47e3fa54e536e32ea4633dec8a7a3",
+      "bytes": 2288072,
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "rightEdgePadding": 0,
+      "conversion": "WebP lossless, exact decoded RGB equality after at most 2 right edge columns; source coordinates unchanged"
+    }
+  ]
+}

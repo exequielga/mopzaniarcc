@@ -3,6 +3,9 @@ import raw from './manifest.generated.json?raw';
 import type { Basket, ItemKind } from '../gameplay/types';
 import {allObjects,objectUrl} from '../education/ObjectCatalog';
 import {crewManifest,loadCrew,worksiteUrl} from './Crew';
+import {loadCrewStaging} from './CrewStaging';
+import {loadCinema} from './WholeSceneCinema';
+import {cinemaManifest} from './CinemaAssets';
 interface Clip {page:string;frames:string[];fps:number;repeat:number}
 interface Frame {key:string;page:string;basket?:Basket;visibleBounds:[number,number,number,number]}
 interface Manifest {pages:{key:string;image:string;data:string}[];clips:Record<string,Clip>;frames:Frame[];items:Record<ItemKind,number>;images:Record<string,{path:string}>}
@@ -11,6 +14,8 @@ export const bridgeUrl=(name:string):string=>name==='background'?worksiteUrl():a
 export const itemFrame=(kind:ItemKind):string=>`objects-${String(bridgeManifest.items[kind]).padStart(2,'0')}`;
 export function loadBridge(scene:Phaser.Scene):void{
  loadCrew(scene);
+ loadCrewStaging(scene);
+ loadCinema(scene,cinemaManifest);
  for(const page of bridgeManifest.pages)if(page.key!=='bridge42-worker-walk'&&!scene.textures.exists(page.key))scene.load.atlas(page.key,page.image,page.data);
  for(const [key,image]of Object.entries(bridgeManifest.images))if(!['board','gold','blue'].includes(key)&&!scene.textures.exists('bridge42-'+key))scene.load.image('bridge42-'+key,key==='background'?crewManifest.background.path:image.path);
  if(!scene.cache.audio.exists('bridge42-music'))scene.load.audio('bridge42-music','assets/bridge42b/audio/nano-hoedown.mp3');

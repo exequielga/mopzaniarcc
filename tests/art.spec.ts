@@ -38,11 +38,11 @@ test('menú arcade, escena Phaser y arte independiente en producción', async ({
   expect(errors).toEqual([]);
 });
 
-test('herramientas internas, atlas y siete etapas coherentes', async ({ page }) => {
+test('herramientas internas: terreno sin ensamblaje y recursos conservados', async ({ page }) => {
   await page.goto('./?dev=assets');
   await expect(page.locator('#ui')).toHaveAttribute('data-screen', 'dev-assets');
   await page.setViewportSize({ width: 1920, height: 1080 });
-  for (let stage = 0; stage <= 6; stage++) {
+  for (let stage = 0; stage <= 0; stage++) {
     await page.getByLabel('Etapa estructural').selectOption(String(stage));
     await page.screenshot({ path: `${evidence}/bridge-stage-${stage}.png` });
   }

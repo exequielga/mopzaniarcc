@@ -1,0 +1,75 @@
+{
+  "file": "RCC.Mopzania_Fase_04_2B_1_Reconstruccion.zip",
+  "files": 2725,
+  "bytes": 2281650393,
+  "sha256": "dd3547665d46f49bf282e001a4e658e62136a2a201c0e6c1aaed005465f70b9a",
+  "crc": "all entries passed",
+  "compiledDistributionIncluded": true,
+  "deduplicatedSources": {
+    "public/assets/production/fase3/clap.png": "public/assets/characters/hormigon/source/clap.png",
+    "public/assets/production/fase3/jump.png": "public/assets/characters/hormigon/source/jump.png",
+    "public/assets/production/fase3/review.png": "public/assets/characters/hormigon/source/review.png",
+    "public/assets/production/fase3/stamp.png": "public/assets/characters/hormigon/source/stamp.png",
+    "public/assets/production/fase3/start.png": "public/assets/characters/hormigon/source/start.png",
+    "public/assets/production/fase3/trophy.png": "public/assets/characters/hormigon/source/trophy.png",
+    "public/assets/production/fase3/watch.png": "public/assets/characters/hormigon/source/watch.png",
+    "public/assets/production/fase4/magnet-catch.png": "public/assets/characters/hormigon/source/magnet-catch.png",
+    "public/assets/production/fase4/mission-complete.png": "public/assets/characters/hormigon/source/mission-complete.png",
+    "public/assets/production/fase4/powerup-activate.png": "public/assets/characters/hormigon/source/powerup-activate.png",
+    "public/assets/production/fase4/record-celebration.png": "public/assets/characters/hormigon/source/record-celebration.png",
+    "public/assets/production/fase4/shield-impact.png": "public/assets/characters/hormigon/source/shield-impact.png",
+    "public/assets/production/fase4/star-catch.png": "public/assets/characters/hormigon/source/star-catch.png",
+    "public/assets/production/fase4/super-combo.png": "public/assets/characters/hormigon/source/super-combo.png",
+    "public/assets/production/fase4/tired-idle.png": "public/assets/characters/hormigon/source/tired-idle.png"
+  },
+  "exclusions": [
+    "node_modules",
+    ".git",
+    "test-results",
+    "secrets",
+    "caches",
+    "temporary files"
+  ],
+  "validation": {
+    "extraction": {
+      "archive": "RCC.Mopzania_Fase_04_2B_1_Reconstruccion.zip",
+      "sha256": "dd3547665d46f49bf282e001a4e658e62136a2a201c0e6c1aaed005465f70b9a",
+      "bytes": 2281650393,
+      "files": 2725,
+      "crc": "all entries passed",
+      "allExtractedBytesVerified": true,
+      "target": "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\test-results\\zip-check-b1-dd3547665d46",
+      "executableFiles": 1077,
+      "executableTreeSHA256": "f020d6896e425aa6ea7fcba031f7899488e5039887f756856a4ea0594fd42db9",
+      "allFilesTreeSHA256": "0d8f061f2d114b648e9a5f76ffe6509b989ba2504c65650454a983e74710d306",
+      "version": "0.4.2-b.1",
+      "cinemaFrames": 45,
+      "packagedCinemaHashes": "45 public and 45 compiled frames matched",
+      "status": "Construction-on-win restored; E/new F and personal approval pending"
+    },
+    "cleanRebuild": {
+      "archiveSHA256": "dd3547665d46f49bf282e001a4e658e62136a2a201c0e6c1aaed005465f70b9a",
+      "cleanInstall": "npm ci --offline --no-audit --fund=false: 39 packages installed",
+      "unit": "67/67 in 12 files",
+      "build": "passed",
+      "compiledFiles": 295,
+      "differences": [],
+      "extra": [],
+      "compiledBytes": 204907208
+    },
+    "cleanBrowser": {
+      "method": "Clean extracted distribution served beneath a relative prefix. Normal public menu/manual instructions; ordinary controls, five-second real pause, actual 60-second round, complete bridge construction, retry and menu return. QA observes state only.",
+      "responseCount": 433,
+      "errors": [],
+      "elapsed": 60000,
+      "score": 6200,
+      "bridgeComplete": true,
+      "displayedFrames": 45,
+      "retryScore": 0,
+      "pauseDelta": 0
+    },
+    "regression": "5/5 selected browser tests passed; full previous suite not rerun",
+    "unit": "67/67 both active project and clean extraction",
+    "evidencePolicy": "This external checksum/validation report is deliberately excluded from its own ZIP."
+  }
+}

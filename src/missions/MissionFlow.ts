@@ -3,7 +3,7 @@ import { CATEGORIES } from '../gameplay/types';
 import type { Category } from '../gameplay/types';
 import type { MissionConfig } from './MissionSystem';
 
-export type MissionState='MENU'|'MISSION_INTRO'|'COUNTDOWN'|'PLAYING'|'PAUSED'|'ROUND_FINISHED'|'REQUIREMENT_VALIDATION'|'REGISTRATION_APPROVED'|'SIMULATED_AWARD'|'CONSTRUCTION'|'VICTORY'|'INCOMPLETE_RESULT'|'RESULTS';
+export type MissionState='MENU'|'MISSION_INTRO'|'COUNTDOWN'|'PLAYING'|'PAUSED'|'ROUND_FINISHED'|'REQUIREMENT_VALIDATION'|'REGISTRATION_APPROVED'|'SIMULATED_AWARD'|'CONSTRUCTION_UNAVAILABLE'|'CONSTRUCTION'|'VICTORY'|'INCOMPLETE_RESULT'|'RESULTS';
 export interface RoundResult {
   readonly missionId:string; readonly score:number; readonly maxCombo:number; readonly catches:number; readonly mistakes:number;
   readonly requirements:Readonly<Record<Category,number>>; readonly targets:Readonly<Record<Category,number>>;
@@ -17,7 +17,7 @@ export function freezeResult(score:ScoreSystem,mission:MissionConfig,durationMs:
 const NEXT:Record<MissionState,readonly MissionState[]>={
   MENU:['MISSION_INTRO'],MISSION_INTRO:['COUNTDOWN','PAUSED'],COUNTDOWN:['PLAYING','PAUSED'],PLAYING:['PAUSED','ROUND_FINISHED'],PAUSED:['MISSION_INTRO','COUNTDOWN','PLAYING'],
   ROUND_FINISHED:['REQUIREMENT_VALIDATION','INCOMPLETE_RESULT'],REQUIREMENT_VALIDATION:['REGISTRATION_APPROVED'],REGISTRATION_APPROVED:['SIMULATED_AWARD'],
-  SIMULATED_AWARD:['CONSTRUCTION'],CONSTRUCTION:['VICTORY'],VICTORY:['RESULTS'],INCOMPLETE_RESULT:['RESULTS'],RESULTS:[],
+  SIMULATED_AWARD:['CONSTRUCTION','CONSTRUCTION_UNAVAILABLE'],CONSTRUCTION_UNAVAILABLE:['RESULTS'],CONSTRUCTION:['VICTORY'],VICTORY:['RESULTS'],INCOMPLETE_RESULT:['RESULTS'],RESULTS:[],
 };
 /** This is the only authority allowed to advance the institutional/construction flow. */
 export class MissionFlow {
@@ -25,7 +25,7 @@ export class MissionFlow {
   private cancelled=false; private builds=0;
   advance(next:MissionState):boolean{
     if(this.cancelled||!NEXT[this.state].includes(next))return false;
-    if(['REQUIREMENT_VALIDATION','REGISTRATION_APPROVED','SIMULATED_AWARD','CONSTRUCTION','VICTORY'].includes(next)&&!this.result?.complete)return false;
+    if(['REQUIREMENT_VALIDATION','REGISTRATION_APPROVED','SIMULATED_AWARD','CONSTRUCTION_UNAVAILABLE','CONSTRUCTION','VICTORY'].includes(next)&&!this.result?.complete)return false;
     if(next==='INCOMPLETE_RESULT'&&this.result?.complete)return false;
     if(next==='CONSTRUCTION'&&this.builds++>0)return false;
     this.state=next;this.history.push(next);return true;

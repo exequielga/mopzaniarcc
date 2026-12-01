@@ -1,5 +1,5 @@
 import Phaser from 'phaser';
-import {BridgeView} from '../world/BridgeView';
+import {UnbuiltBridgeView} from './UnbuiltBridgeView';
 import type {MissionWorld} from '../world/MissionWorld';
 import {preferences} from '../settings';
 import {registerBridge} from './assets';
@@ -7,7 +7,7 @@ import {HERO_GEOMETRY} from './HeroGeometry';
 import {sampleWorkerC} from './Crew';
 
 export class BridgeWorld42 implements MissionWorld {
- readonly view:BridgeView;
+ readonly view:UnbuiltBridgeView;
  readonly shadow:Phaser.GameObjects.Image;
  private elapsed=0;private destroyed=false;
  private readonly truck:Phaser.GameObjects.Sprite;
@@ -15,15 +15,10 @@ export class BridgeWorld42 implements MissionWorld {
  private readonly walker:Phaser.GameObjects.Sprite;
  private readonly walkerShadow:Phaser.GameObjects.Image;
  private readonly ambient:Phaser.GameObjects.Sprite[]=[];
- private readonly reflection:Phaser.GameObjects.Graphics;
- private readonly mask:Phaser.Display.Masks.GeometryMask;
  constructor(private readonly scene:Phaser.Scene){
   registerBridge(scene);
   scene.add.image(960,540,'bridge42-background').setDisplaySize(1920,1080).setDepth(0).setName('bridge42-landscape');
-  this.view=new BridgeView(scene,810,760,700);
-  this.reflection=scene.make.graphics({x:0,y:0}).fillStyle(0xffffff).fillPoints([{x:300,y:650},{x:490,y:555},{x:1120,y:540},{x:1160,y:660},{x:700,y:780},{x:0,y:840},{x:0,y:730}],true);
-  this.mask=this.reflection.createGeometryMask();
-  for(const p of this.view.components){p.reflection.y=1300-p.image.y;p.reflection.setMask(this.mask);}
+  this.view=new UnbuiltBridgeView();
   const entity=(x:number,y:number,page:string,frame:string,width:number,depth:number,baseline?:number):Phaser.GameObjects.Sprite=>{
    const s=scene.add.sprite(x,y,page,frame).setDepth(depth);s.setOrigin(.5,baseline===undefined?1:baseline/s.height);s.setScale(width/s.width);return s;
   };
@@ -51,6 +46,6 @@ export class BridgeWorld42 implements MissionWorld {
   this.scene.registry.set('ambient-time',this.elapsed);
  }
  construction(time:number):void{this.view.construct(time);}
- diagnostics():{environment:string;layers:number;components:number;worksite:{truckParked:boolean;truckX:number;truckY:number;workerC:ReturnType<typeof sampleWorkerC>;machineGroundY:number}}{return{environment:'bridge',layers:8,components:this.view.components.length,worksite:{truckParked:true,truckX:this.truck.x,truckY:this.truck.y,workerC:sampleWorkerC(this.elapsed,preferences.reducedMotion),machineGroundY:this.excavator.y}};}
- destroy():void{if(this.destroyed)return;this.destroyed=true;this.scene.events.off(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);for(const p of this.view.components)p.reflection.clearMask();this.mask.destroy();this.reflection.destroy();}
+ diagnostics():{environment:string;layers:number;components:number;cinema:{status:string;complete:boolean;trafficEnabled:boolean;assembledBridgeParts:number};worksite:{truckParked:boolean;truckX:number;truckY:number;workerC:ReturnType<typeof sampleWorkerC>;machineGroundY:number}}{return{environment:'bridge',layers:8,components:0,cinema:{status:this.view.availability,complete:false,trafficEnabled:false,assembledBridgeParts:0},worksite:{truckParked:true,truckX:this.truck.x,truckY:this.truck.y,workerC:sampleWorkerC(this.elapsed,preferences.reducedMotion),machineGroundY:this.excavator.y}};}
+ destroy():void{if(this.destroyed)return;this.destroyed=true;this.scene.events.off(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);}
 }

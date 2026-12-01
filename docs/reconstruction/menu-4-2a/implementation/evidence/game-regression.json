@@ -6,7 +6,7 @@
     },
     "missionId": "MISSION_BRIDGE",
     "difficulty": "constructor",
-    "fallElapsed": 500.5,
+    "fallElapsed": 433.39999997615814,
     "power": null,
     "powerUpsUsed": [],
     "protectedHits": 0,
@@ -14,11 +14,30 @@
     "world": {
       "environment": "bridge",
       "layers": 8,
-      "components": 27
+      "components": 0,
+      "cinema": {
+        "status": "pending",
+        "complete": false,
+        "trafficEnabled": false,
+        "assembledBridgeParts": 0
+      },
+      "worksite": {
+        "truckParked": true,
+        "truckX": 1560,
+        "truckY": 545,
+        "workerC": {
+          "x": 1224,
+          "y": 816,
+          "clip": "turn",
+          "frame": "crew-c-turn-03",
+          "page": "crew-c-turn"
+        },
+        "machineGroundY": 730
+      }
     },
-    "textureCount": 91,
-    "estimatedTextureBytes": 385347956,
-    "sceneObjects": 112,
+    "textureCount": 95,
+    "estimatedTextureBytes": 403063532,
+    "sceneObjects": 60,
     "activeObjects": 0,
     "state": "playing",
     "missionState": "PLAYING",
@@ -30,411 +49,10 @@
     ],
     "constructionCount": 0,
     "constructionElapsed": 0,
-    "components": [
-      {
-        "id": "foundation-0",
-        "stage": 1,
-        "at": 650,
-        "x": 481.875,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-1",
-        "stage": 1,
-        "at": 860,
-        "x": 700.625,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-2",
-        "stage": 1,
-        "at": 1070,
-        "x": 919.375,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-3",
-        "stage": 1,
-        "at": 1280,
-        "x": 1138.125,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-0",
-        "stage": 2,
-        "at": 1700,
-        "x": 481.875,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-1",
-        "stage": 2,
-        "at": 1940,
-        "x": 700.625,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-2",
-        "stage": 2,
-        "at": 2180,
-        "x": 919.375,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-3",
-        "stage": 2,
-        "at": 2420,
-        "x": 1138.125,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-0",
-        "stage": 3,
-        "at": 3000,
-        "x": 591.25,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-0",
-          "pier-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-1",
-        "stage": 3,
-        "at": 3310,
-        "x": 810,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-1",
-          "pier-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-2",
-        "stage": 3,
-        "at": 3620,
-        "x": 1028.75,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-2",
-          "pier-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-0",
-        "stage": 4,
-        "at": 4300,
-        "x": 591.25,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-1",
-        "stage": 4,
-        "at": 4560,
-        "x": 810,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-2",
-        "stage": 4,
-        "at": 4820,
-        "x": 1028.75,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-0",
-        "stage": 5,
-        "at": 5400,
-        "x": 591.25,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-1",
-        "stage": 5,
-        "at": 5540,
-        "x": 810,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-2",
-        "stage": 5,
-        "at": 5680,
-        "x": 1028.75,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-0",
-        "stage": 5,
-        "at": 5930,
-        "x": 591.25,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-1",
-        "stage": 5,
-        "at": 6100,
-        "x": 810,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-2",
-        "stage": 5,
-        "at": 6270,
-        "x": 1028.75,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-left",
-        "stage": 2,
-        "at": 2700,
-        "x": 460,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-right",
-        "stage": 2,
-        "at": 2860,
-        "x": 1160,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "road-sign",
-        "stage": 6,
-        "at": 6700,
-        "x": 1170.9375,
-        "y": 540.1688397353477,
-        "width": 35,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-0",
-        "stage": 5,
-        "at": 6400,
-        "x": 44.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-1",
-        "stage": 5,
-        "at": 6460,
-        "x": 263.125,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-2",
-        "stage": 5,
-        "at": 6520,
-        "x": 372.5,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-3",
-        "stage": 5,
-        "at": 6580,
-        "x": 1269.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      }
-    ],
+    "components": [],
     "seed": 42,
-    "elapsed": 500.5,
-    "remaining": 59499.5,
+    "elapsed": 433.39999997615814,
+    "remaining": 59566.60000002384,
     "x": 960,
     "velocity": 0,
     "score": 0,
@@ -462,7 +80,7 @@
     "poolSize": 28,
     "listeners": 1,
     "bridgeStage": 0,
-    "fps": 56.11187267303467,
+    "fps": 55.41035842895508,
     "player": {
       "x": 960,
       "y": 1043.75,
@@ -535,7 +153,7 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "environment-05"
+          "frame": "environment-04"
         },
         {
           "path": "2",
@@ -549,7 +167,7 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "environment-05"
+          "frame": "environment-04"
         },
         {
           "path": "3",
@@ -563,7 +181,7 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "environment-05"
+          "frame": "environment-04"
         },
         {
           "path": "4",
@@ -577,797 +195,55 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "environment-05"
+          "frame": "environment-04"
         },
         {
           "path": "5",
-          "type": "Image",
-          "x": 481.875,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "6",
-          "type": "Image",
-          "x": 700.625,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "7",
-          "type": "Image",
-          "x": 919.375,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "8",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "9",
-          "type": "Image",
-          "x": 481.875,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "10",
-          "type": "Image",
-          "x": 700.625,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "11",
-          "type": "Image",
-          "x": 919.375,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "12",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "13",
-          "type": "Image",
-          "x": 591.25,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "14",
-          "type": "Image",
-          "x": 810,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "15",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "16",
-          "type": "Image",
-          "x": 591.25,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "17",
-          "type": "Image",
-          "x": 810,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "18",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "19",
-          "type": "Image",
-          "x": 591.25,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "20",
-          "type": "Image",
-          "x": 810,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "21",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "22",
-          "type": "Image",
-          "x": 591.25,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "23",
-          "type": "Image",
-          "x": 810,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "24",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "25",
-          "type": "Image",
-          "x": 460,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "26",
-          "type": "Image",
-          "x": 1160,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "27",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 759.8311602646523,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "sign"
-        },
-        {
-          "path": "28",
-          "type": "Image",
-          "x": 44.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "29",
-          "type": "Image",
-          "x": 263.125,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "30",
-          "type": "Image",
-          "x": 372.5,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "31",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "32",
-          "type": "Image",
-          "x": 481.875,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "33",
-          "type": "Image",
-          "x": 700.625,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "34",
-          "type": "Image",
-          "x": 919.375,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "35",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "36",
-          "type": "Image",
-          "x": 481.875,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "37",
-          "type": "Image",
-          "x": 700.625,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "38",
-          "type": "Image",
-          "x": 919.375,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "39",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "40",
-          "type": "Image",
-          "x": 591.25,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "41",
-          "type": "Image",
-          "x": 810,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "42",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "43",
-          "type": "Image",
-          "x": 591.25,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "44",
-          "type": "Image",
-          "x": 810,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "45",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "46",
-          "type": "Image",
-          "x": 591.25,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "47",
-          "type": "Image",
-          "x": 810,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "48",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "49",
-          "type": "Image",
-          "x": 591.25,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "50",
-          "type": "Image",
-          "x": 810,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "51",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "52",
-          "type": "Image",
-          "x": 460,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "53",
-          "type": "Image",
-          "x": 1160,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "54",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 540.1688397353477,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "sign"
-        },
-        {
-          "path": "55",
-          "type": "Image",
-          "x": 44.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "56",
-          "type": "Image",
-          "x": 263.125,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "57",
-          "type": "Image",
-          "x": 372.5,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "58",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "59",
           "type": "Sprite",
-          "x": 1559.295182200503,
-          "y": 550,
+          "x": 1560,
+          "y": 545,
           "scaleX": 0.478515625,
           "scaleY": 0.478515625,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "truck-01"
+          "originY": 0.9375,
+          "frame": "truck-00"
         },
         {
-          "path": "60",
+          "path": "6",
+          "type": "Image",
+          "x": 1750,
+          "y": 732,
+          "scaleX": 0.6119791666666666,
+          "scaleY": 0.11627604166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "7",
           "type": "Sprite",
           "x": 1675,
-          "y": 710,
+          "y": 730,
           "scaleX": 0.673828125,
           "scaleY": 0.673828125,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "excavator-11"
+          "originY": 0.95703125,
+          "frame": "excavator-00"
         },
         {
-          "path": "61",
+          "path": "8",
           "type": "Image",
           "x": 1300,
-          "y": 771,
+          "y": 780,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -1378,10 +254,10 @@
           "frame": "environment-11"
         },
         {
-          "path": "62",
+          "path": "9",
           "type": "Image",
           "x": 1395,
-          "y": 778,
+          "y": 787,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -1392,7 +268,21 @@
           "frame": "environment-11"
         },
         {
-          "path": "63",
+          "path": "10",
+          "type": "Image",
+          "x": 1224,
+          "y": 816,
+          "scaleX": 0.22135416666666666,
+          "scaleY": 0.04205729166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "11",
           "type": "Sprite",
           "x": 1300,
           "y": 780,
@@ -1402,11 +292,11 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "workers-00"
+          "originY": 0.9505208333333334,
+          "frame": "workers-05"
         },
         {
-          "path": "64",
+          "path": "12",
           "type": "Sprite",
           "x": 1395,
           "y": 787,
@@ -1416,25 +306,25 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "workers-10"
+          "originY": 0.9505208333333334,
+          "frame": "workers-09"
         },
         {
-          "path": "65",
+          "path": "13",
           "type": "Sprite",
-          "x": 1172.3983333354904,
-          "y": 783,
+          "x": 1224,
+          "y": 816,
           "scaleX": 0.4296875,
           "scaleY": 0.4296875,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "worker-walk-06"
+          "originY": 0.9505208333333334,
+          "frame": "crew-c-turn-03"
         },
         {
-          "path": "66",
+          "path": "14",
           "type": "Image",
           "x": 960,
           "y": 1020,
@@ -1448,7 +338,7 @@
           "frame": "environment-11"
         },
         {
-          "path": "67",
+          "path": "15",
           "type": "Sprite",
           "x": 960,
           "y": 1043.75,
@@ -1462,7 +352,7 @@
           "frame": "hero-idle-05"
         },
         {
-          "path": "68",
+          "path": "16",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -1474,11 +364,11 @@
           "frame": "objects-15"
         },
         {
-          "path": "68.particles",
+          "path": "16.particles",
           "particles": []
         },
         {
-          "path": "69",
+          "path": "17",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -1490,11 +380,11 @@
           "frame": "dust-0"
         },
         {
-          "path": "69.particles",
+          "path": "17.particles",
           "particles": []
         },
         {
-          "path": "70",
+          "path": "18",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1508,7 +398,7 @@
           "frame": "estrella"
         },
         {
-          "path": "71",
+          "path": "19",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1522,7 +412,7 @@
           "frame": "estrella"
         },
         {
-          "path": "72",
+          "path": "20",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1536,7 +426,7 @@
           "frame": "estrella"
         },
         {
-          "path": "73",
+          "path": "21",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1550,7 +440,7 @@
           "frame": "estrella"
         },
         {
-          "path": "74",
+          "path": "22",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1564,7 +454,7 @@
           "frame": "estrella"
         },
         {
-          "path": "75",
+          "path": "23",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1578,7 +468,7 @@
           "frame": "estrella"
         },
         {
-          "path": "76",
+          "path": "24",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1592,7 +482,7 @@
           "frame": "estrella"
         },
         {
-          "path": "77",
+          "path": "25",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1606,7 +496,7 @@
           "frame": "estrella"
         },
         {
-          "path": "78",
+          "path": "26",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1620,7 +510,7 @@
           "frame": "estrella"
         },
         {
-          "path": "79",
+          "path": "27",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1634,7 +524,7 @@
           "frame": "estrella"
         },
         {
-          "path": "80",
+          "path": "28",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1648,7 +538,7 @@
           "frame": "estrella"
         },
         {
-          "path": "81",
+          "path": "29",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1662,7 +552,7 @@
           "frame": "estrella"
         },
         {
-          "path": "82",
+          "path": "30",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1676,7 +566,7 @@
           "frame": "estrella"
         },
         {
-          "path": "83",
+          "path": "31",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1690,7 +580,7 @@
           "frame": "estrella"
         },
         {
-          "path": "84",
+          "path": "32",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1704,7 +594,7 @@
           "frame": "estrella"
         },
         {
-          "path": "85",
+          "path": "33",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1718,7 +608,7 @@
           "frame": "estrella"
         },
         {
-          "path": "86",
+          "path": "34",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1732,7 +622,7 @@
           "frame": "estrella"
         },
         {
-          "path": "87",
+          "path": "35",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1746,7 +636,7 @@
           "frame": "estrella"
         },
         {
-          "path": "88",
+          "path": "36",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1760,7 +650,7 @@
           "frame": "estrella"
         },
         {
-          "path": "89",
+          "path": "37",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1774,7 +664,7 @@
           "frame": "estrella"
         },
         {
-          "path": "90",
+          "path": "38",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1788,7 +678,7 @@
           "frame": "estrella"
         },
         {
-          "path": "91",
+          "path": "39",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1802,7 +692,7 @@
           "frame": "estrella"
         },
         {
-          "path": "92",
+          "path": "40",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1816,7 +706,7 @@
           "frame": "estrella"
         },
         {
-          "path": "93",
+          "path": "41",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1830,7 +720,7 @@
           "frame": "estrella"
         },
         {
-          "path": "94",
+          "path": "42",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1844,7 +734,7 @@
           "frame": "estrella"
         },
         {
-          "path": "95",
+          "path": "43",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1858,7 +748,7 @@
           "frame": "estrella"
         },
         {
-          "path": "96",
+          "path": "44",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1872,7 +762,7 @@
           "frame": "estrella"
         },
         {
-          "path": "97",
+          "path": "45",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1886,7 +776,7 @@
           "frame": "estrella"
         },
         {
-          "path": "98",
+          "path": "46",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -1900,7 +790,7 @@
           "frame": "objects-14"
         },
         {
-          "path": "99",
+          "path": "47",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -1912,11 +802,11 @@
           "frame": "objects-14"
         },
         {
-          "path": "99.particles",
+          "path": "47.particles",
           "particles": []
         },
         {
-          "path": "100",
+          "path": "48",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -1930,7 +820,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "101",
+          "path": "49",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -1944,7 +834,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "102",
+          "path": "50",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -1958,7 +848,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "103",
+          "path": "51",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -1972,7 +862,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "104",
+          "path": "52",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -1986,7 +876,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "105",
+          "path": "53",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2000,7 +890,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "106",
+          "path": "54",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2014,7 +904,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "107",
+          "path": "55",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2028,7 +918,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "108",
+          "path": "56",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2042,7 +932,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "109",
+          "path": "57",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2056,7 +946,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "110",
+          "path": "58",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2070,7 +960,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "111",
+          "path": "59",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -2084,7 +974,7 @@
           "frame": "__BASE"
         }
       ],
-      "sceneTime": 10573,
+      "sceneTime": 9594.9,
       "tweens": []
     },
     "audio": {
@@ -2107,19 +997,19 @@
     "timing": {
       "intro": 0,
       "countdown": 0,
-      "lastNow": 10573.5,
-      "now": 10581.5,
+      "lastNow": 9595.299999952316,
+      "now": 9604,
       "phaseElapsed": 0
     }
   },
   "moved": {
     "shadow": {
-      "x": 1346.556367923091,
+      "x": 1347.5724480318295,
       "y": 1020
     },
     "missionId": "MISSION_BRIDGE",
     "difficulty": "constructor",
-    "fallElapsed": 950.2999999523163,
+    "fallElapsed": 884.1000000238419,
     "power": null,
     "powerUpsUsed": [],
     "protectedHits": 0,
@@ -2127,11 +1017,30 @@
     "world": {
       "environment": "bridge",
       "layers": 8,
-      "components": 27
+      "components": 0,
+      "cinema": {
+        "status": "pending",
+        "complete": false,
+        "trafficEnabled": false,
+        "assembledBridgeParts": 0
+      },
+      "worksite": {
+        "truckParked": true,
+        "truckX": 1560,
+        "truckY": 545,
+        "workerC": {
+          "x": 1224,
+          "y": 816,
+          "clip": "turn",
+          "frame": "crew-c-turn-05",
+          "page": "crew-c-turn"
+        },
+        "machineGroundY": 730
+      }
     },
-    "textureCount": 91,
-    "estimatedTextureBytes": 385347956,
-    "sceneObjects": 112,
+    "textureCount": 95,
+    "estimatedTextureBytes": 403063532,
+    "sceneObjects": 60,
     "activeObjects": 0,
     "state": "playing",
     "missionState": "PLAYING",
@@ -2143,412 +1052,11 @@
     ],
     "constructionCount": 0,
     "constructionElapsed": 0,
-    "components": [
-      {
-        "id": "foundation-0",
-        "stage": 1,
-        "at": 650,
-        "x": 481.875,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-1",
-        "stage": 1,
-        "at": 860,
-        "x": 700.625,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-2",
-        "stage": 1,
-        "at": 1070,
-        "x": 919.375,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-3",
-        "stage": 1,
-        "at": 1280,
-        "x": 1138.125,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-0",
-        "stage": 2,
-        "at": 1700,
-        "x": 481.875,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-1",
-        "stage": 2,
-        "at": 1940,
-        "x": 700.625,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-2",
-        "stage": 2,
-        "at": 2180,
-        "x": 919.375,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-3",
-        "stage": 2,
-        "at": 2420,
-        "x": 1138.125,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-0",
-        "stage": 3,
-        "at": 3000,
-        "x": 591.25,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-0",
-          "pier-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-1",
-        "stage": 3,
-        "at": 3310,
-        "x": 810,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-1",
-          "pier-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-2",
-        "stage": 3,
-        "at": 3620,
-        "x": 1028.75,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-2",
-          "pier-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-0",
-        "stage": 4,
-        "at": 4300,
-        "x": 591.25,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-1",
-        "stage": 4,
-        "at": 4560,
-        "x": 810,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-2",
-        "stage": 4,
-        "at": 4820,
-        "x": 1028.75,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-0",
-        "stage": 5,
-        "at": 5400,
-        "x": 591.25,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-1",
-        "stage": 5,
-        "at": 5540,
-        "x": 810,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-2",
-        "stage": 5,
-        "at": 5680,
-        "x": 1028.75,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-0",
-        "stage": 5,
-        "at": 5930,
-        "x": 591.25,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-1",
-        "stage": 5,
-        "at": 6100,
-        "x": 810,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-2",
-        "stage": 5,
-        "at": 6270,
-        "x": 1028.75,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-left",
-        "stage": 2,
-        "at": 2700,
-        "x": 460,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-right",
-        "stage": 2,
-        "at": 2860,
-        "x": 1160,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "road-sign",
-        "stage": 6,
-        "at": 6700,
-        "x": 1170.9375,
-        "y": 540.1688397353477,
-        "width": 35,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-0",
-        "stage": 5,
-        "at": 6400,
-        "x": 44.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-1",
-        "stage": 5,
-        "at": 6460,
-        "x": 263.125,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-2",
-        "stage": 5,
-        "at": 6520,
-        "x": 372.5,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-3",
-        "stage": 5,
-        "at": 6580,
-        "x": 1269.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      }
-    ],
+    "components": [],
     "seed": 42,
-    "elapsed": 950.2999999523163,
-    "remaining": 59049.700000047684,
-    "x": 1346.556367923091,
+    "elapsed": 884.1000000238419,
+    "remaining": 59115.89999997616,
+    "x": 1347.5724480318295,
     "velocity": 1120,
     "score": 0,
     "maxCombo": 0,
@@ -2562,12 +1070,12 @@
     },
     "complete": false,
     "animation": "run",
-    "frame": "hero-run-right-07",
+    "frame": "hero-run-right-08",
     "basket": {
-      "x": 1357.806367923091,
-      "y": 905,
-      "width": 82.5,
-      "height": 17.5
+      "x": 1365.0724480318295,
+      "y": 905.625,
+      "width": 72.5,
+      "height": 16.25
     },
     "collected": 0,
     "collections": [],
@@ -2575,9 +1083,9 @@
     "poolSize": 28,
     "listeners": 1,
     "bridgeStage": 0,
-    "fps": 56.11187267303467,
+    "fps": 55.41035842895508,
     "player": {
-      "x": 1346.556367923091,
+      "x": 1347.5724480318295,
       "y": 1043.75,
       "scaleX": 1.25,
       "scaleY": 1.25,
@@ -2588,18 +1096,18 @@
       "displayHeight": 480,
       "frameWidth": 384,
       "frameHeight": 384,
-      "frame": "hero-run-right-07",
+      "frame": "hero-run-right-08",
       "animation": "run",
       "clip": "run-right",
       "starts": 7,
       "basket": {
-        "x": 1357.806367923091,
-        "y": 905,
-        "width": 82.5,
-        "height": 17.5
+        "x": 1365.0724480318295,
+        "y": 905.625,
+        "width": 72.5,
+        "height": 16.25
       },
       "visibleBounds": [
-        120,
+        114,
         115,
         249,
         366
@@ -2694,793 +1202,51 @@
         },
         {
           "path": "5",
-          "type": "Image",
-          "x": 481.875,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "6",
-          "type": "Image",
-          "x": 700.625,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "7",
-          "type": "Image",
-          "x": 919.375,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "8",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "9",
-          "type": "Image",
-          "x": 481.875,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "10",
-          "type": "Image",
-          "x": 700.625,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "11",
-          "type": "Image",
-          "x": 919.375,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "12",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "13",
-          "type": "Image",
-          "x": 591.25,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "14",
-          "type": "Image",
-          "x": 810,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "15",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "16",
-          "type": "Image",
-          "x": 591.25,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "17",
-          "type": "Image",
-          "x": 810,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "18",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "19",
-          "type": "Image",
-          "x": 591.25,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "20",
-          "type": "Image",
-          "x": 810,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "21",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "22",
-          "type": "Image",
-          "x": 591.25,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "23",
-          "type": "Image",
-          "x": 810,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "24",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "25",
-          "type": "Image",
-          "x": 460,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "26",
-          "type": "Image",
-          "x": 1160,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "27",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 759.8311602646523,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "sign"
-        },
-        {
-          "path": "28",
-          "type": "Image",
-          "x": 44.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "29",
-          "type": "Image",
-          "x": 263.125,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "30",
-          "type": "Image",
-          "x": 372.5,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "31",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "32",
-          "type": "Image",
-          "x": 481.875,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "33",
-          "type": "Image",
-          "x": 700.625,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "34",
-          "type": "Image",
-          "x": 919.375,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "35",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "36",
-          "type": "Image",
-          "x": 481.875,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "37",
-          "type": "Image",
-          "x": 700.625,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "38",
-          "type": "Image",
-          "x": 919.375,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "39",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "40",
-          "type": "Image",
-          "x": 591.25,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "41",
-          "type": "Image",
-          "x": 810,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "42",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "43",
-          "type": "Image",
-          "x": 591.25,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "44",
-          "type": "Image",
-          "x": 810,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "45",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "46",
-          "type": "Image",
-          "x": 591.25,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "47",
-          "type": "Image",
-          "x": 810,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "48",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "49",
-          "type": "Image",
-          "x": 591.25,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "50",
-          "type": "Image",
-          "x": 810,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "51",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "52",
-          "type": "Image",
-          "x": 460,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "53",
-          "type": "Image",
-          "x": 1160,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "54",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 540.1688397353477,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "sign"
-        },
-        {
-          "path": "55",
-          "type": "Image",
-          "x": 44.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "56",
-          "type": "Image",
-          "x": 263.125,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "57",
-          "type": "Image",
-          "x": 372.5,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "58",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "59",
           "type": "Sprite",
-          "x": 1560.9704393923116,
-          "y": 550,
+          "x": 1560,
+          "y": 545,
           "scaleX": 0.478515625,
           "scaleY": 0.478515625,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9375,
           "frame": "truck-00"
         },
         {
-          "path": "60",
+          "path": "6",
+          "type": "Image",
+          "x": 1750,
+          "y": 732,
+          "scaleX": 0.6119791666666666,
+          "scaleY": 0.11627604166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "7",
           "type": "Sprite",
           "x": 1675,
-          "y": 710,
+          "y": 730,
           "scaleX": 0.673828125,
           "scaleY": 0.673828125,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "excavator-11"
+          "originY": 0.95703125,
+          "frame": "excavator-00"
         },
         {
-          "path": "61",
+          "path": "8",
           "type": "Image",
           "x": 1300,
-          "y": 771,
+          "y": 780,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -3491,10 +1257,10 @@
           "frame": "environment-11"
         },
         {
-          "path": "62",
+          "path": "9",
           "type": "Image",
           "x": 1395,
-          "y": 778,
+          "y": 787,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -3505,7 +1271,21 @@
           "frame": "environment-11"
         },
         {
-          "path": "63",
+          "path": "10",
+          "type": "Image",
+          "x": 1224,
+          "y": 816,
+          "scaleX": 0.22135416666666666,
+          "scaleY": 0.04205729166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "11",
           "type": "Sprite",
           "x": 1300,
           "y": 780,
@@ -3515,11 +1295,11 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9505208333333334,
           "frame": "workers-01"
         },
         {
-          "path": "64",
+          "path": "12",
           "type": "Sprite",
           "x": 1395,
           "y": 787,
@@ -3529,27 +1309,27 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "workers-11"
+          "originY": 0.9505208333333334,
+          "frame": "workers-10"
         },
         {
-          "path": "65",
+          "path": "13",
           "type": "Sprite",
-          "x": 1192.7464285714286,
-          "y": 783,
+          "x": 1224,
+          "y": 816,
           "scaleX": 0.4296875,
           "scaleY": 0.4296875,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "worker-walk-09"
+          "originY": 0.9505208333333334,
+          "frame": "crew-c-turn-05"
         },
         {
-          "path": "66",
+          "path": "14",
           "type": "Image",
-          "x": 1346.556367923091,
+          "x": 1347.5724480318295,
           "y": 1020,
           "scaleX": 0.4557291666666667,
           "scaleY": 0.08658854166666667,
@@ -3561,9 +1341,9 @@
           "frame": "environment-11"
         },
         {
-          "path": "67",
+          "path": "15",
           "type": "Sprite",
-          "x": 1346.556367923091,
+          "x": 1347.5724480318295,
           "y": 1043.75,
           "scaleX": 1.25,
           "scaleY": 1.25,
@@ -3572,10 +1352,10 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "hero-run-right-07"
+          "frame": "hero-run-right-08"
         },
         {
-          "path": "68",
+          "path": "16",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -3587,30 +1367,30 @@
           "frame": "objects-15"
         },
         {
-          "path": "68.particles",
+          "path": "16.particles",
           "particles": [
             {
-              "x": 1310.4637318912753,
-              "y": 1019.2305269513565,
-              "life": 386.66,
-              "scaleX": 0.13476285714285718,
-              "scaleY": 0.13476285714285718,
+              "x": 1290.3112100909204,
+              "y": 1019.1174025755441,
+              "life": 369.96000000000004,
+              "scaleX": 0.13952285714285717,
+              "scaleY": 0.13952285714285717,
               "rotation": 0,
-              "alpha": 0.6242011904761904
+              "alpha": 0.598417857142857
             },
             {
-              "x": 1309.9587676874064,
-              "y": 1019.0650298494636,
-              "life": 386.66,
-              "scaleX": 0.13476285714285718,
-              "scaleY": 0.13476285714285718,
+              "x": 1290.8578431419317,
+              "y": 1017.7838655557875,
+              "life": 369.96000000000004,
+              "scaleX": 0.13952285714285717,
+              "scaleY": 0.13952285714285717,
               "rotation": 0,
-              "alpha": 0.6242011904761904
+              "alpha": 0.598417857142857
             }
           ]
         },
         {
-          "path": "69",
+          "path": "17",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -3622,11 +1402,11 @@
           "frame": "dust-0"
         },
         {
-          "path": "69.particles",
+          "path": "17.particles",
           "particles": []
         },
         {
-          "path": "70",
+          "path": "18",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3640,7 +1420,7 @@
           "frame": "estrella"
         },
         {
-          "path": "71",
+          "path": "19",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3654,7 +1434,7 @@
           "frame": "estrella"
         },
         {
-          "path": "72",
+          "path": "20",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3668,7 +1448,7 @@
           "frame": "estrella"
         },
         {
-          "path": "73",
+          "path": "21",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3682,7 +1462,7 @@
           "frame": "estrella"
         },
         {
-          "path": "74",
+          "path": "22",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3696,7 +1476,7 @@
           "frame": "estrella"
         },
         {
-          "path": "75",
+          "path": "23",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3710,7 +1490,7 @@
           "frame": "estrella"
         },
         {
-          "path": "76",
+          "path": "24",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3724,7 +1504,7 @@
           "frame": "estrella"
         },
         {
-          "path": "77",
+          "path": "25",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3738,7 +1518,7 @@
           "frame": "estrella"
         },
         {
-          "path": "78",
+          "path": "26",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3752,7 +1532,7 @@
           "frame": "estrella"
         },
         {
-          "path": "79",
+          "path": "27",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3766,7 +1546,7 @@
           "frame": "estrella"
         },
         {
-          "path": "80",
+          "path": "28",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3780,7 +1560,7 @@
           "frame": "estrella"
         },
         {
-          "path": "81",
+          "path": "29",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3794,7 +1574,7 @@
           "frame": "estrella"
         },
         {
-          "path": "82",
+          "path": "30",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3808,7 +1588,7 @@
           "frame": "estrella"
         },
         {
-          "path": "83",
+          "path": "31",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3822,7 +1602,7 @@
           "frame": "estrella"
         },
         {
-          "path": "84",
+          "path": "32",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3836,7 +1616,7 @@
           "frame": "estrella"
         },
         {
-          "path": "85",
+          "path": "33",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3850,7 +1630,7 @@
           "frame": "estrella"
         },
         {
-          "path": "86",
+          "path": "34",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3864,7 +1644,7 @@
           "frame": "estrella"
         },
         {
-          "path": "87",
+          "path": "35",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3878,7 +1658,7 @@
           "frame": "estrella"
         },
         {
-          "path": "88",
+          "path": "36",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3892,7 +1672,7 @@
           "frame": "estrella"
         },
         {
-          "path": "89",
+          "path": "37",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3906,7 +1686,7 @@
           "frame": "estrella"
         },
         {
-          "path": "90",
+          "path": "38",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3920,7 +1700,7 @@
           "frame": "estrella"
         },
         {
-          "path": "91",
+          "path": "39",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3934,7 +1714,7 @@
           "frame": "estrella"
         },
         {
-          "path": "92",
+          "path": "40",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3948,7 +1728,7 @@
           "frame": "estrella"
         },
         {
-          "path": "93",
+          "path": "41",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3962,7 +1742,7 @@
           "frame": "estrella"
         },
         {
-          "path": "94",
+          "path": "42",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3976,7 +1756,7 @@
           "frame": "estrella"
         },
         {
-          "path": "95",
+          "path": "43",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -3990,7 +1770,7 @@
           "frame": "estrella"
         },
         {
-          "path": "96",
+          "path": "44",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -4004,7 +1784,7 @@
           "frame": "estrella"
         },
         {
-          "path": "97",
+          "path": "45",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -4018,7 +1798,7 @@
           "frame": "estrella"
         },
         {
-          "path": "98",
+          "path": "46",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -4032,7 +1812,7 @@
           "frame": "objects-14"
         },
         {
-          "path": "99",
+          "path": "47",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -4044,11 +1824,11 @@
           "frame": "objects-14"
         },
         {
-          "path": "99.particles",
+          "path": "47.particles",
           "particles": []
         },
         {
-          "path": "100",
+          "path": "48",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4062,7 +1842,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "101",
+          "path": "49",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4076,7 +1856,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "102",
+          "path": "50",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4090,7 +1870,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "103",
+          "path": "51",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4104,7 +1884,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "104",
+          "path": "52",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4118,7 +1898,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "105",
+          "path": "53",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4132,7 +1912,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "106",
+          "path": "54",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4146,7 +1926,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "107",
+          "path": "55",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4160,7 +1940,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "108",
+          "path": "56",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4174,7 +1954,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "109",
+          "path": "57",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4188,7 +1968,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "110",
+          "path": "58",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4202,7 +1982,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "111",
+          "path": "59",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -4216,7 +1996,7 @@
           "frame": "__BASE"
         }
       ],
-      "sceneTime": 11022.9,
+      "sceneTime": 10045.3,
       "tweens": []
     },
     "audio": {
@@ -4239,19 +2019,19 @@
     "timing": {
       "intro": 0,
       "countdown": 0,
-      "lastNow": 11023.299999952316,
-      "now": 11033.799999952316,
+      "lastNow": 10046,
+      "now": 10054.699999928474,
       "phaseElapsed": 0
     }
   },
   "paused": {
     "shadow": {
-      "x": 1401.5513039534258,
+      "x": 1402.3111200014607,
       "y": 1020
     },
     "missionId": "MISSION_BRIDGE",
     "difficulty": "constructor",
-    "fallElapsed": 1017,
+    "fallElapsed": 950.3999999761581,
     "power": null,
     "powerUpsUsed": [],
     "protectedHits": 0,
@@ -4259,11 +2039,30 @@
     "world": {
       "environment": "bridge",
       "layers": 8,
-      "components": 27
+      "components": 0,
+      "cinema": {
+        "status": "pending",
+        "complete": false,
+        "trafficEnabled": false,
+        "assembledBridgeParts": 0
+      },
+      "worksite": {
+        "truckParked": true,
+        "truckX": 1560,
+        "truckY": 545,
+        "workerC": {
+          "x": 1224,
+          "y": 816,
+          "clip": "turn",
+          "frame": "crew-c-turn-05",
+          "page": "crew-c-turn"
+        },
+        "machineGroundY": 730
+      }
     },
-    "textureCount": 91,
-    "estimatedTextureBytes": 385347956,
-    "sceneObjects": 112,
+    "textureCount": 95,
+    "estimatedTextureBytes": 403063532,
+    "sceneObjects": 60,
     "activeObjects": 0,
     "state": "paused",
     "missionState": "PAUSED",
@@ -4276,413 +2075,12 @@
     ],
     "constructionCount": 0,
     "constructionElapsed": 0,
-    "components": [
-      {
-        "id": "foundation-0",
-        "stage": 1,
-        "at": 650,
-        "x": 481.875,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-1",
-        "stage": 1,
-        "at": 860,
-        "x": 700.625,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-2",
-        "stage": 1,
-        "at": 1070,
-        "x": 919.375,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-3",
-        "stage": 1,
-        "at": 1280,
-        "x": 1138.125,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-0",
-        "stage": 2,
-        "at": 1700,
-        "x": 481.875,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-1",
-        "stage": 2,
-        "at": 1940,
-        "x": 700.625,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-2",
-        "stage": 2,
-        "at": 2180,
-        "x": 919.375,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-3",
-        "stage": 2,
-        "at": 2420,
-        "x": 1138.125,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-0",
-        "stage": 3,
-        "at": 3000,
-        "x": 591.25,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-0",
-          "pier-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-1",
-        "stage": 3,
-        "at": 3310,
-        "x": 810,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-1",
-          "pier-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-2",
-        "stage": 3,
-        "at": 3620,
-        "x": 1028.75,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-2",
-          "pier-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-0",
-        "stage": 4,
-        "at": 4300,
-        "x": 591.25,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-1",
-        "stage": 4,
-        "at": 4560,
-        "x": 810,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-2",
-        "stage": 4,
-        "at": 4820,
-        "x": 1028.75,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-0",
-        "stage": 5,
-        "at": 5400,
-        "x": 591.25,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-1",
-        "stage": 5,
-        "at": 5540,
-        "x": 810,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-2",
-        "stage": 5,
-        "at": 5680,
-        "x": 1028.75,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-0",
-        "stage": 5,
-        "at": 5930,
-        "x": 591.25,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-1",
-        "stage": 5,
-        "at": 6100,
-        "x": 810,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-2",
-        "stage": 5,
-        "at": 6270,
-        "x": 1028.75,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-left",
-        "stage": 2,
-        "at": 2700,
-        "x": 460,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-right",
-        "stage": 2,
-        "at": 2860,
-        "x": 1160,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "road-sign",
-        "stage": 6,
-        "at": 6700,
-        "x": 1170.9375,
-        "y": 540.1688397353477,
-        "width": 35,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-0",
-        "stage": 5,
-        "at": 6400,
-        "x": 44.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-1",
-        "stage": 5,
-        "at": 6460,
-        "x": 263.125,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-2",
-        "stage": 5,
-        "at": 6520,
-        "x": 372.5,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-3",
-        "stage": 5,
-        "at": 6580,
-        "x": 1269.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      }
-    ],
+    "components": [],
     "seed": 42,
-    "elapsed": 1017,
-    "remaining": 58983,
-    "x": 1401.5513039534258,
-    "velocity": 639.7599996566771,
+    "elapsed": 950.3999999761581,
+    "remaining": 59049.60000002384,
+    "x": 1402.3111200014607,
+    "velocity": 642.6400003433226,
     "score": 0,
     "maxCombo": 0,
     "streak": 0,
@@ -4695,11 +2093,11 @@
     },
     "complete": false,
     "animation": "run",
-    "frame": "hero-run-right-10",
+    "frame": "hero-run-right-11",
     "basket": {
-      "x": 1413.4263039534258,
-      "y": 905.625,
-      "width": 83.75,
+      "x": 1419.8111200014607,
+      "y": 904.375,
+      "width": 75,
       "height": 16.25
     },
     "collected": 0,
@@ -4708,9 +2106,9 @@
     "poolSize": 28,
     "listeners": 1,
     "bridgeStage": 0,
-    "fps": 56.11187267303467,
+    "fps": 55.41035842895508,
     "player": {
-      "x": 1401.5513039534258,
+      "x": 1402.3111200014607,
       "y": 1043.75,
       "scaleX": 1.25,
       "scaleY": 1.25,
@@ -4721,20 +2119,20 @@
       "displayHeight": 480,
       "frameWidth": 384,
       "frameHeight": 384,
-      "frame": "hero-run-right-10",
+      "frame": "hero-run-right-11",
       "animation": "run",
       "clip": "run-right",
       "starts": 7,
       "basket": {
-        "x": 1413.4263039534258,
-        "y": 905.625,
-        "width": 83.75,
+        "x": 1419.8111200014607,
+        "y": 904.375,
+        "width": 75,
         "height": 16.25
       },
       "visibleBounds": [
-        121,
-        116,
-        248,
+        103,
+        114,
+        249,
         366
       ],
       "prepared": false,
@@ -4827,793 +2225,51 @@
         },
         {
           "path": "5",
-          "type": "Image",
-          "x": 481.875,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "6",
-          "type": "Image",
-          "x": 700.625,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "7",
-          "type": "Image",
-          "x": 919.375,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "8",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "9",
-          "type": "Image",
-          "x": 481.875,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "10",
-          "type": "Image",
-          "x": 700.625,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "11",
-          "type": "Image",
-          "x": 919.375,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "12",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "13",
-          "type": "Image",
-          "x": 591.25,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "14",
-          "type": "Image",
-          "x": 810,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "15",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "16",
-          "type": "Image",
-          "x": 591.25,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "17",
-          "type": "Image",
-          "x": 810,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "18",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "19",
-          "type": "Image",
-          "x": 591.25,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "20",
-          "type": "Image",
-          "x": 810,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "21",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "22",
-          "type": "Image",
-          "x": 591.25,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "23",
-          "type": "Image",
-          "x": 810,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "24",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "25",
-          "type": "Image",
-          "x": 460,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "26",
-          "type": "Image",
-          "x": 1160,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "27",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 759.8311602646523,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "sign"
-        },
-        {
-          "path": "28",
-          "type": "Image",
-          "x": 44.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "29",
-          "type": "Image",
-          "x": 263.125,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "30",
-          "type": "Image",
-          "x": 372.5,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "31",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "32",
-          "type": "Image",
-          "x": 481.875,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "33",
-          "type": "Image",
-          "x": 700.625,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "34",
-          "type": "Image",
-          "x": 919.375,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "35",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "36",
-          "type": "Image",
-          "x": 481.875,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "37",
-          "type": "Image",
-          "x": 700.625,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "38",
-          "type": "Image",
-          "x": 919.375,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "39",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "40",
-          "type": "Image",
-          "x": 591.25,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "41",
-          "type": "Image",
-          "x": 810,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "42",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "43",
-          "type": "Image",
-          "x": 591.25,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "44",
-          "type": "Image",
-          "x": 810,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "45",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "46",
-          "type": "Image",
-          "x": 591.25,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "47",
-          "type": "Image",
-          "x": 810,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "48",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "49",
-          "type": "Image",
-          "x": 591.25,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "50",
-          "type": "Image",
-          "x": 810,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "51",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "52",
-          "type": "Image",
-          "x": 460,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "53",
-          "type": "Image",
-          "x": 1160,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "54",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 540.1688397353477,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "sign"
-        },
-        {
-          "path": "55",
-          "type": "Image",
-          "x": 44.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "56",
-          "type": "Image",
-          "x": 263.125,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "57",
-          "type": "Image",
-          "x": 372.5,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "58",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "59",
           "type": "Sprite",
-          "x": 1561.2177705033992,
-          "y": 550,
+          "x": 1560,
+          "y": 545,
           "scaleX": 0.478515625,
           "scaleY": 0.478515625,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9375,
           "frame": "truck-00"
         },
         {
-          "path": "60",
+          "path": "6",
+          "type": "Image",
+          "x": 1750,
+          "y": 732,
+          "scaleX": 0.6119791666666666,
+          "scaleY": 0.11627604166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "7",
           "type": "Sprite",
           "x": 1675,
-          "y": 710,
+          "y": 730,
           "scaleX": 0.673828125,
           "scaleY": 0.673828125,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "excavator-11"
+          "originY": 0.95703125,
+          "frame": "excavator-00"
         },
         {
-          "path": "61",
+          "path": "8",
           "type": "Image",
           "x": 1300,
-          "y": 771,
+          "y": 780,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -5624,10 +2280,10 @@
           "frame": "environment-11"
         },
         {
-          "path": "62",
+          "path": "9",
           "type": "Image",
           "x": 1395,
-          "y": 778,
+          "y": 787,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -5638,7 +2294,21 @@
           "frame": "environment-11"
         },
         {
-          "path": "63",
+          "path": "10",
+          "type": "Image",
+          "x": 1224,
+          "y": 816,
+          "scaleX": 0.22135416666666666,
+          "scaleY": 0.04205729166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "11",
           "type": "Sprite",
           "x": 1300,
           "y": 780,
@@ -5648,11 +2318,11 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9505208333333334,
           "frame": "workers-01"
         },
         {
-          "path": "64",
+          "path": "12",
           "type": "Sprite",
           "x": 1395,
           "y": 787,
@@ -5662,27 +2332,27 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "workers-11"
+          "originY": 0.9505208333333334,
+          "frame": "workers-10"
         },
         {
-          "path": "65",
+          "path": "13",
           "type": "Sprite",
-          "x": 1195.7638095259667,
-          "y": 783,
+          "x": 1224,
+          "y": 816,
           "scaleX": 0.4296875,
           "scaleY": 0.4296875,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "worker-walk-09"
+          "originY": 0.9505208333333334,
+          "frame": "crew-c-turn-05"
         },
         {
-          "path": "66",
+          "path": "14",
           "type": "Image",
-          "x": 1401.5513039534258,
+          "x": 1402.3111200014607,
           "y": 1020,
           "scaleX": 0.4557291666666667,
           "scaleY": 0.08658854166666667,
@@ -5694,9 +2364,9 @@
           "frame": "environment-11"
         },
         {
-          "path": "67",
+          "path": "15",
           "type": "Sprite",
-          "x": 1401.5513039534258,
+          "x": 1402.3111200014607,
           "y": 1043.75,
           "scaleX": 1.25,
           "scaleY": 1.25,
@@ -5705,10 +2375,10 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "hero-run-right-10"
+          "frame": "hero-run-right-11"
         },
         {
-          "path": "68",
+          "path": "16",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -5720,30 +2390,30 @@
           "frame": "objects-15"
         },
         {
-          "path": "68.particles",
+          "path": "16.particles",
           "particles": [
             {
-              "x": 1312.198459827644,
-              "y": 1017.6915808540696,
-              "life": 319.9799999999999,
-              "scaleX": 0.15381428571428574,
-              "scaleY": 0.15381428571428574,
+              "x": 1289.6751790214244,
+              "y": 1017.9411351447498,
+              "life": 303.27000000000004,
+              "scaleX": 0.15858571428571427,
+              "scaleY": 0.15858571428571427,
               "rotation": 0,
-              "alpha": 0.5210059523809524
+              "alpha": 0.4951607142857143
             },
             {
-              "x": 1310.6835672160369,
-              "y": 1017.1950895483908,
-              "life": 319.9799999999999,
-              "scaleX": 0.15381428571428574,
-              "scaleY": 0.15381428571428574,
+              "x": 1290.950328422794,
+              "y": 1014.8303482479431,
+              "life": 303.27000000000004,
+              "scaleX": 0.15858571428571427,
+              "scaleY": 0.15858571428571427,
               "rotation": 0,
-              "alpha": 0.5210059523809524
+              "alpha": 0.4951607142857143
             }
           ]
         },
         {
-          "path": "69",
+          "path": "17",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -5755,11 +2425,11 @@
           "frame": "dust-0"
         },
         {
-          "path": "69.particles",
+          "path": "17.particles",
           "particles": []
         },
         {
-          "path": "70",
+          "path": "18",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5773,7 +2443,7 @@
           "frame": "estrella"
         },
         {
-          "path": "71",
+          "path": "19",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5787,7 +2457,7 @@
           "frame": "estrella"
         },
         {
-          "path": "72",
+          "path": "20",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5801,7 +2471,7 @@
           "frame": "estrella"
         },
         {
-          "path": "73",
+          "path": "21",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5815,7 +2485,7 @@
           "frame": "estrella"
         },
         {
-          "path": "74",
+          "path": "22",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5829,7 +2499,7 @@
           "frame": "estrella"
         },
         {
-          "path": "75",
+          "path": "23",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5843,7 +2513,7 @@
           "frame": "estrella"
         },
         {
-          "path": "76",
+          "path": "24",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5857,7 +2527,7 @@
           "frame": "estrella"
         },
         {
-          "path": "77",
+          "path": "25",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5871,7 +2541,7 @@
           "frame": "estrella"
         },
         {
-          "path": "78",
+          "path": "26",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5885,7 +2555,7 @@
           "frame": "estrella"
         },
         {
-          "path": "79",
+          "path": "27",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5899,7 +2569,7 @@
           "frame": "estrella"
         },
         {
-          "path": "80",
+          "path": "28",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5913,7 +2583,7 @@
           "frame": "estrella"
         },
         {
-          "path": "81",
+          "path": "29",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5927,7 +2597,7 @@
           "frame": "estrella"
         },
         {
-          "path": "82",
+          "path": "30",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5941,7 +2611,7 @@
           "frame": "estrella"
         },
         {
-          "path": "83",
+          "path": "31",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5955,7 +2625,7 @@
           "frame": "estrella"
         },
         {
-          "path": "84",
+          "path": "32",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5969,7 +2639,7 @@
           "frame": "estrella"
         },
         {
-          "path": "85",
+          "path": "33",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5983,7 +2653,7 @@
           "frame": "estrella"
         },
         {
-          "path": "86",
+          "path": "34",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -5997,7 +2667,7 @@
           "frame": "estrella"
         },
         {
-          "path": "87",
+          "path": "35",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6011,7 +2681,7 @@
           "frame": "estrella"
         },
         {
-          "path": "88",
+          "path": "36",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6025,7 +2695,7 @@
           "frame": "estrella"
         },
         {
-          "path": "89",
+          "path": "37",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6039,7 +2709,7 @@
           "frame": "estrella"
         },
         {
-          "path": "90",
+          "path": "38",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6053,7 +2723,7 @@
           "frame": "estrella"
         },
         {
-          "path": "91",
+          "path": "39",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6067,7 +2737,7 @@
           "frame": "estrella"
         },
         {
-          "path": "92",
+          "path": "40",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6081,7 +2751,7 @@
           "frame": "estrella"
         },
         {
-          "path": "93",
+          "path": "41",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6095,7 +2765,7 @@
           "frame": "estrella"
         },
         {
-          "path": "94",
+          "path": "42",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6109,7 +2779,7 @@
           "frame": "estrella"
         },
         {
-          "path": "95",
+          "path": "43",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6123,7 +2793,7 @@
           "frame": "estrella"
         },
         {
-          "path": "96",
+          "path": "44",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6137,7 +2807,7 @@
           "frame": "estrella"
         },
         {
-          "path": "97",
+          "path": "45",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6151,7 +2821,7 @@
           "frame": "estrella"
         },
         {
-          "path": "98",
+          "path": "46",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -6165,7 +2835,7 @@
           "frame": "objects-14"
         },
         {
-          "path": "99",
+          "path": "47",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -6177,11 +2847,11 @@
           "frame": "objects-14"
         },
         {
-          "path": "99.particles",
+          "path": "47.particles",
           "particles": []
         },
         {
-          "path": "100",
+          "path": "48",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6195,7 +2865,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "101",
+          "path": "49",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6209,7 +2879,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "102",
+          "path": "50",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6223,7 +2893,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "103",
+          "path": "51",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6237,7 +2907,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "104",
+          "path": "52",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6251,7 +2921,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "105",
+          "path": "53",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6265,7 +2935,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "106",
+          "path": "54",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6279,7 +2949,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "107",
+          "path": "55",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6293,7 +2963,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "108",
+          "path": "56",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6307,7 +2977,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "109",
+          "path": "57",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6321,7 +2991,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "110",
+          "path": "58",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6335,7 +3005,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "111",
+          "path": "59",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -6349,7 +3019,7 @@
           "frame": "__BASE"
         }
       ],
-      "sceneTime": 11089.6,
+      "sceneTime": 10111.5,
       "tweens": []
     },
     "audio": {
@@ -6372,19 +3042,19 @@
     "timing": {
       "intro": 0,
       "countdown": 0,
-      "lastNow": 11090,
-      "now": 11113.199999928474,
+      "lastNow": 10112.299999952316,
+      "now": 10136.399999976158,
       "phaseElapsed": 0
     }
   },
   "after": {
     "shadow": {
-      "x": 1401.5513039534258,
+      "x": 1402.3111200014607,
       "y": 1020
     },
     "missionId": "MISSION_BRIDGE",
     "difficulty": "constructor",
-    "fallElapsed": 1017,
+    "fallElapsed": 950.3999999761581,
     "power": null,
     "powerUpsUsed": [],
     "protectedHits": 0,
@@ -6392,11 +3062,30 @@
     "world": {
       "environment": "bridge",
       "layers": 8,
-      "components": 27
+      "components": 0,
+      "cinema": {
+        "status": "pending",
+        "complete": false,
+        "trafficEnabled": false,
+        "assembledBridgeParts": 0
+      },
+      "worksite": {
+        "truckParked": true,
+        "truckX": 1560,
+        "truckY": 545,
+        "workerC": {
+          "x": 1224,
+          "y": 816,
+          "clip": "turn",
+          "frame": "crew-c-turn-05",
+          "page": "crew-c-turn"
+        },
+        "machineGroundY": 730
+      }
     },
-    "textureCount": 91,
-    "estimatedTextureBytes": 385347956,
-    "sceneObjects": 112,
+    "textureCount": 95,
+    "estimatedTextureBytes": 403063532,
+    "sceneObjects": 60,
     "activeObjects": 0,
     "state": "paused",
     "missionState": "PAUSED",
@@ -6409,413 +3098,12 @@
     ],
     "constructionCount": 0,
     "constructionElapsed": 0,
-    "components": [
-      {
-        "id": "foundation-0",
-        "stage": 1,
-        "at": 650,
-        "x": 481.875,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-1",
-        "stage": 1,
-        "at": 860,
-        "x": 700.625,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-2",
-        "stage": 1,
-        "at": 1070,
-        "x": 919.375,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "foundation-3",
-        "stage": 1,
-        "at": 1280,
-        "x": 1138.125,
-        "y": 752.7083333333334,
-        "width": 86.04166666666666,
-        "dependencies": [],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-0",
-        "stage": 2,
-        "at": 1700,
-        "x": 481.875,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-1",
-        "stage": 2,
-        "at": 1940,
-        "x": 700.625,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-2",
-        "stage": 2,
-        "at": 2180,
-        "x": 919.375,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pier-3",
-        "stage": 2,
-        "at": 2420,
-        "x": 1138.125,
-        "y": 737.3958333333334,
-        "width": 75.83333333333333,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-0",
-        "stage": 3,
-        "at": 3000,
-        "x": 591.25,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-0",
-          "pier-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-1",
-        "stage": 3,
-        "at": 3310,
-        "x": 810,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-1",
-          "pier-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "girder-2",
-        "stage": 3,
-        "at": 3620,
-        "x": 1028.75,
-        "y": 599.4837204007285,
-        "width": 233.33333333333331,
-        "dependencies": [
-          "pier-2",
-          "pier-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-0",
-        "stage": 4,
-        "at": 4300,
-        "x": 591.25,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-1",
-        "stage": 4,
-        "at": 4560,
-        "x": 810,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "deck-2",
-        "stage": 4,
-        "at": 4820,
-        "x": 1028.75,
-        "y": 567.2552367941712,
-        "width": 236.25000000000003,
-        "dependencies": [
-          "girder-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-0",
-        "stage": 5,
-        "at": 5400,
-        "x": 591.25,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-1",
-        "stage": 5,
-        "at": 5540,
-        "x": 810,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "pavement-2",
-        "stage": 5,
-        "at": 5680,
-        "x": 1028.75,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "deck-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-0",
-        "stage": 5,
-        "at": 5930,
-        "x": 591.25,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-1",
-        "stage": 5,
-        "at": 6100,
-        "x": 810,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-1"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "rail-2",
-        "stage": 5,
-        "at": 6270,
-        "x": 1028.75,
-        "y": 537.9813397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-left",
-        "stage": 2,
-        "at": 2700,
-        "x": 460,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "abutment-right",
-        "stage": 2,
-        "at": 2860,
-        "x": 1160,
-        "y": 749.0625,
-        "width": 87.5,
-        "dependencies": [
-          "foundation-3"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "road-sign",
-        "stage": 6,
-        "at": 6700,
-        "x": 1170.9375,
-        "y": 540.1688397353477,
-        "width": 35,
-        "dependencies": [
-          "pavement-2"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-0",
-        "stage": 5,
-        "at": 6400,
-        "x": 44.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-1",
-        "stage": 5,
-        "at": 6460,
-        "x": 263.125,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-2",
-        "stage": 5,
-        "at": 6520,
-        "x": 372.5,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      },
-      {
-        "id": "approach-3",
-        "stage": 5,
-        "at": 6580,
-        "x": 1269.375,
-        "y": 544.5438397353477,
-        "width": 233.33333333333334,
-        "dependencies": [
-          "pavement-0"
-        ],
-        "pivot": {
-          "x": 0.5,
-          "y": 1
-        }
-      }
-    ],
+    "components": [],
     "seed": 42,
-    "elapsed": 1017,
-    "remaining": 58983,
-    "x": 1401.5513039534258,
-    "velocity": 639.7599996566771,
+    "elapsed": 950.3999999761581,
+    "remaining": 59049.60000002384,
+    "x": 1402.3111200014607,
+    "velocity": 642.6400003433226,
     "score": 0,
     "maxCombo": 0,
     "streak": 0,
@@ -6828,11 +3116,11 @@
     },
     "complete": false,
     "animation": "run",
-    "frame": "hero-run-right-10",
+    "frame": "hero-run-right-11",
     "basket": {
-      "x": 1413.4263039534258,
-      "y": 905.625,
-      "width": 83.75,
+      "x": 1419.8111200014607,
+      "y": 904.375,
+      "width": 75,
       "height": 16.25
     },
     "collected": 0,
@@ -6841,9 +3129,9 @@
     "poolSize": 28,
     "listeners": 1,
     "bridgeStage": 0,
-    "fps": 57.333904504776,
+    "fps": 56.80776882171631,
     "player": {
-      "x": 1401.5513039534258,
+      "x": 1402.3111200014607,
       "y": 1043.75,
       "scaleX": 1.25,
       "scaleY": 1.25,
@@ -6854,20 +3142,20 @@
       "displayHeight": 480,
       "frameWidth": 384,
       "frameHeight": 384,
-      "frame": "hero-run-right-10",
+      "frame": "hero-run-right-11",
       "animation": "run",
       "clip": "run-right",
       "starts": 7,
       "basket": {
-        "x": 1413.4263039534258,
-        "y": 905.625,
-        "width": 83.75,
+        "x": 1419.8111200014607,
+        "y": 904.375,
+        "width": 75,
         "height": 16.25
       },
       "visibleBounds": [
-        121,
-        116,
-        248,
+        103,
+        114,
+        249,
         366
       ],
       "prepared": false,
@@ -6960,793 +3248,51 @@
         },
         {
           "path": "5",
-          "type": "Image",
-          "x": 481.875,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "6",
-          "type": "Image",
-          "x": 700.625,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "7",
-          "type": "Image",
-          "x": 919.375,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "8",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 547.2916666666666,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "foundation"
-        },
-        {
-          "path": "9",
-          "type": "Image",
-          "x": 481.875,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "10",
-          "type": "Image",
-          "x": 700.625,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "11",
-          "type": "Image",
-          "x": 919.375,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "12",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 562.6041666666666,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pier"
-        },
-        {
-          "path": "13",
-          "type": "Image",
-          "x": 591.25,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "14",
-          "type": "Image",
-          "x": 810,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "15",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 700.5162795992715,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "girder"
-        },
-        {
-          "path": "16",
-          "type": "Image",
-          "x": 591.25,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "17",
-          "type": "Image",
-          "x": 810,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "18",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 732.7447632058288,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "deck"
-        },
-        {
-          "path": "19",
-          "type": "Image",
-          "x": 591.25,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "20",
-          "type": "Image",
-          "x": 810,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "21",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "22",
-          "type": "Image",
-          "x": 591.25,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "23",
-          "type": "Image",
-          "x": 810,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "24",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 762.0186602646523,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "rail"
-        },
-        {
-          "path": "25",
-          "type": "Image",
-          "x": 460,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "26",
-          "type": "Image",
-          "x": 1160,
-          "y": 550.9375,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "abutment"
-        },
-        {
-          "path": "27",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 759.8311602646523,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "sign"
-        },
-        {
-          "path": "28",
-          "type": "Image",
-          "x": 44.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "29",
-          "type": "Image",
-          "x": 263.125,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "30",
-          "type": "Image",
-          "x": 372.5,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "31",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 755.4561602646523,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 0.13,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 0,
-          "frame": "pavement"
-        },
-        {
-          "path": "32",
-          "type": "Image",
-          "x": 481.875,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "33",
-          "type": "Image",
-          "x": 700.625,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "34",
-          "type": "Image",
-          "x": 919.375,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "35",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 752.7083333333334,
-          "scaleX": 0.21782700421940926,
-          "scaleY": 0.21782700421940926,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "foundation"
-        },
-        {
-          "path": "36",
-          "type": "Image",
-          "x": 481.875,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "37",
-          "type": "Image",
-          "x": 700.625,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "38",
-          "type": "Image",
-          "x": 919.375,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "39",
-          "type": "Image",
-          "x": 1138.125,
-          "y": 737.3958333333334,
-          "scaleX": 0.4143897996357013,
-          "scaleY": 0.4143897996357013,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pier"
-        },
-        {
-          "path": "40",
-          "type": "Image",
-          "x": 591.25,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "41",
-          "type": "Image",
-          "x": 810,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "42",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 599.4837204007285,
-          "scaleX": 0.5464480874316939,
-          "scaleY": 0.5464480874316939,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "girder"
-        },
-        {
-          "path": "43",
-          "type": "Image",
-          "x": 591.25,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "44",
-          "type": "Image",
-          "x": 810,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "45",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 567.2552367941712,
-          "scaleX": 0.5790441176470589,
-          "scaleY": 0.5790441176470589,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "deck"
-        },
-        {
-          "path": "46",
-          "type": "Image",
-          "x": 591.25,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "47",
-          "type": "Image",
-          "x": 810,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "48",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "49",
-          "type": "Image",
-          "x": 591.25,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "50",
-          "type": "Image",
-          "x": 810,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "51",
-          "type": "Image",
-          "x": 1028.75,
-          "y": 537.9813397353477,
-          "scaleX": 0.5582137161084529,
-          "scaleY": 0.5582137161084529,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "rail"
-        },
-        {
-          "path": "52",
-          "type": "Image",
-          "x": 460,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "53",
-          "type": "Image",
-          "x": 1160,
-          "y": 749.0625,
-          "scaleX": 0.214987714987715,
-          "scaleY": 0.214987714987715,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "abutment"
-        },
-        {
-          "path": "54",
-          "type": "Image",
-          "x": 1170.9375,
-          "y": 540.1688397353477,
-          "scaleX": 0.15486725663716813,
-          "scaleY": 0.15486725663716813,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "sign"
-        },
-        {
-          "path": "55",
-          "type": "Image",
-          "x": 44.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "56",
-          "type": "Image",
-          "x": 263.125,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "57",
-          "type": "Image",
-          "x": 372.5,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "58",
-          "type": "Image",
-          "x": 1269.375,
-          "y": 544.5438397353477,
-          "scaleX": 0.5952380952380952,
-          "scaleY": 0.5952380952380952,
-          "rotation": 0,
-          "alpha": 1,
-          "visible": false,
-          "originX": 0.5,
-          "originY": 1,
-          "frame": "pavement"
-        },
-        {
-          "path": "59",
           "type": "Sprite",
-          "x": 1561.2177705033992,
-          "y": 550,
+          "x": 1560,
+          "y": 545,
           "scaleX": 0.478515625,
           "scaleY": 0.478515625,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9375,
           "frame": "truck-00"
         },
         {
-          "path": "60",
+          "path": "6",
+          "type": "Image",
+          "x": 1750,
+          "y": 732,
+          "scaleX": 0.6119791666666666,
+          "scaleY": 0.11627604166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "7",
           "type": "Sprite",
           "x": 1675,
-          "y": 710,
+          "y": 730,
           "scaleX": 0.673828125,
           "scaleY": 0.673828125,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "excavator-11"
+          "originY": 0.95703125,
+          "frame": "excavator-00"
         },
         {
-          "path": "61",
+          "path": "8",
           "type": "Image",
           "x": 1300,
-          "y": 771,
+          "y": 780,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -7757,10 +3303,10 @@
           "frame": "environment-11"
         },
         {
-          "path": "62",
+          "path": "9",
           "type": "Image",
           "x": 1395,
-          "y": 778,
+          "y": 787,
           "scaleX": 0.2265625,
           "scaleY": 0.043046875000000005,
           "rotation": 0,
@@ -7771,7 +3317,21 @@
           "frame": "environment-11"
         },
         {
-          "path": "63",
+          "path": "10",
+          "type": "Image",
+          "x": 1224,
+          "y": 816,
+          "scaleX": 0.22135416666666666,
+          "scaleY": 0.04205729166666666,
+          "rotation": 0,
+          "alpha": 0.6,
+          "visible": true,
+          "originX": 0.5,
+          "originY": 0.5,
+          "frame": "environment-11"
+        },
+        {
+          "path": "11",
           "type": "Sprite",
           "x": 1300,
           "y": 780,
@@ -7781,11 +3341,11 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
+          "originY": 0.9505208333333334,
           "frame": "workers-01"
         },
         {
-          "path": "64",
+          "path": "12",
           "type": "Sprite",
           "x": 1395,
           "y": 787,
@@ -7795,27 +3355,27 @@
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "workers-11"
+          "originY": 0.9505208333333334,
+          "frame": "workers-10"
         },
         {
-          "path": "65",
+          "path": "13",
           "type": "Sprite",
-          "x": 1195.7638095259667,
-          "y": 783,
+          "x": 1224,
+          "y": 816,
           "scaleX": 0.4296875,
           "scaleY": 0.4296875,
           "rotation": 0,
           "alpha": 1,
           "visible": true,
           "originX": 0.5,
-          "originY": 1,
-          "frame": "worker-walk-09"
+          "originY": 0.9505208333333334,
+          "frame": "crew-c-turn-05"
         },
         {
-          "path": "66",
+          "path": "14",
           "type": "Image",
-          "x": 1401.5513039534258,
+          "x": 1402.3111200014607,
           "y": 1020,
           "scaleX": 0.4557291666666667,
           "scaleY": 0.08658854166666667,
@@ -7827,9 +3387,9 @@
           "frame": "environment-11"
         },
         {
-          "path": "67",
+          "path": "15",
           "type": "Sprite",
-          "x": 1401.5513039534258,
+          "x": 1402.3111200014607,
           "y": 1043.75,
           "scaleX": 1.25,
           "scaleY": 1.25,
@@ -7838,10 +3398,10 @@
           "visible": true,
           "originX": 0.5,
           "originY": 1,
-          "frame": "hero-run-right-10"
+          "frame": "hero-run-right-11"
         },
         {
-          "path": "68",
+          "path": "16",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -7853,30 +3413,30 @@
           "frame": "objects-15"
         },
         {
-          "path": "68.particles",
+          "path": "16.particles",
           "particles": [
             {
-              "x": 1312.198459827644,
-              "y": 1017.6915808540696,
-              "life": 319.9799999999999,
-              "scaleX": 0.15381428571428574,
-              "scaleY": 0.15381428571428574,
+              "x": 1289.6751790214244,
+              "y": 1017.9411351447498,
+              "life": 303.27000000000004,
+              "scaleX": 0.15858571428571427,
+              "scaleY": 0.15858571428571427,
               "rotation": 0,
-              "alpha": 0.5210059523809524
+              "alpha": 0.4951607142857143
             },
             {
-              "x": 1310.6835672160369,
-              "y": 1017.1950895483908,
-              "life": 319.9799999999999,
-              "scaleX": 0.15381428571428574,
-              "scaleY": 0.15381428571428574,
+              "x": 1290.950328422794,
+              "y": 1014.8303482479431,
+              "life": 303.27000000000004,
+              "scaleX": 0.15858571428571427,
+              "scaleY": 0.15858571428571427,
               "rotation": 0,
-              "alpha": 0.5210059523809524
+              "alpha": 0.4951607142857143
             }
           ]
         },
         {
-          "path": "69",
+          "path": "17",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -7888,11 +3448,11 @@
           "frame": "dust-0"
         },
         {
-          "path": "69.particles",
+          "path": "17.particles",
           "particles": []
         },
         {
-          "path": "70",
+          "path": "18",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7906,7 +3466,7 @@
           "frame": "estrella"
         },
         {
-          "path": "71",
+          "path": "19",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7920,7 +3480,7 @@
           "frame": "estrella"
         },
         {
-          "path": "72",
+          "path": "20",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7934,7 +3494,7 @@
           "frame": "estrella"
         },
         {
-          "path": "73",
+          "path": "21",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7948,7 +3508,7 @@
           "frame": "estrella"
         },
         {
-          "path": "74",
+          "path": "22",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7962,7 +3522,7 @@
           "frame": "estrella"
         },
         {
-          "path": "75",
+          "path": "23",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7976,7 +3536,7 @@
           "frame": "estrella"
         },
         {
-          "path": "76",
+          "path": "24",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -7990,7 +3550,7 @@
           "frame": "estrella"
         },
         {
-          "path": "77",
+          "path": "25",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8004,7 +3564,7 @@
           "frame": "estrella"
         },
         {
-          "path": "78",
+          "path": "26",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8018,7 +3578,7 @@
           "frame": "estrella"
         },
         {
-          "path": "79",
+          "path": "27",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8032,7 +3592,7 @@
           "frame": "estrella"
         },
         {
-          "path": "80",
+          "path": "28",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8046,7 +3606,7 @@
           "frame": "estrella"
         },
         {
-          "path": "81",
+          "path": "29",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8060,7 +3620,7 @@
           "frame": "estrella"
         },
         {
-          "path": "82",
+          "path": "30",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8074,7 +3634,7 @@
           "frame": "estrella"
         },
         {
-          "path": "83",
+          "path": "31",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8088,7 +3648,7 @@
           "frame": "estrella"
         },
         {
-          "path": "84",
+          "path": "32",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8102,7 +3662,7 @@
           "frame": "estrella"
         },
         {
-          "path": "85",
+          "path": "33",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8116,7 +3676,7 @@
           "frame": "estrella"
         },
         {
-          "path": "86",
+          "path": "34",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8130,7 +3690,7 @@
           "frame": "estrella"
         },
         {
-          "path": "87",
+          "path": "35",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8144,7 +3704,7 @@
           "frame": "estrella"
         },
         {
-          "path": "88",
+          "path": "36",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8158,7 +3718,7 @@
           "frame": "estrella"
         },
         {
-          "path": "89",
+          "path": "37",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8172,7 +3732,7 @@
           "frame": "estrella"
         },
         {
-          "path": "90",
+          "path": "38",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8186,7 +3746,7 @@
           "frame": "estrella"
         },
         {
-          "path": "91",
+          "path": "39",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8200,7 +3760,7 @@
           "frame": "estrella"
         },
         {
-          "path": "92",
+          "path": "40",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8214,7 +3774,7 @@
           "frame": "estrella"
         },
         {
-          "path": "93",
+          "path": "41",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8228,7 +3788,7 @@
           "frame": "estrella"
         },
         {
-          "path": "94",
+          "path": "42",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8242,7 +3802,7 @@
           "frame": "estrella"
         },
         {
-          "path": "95",
+          "path": "43",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8256,7 +3816,7 @@
           "frame": "estrella"
         },
         {
-          "path": "96",
+          "path": "44",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8270,7 +3830,7 @@
           "frame": "estrella"
         },
         {
-          "path": "97",
+          "path": "45",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8284,7 +3844,7 @@
           "frame": "estrella"
         },
         {
-          "path": "98",
+          "path": "46",
           "type": "Image",
           "x": 0,
           "y": 0,
@@ -8298,7 +3858,7 @@
           "frame": "objects-14"
         },
         {
-          "path": "99",
+          "path": "47",
           "type": "ParticleEmitter",
           "x": 0,
           "y": 0,
@@ -8310,11 +3870,11 @@
           "frame": "objects-14"
         },
         {
-          "path": "99.particles",
+          "path": "47.particles",
           "particles": []
         },
         {
-          "path": "100",
+          "path": "48",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8328,7 +3888,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "101",
+          "path": "49",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8342,7 +3902,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "102",
+          "path": "50",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8356,7 +3916,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "103",
+          "path": "51",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8370,7 +3930,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "104",
+          "path": "52",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8384,7 +3944,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "105",
+          "path": "53",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8398,7 +3958,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "106",
+          "path": "54",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8412,7 +3972,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "107",
+          "path": "55",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8426,7 +3986,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "108",
+          "path": "56",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8440,7 +4000,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "109",
+          "path": "57",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8454,7 +4014,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "110",
+          "path": "58",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8468,7 +4028,7 @@
           "frame": "__BASE"
         },
         {
-          "path": "111",
+          "path": "59",
           "type": "Text",
           "x": 0,
           "y": 0,
@@ -8482,7 +4042,7 @@
           "frame": "__BASE"
         }
       ],
-      "sceneTime": 11089.6,
+      "sceneTime": 10111.5,
       "tweens": []
     },
     "audio": {
@@ -8505,8 +4065,8 @@
     "timing": {
       "intro": 0,
       "countdown": 0,
-      "lastNow": 11090,
-      "now": 12261.799999952316,
+      "lastNow": 10112.299999952316,
+      "now": 11263.099999904633,
       "phaseElapsed": 0
     }
   },

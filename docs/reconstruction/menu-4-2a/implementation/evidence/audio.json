@@ -1,6 +1,6 @@
 {
   "world": {
-    "elapsed": 733.333333333333,
+    "elapsed": 747.7900000000009,
     "hormigon": {
       "frame": "hormigon-invite-01",
       "animation": "menu42-invite",
@@ -37,8 +37,8 @@
     "truck": {
       "frame": "truck-01",
       "animation": "menu42-drive",
-      "x": 2069.4089978078223,
-      "y": 450.14376187729556,
+      "x": 2068.324993472094,
+      "y": 450.1206843215446,
       "scaleX": 0.3,
       "scaleY": 0.3,
       "rotation": 0,
@@ -50,11 +50,11 @@
     },
     "road": {
       "point": {
-        "x": 2069.4089978078223,
-        "y": 450.14376187729556
+        "x": 2068.324993472094,
+        "y": 450.1206843215446
       },
       "scale": 0.3,
-      "travel": 733.333333333333,
+      "travel": 747.7900000000009,
       "cycle": 0,
       "waiting": false,
       "speed": 75,
@@ -140,6 +140,7 @@
       "hormigon-wave-00",
       "hormigon-wave-01",
       "hormigon-wave-02",
+      "hormigon-wave-03",
       "hormigon-invite-00",
       "hormigon-invite-01"
     ],
@@ -155,7 +156,7 @@
     "playing": true,
     "paused": false,
     "ambiencePlaying": true,
-    "seek": 0.5386666666666666,
+    "seek": 0.5093333333333333,
     "duration": 125,
     "locked": false,
     "muted": false,
@@ -163,9 +164,9 @@
     "ownedCues": 1,
     "source": "Monkeys Spinning Monkeys"
   },
-  "textures": 60,
+  "textures": 61,
   "menuAnimations": 10,
   "ownedMenuSounds": 1,
-  "fps": 42.453125,
+  "fps": 44.28125,
   "leaving": false
 }

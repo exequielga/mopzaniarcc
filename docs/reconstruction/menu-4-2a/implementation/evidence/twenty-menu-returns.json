@@ -1,10 +1,10 @@
 {
   "first": {
     "world": {
-      "elapsed": 749.9999999999997,
+      "elapsed": 149.566666666667,
       "hormigon": {
-        "frame": "hormigon-wave-04",
-        "animation": "menu42-wave",
+        "frame": "hormigon-idle-01",
+        "animation": "menu42-idle",
         "x": 255,
         "y": 995,
         "scaleX": 0.9259259259259259,
@@ -16,11 +16,11 @@
         "height": 512
       },
       "hormigonVisibleBounds": {
-        "left": 124.44444444444446,
-        "top": 593.1481481481482,
-        "right": 359.6296296296296,
-        "bottom": 995,
-        "height": 401.85185185185185
+        "left": 128.14814814814815,
+        "top": 598.7037037037037,
+        "right": 357.77777777777777,
+        "bottom": 995.925925925926,
+        "height": 397.22222222222223
       },
       "excavator": {
         "frame": "excavator-00",
@@ -38,8 +38,8 @@
       "truck": {
         "frame": "truck-01",
         "animation": "menu42-drive",
-        "x": 2068.159281517979,
-        "y": 450.11713315786903,
+        "x": 2113.1850316554264,
+        "y": 450.88754619085324,
         "scaleX": 0.3,
         "scaleY": 0.3,
         "rotation": 0,
@@ -51,11 +51,11 @@
       },
       "road": {
         "point": {
-          "x": 2068.159281517979,
-          "y": 450.11713315786903
+          "x": 2113.1850316554264,
+          "y": 450.88754619085324
         },
         "scale": 0.3,
-        "travel": 749.9999999999997,
+        "travel": 149.566666666667,
         "cycle": 0,
         "waiting": false,
         "speed": 75,
@@ -68,7 +68,7 @@
         "debug": false
       },
       "man": {
-        "frame": "workers-01",
+        "frame": "workers-00",
         "animation": "menu42-worker-man",
         "x": 1200,
         "y": 930,
@@ -81,7 +81,7 @@
         "height": 384
       },
       "woman": {
-        "frame": "workers-07",
+        "frame": "workers-06",
         "animation": "menu42-worker-woman",
         "x": 1308,
         "y": 930,
@@ -95,7 +95,7 @@
       },
       "water": [
         {
-          "frame": "environment-07",
+          "frame": "environment-04",
           "animation": "menu42-river",
           "x": 260,
           "y": 790,
@@ -108,7 +108,7 @@
           "height": 384
         },
         {
-          "frame": "environment-04",
+          "frame": "environment-05",
           "animation": "menu42-river",
           "x": 690,
           "y": 700,
@@ -121,7 +121,7 @@
           "height": 384
         },
         {
-          "frame": "environment-05",
+          "frame": "environment-06",
           "animation": "menu42-river",
           "x": 960,
           "y": 660,
@@ -136,18 +136,12 @@
       ],
       "visitedHormigonFrames": [
         "hormigon-idle-00",
-        "hormigon-idle-01",
-        "hormigon-idle-02",
-        "hormigon-wave-00",
-        "hormigon-wave-01",
-        "hormigon-wave-02",
-        "hormigon-wave-03",
-        "hormigon-wave-04"
+        "hormigon-idle-01"
       ],
       "title": {
         "x": 650,
-        "y": 218,
-        "alpha": 1
+        "y": 195.40316540255202,
+        "alpha": 0.6904543205829046
       },
       "reducedMotion": false
     },
@@ -164,345 +158,16 @@
       "ownedCues": 0,
       "source": "Monkeys Spinning Monkeys"
     },
-    "textures": 60,
+    "textures": 61,
     "menuAnimations": 10,
     "ownedMenuSounds": 1,
-    "fps": 42.59375,
+    "fps": 39.9375,
     "leaving": false
   },
   "samples": [
     {
       "world": {
-        "elapsed": 140.2500000000001,
-        "hormigon": {
-          "frame": "hormigon-idle-00",
-          "animation": "menu42-idle",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130,
-          "top": 598.7037037037037,
-          "right": 358.7037037037037,
-          "bottom": 995.925925925926,
-          "height": 397.22222222222223
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-01",
-          "animation": "menu42-drive",
-          "x": 2113.8837336563874,
-          "y": 450.89573620629346,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2113.8837336563874,
-            "y": 450.89573620629346
-          },
-          "scale": 0.3,
-          "travel": 140.2500000000001,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-04",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 193.96506524633136,
-          "alpha": 0.6707543184428953
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 44.1953125,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 263.2799999999999,
-        "hormigon": {
-          "frame": "hormigon-idle-01",
-          "animation": "menu42-idle",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 128.14814814814815,
-          "top": 598.7037037037037,
-          "right": 357.77777777777777,
-          "bottom": 995.925925925926,
-          "height": 397.22222222222223
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2104.6572718428706,
-          "y": 450.7753438795039,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2104.6572718428706,
-            "y": 450.7753438795039
-          },
-          "scale": 0.3,
-          "travel": 263.2799999999999,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01"
-        ],
-        "title": {
-          "x": 650,
-          "y": 218.2855029473842,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 45.1292724609375,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 388.81,
+        "elapsed": 383.5299999999998,
         "hormigon": {
           "frame": "hormigon-wave-00",
           "animation": "menu42-wave",
@@ -539,8 +204,8 @@
         "truck": {
           "frame": "truck-03",
           "animation": "menu42-drive",
-          "x": 2095.2436300051763,
-          "y": 450.63102600157697,
+          "x": 2095.639575657161,
+          "y": 450.6375847078998,
           "scaleX": 0.3,
           "scaleY": 0.3,
           "rotation": 0,
@@ -552,2344 +217,11 @@
         },
         "road": {
           "point": {
-            "x": 2095.2436300051763,
-            "y": 450.63102600157697
+            "x": 2095.639575657161,
+            "y": 450.6375847078998
           },
           "scale": 0.3,
-          "travel": 388.81,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.25622789949023,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 47.36703681945801,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 334.40999999999985,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2099.323111963092,
-          "y": 450.6960336847155,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2099.323111963092,
-            "y": 450.6960336847155
-          },
-          "scale": 0.3,
-          "travel": 334.40999999999985,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 223.85777340928001,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 47.08145821094513,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 372.31999999999977,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2096.4802198344714,
-          "y": 450.6509237353856,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2096.4802198344714,
-            "y": 450.6509237353856
-          },
-          "scale": 0.3,
-          "travel": 372.31999999999977,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.97430647685934,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 47.670820243656635,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 387.76999999999964,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2095.3216190200933,
-          "y": 450.6323350288064,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2095.3216190200933,
-            "y": 450.6323350288064
-          },
-          "scale": 0.3,
-          "travel": 387.76999999999964,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.28931642504776,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 48.50233638705686,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 388.0700000000001,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2095.299122188867,
-          "y": 450.6319574247979,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2095.299122188867,
-            "y": 450.6319574247979
-          },
-          "scale": 0.3,
-          "travel": 388.0700000000001,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.23110188900324,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 47.13379816328961,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 388.1700000000004,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2095.291623245125,
-          "y": 450.6318315567951,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2095.291623245125,
-            "y": 450.6318315567951
-          },
-          "scale": 0.3,
-          "travel": 388.1700000000004,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.08781360976002,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 45.70026146685041,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 354.32999999999925,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2097.829300008407,
-          "y": 450.67233043515995,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2097.829300008407,
-            "y": 450.67233043515995
-          },
-          "scale": 0.3,
-          "travel": 354.32999999999925,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.1684063620248,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 45.393897075103354,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 404.76999999999975,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2094.046798583951,
-          "y": 450.6109374683259,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2094.046798583951,
-            "y": 450.6109374683259
-          },
-          "scale": 0.3,
-          "travel": 404.76999999999975,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-04",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.29265655057014,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 44.97156710474564,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 352.23000000000076,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2097.9867801843525,
-          "y": 450.6748292717094,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2097.9867801843525,
-            "y": 450.6748292717094
-          },
-          "scale": 0.3,
-          "travel": 352.23000000000076,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.20939524194813,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 45.48400649641942,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 387.30000000000007,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2095.3568640556805,
-          "y": 450.63292660841967,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2095.3568640556805,
-            "y": 450.63292660841967
-          },
-          "scale": 0.3,
-          "travel": 387.30000000000007,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 225.2755939660369,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 47.022253654235925,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 351.53999999999985,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2098.0385236707343,
-          "y": 450.6756503180043,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2098.0385236707343,
-            "y": 450.6756503180043
-          },
-          "scale": 0.3,
-          "travel": 351.53999999999985,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.50764825678536,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 48.325017680507706,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 336.9700000000004,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2099.131136129558,
-          "y": 450.6929874839694,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2099.131136129558,
-            "y": 450.6929874839694
-          },
-          "scale": 0.3,
-          "travel": 336.9700000000004,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.040393308026,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 48.99532244528559,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 354.67999999999955,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2097.8030533124156,
-          "y": 450.6719139624017,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2097.8030533124156,
-            "y": 450.6719139624017
-          },
-          "scale": 0.3,
-          "travel": 354.67999999999955,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.78213731518622,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 46.68552665660486,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 368.30000000000143,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-02",
-          "animation": "menu42-drive",
-          "x": 2096.7816818855677,
-          "y": 450.6557072224947,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2096.7816818855677,
-            "y": 450.6557072224947
-          },
-          "scale": 0.3,
-          "travel": 368.30000000000143,
-          "cycle": 0,
-          "waiting": false,
-          "speed": 75,
-          "cycleMs": 31890.752685757732,
-          "travelMs": 27890.752685757732,
-          "wheelAnchor": {
-            "x": 256,
-            "y": 300
-          },
-          "debug": false
-        },
-        "man": {
-          "frame": "workers-00",
-          "animation": "menu42-worker-man",
-          "x": 1200,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "woman": {
-          "frame": "workers-06",
-          "animation": "menu42-worker-woman",
-          "x": 1308,
-          "y": 930,
-          "scaleX": 0.6787878787878788,
-          "scaleY": 0.6787878787878788,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9505208333333334,
-          "width": 384,
-          "height": 384
-        },
-        "water": [
-          {
-            "frame": "environment-05",
-            "animation": "menu42-river",
-            "x": 260,
-            "y": 790,
-            "scaleX": 0.4947916666666667,
-            "scaleY": 0.4947916666666667,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-06",
-            "animation": "menu42-river",
-            "x": 690,
-            "y": 700,
-            "scaleX": 0.4036458333333333,
-            "scaleY": 0.4036458333333333,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          },
-          {
-            "frame": "environment-07",
-            "animation": "menu42-river",
-            "x": 960,
-            "y": 660,
-            "scaleX": 0.234375,
-            "scaleY": 0.234375,
-            "rotation": 0,
-            "originX": 0.5,
-            "originY": 0.5,
-            "width": 384,
-            "height": 384
-          }
-        ],
-        "visitedHormigonFrames": [
-          "hormigon-idle-00",
-          "hormigon-idle-01",
-          "hormigon-idle-02",
-          "hormigon-wave-00"
-        ],
-        "title": {
-          "x": 650,
-          "y": 224.88416912729045,
-          "alpha": 1
-        },
-        "reducedMotion": false
-      },
-      "audio": {
-        "musicKey": "menu42-music",
-        "playing": false,
-        "paused": false,
-        "ambiencePlaying": false,
-        "seek": 0,
-        "duration": 125,
-        "locked": false,
-        "muted": true,
-        "context": "running",
-        "ownedCues": 0,
-        "source": "Monkeys Spinning Monkeys"
-      },
-      "textures": 60,
-      "menuAnimations": 10,
-      "ownedMenuSounds": 1,
-      "fps": 46.19810874434023,
-      "leaving": false
-    },
-    {
-      "world": {
-        "elapsed": 390.3200000000004,
-        "hormigon": {
-          "frame": "hormigon-wave-00",
-          "animation": "menu42-wave",
-          "x": 255,
-          "y": 995,
-          "scaleX": 0.9259259259259259,
-          "scaleY": 0.9259259259259259,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "hormigonVisibleBounds": {
-          "left": 130.92592592592592,
-          "top": 599.6296296296296,
-          "right": 362.4074074074074,
-          "bottom": 995,
-          "height": 395.3703703703704
-        },
-        "excavator": {
-          "frame": "excavator-00",
-          "animation": "menu42-dig",
-          "x": 1640,
-          "y": 905,
-          "scaleX": 1.04,
-          "scaleY": 1.04,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.95703125,
-          "width": 512,
-          "height": 512
-        },
-        "truck": {
-          "frame": "truck-03",
-          "animation": "menu42-drive",
-          "x": 2095.1303959546717,
-          "y": 450.62912539473433,
-          "scaleX": 0.3,
-          "scaleY": 0.3,
-          "rotation": 0,
-          "originX": 0.5,
-          "originY": 0.9375,
-          "width": 512,
-          "height": 320,
-          "visible": true
-        },
-        "road": {
-          "point": {
-            "x": 2095.1303959546717,
-            "y": 450.62912539473433
-          },
-          "scale": 0.3,
-          "travel": 390.3200000000004,
+          "travel": 383.5299999999998,
           "cycle": 0,
           "waiting": false,
           "speed": 75,
@@ -2993,15 +325,15 @@
         "ownedCues": 0,
         "source": "Monkeys Spinning Monkeys"
       },
-      "textures": 60,
+      "textures": 61,
       "menuAnimations": 10,
       "ownedMenuSounds": 1,
-      "fps": 46.736436168691384,
+      "fps": 44.9111328125,
       "leaving": false
     },
     {
       "world": {
-        "elapsed": 406.03999999999786,
+        "elapsed": 416.8599999999997,
         "hormigon": {
           "frame": "hormigon-wave-01",
           "animation": "menu42-wave",
@@ -3038,8 +370,8 @@
         "truck": {
           "frame": "truck-03",
           "animation": "menu42-drive",
-          "x": 2093.9515619984277,
-          "y": 450.60933894469,
+          "x": 2093.1401762855417,
+          "y": 450.59572002678425,
           "scaleX": 0.3,
           "scaleY": 0.3,
           "rotation": 0,
@@ -3051,11 +383,11 @@
         },
         "road": {
           "point": {
-            "x": 2093.9515619984277,
-            "y": 450.60933894469
+            "x": 2093.1401762855417,
+            "y": 450.59572002678425
           },
           "scale": 0.3,
-          "travel": 406.03999999999786,
+          "travel": 416.8599999999997,
           "cycle": 0,
           "waiting": false,
           "speed": 75,
@@ -3068,7 +400,7 @@
           "debug": false
         },
         "man": {
-          "frame": "workers-00",
+          "frame": "workers-01",
           "animation": "menu42-worker-man",
           "x": 1200,
           "y": 930,
@@ -3142,7 +474,7 @@
         ],
         "title": {
           "x": 650,
-          "y": 225.29322796402775,
+          "y": 225.27199143887856,
           "alpha": 1
         },
         "reducedMotion": false
@@ -3160,15 +492,182 @@
         "ownedCues": 0,
         "source": "Monkeys Spinning Monkeys"
       },
-      "textures": 60,
+      "textures": 61,
       "menuAnimations": 10,
       "ownedMenuSounds": 1,
-      "fps": 48.1642453448889,
+      "fps": 47.01251220703125,
       "leaving": false
     },
     {
       "world": {
-        "elapsed": 370.24000000000154,
+        "elapsed": 417.0100000000001,
+        "hormigon": {
+          "frame": "hormigon-wave-01",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 127.22222222222223,
+          "top": 598.7037037037037,
+          "right": 360.55555555555554,
+          "bottom": 995.925925925926,
+          "height": 397.22222222222223
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2093.1289278699287,
+          "y": 450.59553122478,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2093.1289278699287,
+            "y": 450.59553122478
+          },
+          "scale": 0.3,
+          "travel": 417.0100000000001,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-01",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-04",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00",
+          "hormigon-wave-01"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.2285633672185,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 48.13203811645508,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 366.77000000000004,
         "hormigon": {
           "frame": "hormigon-wave-00",
           "animation": "menu42-wave",
@@ -3205,8 +704,8 @@
         "truck": {
           "frame": "truck-02",
           "animation": "menu42-drive",
-          "x": 2096.6362001992175,
-          "y": 450.6533987734918,
+          "x": 2096.896417442328,
+          "y": 450.6575278034094,
           "scaleX": 0.3,
           "scaleY": 0.3,
           "rotation": 0,
@@ -3218,11 +717,11 @@
         },
         "road": {
           "point": {
-            "x": 2096.6362001992175,
-            "y": 450.6533987734918
+            "x": 2096.896417442328,
+            "y": 450.6575278034094
           },
           "scale": 0.3,
-          "travel": 370.24000000000154,
+          "travel": 366.77000000000004,
           "cycle": 0,
           "waiting": false,
           "speed": 75,
@@ -3304,12 +803,11 @@
         "visitedHormigonFrames": [
           "hormigon-idle-00",
           "hormigon-idle-01",
-          "hormigon-idle-02",
           "hormigon-wave-00"
         ],
         "title": {
           "x": 650,
-          "y": 225.0342696350925,
+          "y": 224.60618425397521,
           "alpha": 1
         },
         "reducedMotion": false
@@ -3327,15 +825,181 @@
         "ownedCues": 0,
         "source": "Monkeys Spinning Monkeys"
       },
-      "textures": 60,
+      "textures": 61,
       "menuAnimations": 10,
       "ownedMenuSounds": 1,
-      "fps": 47.381791004875,
+      "fps": 48.32427144050598,
       "leaving": false
     },
     {
       "world": {
-        "elapsed": 373.31000000000057,
+        "elapsed": 383.5499999999998,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2095.638075845962,
+          "y": 450.63756090945645,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2095.638075845962,
+            "y": 450.63756090945645
+          },
+          "scale": 0.3,
+          "travel": 383.5499999999998,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.24012440086292,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 48.432402685284615,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 366.98999999999995,
         "hormigon": {
           "frame": "hormigon-wave-00",
           "animation": "menu42-wave",
@@ -3372,8 +1036,8 @@
         "truck": {
           "frame": "truck-02",
           "animation": "menu42-drive",
-          "x": 2096.405979180097,
-          "y": 450.64974571244085,
+          "x": 2096.8799195191336,
+          "y": 450.65726602053275,
           "scaleX": 0.3,
           "scaleY": 0.3,
           "rotation": 0,
@@ -3385,11 +1049,11 @@
         },
         "road": {
           "point": {
-            "x": 2096.405979180097,
-            "y": 450.64974571244085
+            "x": 2096.8799195191336,
+            "y": 450.65726602053275
           },
           "scale": 0.3,
-          "travel": 373.31000000000057,
+          "travel": 366.98999999999995,
           "cycle": 0,
           "waiting": false,
           "speed": 75,
@@ -3493,10 +1157,2334 @@
         "ownedCues": 0,
         "source": "Monkeys Spinning Monkeys"
       },
-      "textures": 60,
+      "textures": 61,
       "menuAnimations": 10,
       "ownedMenuSounds": 1,
-      "fps": 47.15225744024219,
+      "fps": 48.743226510472596,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 416.8199999999989,
+        "hormigon": {
+          "frame": "hormigon-wave-01",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 127.22222222222223,
+          "top": 598.7037037037037,
+          "right": 360.55555555555554,
+          "bottom": 995.925925925926,
+          "height": 397.22222222222223
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2093.143175863039,
+          "y": 450.5957703739854,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2093.143175863039,
+            "y": 450.5957703739854
+          },
+          "scale": 0.3,
+          "travel": 416.8199999999989,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-01",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-04",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00",
+          "hormigon-wave-01"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.18916689715002,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.418064912140835,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 350.17000000000013,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2098.1412607378993,
+          "y": 450.6772805113723,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2098.1412607378993,
+            "y": 450.6772805113723
+          },
+          "scale": 0.3,
+          "travel": 350.17000000000013,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 224.43796768458748,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.79766151307922,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 283.3,
+        "hormigon": {
+          "frame": "hormigon-idle-01",
+          "animation": "menu42-idle",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 128.14814814814815,
+          "top": 598.7037037037037,
+          "right": 357.77777777777777,
+          "bottom": 995.925925925926,
+          "height": 397.22222222222223
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2103.155929197585,
+          "y": 450.75361952860493,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2103.155929197585,
+            "y": 450.75361952860493
+          },
+          "scale": 0.3,
+          "travel": 283.3,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01"
+        ],
+        "title": {
+          "x": 650,
+          "y": 218.96999944632742,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.76118460110706,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 400.29999999999956,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2094.382001369219,
+          "y": 450.61656376805223,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2094.382001369219,
+            "y": 450.61656376805223
+          },
+          "scale": 0.3,
+          "travel": 400.29999999999956,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-04",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.29265655057014,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 50.617999753592045,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 183.35000000000034,
+        "hormigon": {
+          "frame": "hormigon-idle-01",
+          "animation": "menu42-idle",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 128.14814814814815,
+          "top": 598.7037037037037,
+          "right": 357.77777777777777,
+          "bottom": 995.925925925926,
+          "height": 397.22222222222223
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-01",
+          "animation": "menu42-drive",
+          "x": 2110.651478277101,
+          "y": 450.85600986134904,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2110.651478277101,
+            "y": 450.85600986134904
+          },
+          "scale": 0.3,
+          "travel": 183.35000000000034,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-04",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01"
+        ],
+        "title": {
+          "x": 650,
+          "y": 202.70034657863545,
+          "alpha": 0.79041570655665
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.66012486139552,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 366.83999999999946,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2096.89116810313,
+          "y": 450.65744450885774,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2096.89116810313,
+            "y": 450.65744450885774
+          },
+          "scale": 0.3,
+          "travel": 366.83999999999946,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.07067167956305,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.87132023453498,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 333.37,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2099.401102145465,
+          "y": 450.69727120376854,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2099.401102145465,
+            "y": 450.69727120376854
+          },
+          "scale": 0.3,
+          "travel": 333.37,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 223.76127054798363,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.052617631925926,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 299.4900000000002,
+        "hormigon": {
+          "frame": "hormigon-idle-02",
+          "animation": "menu42-idle",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 129.07407407407408,
+          "top": 598.7037037037037,
+          "right": 358.7037037037037,
+          "bottom": 995,
+          "height": 396.2962962962963
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2101.9418140517064,
+          "y": 450.73552325696045,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2101.9418140517064,
+            "y": 450.73552325696045
+          },
+          "scale": 0.3,
+          "travel": 299.4900000000002,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-idle-02"
+        ],
+        "title": {
+          "x": 650,
+          "y": 220.68966210855035,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.13157306346875,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 333.4100000000014,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2099.398102523066,
+          "y": 450.6972236068819,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2099.398102523066,
+            "y": 450.6972236068819
+          },
+          "scale": 0.3,
+          "travel": 333.4100000000014,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 224.040393308026,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 50.88650984820117,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 366.70000000000005,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2096.9016667815263,
+          "y": 450.657611097961,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2096.9016667815263,
+            "y": 450.657611097961
+          },
+          "scale": 0.3,
+          "travel": 366.70000000000005,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.05282512425913,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 51.17087134220987,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 383.3899999999986,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2095.6500743355577,
+          "y": 450.6377512970031,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2095.6500743355577,
+            "y": 450.6377512970031
+          },
+          "scale": 0.3,
+          "travel": 383.3899999999986,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.24849830144,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 50.34611512999305,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 383.3999999999999,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2095.6493244299577,
+          "y": 450.63773939778144,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2095.6493244299577,
+            "y": 450.63773939778144
+          },
+          "scale": 0.3,
+          "travel": 383.3999999999999,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.13505473726633,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.63218976062109,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 383.40000000000003,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-03",
+          "animation": "menu42-drive",
+          "x": 2095.6493244299577,
+          "y": 450.63773939778144,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2095.6493244299577,
+            "y": 450.63773939778144
+          },
+          "scale": 0.3,
+          "travel": 383.40000000000003,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 225.20009959817156,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.16810674034936,
+      "leaving": false
+    },
+    {
+      "world": {
+        "elapsed": 366.54999999999995,
+        "hormigon": {
+          "frame": "hormigon-wave-00",
+          "animation": "menu42-wave",
+          "x": 255,
+          "y": 995,
+          "scaleX": 0.9259259259259259,
+          "scaleY": 0.9259259259259259,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "hormigonVisibleBounds": {
+          "left": 130.92592592592592,
+          "top": 599.6296296296296,
+          "right": 362.4074074074074,
+          "bottom": 995,
+          "height": 395.3703703703704
+        },
+        "excavator": {
+          "frame": "excavator-00",
+          "animation": "menu42-dig",
+          "x": 1640,
+          "y": 905,
+          "scaleX": 1.04,
+          "scaleY": 1.04,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.95703125,
+          "width": 512,
+          "height": 512
+        },
+        "truck": {
+          "frame": "truck-02",
+          "animation": "menu42-drive",
+          "x": 2096.9129153655226,
+          "y": 450.657789586286,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9375,
+          "width": 512,
+          "height": 320,
+          "visible": true
+        },
+        "road": {
+          "point": {
+            "x": 2096.9129153655226,
+            "y": 450.657789586286
+          },
+          "scale": 0.3,
+          "travel": 366.54999999999995,
+          "cycle": 0,
+          "waiting": false,
+          "speed": 75,
+          "cycleMs": 31890.752685757732,
+          "travelMs": 27890.752685757732,
+          "wheelAnchor": {
+            "x": 256,
+            "y": 300
+          },
+          "debug": false
+        },
+        "man": {
+          "frame": "workers-00",
+          "animation": "menu42-worker-man",
+          "x": 1200,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "woman": {
+          "frame": "workers-06",
+          "animation": "menu42-worker-woman",
+          "x": 1308,
+          "y": 930,
+          "scaleX": 0.6787878787878788,
+          "scaleY": 0.6787878787878788,
+          "rotation": 0,
+          "originX": 0.5,
+          "originY": 0.9505208333333334,
+          "width": 384,
+          "height": 384
+        },
+        "water": [
+          {
+            "frame": "environment-05",
+            "animation": "menu42-river",
+            "x": 260,
+            "y": 790,
+            "scaleX": 0.4947916666666667,
+            "scaleY": 0.4947916666666667,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-06",
+            "animation": "menu42-river",
+            "x": 690,
+            "y": 700,
+            "scaleX": 0.4036458333333333,
+            "scaleY": 0.4036458333333333,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          },
+          {
+            "frame": "environment-07",
+            "animation": "menu42-river",
+            "x": 960,
+            "y": 660,
+            "scaleX": 0.234375,
+            "scaleY": 0.234375,
+            "rotation": 0,
+            "originX": 0.5,
+            "originY": 0.5,
+            "width": 384,
+            "height": 384
+          }
+        ],
+        "visitedHormigonFrames": [
+          "hormigon-idle-00",
+          "hormigon-idle-01",
+          "hormigon-idle-02",
+          "hormigon-wave-00"
+        ],
+        "title": {
+          "x": 650,
+          "y": 224.697641827974,
+          "alpha": 1
+        },
+        "reducedMotion": false
+      },
+      "audio": {
+        "musicKey": "menu42-music",
+        "playing": false,
+        "paused": false,
+        "ambiencePlaying": false,
+        "seek": 0,
+        "duration": 125,
+        "locked": false,
+        "muted": true,
+        "context": "running",
+        "ownedCues": 0,
+        "source": "Monkeys Spinning Monkeys"
+      },
+      "textures": 61,
+      "menuAnimations": 10,
+      "ownedMenuSounds": 1,
+      "fps": 49.15706004144651,
       "leaving": false
     }
   ]

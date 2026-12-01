@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## Corrección de victoria · 30 de noviembre de 2026
+
+Se conecta MISSION_BRIDGE con CinemaBridgeWorld y 45 escenas completas locales, sustituyendo la vista provisional que impedía construir al ganar. Construcción nominal de 8940 ms, verificación SHA-256, confirmación de dibujo POST_RENDER y espera del último fotograma antes de celebrar. Caminata corporal de Hormigón y despeje de trabajadores para la grúa, pausa integral y limpieza al reiniciar. Ronda real de 60 segundos, 6450 puntos, 45/45 fotogramas, pausa de 5,1 segundos y vídeo continuo con audio comprobados. Tráfico final y nueva dirección musical siguen pendientes. Véase CORRECCION_VICTORIA.md; el informe parcial siguiente describe la versión anterior y queda superado para D.
+
+## 0.4.2-b.1 · Revisión correctiva parcial
+
+Catálogo único de trece objetos con ocho ilustraciones nuevas, tutorial de tres pasos y práctica con controles reales. HUD con iconos y nombres canónicos, mensajes de primera captura y bonificaciones. Hormigón ampliado junto con canasto, hitbox, límites y sombra. Pausa azul/dorada con cinco botones, audio independiente y congelación integral. Tercer trabajador con 34 poses completas y equipo de seguridad permanente, maquinaria asentada en suelo y camión estacionado.
+
+La producción de escenas completas del puente detectó deriva de apoyos, paisaje e identidad de la grúa tras regeneraciones y cambios de metodología. Secuencia **pendiente**, según apartado 46 del encargo. Se retira el renderizado de 27 piezas, se conserva el terreno y se impiden victoria de obra terminada y tráfico. Los resultados distinguen requisitos completos de construcción aún no disponible. Infraestructura de reproducción preparada pero sin película integrada. Bloques E y nueva dirección musical F pendientes. No se entrega la fase como terminada ni se sustituye por una presentación de imágenes estáticas.
+
+Menú A.1 y referencias originales preservados; sin nuevas misiones, fase 5, commits, push o despliegue. Informe, capturas y grabaciones reales en docs/reconstruction/bridge-4-2b-1/.
+
 ## Corrección4.2-A.1 del menú sobre0.4.2-b.0
 
 Hormigón recupera protagonismo con52 dibujos completos regenerados a mayor resolución, altura visible389,81–409,26px, pies comunes y sombra ajustada. Fondo, botones, título, audio y resto del ambiente conservados. Camión completo con curva vial medida sobre el fondo, velocidad por longitud de arco, baranda y vegetación originales como oclusión, reinicio oculto y espera4s. Diagnóstico opcional, pruebas y grabación continua con dos recorridos. Partida4.2-B intacta; aprobación personal pendiente.

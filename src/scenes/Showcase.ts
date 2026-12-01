@@ -21,6 +21,7 @@ export class Showcase extends Phaser.Scene {
     button('home', () => this.scene.start('Menu'));
     const label=ui.querySelector('.preview-mission-label')!;label.innerHTML=`<span>INSPECCIÓN INTERNA · ${mission.name}</span><h1 tabindex="-1">Componentes, perspectiva y ambiente</h1><label>Etapa <select id="preview-stage">${mission.timeline.map(step=>`<option value="${step.stage}">${step.stage} · ${step.label}</option>`).join('')}</select></label>`;
     ui.querySelector<HTMLSelectElement>('#preview-stage')!.addEventListener('change',event=>this.world?.view.setStage(Number((event.target as HTMLSelectElement).value)));
+    if(this.world.view.availability==='pending'){label.querySelector('h1')!.textContent='Cinemática del puente pendiente';ui.querySelector('#preview-stage')!.innerHTML='<option value="0">0 · Terreno sin construir</option>';}
     button('pause-preview', () => {
       this.paused = !this.paused;
       ui.querySelector('#pause-preview')?.setAttribute('aria-pressed', String(this.paused));

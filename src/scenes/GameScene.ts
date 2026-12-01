@@ -81,13 +81,18 @@ export class GameScene extends Phaser.Scene {
   private stampContact=false;
   private priorState:MissionState='COUNTDOWN';
   private lastBasket!: Basket;
+  private postRoundTarget:number|undefined;
+  private readonly onCinemaStage=(stage:number):void=>{
+    if(!this.bridge42||stage<=0||this.paused)return;
+    this.audioSystem.play(stage<=2?'dig':stage<=4?'hoist':stage===5?'engine':'install');
+  };
   private readonly onBlur=():void=>{if(!this.paused&&this.flow.state!=='RESULTS')this.setPaused(true);};
   private readonly onVisibility=():void=>{if(document.hidden)this.onBlur();};
   constructor(){super('Game');}
   create(data:{missionId?:string;difficulty?:string}={}): void {
     this.difficulty=difficultyId(data.difficulty);const params=new URLSearchParams(window.location.search),id=data.missionId??'MISSION_BRIDGE';
     this.mission=params.get('qa')==='1'?MissionSystem.preview(id):MissionSystem.get(id);
-    this.bridge42=id==='MISSION_BRIDGE';this.receipts=undefined;this.requirementsCompletedAt=null;
+    this.bridge42=id==='MISSION_BRIDGE';this.receipts=undefined;this.requirementsCompletedAt=null;this.postRoundTarget=undefined;
     this.config=difficultyConfig({...gameplayConfig(this.cache.json.get('gameplay')),targets:{...this.mission.targets}},this.difficulty);
     this.powers=new PowerUpSystem();this.roundEvents=new RoundEventSystem();this.fallClock=0;
     this.flow=new MissionFlow();this.flow.advance('MISSION_INTRO');this.intro=1500;this.phaseElapsed=0;this.build=undefined;this.stampStarted=false;this.stampContact=false;
@@ -104,6 +109,7 @@ export class GameScene extends Phaser.Scene {
     ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${progression().recordFor(this.mission.id,this.difficulty)}`;
     if(!this.bridge42){missionIntro(this.mission);planning(0,this.mission.name);}this.player.request('wave',true);this.powerHUD=this.bridge42?new BridgePowerHUD(this):new PowerUpHUD(this);
     this.audioSystem=new AudioSystem(this,this.mission.environment==='bridge'||this.mission.environment==='water'?'water':'wind',this.bridge42);this.audioSystem.start();
+    this.events.on('bridge-cinema-stage',this.onCinemaStage);
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui,()=>this.setPaused(false));
     this.effects=new EffectsSystem(this,this.bridge42);
     this.learning=new CollectionLearning(this,ui);
@@ -122,7 +128,14 @@ export class GameScene extends Phaser.Scene {
     if(this.paused)return;
     this.world.update(wallDelta);
     this.world.shadow.x=this.player.sprite.x;
-    if(this.ended){this.postRound(wallDelta);this.player.update(wallDelta,0);return;}
+    if(this.ended){
+      let velocity=0;
+      if(this.postRoundTarget!==undefined){
+        const target=this.postRoundTarget;this.movement.update(wallDelta,0,target);this.player.sprite.x=this.movement.x;velocity=this.movement.velocity;
+        if(Math.abs(this.movement.x-target)<2&&Math.abs(velocity)<45)this.postRoundTarget=undefined;
+      }
+      this.player.update(wallDelta,velocity);this.world.shadow.x=this.player.sprite.x;this.postRound(wallDelta);return;
+    }
     if(this.intro>0){this.intro=Math.max(0,this.intro-wallDelta);this.player.update(wallDelta,0);if(this.intro===0){this.flow.advance('COUNTDOWN');this.showCountdown('3');}return;}
     if(this.countdown>0){
       this.countdown=Math.max(0,this.countdown-wallDelta);
@@ -212,37 +225,49 @@ export class GameScene extends Phaser.Scene {
     this.learning.clear();
     phaseBanner('¡Tiempo!','Cada requisito cuenta. Revisemos tu expediente.',this.mission.name);
     const home=document.createElement('button');home.id='post-home';home.className='secondary-arcade post-home';home.textContent='SALIR DE LA MISIÓN';home.addEventListener('click',()=>this.scene.start('Menu'));ui.append(home);
-    this.tweens.add({targets:this.player.sprite,x:430,duration:preferences.reducedMotion?0:240});
-    this.player.request('tired-idle',true);
+    if(this.bridge42){
+      if(this.flow.result!.complete)this.world.prepareConstruction?.();
+      if(Math.abs(this.player.sprite.x-430)>5){this.postRoundTarget=430;this.player.faceLeft(this.player.sprite.x>430);this.player.request('run-start',true);}
+      else this.player.request('tired-idle',true);
+    }else{this.tweens.add({targets:this.player.sprite,x:430,duration:preferences.reducedMotion?0:240});this.player.request('tired-idle',true);}
   }
   private enter(state:MissionState,title:string,message:string,animation?:Parameters<HormigonAnimationController['request']>[0]):void{
     if(!this.flow.advance(state))return;this.phaseElapsed=0;phaseBanner(title,message,this.mission.name);
+    if(this.bridge42)ui.classList.toggle('bridge42-cinema',state==='CONSTRUCTION'||state==='VICTORY');
     emitMission(this,{type:'transition',state});
     if(animation)this.player.request(animation,true);
   }
   private postRound(delta:number):void{
     this.phaseElapsed+=delta;
     switch(this.flow.state){
-      case 'ROUND_FINISHED':if(this.phaseElapsed>=900){if(this.flow.result!.complete){this.enter('REQUIREMENT_VALIDATION','Revisamos los antecedentes','Profesionales, experiencia, capacidad económica y documentación.','review-documents');this.audioSystem.play('review');}else this.enter('INCOMPLETE_RESULT','¡Vamos por los requisitos que faltan!','Cada intento te acerca a la próxima gran obra.','encourage');}break;
+      case 'ROUND_FINISHED':if(this.phaseElapsed>=900&&this.postRoundTarget===undefined){if(this.flow.result!.complete){this.enter('REQUIREMENT_VALIDATION','Revisamos los antecedentes','Profesionales, experiencia, recursos y documentos.','review-documents');this.audioSystem.play('review');}else this.enter('INCOMPLETE_RESULT','¡Vamos por los requisitos que faltan!','Cada intento te acerca a la próxima gran obra.','encourage');}break;
       case 'REQUIREMENT_VALIDATION':
         if(this.phaseElapsed>=1000&&!this.stampStarted){this.stampStarted=true;this.player.request('approval-stamp',true);}
         if(this.phaseElapsed>=1500&&!this.stampContact){this.stampContact=true;this.audioSystem.play('stamp');emitMission(this,{type:'stamp-contact',x:430,y:880});this.effects.collect(430,880,'¡EXPEDIENTE COMPLETO!');}
         if(this.phaseElapsed>=2000)this.enter('REGISTRATION_APPROVED','¡Inscripción simulada aprobada!','El Registro verificó los antecedentes. Esto permite participar; no adjudica contratos.');break;
-      case 'REGISTRATION_APPROVED':if(this.phaseElapsed>=800)this.enter('SIMULATED_AWARD','Ahora, una adjudicación independiente','En esta misión simulamos otro proceso que selecciona al equipo para ejecutar la obra.');break;
-      case 'SIMULATED_AWARD':if(this.phaseElapsed>=900){
+      case 'REGISTRATION_APPROVED':if(this.phaseElapsed>=(this.bridge42?1200:800))this.enter('SIMULATED_AWARD','Ahora, una adjudicación independiente','En esta misión simulamos otro proceso que selecciona al equipo para ejecutar la obra.');break;
+      case 'SIMULATED_AWARD':if(this.phaseElapsed>=(this.bridge42?1200:900)){
+        if(this.world.view.availability==='pending'){
+          this.enter('CONSTRUCTION_UNAVAILABLE','¡Requisitos reunidos!','La construcción de esta obra sigue en preparación. Puedes volver a jugar.','encourage');
+          break;
+        }
         this.enter('CONSTRUCTION','¡Manos a la obra!','Preparamos el terreno.','start-construction');
         this.build=new ConstructionSystem(this.flow,this.mission,stage=>{
-          this.world.view.stage=stage;const final=stage===this.mission.timeline.at(-1)!.stage;this.audioSystem.play(final?'inauguration':'install');
+          this.world.view.stage=stage;if(this.bridge42)return;
+          const final=stage===this.mission.timeline.at(-1)!.stage;this.audioSystem.play(final?'inauguration':'install');
           this.audioSystem.play(stage===1?'dig':stage<5?'hoist':'engine');
           emitMission(this,{type:'component-contact',stage,x:1180,y:this.world.view.roadY});
           this.effects.construct(1180,this.world.view.roadY);this.effects.collect(1180,this.world.view.roadY,final?'¡CONEXIÓN COMPLETA!':'¡EN SU LUGAR!');
         });this.audioSystem.transition('construction');this.audioSystem.play('engine');
       }break;
       case 'CONSTRUCTION':
-        this.build!.update(delta);this.world.construction(this.build!.elapsed);phaseBanner(this.build!.label,'Construcción acelerada de la misión · simulación educativa',this.mission.name);
-        if(this.build!.elapsed>1000&&this.build!.elapsed<this.mission.timeline.at(-1)!.at)this.player.request('watch-construction',true);
-        if(this.build!.elapsed>=this.mission.timeline.at(-1)!.at)this.player.request('clap',true);
-        if(this.build!.done){this.enter('VICTORY',`¡${this.mission.name}!`,'¡Lo logramos gracias al trabajo en equipo!','mission-complete');this.audioSystem.transition('victory');this.audioSystem.play('inauguration');this.effects.inaugurate();this.effects.collect(1180,600,'¡LO LOGRAMOS!');}break;
+        this.build!.update(delta);this.world.construction(this.bridge42?this.phaseElapsed:this.build!.elapsed);phaseBanner(this.bridge42?(this.world.view.label??'Preparando la obra'):this.build!.label,this.bridge42?'Tu empresa está construyendo.':'Construcción acelerada de la misión · simulación educativa',this.mission.name);
+        if(!this.bridge42){
+          if(this.build!.elapsed>1000&&this.build!.elapsed<this.mission.timeline.at(-1)!.at)this.player.request('watch-construction',true);
+          if(this.build!.elapsed>=this.mission.timeline.at(-1)!.at)this.player.request('clap',true);
+        }
+        if(this.build!.done&&(!this.bridge42||this.world.view.complete===true)){this.enter('VICTORY',this.bridge42?'¡LO LOGRASTE!':`¡${this.mission.name}!`,this.bridge42?'¡Un nuevo puente para Chile!':'¡Lo logramos gracias al trabajo en equipo!','mission-complete');this.audioSystem.transition('victory');this.audioSystem.play('inauguration');this.effects.inaugurate();this.effects.collect(1180,600,'¡LO LOGRAMOS!');}break;
+      case 'CONSTRUCTION_UNAVAILABLE':if(this.phaseElapsed>=2400)this.showResults();break;
       case 'VICTORY':this.world.construction(this.mission.constructionDuration+this.phaseElapsed);if(this.phaseElapsed>=this.mission.celebrationDuration)this.showResults();break;
       case 'INCOMPLETE_RESULT':if(this.phaseElapsed>=1100)this.showResults();break;
       case 'RESULTS':if(this.flow.result!.complete)this.world.construction(this.mission.constructionDuration+this.mission.celebrationDuration+this.phaseElapsed);break;
@@ -250,15 +275,17 @@ export class GameScene extends Phaser.Scene {
   }
   private showResults():void{
     if(!this.flow.advance('RESULTS'))return;this.phaseElapsed=0;
+    ui.classList.remove('bridge42-cinema');
     const progress=progression().record(this.flow.result!,this.difficulty);if(progress.newRecord)this.audioSystem.play('record');
-    results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked});
+    results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked,constructionAvailable:this.world.view.availability!=='pending'});
     this.player.request(this.flow.result!.complete?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);this.audioSystem.transition('results');
   }
   private snapshot(): unknown {
     return {shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
   }
   private cleanup(): void {
-    this.receipts?.destroy();this.receipts=undefined;ui.classList.remove('bridge42-playing');
+    this.receipts?.destroy();this.receipts=undefined;ui.classList.remove('bridge42-playing','bridge42-cinema');
+    this.events.off('bridge-cinema-stage',this.onCinemaStage);
     this.flow.cancel();this.build?.cancel();this.tweens.killAll();ui.querySelectorAll('.requirement-flight').forEach(node=>{node.getAnimations().forEach(animation=>animation.cancel());node.remove();});
     window.removeEventListener('blur',this.onBlur);document.removeEventListener('visibilitychange',this.onVisibility);
     this.learning.clear();this.pauseSystem.destroy();this.inputSystem.destroy();this.audioSystem.destroy();this.effects.destroy();this.player.destroy();this.powerHUD.destroy();this.powers.clear();this.roundEvents.clear();

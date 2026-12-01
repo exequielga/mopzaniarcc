@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "width": 1672,
+  "height": 941,
+  "frames": [
+    {
+      "id": "frame-000",
+      "path": "assets/bridge42b1/cinema/frame-000-20cb99e041.webp",
+      "sha256": "2b35628c5ae09306ddaa1a1b1e1da89d95906615bfd95c1b0f7f67965ba76eff",
+      "holdMs": 300,
+      "stage": 0,
+      "label": "Terreno",
+      "complete": false
+    },
+    {
+      "id": "frame-001",
+      "path": "assets/bridge42b1/cinema/frame-001-bb969e8734.webp",
+      "sha256": "94bfbf9e3bb61a82bade94586ddcab312b633e68288ed39570661969d8f4b8c7",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-002",
+      "path": "assets/bridge42b1/cinema/frame-002-a513f7a341.webp",
+      "sha256": "75d57dadffce2960ca1704653515b9e7b15e24c7ff945e8630dd8f8716cdd85a",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-003",
+      "path": "assets/bridge42b1/cinema/frame-003-d3d5a010bc.webp",
+      "sha256": "c5d7a2d3b280e3a19010f774433c7172b69babedbba627dc321ca8aadef36c7c",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-004",
+      "path": "assets/bridge42b1/cinema/frame-004-c292518790.webp",
+      "sha256": "6ecf1d9108878a0305e5821ce9e59d12614b4a957edfdbce81c66777ff9b28cc",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-005",
+      "path": "assets/bridge42b1/cinema/frame-005-fff8a81fd2.webp",
+      "sha256": "7ebf7680b854e98dfff7097a51957f800d04258165334d5ddd4d7da89a265abd",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-006",
+      "path": "assets/bridge42b1/cinema/frame-006-d001ed57c0.webp",
+      "sha256": "1d5b227750d8418b324e53ab05cd8491d72cc052e63e1e954d88aab2b8ab0117",
+      "holdMs": 180,
+      "stage": 1,
+      "label": "Fundaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-007",
+      "path": "assets/bridge42b1/cinema/frame-007-fc0f9f5776.webp",
+      "sha256": "bbc780078635e670a1a2c40040bff37822f449ef30879a209e232bffe8a62885",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-008",
+      "path": "assets/bridge42b1/cinema/frame-008-bc338e5055.webp",
+      "sha256": "fb83db548fb88e797831612a4504b3e55723337a83575389cc8173974015378c",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-009",
+      "path": "assets/bridge42b1/cinema/frame-009-fcd3157678.webp",
+      "sha256": "68b18784e85e84663c2f3590c4f4412d485e832e1c6d28b72ec82c3036f5bd26",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-010",
+      "path": "assets/bridge42b1/cinema/frame-010-2835d4ebbc.webp",
+      "sha256": "a0d10f58a0e6d61c7f1fccb4ff88e1eb0e5a70b80ee5de914eff889496e7b022",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-011",
+      "path": "assets/bridge42b1/cinema/frame-011-6ba4797f2c.webp",
+      "sha256": "5f6b8cb176572844c866478e40bb039359ead207071c0cf92d45bb6f9833ff23",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-012",
+      "path": "assets/bridge42b1/cinema/frame-012-da42d0866e.webp",
+      "sha256": "2a77a4134a38e4ecb10105f32f8a2d1e3cf9500dbcb53690f57c02a93c85f731",
+      "holdMs": 180,
+      "stage": 2,
+      "label": "Pilares",
+      "complete": false
+    },
+    {
+      "id": "frame-013",
+      "path": "assets/bridge42b1/cinema/frame-013-2ef687df67.webp",
+      "sha256": "0b8132632dea909f50f5128d8b2dd2437f4979852ee139a1860ef45988fad4b0",
+      "holdMs": 260,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-014",
+      "path": "assets/bridge42b1/cinema/frame-014-2e343adbb4.webp",
+      "sha256": "26aaf84e4335cbcac211a7b1d6366a1861a0c8e5d1eb345bff3bcc8dd72f8163",
+      "holdMs": 260,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-015",
+      "path": "assets/bridge42b1/cinema/frame-015-623819301f.webp",
+      "sha256": "2a15429bac3ddf8527d155ae6ce70fabc133cd3ae6f89fc689bcd249ee91fcd6",
+      "holdMs": 200,
+      "stage": 3,
+      "label": "Preparando la grúa",
+      "complete": false
+    },
+    {
+      "id": "frame-016",
+      "path": "assets/bridge42b1/cinema/frame-016-72e542fb50.webp",
+      "sha256": "2b2000bc55df9019534033a5950ec9cf36045a0327353f19b841fac2410af950",
+      "holdMs": 200,
+      "stage": 3,
+      "label": "Preparando la grúa",
+      "complete": false
+    },
+    {
+      "id": "frame-017",
+      "path": "assets/bridge42b1/cinema/frame-017-661d8584ec.webp",
+      "sha256": "637120ee2dcd53e8d89ba6f8928bebba234648fa8021ebf4830e13d2f22d7fe2",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-018",
+      "path": "assets/bridge42b1/cinema/frame-018-ad11fa4cd4.webp",
+      "sha256": "2bba29004ef29436e1645ab7f1368847656ee07bad966befa774e86910e104f4",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-019",
+      "path": "assets/bridge42b1/cinema/frame-019-2320fc5392.webp",
+      "sha256": "63f6e64799b079451b699dc8ce8f16868ac02b209ab33bcc3f29a52ae1620620",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-020",
+      "path": "assets/bridge42b1/cinema/frame-020-0309ba9fec.webp",
+      "sha256": "c94effbf5550a0118d17621f3dc1d67a32382e11e20e5ab75fe9358f46bb355b",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-021",
+      "path": "assets/bridge42b1/cinema/frame-021-5d10570290.webp",
+      "sha256": "d532222eb84e914dbb11ec910e85a2d9cd27c055b40c3286553539d17afea248",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-022",
+      "path": "assets/bridge42b1/cinema/frame-022-625f74d40e.webp",
+      "sha256": "4adb1a8bcefa4e1198d0f1205d5762ed4757a1cef574fb1f6660d8c8ca66f0d1",
+      "holdMs": 180,
+      "stage": 3,
+      "label": "Vigas",
+      "complete": false
+    },
+    {
+      "id": "frame-023",
+      "path": "assets/bridge42b1/cinema/frame-023-6d3488c7fb.webp",
+      "sha256": "510594c10a5ce9a1d953fa798c814181018a1c6c17f267f68cd4d42f79aeb1ef",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-024",
+      "path": "assets/bridge42b1/cinema/frame-024-95bb33f7c5.webp",
+      "sha256": "84cf21343e1b383371aec18b491694e1fd3e8dd77dd4b49540d6cf6b722e36ba",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-025",
+      "path": "assets/bridge42b1/cinema/frame-025-674a0ce33a.webp",
+      "sha256": "c38097f44bb855e3320c1d2735be69bdff2d46ea95beb2b2902d9ef3e4b91589",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-026",
+      "path": "assets/bridge42b1/cinema/frame-026-e56f9e73d3.webp",
+      "sha256": "9a75825dfaaea55736d9ae6dc09a07e229c5eb95e6a310d7848a0579590874e1",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-027",
+      "path": "assets/bridge42b1/cinema/frame-027-114f21596c.webp",
+      "sha256": "635caa0d809119d6c6cf8441d78f1610734604e88cf2a301b64af513ea314be3",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-028",
+      "path": "assets/bridge42b1/cinema/frame-028-0c9e92a59c.webp",
+      "sha256": "95949b0a95f58ad9c73aed49343428f40f37984a2ea6e77e8e63fe76d6a4cd75",
+      "holdMs": 180,
+      "stage": 4,
+      "label": "Tablero",
+      "complete": false
+    },
+    {
+      "id": "frame-029",
+      "path": "assets/bridge42b1/cinema/frame-029-76123cb369.webp",
+      "sha256": "dbc83eb4f66a886d68c09a5a6c448a811eca9ddb3d9ca0df65a2089989839563",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false
+    },
+    {
+      "id": "frame-030",
+      "path": "assets/bridge42b1/cinema/frame-030-364c75ade2.webp",
+      "sha256": "b5eec4647b22b0a07fea06f699db1a0fd1d013463d90860b126024a782502f6d",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false
+    },
+    {
+      "id": "frame-031",
+      "path": "assets/bridge42b1/cinema/frame-031-e4c8d86a2c.webp",
+      "sha256": "f4183c908c9a3ffacdeac722a84565946ce4c390d33b2440c9eb0dcd82438c25",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false
+    },
+    {
+      "id": "frame-032",
+      "path": "assets/bridge42b1/cinema/frame-032-0e9347f0d7.webp",
+      "sha256": "992b8189053185ada5ef30b0cdd1f3c5083dbbe4b0e4b6947f885b0f101fc05e",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false
+    },
+    {
+      "id": "frame-033",
+      "path": "assets/bridge42b1/cinema/frame-033-a79e44dff4.webp",
+      "sha256": "f500fb8007b8e846b6cc36e5226238ff1f206b52715016f4863da5f372fa610d",
+      "holdMs": 180,
+      "stage": 5,
+      "label": "Pavimento",
+      "complete": false
+    },
+    {
+      "id": "frame-034",
+      "path": "assets/bridge42b1/cinema/frame-034-c29be60e82.webp",
+      "sha256": "4cb61ad2c3e0a93c829189a62b68d24f94be4c78b957637bcefa48a9e08775ef",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-035",
+      "path": "assets/bridge42b1/cinema/frame-035-5c3fb8d6ee.webp",
+      "sha256": "f3669aa93ede6bece7520e1130f3975b36145314d2548513f6433bd6592e759a",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-036",
+      "path": "assets/bridge42b1/cinema/frame-036-4c8fbd206e.webp",
+      "sha256": "5c6636278231ee61493352e9a99cdb1800cf78e6a70b01e003394d540fce8330",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-037",
+      "path": "assets/bridge42b1/cinema/frame-037-af573d36a1.webp",
+      "sha256": "f7f0208549d7393e2ba5de579af835d0db1f3cab375d002357e56f6e8c710743",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-038",
+      "path": "assets/bridge42b1/cinema/frame-038-a876e88a32.webp",
+      "sha256": "c2cbaab9328ecf0d3130b3465e35242ec2a5553a7f4e885d567c90de15ae2f1f",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-039",
+      "path": "assets/bridge42b1/cinema/frame-039-d12d2e7d16.webp",
+      "sha256": "a3227161f02e66dec1bd7f9d45c463045d5aa75756a552391acf0499bc864372",
+      "holdMs": 180,
+      "stage": 6,
+      "label": "Barandas",
+      "complete": false
+    },
+    {
+      "id": "frame-040",
+      "path": "assets/bridge42b1/cinema/frame-040-fcb7b78cf2.webp",
+      "sha256": "61c429fde66602219c965a900b34855f48c554c2f8f24b6eccbbf25c757e1e26",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-041",
+      "path": "assets/bridge42b1/cinema/frame-041-e3faa0680c.webp",
+      "sha256": "aa22380f1b38bb5dce24a07208c72904cd33e9a686b09112e0b790d289d1d740",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-042",
+      "path": "assets/bridge42b1/cinema/frame-042-004340a8f7.webp",
+      "sha256": "6e7ad3cdde4560952f0c1fe3b74a992757909c6639cf07d11d2210d399629244",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-043",
+      "path": "assets/bridge42b1/cinema/frame-043-f06dae6fa1.webp",
+      "sha256": "05db32b3a496c75c0e042e39a12db253aaa46b00e2256dd496d7fd7f6534d210",
+      "holdMs": 180,
+      "stage": 7,
+      "label": "Terminaciones",
+      "complete": false
+    },
+    {
+      "id": "frame-044",
+      "path": "assets/bridge42b1/cinema/frame-044-1cd12b4f2a.webp",
+      "sha256": "abbfdb175123df96f412db19807149118deb41cfdb3ad69d661dfe9c34706875",
+      "holdMs": 700,
+      "stage": 7,
+      "label": "Puente terminado",
+      "complete": true
+    }
+  ],
+  "finalFrameId": "frame-044",
+  "finalGeometryVerified": true,
+  "geometryReference": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+  "reviewPolicy": "Internal structural review; personal/institutional artistic approval remains separate"
+}

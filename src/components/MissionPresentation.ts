@@ -39,7 +39,7 @@ export function phaseBanner(title:string,message:string,badge='MISIÓN PUENTE'):
   const key=title+message+badge;if(banner.dataset.message===key)return;banner.dataset.message=key;
   banner.innerHTML=`<span>${badge}</span><h2>${title}</h2><p>${message}</p>`;
 }
-export function results(result:RoundResult,retry:()=>void,home:()=>void,options?:{mission:MissionConfig;difficulty:DifficultyId;other:()=>void;newRecord:boolean;unlocked:string[]}):void{
+export function results(result:RoundResult,retry:()=>void,home:()=>void,options?:{mission:MissionConfig;difficulty:DifficultyId;other:()=>void;newRecord:boolean;unlocked:string[];constructionAvailable?:boolean}):void{
   ui.querySelector('#post-home')?.remove();
   ui.querySelector('#mission-banner')?.remove();
   const mission=options?.mission??BRIDGE_MISSION,prior=readRecord(),record=options?progression().recordFor(mission.id,options.difficulty):storeRecord(result.score),award=recognition(result);
@@ -57,5 +57,9 @@ export function results(result:RoundResult,retry:()=>void,home:()=>void,options?
     const scoreLabel=ui.querySelectorAll('.result-numbers span')[2];if(scoreLabel)scoreLabel.textContent=options.newRecord?'¡NUEVO RÉCORD!':'RÉCORD DE LA OBRA';
     const actions=document.createElement('div');actions.className='result-actions';const other=document.createElement('button');other.id='other-work';other.className='secondary-arcade';other.textContent='OTRA OBRA';other.addEventListener('click',options.other);actions.append(other,ui.querySelector('#finish-home')!);ui.querySelector('.mission-results')!.append(actions);
     const title=document.createElement('h2');title.className='result-world-title';title.textContent=result.complete?'¡LO CONSTRUIMOS JUNTOS!':'¡VAMOS POR LA PRÓXIMA OBRA!';ui.append(title);
+    if(options.constructionAvailable===false){
+      if(result.complete){ui.querySelector('.finish-eyebrow')!.textContent='¡REQUISITOS COMPLETOS!';ui.querySelector('.result-message')!.textContent='¡Preparaste la empresa! La construcción del puente sigue en preparación.';title.textContent='¡BUEN TRABAJO EN EQUIPO!';}
+      else title.textContent='¡SIGAMOS REUNIENDO REQUISITOS!';
+    }
   }
 }

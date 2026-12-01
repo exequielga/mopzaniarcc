@@ -1,20 +1,20 @@
 {
-  "realDurationMs": 17939,
+  "realDurationMs": 17208,
   "samples": [
     {
-      "x": 994.6928479577942,
+      "x": 994.7507360419123,
       "frame": "hero-transitions-02",
       "animation": "run-start",
       "player": {
-        "x": 994.6928479577942,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 994.7507360419123,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-transitions-02",
@@ -22,10 +22,10 @@
         "clip": "start",
         "starts": 6,
         "basket": {
-          "x": 994.1928479577941,
-          "y": 939,
-          "width": 65,
-          "height": 14
+          "x": 994.1257360419123,
+          "y": 918.75,
+          "width": 81.25,
+          "height": 17.5
         },
         "visibleBounds": [
           131,
@@ -34,27 +34,38 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 994.6928479577942,
+        "x": 994.7507360419123,
         "y": 1020
       }
     },
     {
-      "x": 1140.6360799528316,
+      "x": 1122.5692800517468,
       "frame": "hero-transitions-05",
       "animation": "run-start",
       "player": {
-        "x": 1140.6360799528316,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1122.5692800517468,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-transitions-05",
@@ -62,10 +73,10 @@
         "clip": "start",
         "starts": 6,
         "basket": {
-          "x": 1142.6360799528316,
-          "y": 934,
-          "width": 58,
-          "height": 12
+          "x": 1125.0692800517468,
+          "y": 912.5,
+          "width": 72.5,
+          "height": 15
         },
         "visibleBounds": [
           99,
@@ -74,27 +85,38 @@
           364
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1140.6360799528316,
+        "x": 1122.5692800517468,
         "y": 1020
       }
     },
     {
-      "x": 1365.3080799795353,
+      "x": 1365.3852799983417,
       "frame": "hero-run-right-08",
       "animation": "run",
       "player": {
-        "x": 1365.3080799795353,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1365.3852799983417,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-right-08",
@@ -102,10 +124,10 @@
         "clip": "run-right",
         "starts": 7,
         "basket": {
-          "x": 1379.3080799795353,
-          "y": 928.5,
-          "width": 58,
-          "height": 13
+          "x": 1382.8852799983417,
+          "y": 905.625,
+          "width": 72.5,
+          "height": 16.25
         },
         "visibleBounds": [
           114,
@@ -114,50 +136,72 @@
           366
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1365.3080799795353,
+        "x": 1365.3852799983417,
         "y": 1020
       }
     },
     {
-      "x": 1682.380080006239,
-      "frame": "hero-run-right-09",
+      "x": 1664.0892800517481,
+      "frame": "hero-run-right-08",
       "animation": "run",
       "player": {
-        "x": 1682.380080006239,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1664.0892800517481,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-run-right-09",
+        "frame": "hero-run-right-08",
         "animation": "run",
         "clip": "run-right",
         "starts": 7,
         "basket": {
-          "x": 1696.380080006239,
-          "y": 927.5,
-          "width": 58,
-          "height": 13
+          "x": 1681.5892800517481,
+          "y": 905.625,
+          "width": 72.5,
+          "height": 16.25
         },
         "visibleBounds": [
-          120,
           114,
+          115,
           249,
-          365
+          366
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1682.380080006239,
+        "x": 1664.0892800517481,
         "y": 1020
       }
     },
@@ -167,14 +211,14 @@
       "animation": "idle",
       "player": {
         "x": 1710,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-idle-00",
@@ -182,10 +226,10 @@
         "clip": "idle",
         "starts": 9,
         "basket": {
-          "x": 1709.5,
-          "y": 943,
-          "width": 79,
-          "height": 14
+          "x": 1709.375,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
         },
         "visibleBounds": [
           122,
@@ -194,6 +238,17 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
@@ -207,14 +262,14 @@
       "animation": "idle",
       "player": {
         "x": 1710,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-idle-04",
@@ -222,10 +277,10 @@
         "clip": "idle",
         "starts": 9,
         "basket": {
-          "x": 1708,
-          "y": 944,
-          "width": 74,
-          "height": 14
+          "x": 1707.5,
+          "y": 925,
+          "width": 92.5,
+          "height": 17.5
         },
         "visibleBounds": [
           122,
@@ -234,6 +289,17 @@
           366
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
@@ -242,99 +308,70 @@
       }
     },
     {
-      "x": 1664.3541120065477,
-      "frame": "hero-transitions-14",
+      "x": 1685.045384011465,
+      "frame": "hero-transitions-13",
       "animation": "turn",
       "player": {
-        "x": 1664.3541120065477,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1685.045384011465,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-transitions-14",
+        "frame": "hero-transitions-13",
         "animation": "turn",
         "clip": "turn",
         "starts": 10,
         "basket": {
-          "x": 1665.8541120065477,
-          "y": 934.5,
-          "width": 77,
-          "height": 13
+          "x": 1696.920384011465,
+          "y": 911.25,
+          "width": 83.75,
+          "height": 17.5
         },
         "visibleBounds": [
           127,
-          120,
-          248,
+          116,
+          250,
           365
         ],
         "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1664.3541120065477,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1511.0119920858456,
-      "frame": "hero-run-left-01",
-      "animation": "run",
-      "player": {
-        "x": 1511.0119920858456,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-01",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 11,
-        "basket": {
-          "x": 1491.0119920858456,
-          "y": 923,
-          "width": 58,
-          "height": 12
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
         },
-        "visibleBounds": [
-          107,
-          98,
-          248,
-          366
-        ],
-        "prepared": false,
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1511.0119920858456,
+        "x": 1685.045384011465,
         "y": 1020
       }
     },
     {
-      "x": 1249.7159920057359,
+      "x": 1547.0980239855915,
       "frame": "hero-run-left-00",
       "animation": "run",
       "player": {
-        "x": 1249.7159920057359,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1547.0980239855915,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-left-00",
@@ -342,10 +379,10 @@
         "clip": "run-left",
         "starts": 11,
         "basket": {
-          "x": 1230.2159920057359,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
+          "x": 1522.7230239855915,
+          "y": 900.625,
+          "width": 73.75,
+          "height": 16.25
         },
         "visibleBounds": [
           107,
@@ -354,67 +391,38 @@
           365
         ],
         "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1249.7159920057359,
-        "y": 1020
-      }
-    },
-    {
-      "x": 951.0119920858442,
-      "frame": "hero-run-left-01",
-      "animation": "run",
-      "player": {
-        "x": 951.0119920858442,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-01",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 11,
-        "basket": {
-          "x": 931.0119920858442,
-          "y": 923,
-          "width": 58,
-          "height": 12
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
         },
-        "visibleBounds": [
-          107,
-          98,
-          248,
-          366
-        ],
-        "prepared": false,
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 951.0119920858442,
+        "x": 1547.0980239855915,
         "y": 1020
       }
     },
     {
-      "x": 465.82799203243894,
+      "x": 1305.1780239855907,
       "frame": "hero-run-left-10",
       "animation": "run",
       "player": {
-        "x": 465.82799203243894,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1305.1780239855907,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-left-10",
@@ -422,10 +430,10 @@
         "clip": "run-left",
         "starts": 11,
         "basket": {
-          "x": 445.82799203243894,
-          "y": 922.5,
-          "width": 58,
-          "height": 13
+          "x": 1280.1780239855907,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
         },
         "visibleBounds": [
           107,
@@ -434,27 +442,140 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 465.82799203243894,
+        "x": 1305.1780239855907,
         "y": 1020
       }
     },
     {
-      "x": 368.203384057698,
-      "frame": "hero-idle-00",
-      "animation": "idle",
+      "x": 1024.9540240656986,
+      "frame": "hero-run-left-10",
+      "animation": "run",
       "player": {
-        "x": 368.203384057698,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1024.9540240656986,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-10",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 999.9540240656986,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          101,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1024.9540240656986,
+        "y": 1020
+      }
+    },
+    {
+      "x": 538.5380239855914,
+      "frame": "hero-run-left-07",
+      "animation": "run",
+      "player": {
+        "x": 538.5380239855914,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-07",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 11,
+        "basket": {
+          "x": 510.4130239855914,
+          "y": 920,
+          "width": 78.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          107,
+          117,
+          256,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 538.5380239855914,
+        "y": 1020
+      }
+    },
+    {
+      "x": 459.8759759874473,
+      "frame": "hero-idle-00",
+      "animation": "idle",
+      "player": {
+        "x": 459.8759759874473,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-idle-00",
@@ -462,10 +583,10 @@
         "clip": "idle",
         "starts": 13,
         "basket": {
-          "x": 367.70338405769803,
-          "y": 943,
-          "width": 79,
-          "height": 14
+          "x": 459.2509759874473,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
         },
         "visibleBounds": [
           122,
@@ -474,198 +595,253 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 368.203384057698,
+        "x": 459.8759759874473,
         "y": 1020
       }
     },
     {
-      "x": 393.3553360338332,
-      "frame": "hero-transitions-16",
+      "x": 494.7460159873806,
+      "frame": "hero-transitions-15",
       "animation": "turn",
       "player": {
-        "x": 393.3553360338332,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 494.7460159873806,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-transitions-16",
+        "frame": "hero-transitions-15",
         "animation": "turn",
         "clip": "turn-right",
         "starts": 14,
         "basket": {
-          "x": 371.3553360338333,
-          "y": 933.5,
-          "width": 58,
-          "height": 13
+          "x": 477.2460159873806,
+          "y": 915.625,
+          "width": 75,
+          "height": 16.25
         },
         "visibleBounds": [
-          128,
-          119,
+          131,
+          126,
           243,
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 393.3553360338332,
+        "x": 494.7460159873806,
         "y": 1020
       }
     },
     {
-      "x": 568.0252879800325,
-      "frame": "hero-run-right-01",
+      "x": 641.34916801407,
+      "frame": "hero-run-right-00",
       "animation": "run",
       "player": {
-        "x": 568.0252879800325,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 641.34916801407,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-run-right-01",
+        "frame": "hero-run-right-00",
         "animation": "run",
         "clip": "run-right",
         "starts": 15,
         "basket": {
-          "x": 582.0252879800325,
-          "y": 925.5,
-          "width": 58,
-          "height": 13
+          "x": 652.59916801407,
+          "y": 904.375,
+          "width": 82.5,
+          "height": 16.25
         },
         "visibleBounds": [
-          120,
-          112,
-          249,
+          105,
+          115,
+          248,
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 568.0252879800325,
+        "x": 641.34916801407,
         "y": 1020
       }
     },
     {
-      "x": 810.5052879800319,
-      "frame": "hero-catch-03",
-      "animation": "catch",
+      "x": 865.3491680140694,
+      "frame": "hero-run-right-10",
+      "animation": "run",
       "player": {
-        "x": 810.5052879800319,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 865.3491680140694,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-catch-03",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 16,
+        "frame": "hero-run-right-10",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 15,
         "basket": {
-          "x": 805.0052879800319,
-          "y": 924.5,
-          "width": 77,
-          "height": 10
+          "x": 877.2241680140694,
+          "y": 905.625,
+          "width": 83.75,
+          "height": 16.25
         },
         "visibleBounds": [
-          119,
-          131,
-          249,
-          365
+          121,
+          116,
+          248,
+          366
         ],
-        "prepared": true,
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 810.5052879800319,
+        "x": 865.3491680140694,
         "y": 1020
       }
     },
     {
-      "x": 1109.0972880067345,
-      "frame": "hero-catch-03",
-      "animation": "catch",
+      "x": 1164.1651679606637,
+      "frame": "hero-run-right-11",
+      "animation": "run",
       "player": {
-        "x": 1109.0972880067345,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1164.1651679606637,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
-        "frame": "hero-catch-03",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 16,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 15,
         "basket": {
-          "x": 1103.5972880067345,
-          "y": 924.5,
-          "width": 77,
-          "height": 10
+          "x": 1181.6651679606637,
+          "y": 904.375,
+          "width": 75,
+          "height": 16.25
         },
         "visibleBounds": [
-          119,
-          131,
+          103,
+          114,
           249,
-          365
+          366
         ],
-        "prepared": true,
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1109.0972880067345,
+        "x": 1164.1651679606637,
         "y": 1020
       }
     },
     {
-      "x": 1594.505287980033,
+      "x": 1630.7571679873674,
       "frame": "hero-run-right-07",
       "animation": "run",
       "player": {
-        "x": 1594.505287980033,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1630.7571679873674,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-right-07",
         "animation": "run",
         "clip": "run-right",
-        "starts": 17,
+        "starts": 15,
         "basket": {
-          "x": 1603.505287980033,
-          "y": 928,
-          "width": 66,
-          "height": 14
+          "x": 1642.0071679873674,
+          "y": 905,
+          "width": 82.5,
+          "height": 17.5
         },
         "visibleBounds": [
           120,
@@ -674,278 +850,49 @@
           366
         ],
         "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1594.505287980033,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1692.4369600335592,
-      "frame": "hero-idle-00",
-      "animation": "idle",
-      "player": {
-        "x": 1692.4369600335592,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-idle-00",
-        "animation": "idle",
-        "clip": "idle",
-        "starts": 19,
-        "basket": {
-          "x": 1691.9369600335592,
-          "y": 943,
-          "width": 79,
-          "height": 14
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
         },
-        "visibleBounds": [
-          122,
-          124,
-          248,
-          365
-        ],
-        "prepared": false,
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1692.4369600335592,
+        "x": 1630.7571679873674,
         "y": 1020
       }
     },
     {
-      "x": 1657.7328080142033,
-      "frame": "hero-transitions-14",
-      "animation": "turn",
-      "player": {
-        "x": 1657.7328080142033,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-transitions-14",
-        "animation": "turn",
-        "clip": "turn",
-        "starts": 20,
-        "basket": {
-          "x": 1659.2328080142033,
-          "y": 934.5,
-          "width": 77,
-          "height": 13
-        },
-        "visibleBounds": [
-          127,
-          120,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1657.7328080142033,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1511.4106480554688,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 1511.4106480554688,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 21,
-        "basket": {
-          "x": 1491.9106480554688,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1511.4106480554688,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1267.5866480020625,
-      "frame": "hero-run-left-11",
-      "animation": "run",
-      "player": {
-        "x": 1267.5866480020625,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-11",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 21,
-        "basket": {
-          "x": 1248.0866480020625,
-          "y": 943.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          108,
-          121,
-          255,
-          364
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1267.5866480020625,
-        "y": 1020
-      }
-    },
-    {
-      "x": 951.5226479486565,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 951.5226479486565,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 21,
-        "basket": {
-          "x": 932.0226479486564,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 951.5226479486565,
-        "y": 1020
-      }
-    },
-    {
-      "x": 484.370648055469,
-      "frame": "hero-catch-01",
-      "animation": "catch",
-      "player": {
-        "x": 484.370648055469,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-catch-01",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 22,
-        "basket": {
-          "x": 481.370648055469,
-          "y": 946,
-          "width": 68,
-          "height": 12
-        },
-        "visibleBounds": [
-          119,
-          131,
-          245,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 484.370648055469,
-        "y": 1020
-      }
-    },
-    {
-      "x": 386.8586879772772,
+      "x": 1710,
       "frame": "hero-idle-01",
       "animation": "idle",
       "player": {
-        "x": 386.8586879772772,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1710,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-idle-01",
         "animation": "idle",
         "clip": "idle",
-        "starts": 23,
+        "starts": 17,
         "basket": {
-          "x": 384.3586879772772,
-          "y": 943,
-          "width": 79,
-          "height": 14
+          "x": 1706.875,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
         },
         "visibleBounds": [
           122,
@@ -954,246 +901,17 @@
           365
         ],
         "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 386.8586879772772,
-        "y": 1020
-      }
-    },
-    {
-      "x": 421.3523359573778,
-      "frame": "hero-transitions-15",
-      "animation": "turn",
-      "player": {
-        "x": 421.3523359573778,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-transitions-15",
-        "animation": "turn",
-        "clip": "turn-right",
-        "starts": 24,
-        "basket": {
-          "x": 407.3523359573778,
-          "y": 936.5,
-          "width": 60,
-          "height": 13
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
         },
-        "visibleBounds": [
-          131,
-          126,
-          243,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 421.3523359573778,
-        "y": 1020
-      }
-    },
-    {
-      "x": 586.0297919430706,
-      "frame": "hero-run-right-01",
-      "animation": "run",
-      "player": {
-        "x": 586.0297919430706,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-01",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 25,
-        "basket": {
-          "x": 600.0297919430706,
-          "y": 925.5,
-          "width": 58,
-          "height": 13
-        },
-        "visibleBounds": [
-          120,
-          112,
-          249,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 586.0297919430706,
-        "y": 1020
-      }
-    },
-    {
-      "x": 828.9577919163671,
-      "frame": "hero-run-right-00",
-      "animation": "run",
-      "player": {
-        "x": 828.9577919163671,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-00",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 25,
-        "basket": {
-          "x": 837.9577919163671,
-          "y": 927.5,
-          "width": 66,
-          "height": 13
-        },
-        "visibleBounds": [
-          105,
-          115,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 828.9577919163671,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1127.3257920231786,
-      "frame": "hero-run-right-00",
-      "animation": "run",
-      "player": {
-        "x": 1127.3257920231786,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-00",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 25,
-        "basket": {
-          "x": 1136.3257920231786,
-          "y": 927.5,
-          "width": 66,
-          "height": 13
-        },
-        "visibleBounds": [
-          105,
-          115,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1127.3257920231786,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1593.8057920231797,
-      "frame": "hero-run-right-08",
-      "animation": "run",
-      "player": {
-        "x": 1593.8057920231797,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-08",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 25,
-        "basket": {
-          "x": 1607.8057920231797,
-          "y": 928.5,
-          "width": 58,
-          "height": 13
-        },
-        "visibleBounds": [
-          114,
-          115,
-          249,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1593.8057920231797,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1710,
-      "frame": "hero-idle-00",
-      "animation": "idle",
-      "player": {
-        "x": 1710,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-idle-00",
-        "animation": "idle",
-        "clip": "idle",
-        "starts": 27,
-        "basket": {
-          "x": 1709.5,
-          "y": 943,
-          "width": 79,
-          "height": 14
-        },
-        "visibleBounds": [
-          122,
-          124,
-          248,
-          365
-        ],
-        "prepared": false,
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
@@ -1202,30 +920,30 @@
       }
     },
     {
-      "x": 1675.306032041872,
+      "x": 1674.8953280141086,
       "frame": "hero-transitions-14",
       "animation": "turn",
       "player": {
-        "x": 1675.306032041872,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1674.8953280141086,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-transitions-14",
         "animation": "turn",
         "clip": "turn",
-        "starts": 28,
+        "starts": 18,
         "basket": {
-          "x": 1676.806032041872,
-          "y": 934.5,
-          "width": 77,
-          "height": 13
+          "x": 1676.7703280141086,
+          "y": 913.125,
+          "width": 96.25,
+          "height": 16.25
         },
         "visibleBounds": [
           127,
@@ -1234,38 +952,49 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1675.306032041872,
+        "x": 1674.8953280141086,
         "y": 1020
       }
     },
     {
-      "x": 1528.8684240473426,
+      "x": 1527.9678719732835,
       "frame": "hero-run-left-00",
       "animation": "run",
       "player": {
-        "x": 1528.8684240473426,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1527.9678719732835,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-left-00",
         "animation": "run",
         "clip": "run-left",
-        "starts": 29,
+        "starts": 19,
         "basket": {
-          "x": 1509.3684240473426,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
+          "x": 1503.5928719732835,
+          "y": 900.625,
+          "width": 73.75,
+          "height": 16.25
         },
         "visibleBounds": [
           107,
@@ -1274,1078 +1003,49 @@
           365
         ],
         "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1528.8684240473426,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1267.1244239939365,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 1267.1244239939365,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 29,
-        "basket": {
-          "x": 1247.6244239939365,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
         },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 1267.1244239939365,
+        "x": 1527.9678719732835,
         "y": 1020
       }
     },
     {
-      "x": 968.6444239939357,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 968.6444239939357,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 29,
-        "basket": {
-          "x": 949.1444239939356,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 968.6444239939357,
-        "y": 1020
-      }
-    },
-    {
-      "x": 483.34842404734275,
-      "frame": "hero-run-left-09",
-      "animation": "run",
-      "player": {
-        "x": 483.34842404734275,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-09",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 29,
-        "basket": {
-          "x": 460.84842404734275,
-          "y": 921.5,
-          "width": 61,
-          "height": 13
-        },
-        "visibleBounds": [
-          108,
-          100,
-          247,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 483.34842404734275,
-        "y": 1020
-      }
-    },
-    {
-      "x": 367.3690080983853,
-      "frame": "hero-idle-00",
-      "animation": "idle",
-      "player": {
-        "x": 367.3690080983853,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-idle-00",
-        "animation": "idle",
-        "clip": "idle",
-        "starts": 31,
-        "basket": {
-          "x": 366.8690080983853,
-          "y": 943,
-          "width": 79,
-          "height": 14
-        },
-        "visibleBounds": [
-          122,
-          124,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 367.3690080983853,
-        "y": 1020
-      }
-    },
-    {
-      "x": 402.35566412646904,
-      "frame": "hero-transitions-15",
-      "animation": "turn",
-      "player": {
-        "x": 402.35566412646904,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-transitions-15",
-        "animation": "turn",
-        "clip": "turn-right",
-        "starts": 32,
-        "basket": {
-          "x": 388.35566412646904,
-          "y": 936.5,
-          "width": 60,
-          "height": 13
-        },
-        "visibleBounds": [
-          131,
-          126,
-          243,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 402.35566412646904,
-        "y": 1020
-      }
-    },
-    {
-      "x": 567.7624000969128,
-      "frame": "hero-run-right-01",
-      "animation": "run",
-      "player": {
-        "x": 567.7624000969128,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-01",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 33,
-        "basket": {
-          "x": 581.7624000969128,
-          "y": 925.5,
-          "width": 58,
-          "height": 13
-        },
-        "visibleBounds": [
-          120,
-          112,
-          249,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 567.7624000969128,
-        "y": 1020
-      }
-    },
-    {
-      "x": 809.9064001503177,
-      "frame": "hero-run-right-11",
-      "animation": "run",
-      "player": {
-        "x": 809.9064001503177,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-11",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 33,
-        "basket": {
-          "x": 823.9064001503177,
-          "y": 927.5,
-          "width": 60,
-          "height": 13
-        },
-        "visibleBounds": [
-          103,
-          114,
-          249,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 809.9064001503177,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1109.3944001236148,
-      "frame": "hero-special-05",
-      "animation": "star-catch",
-      "player": {
-        "x": 1109.3944001236148,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-special-05",
-        "animation": "star-catch",
-        "clip": "special",
-        "starts": 34,
-        "basket": {
-          "x": 1107.8944001236148,
-          "y": 936.5,
-          "width": 69,
-          "height": 11
-        },
-        "visibleBounds": [
-          122,
-          140,
-          250,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1109.3944001236148,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1594.914400123616,
-      "frame": "hero-run-right-10",
-      "animation": "run",
-      "player": {
-        "x": 1594.914400123616,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-10",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 35,
-        "basket": {
-          "x": 1604.414400123616,
-          "y": 928.5,
-          "width": 67,
-          "height": 13
-        },
-        "visibleBounds": [
-          121,
-          116,
-          248,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1594.914400123616,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1691.5557041330592,
-      "frame": "hero-idle-00",
-      "animation": "idle",
-      "player": {
-        "x": 1691.5557041330592,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-idle-00",
-        "animation": "idle",
-        "clip": "idle",
-        "starts": 37,
-        "basket": {
-          "x": 1691.0557041330592,
-          "y": 943,
-          "width": 79,
-          "height": 14
-        },
-        "visibleBounds": [
-          122,
-          124,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1691.5557041330592,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1656.6861681327653,
-      "frame": "hero-transitions-14",
-      "animation": "turn",
-      "player": {
-        "x": 1656.6861681327653,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-transitions-14",
-        "animation": "turn",
-        "clip": "turn",
-        "starts": 38,
-        "basket": {
-          "x": 1658.1861681327653,
-          "y": 934.5,
-          "width": 77,
-          "height": 13
-        },
-        "visibleBounds": [
-          127,
-          120,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1656.6861681327653,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1491.6091921074947,
-      "frame": "hero-run-left-01",
-      "animation": "run",
-      "player": {
-        "x": 1491.6091921074947,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-01",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 39,
-        "basket": {
-          "x": 1471.6091921074947,
-          "y": 923,
-          "width": 58,
-          "height": 12
-        },
-        "visibleBounds": [
-          107,
-          98,
-          248,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1491.6091921074947,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1248.2331920273855,
-      "frame": "hero-catch-03",
-      "animation": "catch",
-      "player": {
-        "x": 1248.2331920273855,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-catch-03",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 40,
-        "basket": {
-          "x": 1242.7331920273855,
-          "y": 924.5,
-          "width": 77,
-          "height": 10
-        },
-        "visibleBounds": [
-          119,
-          131,
-          249,
-          365
-        ],
-        "prepared": true,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1248.2331920273855,
-        "y": 1020
-      }
-    },
-    {
-      "x": 950.2011921341967,
-      "frame": "hero-catch-03",
-      "animation": "catch",
-      "player": {
-        "x": 950.2011921341967,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-catch-03",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 40,
-        "basket": {
-          "x": 944.7011921341968,
-          "y": 924.5,
-          "width": 77,
-          "height": 10
-        },
-        "visibleBounds": [
-          119,
-          131,
-          249,
-          365
-        ],
-        "prepared": true,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 950.2011921341967,
-        "y": 1020
-      }
-    },
-    {
-      "x": 464.00919210749504,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 464.00919210749504,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 41,
-        "basket": {
-          "x": 444.509192107495,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 464.00919210749504,
-        "y": 1020
-      }
-    },
-    {
-      "x": 367.28480008023325,
-      "frame": "hero-idle-00",
-      "animation": "idle",
-      "player": {
-        "x": 367.28480008023325,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-idle-00",
-        "animation": "idle",
-        "clip": "idle",
-        "starts": 43,
-        "basket": {
-          "x": 366.78480008023325,
-          "y": 943,
-          "width": 79,
-          "height": 14
-        },
-        "visibleBounds": [
-          122,
-          124,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 367.28480008023325,
-        "y": 1020
-      }
-    },
-    {
-      "x": 402.15327208015316,
-      "frame": "hero-transitions-15",
-      "animation": "turn",
-      "player": {
-        "x": 402.15327208015316,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-transitions-15",
-        "animation": "turn",
-        "clip": "turn-right",
-        "starts": 44,
-        "basket": {
-          "x": 388.1532720801531,
-          "y": 936.5,
-          "width": 60,
-          "height": 13
-        },
-        "visibleBounds": [
-          131,
-          126,
-          243,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 402.15327208015316,
-        "y": 1020
-      }
-    },
-    {
-      "x": 548.7693361097477,
-      "frame": "hero-run-right-00",
-      "animation": "run",
-      "player": {
-        "x": 548.7693361097477,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-00",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 45,
-        "basket": {
-          "x": 557.7693361097477,
-          "y": 927.5,
-          "width": 66,
-          "height": 13
-        },
-        "visibleBounds": [
-          105,
-          115,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 548.7693361097477,
-        "y": 1020
-      }
-    },
-    {
-      "x": 791.249336109747,
-      "frame": "hero-run-right-11",
-      "animation": "run",
-      "player": {
-        "x": 791.249336109747,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-11",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 45,
-        "basket": {
-          "x": 805.249336109747,
-          "y": 927.5,
-          "width": 60,
-          "height": 13
-        },
-        "visibleBounds": [
-          103,
-          114,
-          249,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 791.249336109747,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1127.3613361364496,
-      "frame": "hero-run-right-01",
-      "animation": "run",
-      "player": {
-        "x": 1127.3613361364496,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-01",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 45,
-        "basket": {
-          "x": 1141.3613361364496,
-          "y": 925.5,
-          "width": 58,
-          "height": 13
-        },
-        "visibleBounds": [
-          120,
-          112,
-          249,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1127.3613361364496,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1631.47333602964,
-      "frame": "hero-run-right-11",
-      "animation": "run",
-      "player": {
-        "x": 1631.47333602964,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-right-11",
-        "animation": "run",
-        "clip": "run-right",
-        "starts": 45,
-        "basket": {
-          "x": 1645.47333602964,
-          "y": 927.5,
-          "width": 60,
-          "height": 13
-        },
-        "visibleBounds": [
-          103,
-          114,
-          249,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1631.47333602964,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1710,
-      "frame": "hero-catch-05",
-      "animation": "catch",
-      "player": {
-        "x": 1710,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-catch-05",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 47,
-        "basket": {
-          "x": 1707,
-          "y": 943.5,
-          "width": 70,
-          "height": 11
-        },
-        "visibleBounds": [
-          116,
-          135,
-          248,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1710,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1675.2488719578341,
-      "frame": "hero-catch-09",
-      "animation": "catch",
-      "player": {
-        "x": 1675.2488719578341,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-catch-09",
-        "animation": "catch",
-        "clip": "catch",
-        "starts": 47,
-        "basket": {
-          "x": 1671.7488719578341,
-          "y": 946,
-          "width": 73,
-          "height": 14
-        },
-        "visibleBounds": [
-          115,
-          134,
-          247,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1675.2488719578341,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1528.944039946527,
-      "frame": "hero-run-left-01",
-      "animation": "run",
-      "player": {
-        "x": 1528.944039946527,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-01",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 48,
-        "basket": {
-          "x": 1508.944039946527,
-          "y": 923,
-          "width": 58,
-          "height": 12
-        },
-        "visibleBounds": [
-          107,
-          98,
-          248,
-          366
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1528.944039946527,
-        "y": 1020
-      }
-    },
-    {
-      "x": 1267.6480399999316,
-      "frame": "hero-run-left-00",
-      "animation": "run",
-      "player": {
-        "x": 1267.6480399999316,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-00",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 48,
-        "basket": {
-          "x": 1248.1480399999316,
-          "y": 924.5,
-          "width": 59,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          101,
-          260,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 1267.6480399999316,
-        "y": 1020
-      }
-    },
-    {
-      "x": 950.1280399999309,
-      "frame": "hero-run-left-02",
-      "animation": "run",
-      "player": {
-        "x": 950.1280399999309,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "originX": 0.5,
-        "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
-        "frameWidth": 384,
-        "frameHeight": 384,
-        "frame": "hero-run-left-02",
-        "animation": "run",
-        "clip": "run-left",
-        "starts": 48,
-        "basket": {
-          "x": 930.1280399999309,
-          "y": 922.5,
-          "width": 58,
-          "height": 13
-        },
-        "visibleBounds": [
-          107,
-          100,
-          247,
-          365
-        ],
-        "prepared": false,
-        "art": "bridge42b-whole-entity"
-      },
-      "shadow": {
-        "x": 950.1280399999309,
-        "y": 1020
-      }
-    },
-    {
-      "x": 483.5360399732289,
+      "x": 1304.5278719732833,
       "frame": "hero-run-left-10",
       "animation": "run",
       "player": {
-        "x": 483.5360399732289,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1304.5278719732833,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-run-left-10",
         "animation": "run",
         "clip": "run-left",
-        "starts": 48,
+        "starts": 19,
         "basket": {
-          "x": 463.536039973229,
-          "y": 922.5,
-          "width": 58,
-          "height": 13
+          "x": 1279.5278719732833,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
         },
         "visibleBounds": [
           107,
@@ -2354,38 +1054,151 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 483.5360399732289,
+        "x": 1304.5278719732833,
         "y": 1020
       }
     },
     {
-      "x": 385.6670799478898,
-      "frame": "hero-idle-00",
-      "animation": "idle",
+      "x": 1005.9358720800941,
+      "frame": "hero-run-left-11",
+      "animation": "run",
       "player": {
-        "x": 385.6670799478898,
-        "y": 1039,
-        "scaleX": 1,
-        "scaleY": 1,
+        "x": 1005.9358720800941,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
         "rotation": 0,
         "originX": 0.5,
         "originY": 1,
-        "displayWidth": 384,
-        "displayHeight": 384,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-11",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 19,
+        "basket": {
+          "x": 981.5608720800941,
+          "y": 924.375,
+          "width": 73.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          108,
+          121,
+          255,
+          364
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1005.9358720800941,
+        "y": 1020
+      }
+    },
+    {
+      "x": 539.0078719732836,
+      "frame": "hero-run-left-07",
+      "animation": "run",
+      "player": {
+        "x": 539.0078719732836,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-07",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 19,
+        "basket": {
+          "x": 510.8828719732836,
+          "y": 920,
+          "width": 78.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          107,
+          117,
+          256,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 539.0078719732836,
+        "y": 1020
+      }
+    },
+    {
+      "x": 438.6998480547541,
+      "frame": "hero-idle-00",
+      "animation": "idle",
+      "player": {
+        "x": 438.6998480547541,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
         "frameWidth": 384,
         "frameHeight": 384,
         "frame": "hero-idle-00",
         "animation": "idle",
         "clip": "idle",
-        "starts": 50,
+        "starts": 21,
         "basket": {
-          "x": 385.16707994788976,
-          "y": 943,
-          "width": 79,
-          "height": 14
+          "x": 438.0748480547541,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
         },
         "visibleBounds": [
           122,
@@ -2394,10 +1207,1857 @@
           365
         ],
         "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
         "art": "bridge42b-whole-entity"
       },
       "shadow": {
-        "x": 385.6670799478898,
+        "x": 438.6998480547541,
+        "y": 1020
+      }
+    },
+    {
+      "x": 473.28395205225746,
+      "frame": "hero-catch-03",
+      "animation": "catch",
+      "player": {
+        "x": 473.28395205225746,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 22,
+        "basket": {
+          "x": 466.40895205225746,
+          "y": 900.625,
+          "width": 96.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 473.28395205225746,
+        "y": 1020
+      }
+    },
+    {
+      "x": 619.795256048845,
+      "frame": "hero-catch-03",
+      "animation": "catch",
+      "player": {
+        "x": 619.795256048845,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 22,
+        "basket": {
+          "x": 612.920256048845,
+          "y": 900.625,
+          "width": 96.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 619.795256048845,
+        "y": 1020
+      }
+    },
+    {
+      "x": 862.2752560488441,
+      "frame": "hero-catch-03",
+      "animation": "catch",
+      "player": {
+        "x": 862.2752560488441,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 22,
+        "basket": {
+          "x": 855.4002560488441,
+          "y": 900.625,
+          "width": 96.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 862.2752560488441,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1160.9792561022498,
+      "frame": "hero-run-right-03",
+      "animation": "run",
+      "player": {
+        "x": 1160.9792561022498,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-03",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 23,
+        "basket": {
+          "x": 1179.1042561022498,
+          "y": 916.25,
+          "width": 71.25,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          113,
+          124,
+          249,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1160.9792561022498,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1646.3872560755485,
+      "frame": "hero-run-right-11",
+      "animation": "run",
+      "player": {
+        "x": 1646.3872560755485,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 23,
+        "basket": {
+          "x": 1663.8872560755485,
+          "y": 904.375,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1646.3872560755485,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1710,
+      "frame": "hero-idle-01",
+      "animation": "idle",
+      "player": {
+        "x": 1710,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-01",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 25,
+        "basket": {
+          "x": 1706.875,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          122,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1710,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1675.3076000419524,
+      "frame": "hero-transitions-14",
+      "animation": "turn",
+      "player": {
+        "x": 1675.3076000419524,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-14",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 26,
+        "basket": {
+          "x": 1677.1826000419524,
+          "y": 913.125,
+          "width": 96.25,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          127,
+          120,
+          248,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1675.3076000419524,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1528.845008048708,
+      "frame": "hero-run-left-00",
+      "animation": "run",
+      "player": {
+        "x": 1528.845008048708,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 27,
+        "basket": {
+          "x": 1504.470008048708,
+          "y": 900.625,
+          "width": 73.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1528.845008048708,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1304.9570080754102,
+      "frame": "hero-run-left-10",
+      "animation": "run",
+      "player": {
+        "x": 1304.9570080754102,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-10",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 27,
+        "basket": {
+          "x": 1279.9570080754102,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          101,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1304.9570080754102,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1006.1410079953012,
+      "frame": "hero-run-left-11",
+      "animation": "run",
+      "player": {
+        "x": 1006.1410079953012,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-11",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 27,
+        "basket": {
+          "x": 981.7660079953012,
+          "y": 924.375,
+          "width": 73.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          108,
+          121,
+          255,
+          364
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1006.1410079953012,
+        "y": 1020
+      }
+    },
+    {
+      "x": 520.733008022005,
+      "frame": "hero-recover-02",
+      "animation": "recover",
+      "player": {
+        "x": 520.733008022005,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-recover-02",
+        "animation": "recover",
+        "clip": "recover",
+        "starts": 29,
+        "basket": {
+          "x": 515.733008022005,
+          "y": 916.875,
+          "width": 87.5,
+          "height": 13.75
+        },
+        "visibleBounds": [
+          123,
+          133,
+          247,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 520.733008022005,
+        "y": 1020
+      }
+    },
+    {
+      "x": 442.04148002099987,
+      "frame": "hero-idle-01",
+      "animation": "idle",
+      "player": {
+        "x": 442.04148002099987,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-01",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 30,
+        "basket": {
+          "x": 438.91648002099987,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          122,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 442.04148002099987,
+        "y": 1020
+      }
+    },
+    {
+      "x": 477.02925597834013,
+      "frame": "hero-transitions-15",
+      "animation": "turn",
+      "player": {
+        "x": 477.02925597834013,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 31,
+        "basket": {
+          "x": 459.52925597834013,
+          "y": 915.625,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 477.02925597834013,
+        "y": 1020
+      }
+    },
+    {
+      "x": 623.6925519713574,
+      "frame": "hero-run-right-00",
+      "animation": "run",
+      "player": {
+        "x": 623.6925519713574,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-00",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 32,
+        "basket": {
+          "x": 634.9425519713574,
+          "y": 904.375,
+          "width": 82.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          105,
+          115,
+          248,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 623.6925519713574,
+        "y": 1020
+      }
+    },
+    {
+      "x": 866.060551944654,
+      "frame": "hero-run-right-11",
+      "animation": "run",
+      "player": {
+        "x": 866.060551944654,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 32,
+        "basket": {
+          "x": 883.560551944654,
+          "y": 904.375,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 866.060551944654,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1146.2845519980597,
+      "frame": "hero-catch-03",
+      "animation": "catch",
+      "player": {
+        "x": 1146.2845519980597,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 33,
+        "basket": {
+          "x": 1139.4095519980597,
+          "y": 900.625,
+          "width": 96.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1146.2845519980597,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1631.3565520247644,
+      "frame": "hero-catch-03",
+      "animation": "catch",
+      "player": {
+        "x": 1631.3565520247644,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-catch-03",
+        "animation": "catch",
+        "clip": "catch",
+        "starts": 33,
+        "basket": {
+          "x": 1624.4815520247644,
+          "y": 900.625,
+          "width": 96.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          119,
+          131,
+          249,
+          365
+        ],
+        "prepared": true,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1631.3565520247644,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1710,
+      "frame": "hero-idle-01",
+      "animation": "idle",
+      "player": {
+        "x": 1710,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-01",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 36,
+        "basket": {
+          "x": 1706.875,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          122,
+          123,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1710,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1675.3078799722093,
+      "frame": "hero-transitions-14",
+      "animation": "turn",
+      "player": {
+        "x": 1675.3078799722093,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-14",
+        "animation": "turn",
+        "clip": "turn",
+        "starts": 37,
+        "basket": {
+          "x": 1677.1828799722093,
+          "y": 913.125,
+          "width": 96.25,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          127,
+          120,
+          248,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1675.3078799722093,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1528.7267758950068,
+      "frame": "hero-run-left-00",
+      "animation": "run",
+      "player": {
+        "x": 1528.7267758950068,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-00",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 38,
+        "basket": {
+          "x": 1504.3517758950068,
+          "y": 900.625,
+          "width": 73.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          101,
+          260,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1528.7267758950068,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1305.2867758950058,
+      "frame": "hero-run-left-10",
+      "animation": "run",
+      "player": {
+        "x": 1305.2867758950058,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-10",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 38,
+        "basket": {
+          "x": 1280.2867758950058,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          101,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1305.2867758950058,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1006.1347760018165,
+      "frame": "hero-run-left-11",
+      "animation": "run",
+      "player": {
+        "x": 1006.1347760018165,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-11",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 38,
+        "basket": {
+          "x": 981.7597760018165,
+          "y": 924.375,
+          "width": 73.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          108,
+          121,
+          255,
+          364
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1006.1347760018165,
+        "y": 1020
+      }
+    },
+    {
+      "x": 537.5267758950062,
+      "frame": "hero-run-left-07",
+      "animation": "run",
+      "player": {
+        "x": 537.5267758950062,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-07",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 38,
+        "basket": {
+          "x": 509.40177589500615,
+          "y": 920,
+          "width": 78.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          107,
+          117,
+          256,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 537.5267758950062,
+        "y": 1020
+      }
+    },
+    {
+      "x": 442.2465359576625,
+      "frame": "hero-idle-00",
+      "animation": "idle",
+      "player": {
+        "x": 442.2465359576625,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-00",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 40,
+        "basket": {
+          "x": 441.6215359576625,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          122,
+          124,
+          248,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 442.2465359576625,
+        "y": 1020
+      }
+    },
+    {
+      "x": 475.2225359658451,
+      "frame": "hero-transitions-15",
+      "animation": "turn",
+      "player": {
+        "x": 475.2225359658451,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-transitions-15",
+        "animation": "turn",
+        "clip": "turn-right",
+        "starts": 41,
+        "basket": {
+          "x": 457.7225359658451,
+          "y": 915.625,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          131,
+          126,
+          243,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 475.2225359658451,
+        "y": 1020
+      }
+    },
+    {
+      "x": 638.4955118938117,
+      "frame": "hero-run-right-01",
+      "animation": "run",
+      "player": {
+        "x": 638.4955118938117,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-01",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 42,
+        "basket": {
+          "x": 655.9955118938117,
+          "y": 901.875,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          120,
+          112,
+          249,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 638.4955118938117,
+        "y": 1020
+      }
+    },
+    {
+      "x": 862.6075119205142,
+      "frame": "hero-run-right-11",
+      "animation": "run",
+      "player": {
+        "x": 862.6075119205142,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 42,
+        "basket": {
+          "x": 880.1075119205142,
+          "y": 904.375,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 862.6075119205142,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1160.9755118938112,
+      "frame": "hero-run-right-11",
+      "animation": "run",
+      "player": {
+        "x": 1160.9755118938112,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-right-11",
+        "animation": "run",
+        "clip": "run-right",
+        "starts": 42,
+        "basket": {
+          "x": 1178.4755118938112,
+          "y": 904.375,
+          "width": 75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          103,
+          114,
+          249,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1160.9755118938112,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1646.2715119739214,
+      "frame": "hero-hit-recover-00",
+      "animation": "hit",
+      "player": {
+        "x": 1646.2715119739214,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-hit-recover-00",
+        "animation": "hit",
+        "clip": "hit",
+        "starts": 43,
+        "basket": {
+          "x": 1645.6465119739214,
+          "y": 935,
+          "width": 98.75,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          120,
+          141,
+          245,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1646.2715119739214,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1710,
+      "frame": "hero-recover-04",
+      "animation": "recover",
+      "player": {
+        "x": 1710,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-recover-04",
+        "animation": "recover",
+        "clip": "recover",
+        "starts": 44,
+        "basket": {
+          "x": 1710.625,
+          "y": 925,
+          "width": 91.25,
+          "height": 12.5
+        },
+        "visibleBounds": [
+          122,
+          136,
+          247,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1710,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1675.7911359993882,
+      "frame": "hero-recover-07",
+      "animation": "recover",
+      "player": {
+        "x": 1675.7911359993882,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-recover-07",
+        "animation": "recover",
+        "clip": "recover",
+        "starts": 44,
+        "basket": {
+          "x": 1672.6661359993882,
+          "y": 921.25,
+          "width": 86.25,
+          "height": 15
+        },
+        "visibleBounds": [
+          122,
+          134,
+          247,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1675.7911359993882,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1548.3328880197453,
+      "frame": "hero-run-left-05",
+      "animation": "run",
+      "player": {
+        "x": 1548.3328880197453,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-05",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 45,
+        "basket": {
+          "x": 1523.3328880197453,
+          "y": 898.125,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          99,
+          251,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1548.3328880197453,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1305.6288880998532,
+      "frame": "hero-run-left-03",
+      "animation": "run",
+      "player": {
+        "x": 1305.6288880998532,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-03",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 45,
+        "basket": {
+          "x": 1277.5038880998532,
+          "y": 921.875,
+          "width": 78.75,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          106,
+          117,
+          255,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1305.6288880998532,
+        "y": 1020
+      }
+    },
+    {
+      "x": 1007.1488880998523,
+      "frame": "hero-run-left-04",
+      "animation": "run",
+      "player": {
+        "x": 1007.1488880998523,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-04",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 45,
+        "basket": {
+          "x": 982.1488880998523,
+          "y": 896.875,
+          "width": 72.5,
+          "height": 16.25
+        },
+        "visibleBounds": [
+          107,
+          98,
+          258,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 1007.1488880998523,
+        "y": 1020
+      }
+    },
+    {
+      "x": 521.740887993042,
+      "frame": "hero-run-left-01",
+      "animation": "run",
+      "player": {
+        "x": 521.740887993042,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-run-left-01",
+        "animation": "run",
+        "clip": "run-left",
+        "starts": 45,
+        "basket": {
+          "x": 496.74088799304195,
+          "y": 898.75,
+          "width": 72.5,
+          "height": 15
+        },
+        "visibleBounds": [
+          107,
+          98,
+          248,
+          366
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 521.740887993042,
+        "y": 1020
+      }
+    },
+    {
+      "x": 443.0406399945544,
+      "frame": "hero-idle-00",
+      "animation": "idle",
+      "player": {
+        "x": 443.0406399945544,
+        "y": 1043.75,
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "rotation": 0,
+        "originX": 0.5,
+        "originY": 1,
+        "displayWidth": 480,
+        "displayHeight": 480,
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frame": "hero-idle-00",
+        "animation": "idle",
+        "clip": "idle",
+        "starts": 47,
+        "basket": {
+          "x": 442.4156399945544,
+          "y": 923.75,
+          "width": 98.75,
+          "height": 17.5
+        },
+        "visibleBounds": [
+          122,
+          124,
+          248,
+          365
+        ],
+        "prepared": false,
+        "geometry": {
+          "scale": 1.25,
+          "frameSize": 384,
+          "footBaseline": 365,
+          "groundY": 1020,
+          "minX": 210,
+          "maxX": 1710,
+          "objectSize": 96,
+          "objectRadius": 42,
+          "shadowWidth": 175
+        },
+        "art": "bridge42b-whole-entity"
+      },
+      "shadow": {
+        "x": 443.0406399945544,
         "y": 1020
       }
     }

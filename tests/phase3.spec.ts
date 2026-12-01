@@ -25,7 +25,7 @@ test('veinte rondas incompletas reproducibles: sin aprobación ni construcción 
  }
  expect(errors).toEqual([]);await writeFile(`${evidence}/twenty-rounds.json`,JSON.stringify({method:'Playwright virtual clock, 20 browser rounds with no guided collection. Separate from the real 60-second recording.',rounds,errors},null,2));
 });
-test('cancelar una construcción real del motor cancela su secuencia al volver al menú',async({page})=>{
+test('salir durante la construcción vuelve al menú y libera la secuencia anterior',async({page})=>{
  test.setTimeout(120000);await page.clock.install();await page.goto('./?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');
  await page.clock.pauseAt(await page.evaluate(()=>Date.now()+500));
  await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click({force:true});await page.clock.runFor(100);await waitPlaying(page);
@@ -37,8 +37,8 @@ test('cancelar una construcción real del motor cancela su secuencia al volver a
  }
  expect((await qa(page)).result.complete).toBe(true);
  for(let i=0;i<10&&(await qa(page)).missionState!=='CONSTRUCTION';i++)await page.clock.runFor(1000);
- expect((await qa(page)).missionState).toBe('CONSTRUCTION');await page.screenshot({path:`${evidence}/construction-before-cancel.png`});
- await page.getByRole('button',{name:'SALIR DE LA MISIÓN',exact:true}).click({force:true});await loadedMenuWithPausedClock(page);
+ expect((await qa(page)).missionState).toBe('CONSTRUCTION');expect((await qa(page)).constructionCount).toBe(1);await page.screenshot({path:`${evidence}/construction-before-exit.png`});
+ await page.getByRole('button',{name:'Pausar partida',exact:true}).click({force:true});await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click({force:true});await loadedMenuWithPausedClock(page);
  await advance(page,20000);await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');expect(await page.evaluate(()=>typeof(window as unknown as {__MOPZANIA_QA__?:unknown}).__MOPZANIA_QA__)).toBe('undefined');
  await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click({force:true});await page.clock.runFor(200);await ensureQA(page);expect((await qa(page)).score).toBe(0);expect((await qa(page)).bridgeStage).toBe(0);expect((await qa(page)).constructionCount).toBe(0);
 });

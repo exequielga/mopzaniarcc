@@ -3,77 +3,77 @@
   "recordings": [
     {
       "file": "01-idle.webm",
-      "duration": 19.56,
+      "duration": 19.52,
       "width": 1280,
       "height": 720,
       "sampleStartSeconds": 8,
       "uniqueSamples": 8,
       "hashes": [
-        "c4e67ee0a406d8145a514395b554ac4043b2a09ccf67682f96ca9b98a9ca25f3",
-        "82511f334606936b9227bd75505dc3025144bc6cebc4636b9043796bd43d0f8e",
-        "d8752fc7c981640fa718b5e814e359616f08edbb668842f022994eb7691b317a",
-        "d38037242df5ee48620b340d279bf91fe13d106d515fadca08f696354df83b8e",
-        "ad3ed3084ffe1ebc0da0da51f907fbb48cd55619e4197819aeab463650f2b485",
-        "483a3c34bdadcbdafabac7146f5c318736d744e29891a076a64b58cbbf3d4637",
-        "b6705b7b701d27190f09bcee62eba8f40332085c015862052f7b441a522d592d",
-        "e0e60f35d6a4dfeb4b60c136c8f2ffdebe5acdf70198fda1c2a88f2e3e08a52b"
+        "120d1d41beff869c7d61443c40516eee8a5db78df6c859df38072cc907376b61",
+        "c8f33f132f5fc11abb450beda07c75c76618878c3128982fd3536fa44441ea9f",
+        "57c9aff1de32847934cbe8842423f0422cfe49c02c8cf1b7578751bf797cf5e8",
+        "27a08aca4dffc1651d69f2635b21e72af4f1f555a5132067fb4fb2428bff3f0c",
+        "aa60629f821694563f332ca0531597bd69a68ad09016de1d9cb4e0b328458c5d",
+        "e422713c0b0a8d81a5bc73fc5c58bdcf46d9764df2179bfab99dc34ed36ddcac",
+        "02d6f6f6f2860cd6a8df8e280948f0ae69caa3314969a5d183355e458d8c2157",
+        "b94ec9cf79b789aae8a661db9526fd7f281088098d57caeb0e9038e1b3965b88"
       ],
       "source": "Unedited Playwright recording"
     },
     {
       "file": "02-movement.webm",
-      "duration": 26.68,
+      "duration": 25.4,
       "width": 1280,
       "height": 720,
       "sampleStartSeconds": 8,
       "uniqueSamples": 8,
       "hashes": [
-        "195cd52823373fb3ae08ea02c84ac880dd6507bac5225dc34c56d617b01fc673",
-        "3d6a7f7b5d92508bac0950035a27a93bd8435164e5980385436cb125e0f9be01",
-        "6c5e0979895a336a44ec55ae47cb2da74f4bec74ea81ec889996ee62cdef127e",
-        "ccb841ab79c9695af14daded852adc1ae16e48f4454db0751385766722a56b24",
-        "f354ea25a47bc3f791bde267cae24fa2e56f93b42d5a0829308651f2746c8350",
-        "88a312ae33425f55c090169b4a0a14c91784e39b85189fc5ff27a16b4b8def36",
-        "c10ef47279c787e02d534be6037e11e50d8da50e1dcf8c88b7c2cfd7c98406d8",
-        "5c06b4677d23a2a25f8c007bc1d78c1a625b0ac162c9cacb8cac00b57e53f656"
+        "b48fbfa5eb38b8220914cab5289d26f4b3fb06610f13994a57de9e222c661b00",
+        "dfba9b8cec7d93b02d6ae3bf975f0a7db65ae1bda173beb749a10046643654e1",
+        "9244b5e25f7c0ff010d9fe74268df115aef476a5e2f6f1527163e72fba0579c0",
+        "7d2f9a88de1ce9ac326e4a5f58c89ee4834a99de4fd042068e18d595b3693cef",
+        "8d7217ceb3a1942ac595db46c68bb9cb039c80f07f772c182456a316874f7a57",
+        "f55622713ba43344d33466f4a36303fbf349e99fb881ae6b92576ec7c88f0ae1",
+        "3623f07cb0ba99f2e837484df5a062bbc94f12e564c9a74ef62f03f7b64bb2cb",
+        "830194362acacc7024caa773f4f8ef9d438f142640b121de20c5e86b0aecba80"
       ],
       "source": "Unedited Playwright recording"
     },
     {
       "file": "03-pause.webm",
-      "duration": 24.68,
+      "duration": 24,
       "width": 1280,
       "height": 720,
-      "sampleStartSeconds": 15.545,
-      "uniqueSamples": 7,
+      "sampleStartSeconds": 15.543,
+      "uniqueSamples": 8,
       "hashes": [
-        "cb58b511b858792b0452507b37a4165745bd6fe851a8795313c31ec42ad62eeb",
-        "00969ec0bbe66e7895a056987d9d6cd23b36b4a9fa0fdc9a859bdb5f1e999400",
-        "0b28bcfa16ffccc3ea8d8edab696b37478c415f7a8ca332a5be268fbf05ccb2b",
-        "11a208b0669b876a862a6df172ebc648cdddc49d0575a03c84b4e6d42f7f5784",
-        "ce266b6799305c375383688cd346b4cec98393fa99ddfdb66e7b968f4b8eb644",
-        "33b1c281f368beece2098514de25e66b63b138d917ce5b392c3b32497df4bceb",
-        "33b1c281f368beece2098514de25e66b63b138d917ce5b392c3b32497df4bceb",
-        "c19cceb1754f25e4eaae7f0ef94756d091f8ff1ff747eeefe530de200dba9494"
+        "d6fbf9d9c9144891d21333893aa38ec74bca3b4f95e9d77d4caa7d82c5a25cc7",
+        "2e36248be67739e1eff990e5dc134bcdee076d968c7eb8334bd7143ddd287f0f",
+        "4cf66e3ad2ad95ea3c401bc58e66ab0f7f9f5a3150aeef85d9a0db147ec7d4ff",
+        "bef5636abd3b7fb0a60d766facf696581ce5bd4af74a7472b6314f3a452417a7",
+        "6d487f55050515fae2970779fb01abeaeaddbba1b81a96bca0aa156de9f92532",
+        "a8cd05d4c9e3bad93241bcc99eecb5ce6635b29c6ced0cdfaf55abdd78fda075",
+        "6319b891c2fd43f06502c32b273c35aafde501e52925fec7eef5e6e2b56ef701",
+        "a39c811012d040c111e7cba1f8025f7172584adc7caeacb36e7d9b0929d92858"
       ],
       "source": "Unedited Playwright recording"
     },
     {
       "file": "04-complete-round.webm",
-      "duration": 94.48,
+      "duration": 86.16,
       "width": 1280,
       "height": 720,
       "sampleStartSeconds": 30,
       "uniqueSamples": 8,
       "hashes": [
-        "04bc43f37cc5f61903ded9e94b3db326c17dd45a2bfbad900996b1c4f02e14d6",
-        "5a13497fe34c370532e0154df24b595d8124c3bad7f5e2ccdfcbdd8ca208d06c",
-        "4d9c643995440714de70515d8aad0ca74dcd8af2aa2b2cf17c4a005086ba8f44",
-        "7d194cd8f298be4dc9339ad82aab718b6a8348857482de77b1ed0bf24a6a1979",
-        "a5cb5fbe7d1a6e3740066262cc26ab4a8503044eab480462e01d106b20c5845e",
-        "6aaa42e730600d761ff02981a6a1b58317993e0b488acc7cd230fe0a608e2d39",
-        "8fdc9d762beb9584b52835d90c2e6522fcac641e0ac8c7d9c8136a9273dec42e",
-        "f04fb9c8139e0d62b8e5d3572c785b2712caeabdf08dee4b54b279433682a61b"
+        "22f73ce4fa2261b3a7a4c1bb9c794b356ebf2171c712bbf12e59f9d15b136121",
+        "d71c9549e6dc58f5752be9a075cab5910c34e51daa3bf4691082146bcab73548",
+        "c0ebeea5fd5d47dbb49642a339cf8260f16fb9f1c4f2af801c1505fb3751727f",
+        "9bfa1a99028bcc5ac38b3fbcf46d907260ade385dbb18c39d527e7611a0901bb",
+        "481cbd72615ca8615debc0b8232846ea4a00b772d2ee5db7607c24653c212dd0",
+        "340f645fafa366ab6bbc33541dea5887c27109ca5f6cb3f9546ca9eee4b372a5",
+        "7388639286dfdd9b920524636b5751c4d56e3a112834d1ab9de7a01ca6f98e3e",
+        "810fba148e49017e20f7a61d0dd45944a6f400a48397dca48ff04ea61a4988c5"
       ],
       "source": "Unedited Playwright recording"
     }

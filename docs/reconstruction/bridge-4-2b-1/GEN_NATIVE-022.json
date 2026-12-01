@@ -1,0 +1,13 @@
+{
+  "id": 22,
+  "stage": 4,
+  "label": "Tablero",
+  "source": "native-022.png",
+  "anchor": false,
+  "prompt": "Precise LOCAL EDIT of this ONE complete native1672x941 scene. Image1 is the fixed camera and structural geometry authority. Keep every existing footing BASE exactly unchanged in pixel position/size/perspective; piers stay fixed whenever retained. Keep mountain/riverbank/tree/road-end coordinates and lighting absolutely unchanged. Full excavator chassis/TRACKS and parked truck keep the exact same scale and ground contacts unless the requested final departure explicitly moves them. Preserve complete coherent machines, hydraulic connections and grounded wheels/outriggers. No people, mascot, collectibles, UI, words, multiple panels, camera movement, fog, optical warps or pasted structural sprites. ONE FULL opaque scene, same dimensions and crop. Change ONLY the following progress state: Timber deck shutters and reinforcement cover HALF the span; remaining girders exposed, no asphalt or rails. Full crane concrete skip above left deck. Image2 is the exact installed girder skeleton: preserve all continuous existing girders beneath uncovered portions. The HALF-length timber shutters/reinforcement begin from the same left end as the previous quarter scene; all existing pier widths/positions and soil-grounded machine chassis remain fixed. Keep skip connected to full crane and position it above the left working deck.",
+  "refs": [
+    "C:\\Users\\exequ\\Documents\\ChatGPT\\mopzaniarcc\\art-source\\bridge42b1\\cinema\\key-04-deck-v2.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/bridge42b1/cinema/key-03-girders-v2.png"
+  ],
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-b1389002-2ed7-410f-b1bd-acb4699b99e9.png"
+}

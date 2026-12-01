@@ -5937,11 +5937,901 @@
       "origin": "Integrated ImageGen, complete-frame registration only",
       "approval": "Internal visual/PPE review; personal review pending",
       "bytes": 2158876
+    },
+    {
+      "id": "bridge42b1-crew-a-walk-left",
+      "path": "assets/bridge42b1/crew-a-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-a-walk-left.png",
+      "format": "WebP lossless",
+      "use": "Complete A/B walking poses integrated for crane staging",
+      "approval": "PPE and alpha internally inspected; personal artistic approval pending",
+      "bytes": 650776
+    },
+    {
+      "id": "bridge42b1-crew-b-walk-left",
+      "path": "assets/bridge42b1/crew-b-walk-left.webp",
+      "source": "art-source/bridge42b1/worker-b-walk-left.png",
+      "format": "WebP lossless",
+      "use": "Complete A/B walking poses integrated for crane staging",
+      "approval": "PPE and alpha internally inspected; personal artistic approval pending",
+      "bytes": 578104
     }
   ],
   "originals": [
     "referencias/hormigon_frontal.png",
     "referencias/hormigon_pala.png"
   ],
-  "conceptualImagesUsedAsTextures": false
+  "conceptualImagesUsedAsTextures": false,
+  "reconstruction42b1": {
+    "status": "A-D-integrated-personal-approval-pending-E-F-incomplete",
+    "cinemaRuntimeEnabled": true,
+    "cinemaFrames": 45,
+    "cinemaDurationMs": 8940,
+    "cinemaManifest": "assets/bridge42b1/cinema/manifest.json",
+    "trafficRuntimeEnabled": false,
+    "assembledBridgePartsInBridgeMission": 0,
+    "cinemaSources": [
+      {
+        "path": "art-source/bridge42b1/cinema/crane-setup-01.png",
+        "bytes": 2750705,
+        "sha256": "623819301fe445e1ae7b4c7c6bcee1afa2586760f59fdc81ccf79e0cd61cf964",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/crane-setup-02.png",
+        "bytes": 2758469,
+        "sha256": "72e542fb500b505cb4b333f8c3f4dca42442d80dcca9916281a5b0cf09a3718b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/excavator-reference.png",
+        "bytes": 219227,
+        "sha256": "eaa9b3d7e961c79b94fea311712cdee739fa3a8c3ab28ebd50928329951c8d6e",
+        "dimensions": [
+          512,
+          512
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/final-master-v1.png",
+        "bytes": 2625049,
+        "sha256": "cf265236a34497164884090a706dd1cdd9536a4d7dd94824e2be5da6bbb11632",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/final-master-v2.png",
+        "bytes": 2670435,
+        "sha256": "43024772eea362e4802a6a0010582b2e5e9fc0bd21fdc77e556da3b9166db9d1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+        "bytes": 2747630,
+        "sha256": "1cd12b4f2a7ba64e891da9d2070cfdfb0f84895acad1a1b1579a8fab0d532afd",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/geometry-reference-crop.png",
+        "bytes": 260620,
+        "sha256": "1328225473d7d19c6c8678d229ca9321325c8e79dec73fcf02e001d71ac5b4f2",
+        "dimensions": [
+          645,
+          205
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-01-foundations.png",
+        "bytes": 2727966,
+        "sha256": "d001ed57c0ab218b88f71a36df43c89e62c46d6066959801c6dc5eca964a5be9",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-02-piers.png",
+        "bytes": 2758814,
+        "sha256": "da42d0866e32b87d6b761962a0627080b9d3aa9bb0e74e1ca902f6fca55e34c8",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-03-girders-v2.png",
+        "bytes": 2710479,
+        "sha256": "625f74d40e5555f21eaa5f99dfc320b89de12541fd594ba358ce354b046ce137",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-03-girders.png",
+        "bytes": 2706331,
+        "sha256": "1dea646c6ec4e504f35c82e61a2f54b3d5be3cf1f799cab10742845d0166a132",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-04-deck-v1.png",
+        "bytes": 2669470,
+        "sha256": "e0ad2822a72f4f75206030fb5003172c88f336576ef0cc551ae5edee7ac58c06",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-04-deck-v2.png",
+        "bytes": 2665380,
+        "sha256": "0c9e92a59c542ce00c8c027454b1dfe39b83820fb3b51ae0f061b0ad351e0fc6",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-05-pavement-v1.png",
+        "bytes": 2695020,
+        "sha256": "3fc3987c82a8f9957ea21134af540aaf2971924ecc219ecc7d684ad4eb10ea02",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-05-pavement-v2.png",
+        "bytes": 2669608,
+        "sha256": "a79e44dff4d196b6ae93e81bf21974512943ae4d82316fef3dffb9e025910438",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-06-finishing-v2.png",
+        "bytes": 2741644,
+        "sha256": "d12d2e7d16bdb34c813bdd4711d634c05696f1e29bfcc0e217cda6f6d00f9998",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/key-06-finishing.png",
+        "bytes": 2800070,
+        "sha256": "046c1f972486860c3911fdc02a4af3639dee9c4c0b18a0dff27c6c46bb9bd10d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-001.png",
+        "bytes": 2703935,
+        "sha256": "bb969e8734cbc03271ce56810e8690e84c6e6f3f3304f4be1328ecd430c63f73",
+        "dimensions": [
+          1670,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-002.png",
+        "bytes": 2672664,
+        "sha256": "a513f7a3415744014300cfb9a4fbfcbcacb8961e5918ae502a47f101294059df",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-003.png",
+        "bytes": 2684344,
+        "sha256": "d3d5a010bc77d70552e7a52457aa860fe2fa8c0a5693b2eb3820e973d9fa6a26",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-004-rejected-tall-forms.png",
+        "bytes": 2720492,
+        "sha256": "6f845b2d050b4c37c44c2e573d7f56fe28c3f937624480732fa27f4fc1089449",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-004-v2.png",
+        "bytes": 2726464,
+        "sha256": "c292518790ce5fefd19078e544a731548326381087b8c1a977503435b0e25112",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-004.png",
+        "bytes": 2720492,
+        "sha256": "6f845b2d050b4c37c44c2e573d7f56fe28c3f937624480732fa27f4fc1089449",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-005.png",
+        "bytes": 2682361,
+        "sha256": "fff8a81fd2736308d8cfd1e4ab236cc7bb532c753426d3b3811e8cff6f97e1de",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-007.png",
+        "bytes": 2688283,
+        "sha256": "fc0f9f57767713a7ce8df5076447be199b1fb5c008a74fd49d42b31c20e02164",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-008.png",
+        "bytes": 2719017,
+        "sha256": "bc338e505593104e1acc52e61e0d478c00a11ec3be75802c09ebd33c4263fb31",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-009.png",
+        "bytes": 2709368,
+        "sha256": "fcd315767823f89de9c03bc4f66d14258694b678af71383b5f9995ad20c21f46",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-010.png",
+        "bytes": 2690149,
+        "sha256": "2835d4ebbc60967a9f793ec9a9bfc5439816cc2f42cd5231d9e1c1b31cec5a0c",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-011.png",
+        "bytes": 2687718,
+        "sha256": "6ba4797f2cf6ee6b0fe5ba08a52e9d5e78afabf03184c7a662752d1c09e1c8b4",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-013-v2.png",
+        "bytes": 2747996,
+        "sha256": "058177ab6edf27b22b5b1171f94afb86a132c06f364fcd310203a334b47a5393",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-013-v3.png",
+        "bytes": 2712905,
+        "sha256": "2ef687df67f6080dea068a966076d9425ad2ecdbaf8594277cb1908e82723a5f",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-013.png",
+        "bytes": 2730298,
+        "sha256": "e6e062ca2946029924a1f1a189a0d6dd2980e9c44027cbfe9b27c58ed5cd2b92",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-014-v2.png",
+        "bytes": 2741085,
+        "sha256": "2e343adbb4dc55ee96fbb9480bc3a3691e2598faee9eaa3ae51ba514cea85a68",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-014.png",
+        "bytes": 2666035,
+        "sha256": "9ca6c7bb3ab171a8e232751e807f76717e7bf0545bd7284d4e50b1a781fcd66b",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-015-v2.png",
+        "bytes": 2783554,
+        "sha256": "661d8584ecd742535169bbf377c2f3f0d656df8aa470c11559d4cfce8bf6f93b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-015.png",
+        "bytes": 2736516,
+        "sha256": "53179f9e1aa552d8063dfe266b47708ec44b0cf3b647e770c920a9d93b8e7715",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-016-v2.png",
+        "bytes": 2710087,
+        "sha256": "ad11fa4cd47143c3396a9cbeff05d078bf0f2943c838b96c0037ef6af87dabae",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-016.png",
+        "bytes": 2685141,
+        "sha256": "e85cd5a31860983ed8e57ef729379c4599b6e8415002b2b2ca48e6dca77903d8",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-017-v2.png",
+        "bytes": 2700603,
+        "sha256": "2320fc53925993e4843baf777a0a22369812faadf8dbaa19361bd9715e5e66d9",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-018.png",
+        "bytes": 2711683,
+        "sha256": "0309ba9fecb2a3d53653763af096b5ed51fe8962ab4fde1427f41ccd5421d207",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-019.png",
+        "bytes": 2727631,
+        "sha256": "5d1057029040dc708ab091a3b63c171705971f3823bb2344d0480751daa47572",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-021.png",
+        "bytes": 2686771,
+        "sha256": "6d3488c7fbaf21a0b8d3fd5fabb090d979c77cccf12a74cfbf14131469dcad27",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-022.png",
+        "bytes": 2713030,
+        "sha256": "95bb33f7c5fe5fa5dcfe7bfea0cb3953686f4c0143b70d12fe14b58476cdd299",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-023.png",
+        "bytes": 2748478,
+        "sha256": "674a0ce33aa1db54fb86507bcb8e605b6dcb29d363ee0c1275e895843a2ae0f1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-024.png",
+        "bytes": 2747441,
+        "sha256": "e56f9e73d38ef5880c3803350c83ad20f327456ffbf095f5c3fb725b869f1b1e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-025.png",
+        "bytes": 2755088,
+        "sha256": "114f21596c2a4e5254f2132a8f353d4d8004b8afd05f16d0be93572d8f8ba6a1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-027.png",
+        "bytes": 2716674,
+        "sha256": "76123cb369cf22bfe8e0a755a90c6ad183f95322400858dc7e06553e259a3fc4",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-028.png",
+        "bytes": 2707885,
+        "sha256": "364c75ade2dfe3332800705a8bc3ad36f1d74d8b77b91f2010fd3f2c8b860a35",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-029.png",
+        "bytes": 2711172,
+        "sha256": "e4c8d86a2c083d9817b3ed0d640b5421c93f119964190352aacea11ec102a6ff",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-030.png",
+        "bytes": 2650137,
+        "sha256": "0e9347f0d76eefe3525ecb4c5a441dbf4c6b3ba53b097b18a9a29d9ca80eb50a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-032.png",
+        "bytes": 2770620,
+        "sha256": "c29be60e82bc0c7bc1523f6f8856742995d6a40463e3578a33a25eeba54c81d5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-033.png",
+        "bytes": 2732301,
+        "sha256": "5c3fb8d6ee66f074ae5c2427b45f93b2139390d7fcdf4589fd8ce54d2b551744",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-034.png",
+        "bytes": 2753440,
+        "sha256": "4c8fbd206e7082f01402021f16529be38b0bfb018f7dfe3358afd282b72601b6",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-035.png",
+        "bytes": 2734495,
+        "sha256": "af573d36a19350d6765af362b9d94a2a0a7cf51eefd51d75ea1a18d79b42a07e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-036.png",
+        "bytes": 2718178,
+        "sha256": "a876e88a32fd47b12f89d78ee7f494815ceaadcb0596f11b0b5bc89b3d03b73d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-038.png",
+        "bytes": 2734365,
+        "sha256": "fcb7b78cf2b6bee6de6fedaf092565753ca5c7fccbd147d915ff6ef7b7d9265d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-039.png",
+        "bytes": 2739971,
+        "sha256": "e3faa0680c0a336ce6d688cba055d2e20090a4f96a1b341bc34d14fdb6955e86",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-040.png",
+        "bytes": 2735016,
+        "sha256": "004340a8f7d3d4d276af8f7b961c52dbc51b4e711605d533e9f2d19366217026",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-041.png",
+        "bytes": 2740852,
+        "sha256": "f06dae6fa15ff6d22df4580527eb31ac4eba50a5527f9bd6a5de5da097df71f5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/native-quarter-test.png",
+        "bytes": 2688283,
+        "sha256": "fc0f9f57767713a7ce8df5076447be199b1fb5c008a74fd49d42b31c20e02164",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/pair-01-last.png",
+        "bytes": 1366948,
+        "sha256": "e578aab663741502b1f8fc1378305acb7668cc19c04ce81eeb303544fd44cac7",
+        "dimensions": [
+          1182,
+          665
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/pair-01-v1.png",
+        "bytes": 2975715,
+        "sha256": "c205aaf7e0a0243d34fb1136e764b07a53d5d56135e28c42ca9ff1f8be18d6d4",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/pair-01-v2.png",
+        "bytes": 2815956,
+        "sha256": "649995cf2a7f38d0c9fd5c5490a6a3b65c2cac434b8b462af62d998b52837c49",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/pair-02-v1.png",
+        "bytes": 2991071,
+        "sha256": "00f44d3184d25227e8d37af315dc00347c0a915ecb7d3c771f66f40dd752f655",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-01-last.png",
+        "bytes": 1443766,
+        "sha256": "a87167f9e2c6f8df86bb5812ab9313f185b8ecdb73b0936d320c82bafafa72cd",
+        "dimensions": [
+          1182,
+          665
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-01.png",
+        "bytes": 3047546,
+        "sha256": "10aa29eda2a2e226630741ec3961c1f999e7412a580b7c7df2a24ff425a18e83",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-02-last.png",
+        "bytes": 1409843,
+        "sha256": "5f077b3772856ac6fdf8e340f2fe1d57a15094c4482bebcf960b44547224f5e7",
+        "dimensions": [
+          1179,
+          661
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-02.png",
+        "bytes": 2960115,
+        "sha256": "dfb36c1c48d74861c484b53b820b8e8882887aa910880e4a28d80bdd93017da9",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-03-last.png",
+        "bytes": 1400971,
+        "sha256": "5f77069f053d8c1a9b33bc5e3556553b68a691794c45e0533ba3d33670715470",
+        "dimensions": [
+          1176,
+          658
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-03.png",
+        "bytes": 2944104,
+        "sha256": "d0ffd22181b0c15afad93323dfe948a0ddd904457f8d40095810c6daf5b14d83",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-04-last.png",
+        "bytes": 1403456,
+        "sha256": "bbb868781900f4080a2254e942b71a35401ddbc1ec88a9ab5cdff293a87a83e0",
+        "dimensions": [
+          1176,
+          658
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-04.png",
+        "bytes": 2959564,
+        "sha256": "c6b6fe73861e989dceb7e14dec3022a20cd0162cf00feb1056261ed3219543be",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-05-last.png",
+        "bytes": 1390505,
+        "sha256": "47391fea9ddebb5e46d8a07951e56e1c34d3c01e922ec589db95be6d938e490a",
+        "dimensions": [
+          1182,
+          662
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/sequence-05.png",
+        "bytes": 2896584,
+        "sha256": "db1a97e4cce7ceabf5141ca0adb182fc3e054b63ac8c29a20fa4574268fe2de8",
+        "dimensions": [
+          1182,
+          1330
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/terrain-clean.png",
+        "bytes": 2671599,
+        "sha256": "20cb99e0415f662ad719412ff377bbd4b34ffbe097f9d26aa044801d9ad4abc7",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "integrated-full-scene",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/terrain-v1.png",
+        "bytes": 2718888,
+        "sha256": "9d0031736951e82611f2e523dbe4a8753aac374161b94e4b45a5948bddada0d2",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/terrain-v2.png",
+        "bytes": 2647781,
+        "sha256": "4620dccfd5a51d0a048062b71df58ae29edcc67485a2778095e85c9d5703bc1e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      },
+      {
+        "path": "art-source/bridge42b1/cinema/terrain-v3.png",
+        "bytes": 2654587,
+        "sha256": "79d4fcdb00d31fa9fe1bac0c9f40ce36f4f6092c8704e92db1ab60dbdaf1c503",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "status": "authoring-reference-or-rejected-variant",
+        "approval": "Internal review and actual browser evidence recorded; personal artistic approval pending"
+      }
+    ],
+    "sourceFileCount": 78,
+    "uniqueSourceHashes": 76,
+    "report": "docs/reconstruction/bridge-4-2b-1/CORRECCION_VICTORIA.md"
+  }
 }

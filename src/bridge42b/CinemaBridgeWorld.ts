@@ -1,0 +1,82 @@
+import Phaser from 'phaser';
+import type {MissionWorld} from '../world/MissionWorld';
+import {preferences} from '../settings';
+import {registerBridge} from './assets';
+import {HERO_GEOMETRY} from './HeroGeometry';
+import {sampleWorkerC} from './Crew';
+import {STAGING_TARGETS,stagingPose} from './CrewStaging';
+import {WholeSceneCinema} from './WholeSceneCinema';
+
+/** Complete scene film with independent complete actors; no bridge parts. */
+export class CinemaBridgeWorld implements MissionWorld {
+ readonly view:WholeSceneCinema;
+ readonly shadow:Phaser.GameObjects.Image;
+ private elapsed=0;private destroyed=false;private cinemaStarted=false;private lastVisualStage=-1;
+ private readonly truck:Phaser.GameObjects.Sprite;
+ private readonly excavator:Phaser.GameObjects.Sprite;
+ private readonly man:Phaser.GameObjects.Sprite;
+ private readonly woman:Phaser.GameObjects.Sprite;
+ private readonly walker:Phaser.GameObjects.Sprite;
+ private readonly manShadow:Phaser.GameObjects.Image;
+ private readonly womanShadow:Phaser.GameObjects.Image;
+ private readonly walkerShadow:Phaser.GameObjects.Image;
+ private readonly machineShadow:Phaser.GameObjects.Image;
+ private readonly ambient:Phaser.GameObjects.Sprite[]=[];
+ private stagingAt=0;private stagingStarts:{a:number;b:number;c:number}|undefined;
+ private excavationRestAt:number|undefined;
+ private readonly arrived=new Set<'a'|'b'>();
+ private workerCState=sampleWorkerC(0);
+ constructor(private readonly scene:Phaser.Scene,raw:unknown){
+  registerBridge(scene);
+  scene.add.image(960,540,'bridge42-background').setDisplaySize(1920,1080).setDepth(0).setName('bridge42-landscape');
+  this.view=new WholeSceneCinema(scene,raw,(frame,index)=>{
+   if(index===0){this.cinemaStarted=true;this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);for(const sprite of this.ambient)if(sprite.x>700)sprite.setVisible(false);}
+   if(frame.stage!==this.lastVisualStage){this.lastVisualStage=frame.stage;scene.events.emit('bridge-cinema-stage',frame.stage);}
+  });
+  const entity=(x:number,y:number,page:string,frame:string,width:number,depth:number,baseline?:number):Phaser.GameObjects.Sprite=>{
+   const s=scene.add.sprite(x,y,page,frame).setDepth(depth);s.setOrigin(.5,baseline===undefined?1:baseline/s.height);s.setScale(width/s.width);return s;
+  };
+  const shadow=(x:number,y:number,w:number,depth:number):Phaser.GameObjects.Image=>scene.add.image(x,y,'bridge42-environment','environment-11').setDisplaySize(w,w*.19).setAlpha(.6).setDepth(depth);
+  this.excavator=entity(1675,730,'bridge42-excavator','excavator-00',345,10,490).setName('bridge42-whole-excavator');
+  this.truck=entity(1560,545,'bridge42-truck','truck-00',245,8,300).setName('bridge42-whole-truck');
+  const a=preferences.reducedMotion?STAGING_TARGETS.a:{x:1300,y:780},b=preferences.reducedMotion?STAGING_TARGETS.b:{x:1395,y:787};
+  this.man=entity(a.x,a.y,'bridge42-workers','workers-00',178,12,365).play('bridge42-worker-man').setName('bridge42-professional-plan');
+  this.woman=entity(b.x,b.y,'bridge42-workers','workers-06',178,12,365).play('bridge42-worker-woman').setName('bridge42-professional-conversation');
+  if(preferences.reducedMotion)this.workerCState={...this.workerCState,...STAGING_TARGETS.c};
+  const c=this.workerCState;
+  this.walker=entity(c.x,c.y,c.page,c.frame,165,12,365).setName('bridge42-professional-walking');
+  this.shadow=shadow(960,HERO_GEOMETRY.groundY,HERO_GEOMETRY.shadowWidth,19);
+  this.manShadow=shadow(a.x,a.y,87,11);this.womanShadow=shadow(b.x,b.y,87,11);this.walkerShadow=shadow(c.x,c.y,85,11);this.machineShadow=shadow(1750,732,235,9);
+  for(const [x,y,w]of [[130,791,75],[430,710,88],[744,645,64],[970,594,48]] as const)this.ambient.push(entity(x,y,'bridge42-environment','environment-04',w,3).play('bridge42-river').setAlpha(.28));
+  if(preferences.reducedMotion)for(const actor of [this.man,this.woman,...this.ambient])actor.anims.pause();
+  scene.events.once(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);
+ }
+ prepareConstruction():void{
+  if(this.stagingStarts||preferences.reducedMotion)return;
+  this.stagingAt=this.elapsed;this.stagingStarts={a:this.man.x,b:this.woman.x,c:this.walker.x};this.man.anims.stop();this.woman.anims.stop();
+  const phase=this.elapsed%6800;this.excavationRestAt=phase<4800?this.elapsed+4800-phase:this.elapsed;
+ }
+ private stageCrew():void{
+  const from=this.stagingStarts;if(!from)return;const time=this.elapsed-this.stagingAt;
+  for(const [role,actor,shadow]of [['a',this.man,this.manShadow],['b',this.woman,this.womanShadow],['c',this.walker,this.walkerShadow]] as const){
+   const p=stagingPose(role,time,from[role]);actor.setPosition(p.x,p.y);shadow.setPosition(p.x,p.y);
+   if(role==='c'){actor.setTexture(p.page,p.frame);this.workerCState={x:p.x,y:p.y,page:p.page,frame:p.frame,clip:p.walking?'walk-left':'staging-turn-or-idle'};}
+   else if(p.walking)actor.setTexture(p.page,p.frame);
+   else if(!this.arrived.has(role)){this.arrived.add(role);actor.setTexture(p.page,p.frame).play(role==='a'?'bridge42-worker-man':'bridge42-worker-woman');}
+  }
+ }
+ update(delta:number):void{
+  this.elapsed+=delta;
+  if(!preferences.reducedMotion){
+   if(!this.cinemaStarted){const phase=this.elapsed%6800,index=this.excavationRestAt!==undefined&&this.elapsed>=this.excavationRestAt?0:phase<4800?Math.min(11,Math.floor(phase/400)):0;this.excavator.setFrame(`excavator-${String(index).padStart(2,'0')}`);}
+   if(this.stagingStarts)this.stageCrew();
+   else{this.workerCState=sampleWorkerC(this.elapsed);const c=this.workerCState;this.walker.setTexture(c.page,c.frame).setPosition(c.x,c.y);this.walkerShadow.setPosition(c.x,c.y);}
+  }
+  this.scene.registry.set('ambient-time',this.elapsed);
+ }
+ construction(time:number):void{this.view.construct(time);}
+ diagnostics():{environment:string;layers:number;components:number;cinema:Record<string,unknown>;worksite:{truckParked:boolean;truckX:number;truckY:number;workerC:ReturnType<typeof sampleWorkerC>;machineGroundY:number}}{
+  return{environment:'bridge',layers:8,components:0,cinema:{...this.view.diagnostics() as Record<string,unknown>,status:'ready',trafficEnabled:false},worksite:{truckParked:true,truckX:this.truck.x,truckY:this.truck.y,workerC:{...this.workerCState},machineGroundY:this.excavator.y}};
+ }
+ destroy():void{if(this.destroyed)return;this.destroyed=true;this.scene.events.off(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);this.view.destroy();}
+}

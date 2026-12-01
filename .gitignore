@@ -36,3 +36,8 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
+
+# Respaldos innecesarios
+*.zip
+*.rar
+*.7z
