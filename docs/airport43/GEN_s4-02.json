@@ -1,0 +1,10 @@
+{
+  "id": "s4-02",
+  "source": "s4-02.png",
+  "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Terminal walls at HALF height following exact final footprint and bay divisions; tower shaft halfway up exact position. Same two complete workers with different working poses, PPE intact. No roof/glazing. Same whole small finishing roller on right runway around x1390,y545.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-3768da94-9d1d-4218-b789-92293e2e267f.png"
+}

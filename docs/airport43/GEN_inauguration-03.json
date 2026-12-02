@@ -1,0 +1,10 @@
+{
+  "id": "inauguration-03",
+  "source": "inauguration-03.png",
+  "prompt": "Precise TINY LOCAL edit of Image1. Preserve entire airport scene, same camera, all landscapes, terminal/tower geometry, shadows, foreground, parked yellow excavator and orange truck, apron/runway markings and exact positions unchanged. Preserve SAME three full passengers and SAME one ground marshaller, clothing colors, faces, body proportions, bags and apparent size. No new characters, aircraft, UI/text. ONE complete opaque1672x941 frame. Change ONLY these four whole drawn human poses: the blue-jacket adult/suitcase, green-jacket adult/backpack and orange-backpack child stand together happily about20pixels LEFT of their original position, baggage held consistently, looking toward first flight. Same marshaller stands safely about20pixels LEFT along apron edge waving one arm gently. All full bodies drawn, feet grounded, no new machines, no aircraft or passenger bus.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/inauguration-01.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-77a39d87-53d7-4d09-a58c-ca7917bd18fb.png"
+}

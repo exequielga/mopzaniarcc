@@ -1,0 +1,84 @@
+{
+  "reference": "art-source/bridge42b1/cinema/final-master-v3-worksite.png",
+  "referenceSHA256": "1cd12b4f2a7ba64e891da9d2070cfdfb0f84895acad1a1b1579a8fab0d532afd",
+  "measuredPalette": {
+    "sky": [
+      {
+        "hex": "#44B5FD",
+        "pixels": 13272
+      },
+      {
+        "hex": "#3BB0FD",
+        "pixels": 12373
+      },
+      {
+        "hex": "#4CB9FD",
+        "pixels": 11333
+      },
+      {
+        "hex": "#51BCFD",
+        "pixels": 9932
+      },
+      {
+        "hex": "#58BFFD",
+        "pixels": 9090
+      }
+    ],
+    "vegetation": [
+      {
+        "hex": "#E0D850",
+        "pixels": 13515
+      },
+      {
+        "hex": "#6BB8C2",
+        "pixels": 12913
+      },
+      {
+        "hex": "#72813E",
+        "pixels": 12599
+      },
+      {
+        "hex": "#2B4A35",
+        "pixels": 11734
+      },
+      {
+        "hex": "#307B6A",
+        "pixels": 9239
+      }
+    ],
+    "foreground": [
+      {
+        "hex": "#FCA95F",
+        "pixels": 28101
+      },
+      {
+        "hex": "#FDB66F",
+        "pixels": 22521
+      },
+      {
+        "hex": "#EE8E47",
+        "pixels": 20289
+      },
+      {
+        "hex": "#FEBC78",
+        "pixels": 18344
+      },
+      {
+        "hex": "#FEC582",
+        "pixels": 10745
+      }
+    ]
+  },
+  "camera": "Fixed 3/4 elevated, upper-left light; Andes and native flora. Full-scene films, no structural sprites.",
+  "logicalResolution": [
+    1920,
+    1080
+  ],
+  "nativeSourceResolution": [
+    1672,
+    941
+  ],
+  "flight": "Full-scene poses. From apron near native1150,510, through connected taxiway, align left on runway, accelerate left, lift and climb into left sky. Inspect actual contact in every critical pose.",
+  "bridgeBaseline": "test-results/airport43-baseline/validation.json: actual60-second won round,8100points,45frames,three clicks,no errors.",
+  "approval": "Internal composition review; personal/institutional approval pending."
+}

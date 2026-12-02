@@ -1,0 +1,11 @@
+{
+  "source": "key-4.png",
+  "prompt": "Precise LOCAL progress EDIT of Image1, the fixed airport master. Keep the terminal's entire exterior silhouette, every wall base at the SAME native coordinates (front ground line around y425), roof ridge, side-wing edges, control-tower footprint/height, all camera and landscape pixels EXACTLY where they are. Do NOT enlarge or lower the building. Change ONLY existing blue glass PANE FILLS to dark empty unglazed openings within the SAME window frames. Add light temporary scaffolding IN FRONT of the unchanged existing walls, and two small distinct whole PPE construction workers by the front. Remove aircraft, marshaller/passengers, parked cars and their shadows. Replace apron/taxiway paving with compacted aggregate, preserving exact outlines. Runway remains continuous dark asphalt with NO painted markings or edge lights. Add one complete small yellow roller near far-right runway edge, wheels/drums grounded. Original parked excavator/dump truck unchanged. No facade redesign, larger roof, taller walls, shifted foundations, new vegetation, text, UI or panels. ONE whole opaque1672x941 scene. This is finishing construction of the EXACT canonical terminal, not a different terminal.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/master.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-be25dd3d-9acb-4155-900a-7dcde41947dc.png",
+  "replacedRejectedSHA256": "94815A8546085336423A1769B14125AA91A767800D9690DDDF00CA64DA979DED",
+  "rejectionReason": "Terminal wall base shifted; replacement keeps canonical exterior silhouette."
+}

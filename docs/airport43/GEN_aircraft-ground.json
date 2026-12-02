@@ -1,0 +1,12 @@
+{
+  "id": "aircraft-ground",
+  "source": "aircraft-ground.png",
+  "prompt": "Precise cleanup edit of this exact four-airplane transparent sprite sheet. Keep ALL FOUR complete airplanes, same2x2cell layout and same1254x1254canvas, every body/wing/engine/window/gear shape, pose, color and pixel position unchanged. Remove ONLY the stray detached WHITE/CYAN SPECKLES and rectangular scenery remnants floating outside airplane silhouettes (above fuselages, behind tails and between wings). Make those outside pixels truly transparent, clean professional anti-aliased silhouette edges. Keep aircraft whites and blue self-shading intact, no holes in fuselage, preserve fine gear and wing tips. No cast ground shadows, no scenery, no text, no added planes. Exactly four complete existing poses on pure transparency, not redesigned.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-6a3039cd-6c9f-46b3-a4e4-444a8a3da07b.png",
+  "replacedRejectedSHA256": "632395743c053589381f17ad26666b49848980e674ccf038b24574cee70fe977",
+  "rejectionReason": "Detached transparent-edge debris cleaned; whole airplane poses preserved."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "inauguration-01",
+  "source": "inauguration-01.png",
+  "prompt": "Precise LOCAL inauguration edit of Image1, the completed airport WITHOUT aircraft. Keep every building, runway, taxiway, Andes, sky, camera, light, foreground and parked machine pixel coordinate fixed. ONE opaque1672x941 complete scene. No aircraft at all: the complete animated plane will be a separate whole character after this scene. Add ONLY three distinct small full passengers (adult with blue jacket and suitcase, adult with green top/backpack, child with orange backpack) and one ground marshaller with yellow vest/blue trousers, far scale by the terminal; no foreground workers/mascot/UI/text. Passengers appear just outside terminal doors, beginning to walk toward the marked boarding area; marshaller walks from service-side path.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-39d13117-a487-4ea8-af52-cdccc23a306d.png"
+}

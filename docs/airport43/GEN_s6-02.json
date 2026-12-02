@@ -1,0 +1,12 @@
+{
+  "id": "s6-02",
+  "source": "s6-02.png",
+  "prompt": "Precise TINY LOCAL EDIT of this EXACT supplied full scene. Keep camera, all mountains/trees/sky/foreground, terminal/building foundations, every footprint corner, runway/apron boundaries and parked excavator plus orange truck on the original brown dirt pad ABSOLUTELY UNCHANGED. Do not move, widen, bend, repaint or reframe any road, apron, building or landscape. Do not add a new taxiway or change perspective. ONE complete opaque1672x941 scene, no UI/text/mascot/aircraft/passengers. Change ONLY the final two SMALL runway edge light fixtures at the extreme RIGHT near x1550 and x1650: their lenses are not lit yet, all other edge lights keep input appearance. Preserve complete full white runway markings and exactly the existing yellow curved taxiway. No missing paving, people or vehicles.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-95440be2-fec1-445d-a4ff-5438539a394c.png",
+  "replacedRejectedSHA256": "39fba8065acbda8bc2ff9535cad5eec6c657ad1fcdc9f9f31dd4906c14e93382",
+  "rejectionReason": "Contact-sheet review: discontinuous vehicle position or changed pavement boundaries. Replaced with restricted local edit."
+}

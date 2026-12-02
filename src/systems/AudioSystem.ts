@@ -51,7 +51,7 @@ export class AudioSystem {
     if(this.ambience instanceof Phaser.Sound.WebAudioSound)this.ambience.setVolume(this.effectsVolume*.1);
   }
   transition(name:'menu'|'construction'|'victory'|'results'|'game-bridge'|'game-road'|'game-water'|'game-airport'):void{
-    if(this.bridge&&name==='game-bridge'){this.sync();return;}
+    if(this.bridge&&(name==='game-bridge'||name==='game-airport')){this.sync();return;}
     const old=this.music;this.music=this.scene.sound.add(`music-${name}`,{loop:true,volume:this.musicVolume});
     if(old instanceof Phaser.Sound.WebAudioSound&&old.isPlaying){this.fading.add(old);const fade={volume:old.volume};this.scene.tweens.add({targets:fade,volume:0,duration:180,onUpdate:()=>old.setVolume(fade.volume),onComplete:()=>{this.fading.delete(old);old.destroy();}});}else old?.destroy();
     this.sync();

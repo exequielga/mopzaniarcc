@@ -1,0 +1,12 @@
+{
+  "id": "s1-02",
+  "source": "s1-02.png",
+  "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO asphalt, markings, apron paving, airport lights, fences or building foundations. Change ONLY: LEFT HALF of runway/apron footprint rough-graded; remainder green. Same whole grader farther RIGHT near x510,y610, drawn connected blade leveling soil. Right-pad excavator gently curls grounded bucket, chassis fixed.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-cb7f0061-65f3-4b08-80c0-02dc142a3361.png",
+  "replacedRejectedSHA256": "2fce7da9bd70a3ef9470628400e503321be3724b31f2cdf87cac38e7148d2021",
+  "rejectionReason": "Future completed terminal/runway appeared during stage1; new reference only uses stage1."
+}

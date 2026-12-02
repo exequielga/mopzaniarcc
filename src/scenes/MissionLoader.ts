@@ -6,6 +6,8 @@ import{difficultyId}from'../gameplay/DifficultySystem';
 import type{DifficultyId}from'../gameplay/DifficultySystem';
 import{screen,ui}from'../ui';
 import{loadBridge}from'../bridge42b/assets';
+import{loadAirport,releaseAirport}from'../airport43/assets';
+import{releaseCinemaCache}from'../bridge42b/WholeSceneCinema';
 import{openTutorial,tutorialSeen}from'../education/Tutorial';
 export class MissionLoader extends Phaser.Scene{
  private mission!:MissionConfig;private difficulty:DifficultyId='constructor';private failures:string[]=[];private previewMode=false;
@@ -18,12 +20,16 @@ export class MissionLoader extends Phaser.Scene{
  }
  preload():void{
   if(this.failures.length)return;
+  const previous=this.registry.get('illustrated-mission-cache') as string|undefined;
+  if(previous!==this.mission.id){releaseCinemaCache(this);releaseAirport(this);}
+  this.registry.set('illustrated-mission-cache',this.mission.id);
   const missing=ART.filter(a=>this.mission.assets.includes(a.key)&&!this.textures.exists(a.key));
-  const missingMusic=!this.previewMode&&!this.cache.audio.exists(`music-game-${this.mission.environment}`);
+  const missingMusic=!this.previewMode&&!['bridge','airport'].includes(this.mission.environment)&&!this.cache.audio.exists(`music-game-${this.mission.environment}`);
   if(missing.length||missingMusic)screen(`<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">${this.mission.name}</h1><p>Preparando el paisaje de tu próxima gran obra…</p></section>`,'loading-mission');
   this.load.setBaseURL(import.meta.env.BASE_URL);this.load.on('loaderror',(file:Phaser.Loader.File)=>this.failures.push(String(file.url)));
   if(this.mission.id==='MISSION_BRIDGE')loadBridge(this);
-  for(const asset of missing)this.load.image(asset.key,asset.path);
+  if(this.mission.id==='MISSION_AIRPORT')loadAirport(this,message=>this.failures.push(message));
+  for(const asset of missing)if(this.mission.id!=='MISSION_AIRPORT'||asset.key!=='airport43-background')this.load.image(asset.key,asset.path);
   if(missingMusic)this.load.audio(`music-game-${this.mission.environment}`,`assets/audio/music/game-${this.mission.environment}.wav`);
   this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.load.off('loaderror'));
  }

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "method": "Twenty complete poses, constant sprite scale/rotation and a calibrated continuous trajectory",
+  "jobs": [
+    {
+      "id": "aircraft-rotate",
+      "source": "aircraft-rotate.png",
+      "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four closely spaced progressive TAKEOFF poses. Aircraft width 580px in every cell. Camera elevated airport three-quarter side. TOP LEFT aligned running along leftward runway which slopes DOWN to the left by 4deg: all landing wheels on same projected ground line; fully grounded complete jet. TOP RIGHT nose rises4deg, main wheels retain baseline, nose wheel lifted, gear fully extended. BOTTOM LEFT nose rises9deg main wheels still touch same baseline, nose wheel higher, landing gear complete. BOTTOM RIGHT initial liftoff14deg, ALL wheels and gear still fully extended but whole aircraft now airborne. These are genuinely drawn changes in wing/cockpit/body perspective, not the same cutout rotated.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+      ]
+    },
+    {
+      "id": "aircraft-climb",
+      "source": "aircraft-climb.png",
+      "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four progressive takeoff CLIMB poses after liftoff. TOP LEFT width570px: nose14deg up toward LEFT, gear beginning to retract halfway, same elevated side perspective. TOP RIGHT width520px: nose18deg up-left, gear nearly retracted, begin shallow bank AWAY from viewer, tail more visible. BOTTOM LEFT width460px: nose22deg up-left, all gear fully inside closed bays, a little more rear three-quarter view. BOTTOM RIGHT width400px: nose24deg up-left, bank smoothly AWAY, coherent whole wings/two engines and receding perspective. Reduced sizes must be DRAWN into this common fixed-size sheet, not alternate crop dimensions.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+      ]
+    },
+    {
+      "id": "aircraft-away",
+      "source": "aircraft-away.png",
+      "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four progressively receding complete flight poses in the same 627x627 cells; center each aircraft in its cell. ALL landing gear fully retracted with closed bays. Camera sees tail and left-facing nose climbing toward upper LEFT, shallow bank AWAY, wings coherent. TOP LEFT actual drawn whole silhouette width350px, rear three-quarter view, nose24deg up-left. TOP RIGHT width300px, nose25deg up-left slightly farther away. BOTTOM LEFT width250px, nose26deg up-left, tail/two wings/engines coherent. BOTTOM RIGHT width200px, nose27deg up-left, tiny but legible whole colored jet. Proportionate drawn recession; no runtime scaling will be used. Keep livery/aircraft model consistent.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+      ]
+    },
+    {
+      "id": "aircraft-far",
+      "source": "aircraft-far.png",
+      "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four progressively very distant WHOLE aircraft flight poses, all fixed 627x627 cells, center each tiny whole aircraft in cell. ALL gears retracted. Aircraft viewed from behind and side flying AWAY toward upper LEFT at shallow upward27deg heading. TOP LEFT actual drawn silhouette width155px. TOP RIGHT actual drawn silhouette110px. BOTTOM LEFT actual drawn silhouette75px. BOTTOM RIGHT actual drawn silhouette45px. Same intact airplane and turquoise/white/orange livery, wings/fin/two engines naturally simplified at distance; no extra floating pixels. Tiny sprites with large fully TRANSPARENT blank margins are intentional and required. The four visible drawn sizes must differ as specified; do NOT fill each cell with a large plane.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+      ]
+    }
+  ]
+}

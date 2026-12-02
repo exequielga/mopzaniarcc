@@ -3,7 +3,8 @@ import type {ConstructionView} from '../world/MissionWorld';
 import type {InstalledPart} from '../world/BridgeView';
 import {CinemaClock,validateCinemaManifest,type CinemaFrame,type CinemaManifest} from './CinemaClock';
 
-export const cinemaCacheKey=(f:CinemaFrame):string=>'bridge-cinema-'+f.sha256.slice(0,20);
+export const cinemaCacheKey=(f:CinemaFrame):string=>(f.path.startsWith('assets/airport43/')?'airport':'bridge')+'-cinema-'+f.sha256.slice(0,20);
+export function releaseCinemaCache(scene:Phaser.Scene):void{for(const key of scene.cache.binary.getKeys())if(/^(bridge|airport)-cinema-/.test(key))scene.cache.binary.remove(key);}
 export function loadCinema(scene:Phaser.Scene,raw:unknown):void{
  const m=validateCinemaManifest(raw);
  for(const f of m.frames)if(!scene.cache.binary.exists(cinemaCacheKey(f)))scene.load.binary(cinemaCacheKey(f),f.path);
@@ -41,11 +42,11 @@ export class WholeSceneCinema implements ConstructionView {
  };
  constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly onFrame:(frame:CinemaFrame,index:number)=>void){
   this.manifestData=validateCinemaManifest(raw);this.clock=new CinemaClock(this.manifestData.frames,this.manifestData.finalFrameId);
-  this.surfaceKey='bridge-cinema-surface-'+scene.sys.settings.key;
+  const namespace=this.manifestData.sceneId??'bridge';this.surfaceKey=namespace+'-cinema-surface-'+scene.sys.settings.key;
   if(scene.textures.exists(this.surfaceKey))throw new Error('La superficie cinematográfica anterior no se liberó');
   const surface=scene.textures.createCanvas(this.surfaceKey,this.manifestData.width,this.manifestData.height);
   if(!surface)throw new Error('No se pudo crear la superficie cinematográfica');this.surface=surface;
-  this.image=scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(1).setVisible(false).setName('bridge-whole-scene-cinema');
+  this.image=scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(1).setVisible(false).setName(namespace+'-whole-scene-cinema');
   scene.game.events.on(Phaser.Core.Events.POST_RENDER,this.afterRender);
   void this.prepare().catch(error=>{if(!this.destroyed)this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});});
  }
@@ -76,6 +77,7 @@ export class WholeSceneCinema implements ConstructionView {
  get complete():boolean{return this.ready&&this.clock.done&&this.lastRenderedId===this.manifestData.finalFrameId;}
  get label():string{return this.clock.frame?.label??'Terreno original';}
  get visualStage():number{return this.clock.frame?.stage??0;}
+ get operation():CinemaFrame['operation']{return this.clock.frame?.operation;}
  setStage(stage:number):void{this.stage=Math.max(0,Math.min(6,Math.round(stage)));}
  pending(_elapsed:number):undefined{return undefined;}
  manifest():unknown{return [];}

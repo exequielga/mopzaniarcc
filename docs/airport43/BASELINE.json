@@ -1,0 +1,79 @@
+{
+  "method": "Actual 60-second round and real mouse/button inputs, including all three interactive construction actions. Read-only QA; no score, time or state injection.",
+  "sourceHEAD": "f63177e4fee9b336b1d9c556c6560172a7954b5f",
+  "mission": "MISSION_BRIDGE",
+  "elapsed": 60000,
+  "score": 8100,
+  "requirements": {
+    "profesionales": 3,
+    "experiencia": 3,
+    "recursos": 3,
+    "documentos": 3
+  },
+  "displayedFrames": [
+    "frame-000",
+    "frame-001",
+    "frame-002",
+    "frame-003",
+    "frame-004",
+    "frame-005",
+    "frame-006",
+    "frame-007",
+    "frame-008",
+    "frame-009",
+    "frame-010",
+    "frame-011",
+    "frame-012",
+    "frame-013",
+    "frame-014",
+    "frame-015",
+    "frame-016",
+    "frame-017",
+    "frame-018",
+    "frame-019",
+    "frame-020",
+    "frame-021",
+    "frame-022",
+    "frame-023",
+    "frame-024",
+    "frame-025",
+    "frame-026",
+    "frame-027",
+    "frame-028",
+    "frame-029",
+    "frame-030",
+    "frame-031",
+    "frame-032",
+    "frame-033",
+    "frame-034",
+    "frame-035",
+    "frame-036",
+    "frame-037",
+    "frame-038",
+    "frame-039",
+    "frame-040",
+    "frame-041",
+    "frame-042",
+    "frame-043",
+    "frame-044"
+  ],
+  "actions": [
+    {
+      "title": "¡Preparemos el terreno!",
+      "button": "¡A trabajar! ›",
+      "at": 1796132795945
+    },
+    {
+      "title": "¡Unamos las dos orillas!",
+      "button": "¡Construir el puente! ›",
+      "at": 1796132799562
+    },
+    {
+      "title": "¡El puente está listo!",
+      "button": "¡Inaugurar! ›",
+      "at": 1796132806197
+    }
+  ],
+  "errors": [],
+  "scope": "Actual won bridge round before application changes for phase4.3; screenshots are regenerable and ignored."
+}

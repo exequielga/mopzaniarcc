@@ -1,0 +1,10 @@
+{
+  "id": "s2-04",
+  "source": "s2-04.png",
+  "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only almost ALL of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-d2aed196-55db-4bbd-9231-782cbf84de1e.png"
+}

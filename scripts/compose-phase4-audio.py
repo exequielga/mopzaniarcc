@@ -11,7 +11,7 @@ def note(a,start,n,length=.25,gain=.14):
   if i>=len(a):break
   t=j/RATE;freq=440*2**((n-69)/12);env=min(1,t/.008)*min(1,(length-t)/.025)*math.exp(-5*t)
   a[i]+=env*gain*(math.sin(2*math.pi*freq*t)+.18*math.sin(4*math.pi*freq*t))
-for name,melody in {'bridge':[72,76,79,76,74,77,81,79],'road':[72,79,76,81,79,76,74,67],'water':[76,79,84,79,77,74,72,76],'airport':[79,81,84,88,84,81,79,76]}.items():
+for name,melody in {'bridge':[72,76,79,76,74,77,81,79],'road':[72,79,76,81,79,76,74,67],'water':[76,79,84,79,77,74,72,76]}.items():
  beat=60/116;a=[0.]*(round(16*beat*RATE))
  for i in range(16):
   note(a,i*beat,melody[i%8],.36,.14);note(a,i*beat,[48,53,55,48][i//4],.4,.12)
@@ -25,4 +25,4 @@ rng=random.Random(971);a=[];filtered=0
 for j in range(RATE*4):
  filtered=.97*filtered+.03*(rng.random()*2-1);t=j/RATE;a.append(filtered*(.55+.1*math.sin(t*math.pi))*min(1,t/.1,(4-t)/.1))
 save(root/'sfx'/'wind.wav',a)
-print('4 mission music variations, 7 power/event cues, wind ambience; original PCM mono22050Hz')
+print('3 legacy mission music variations, 7 power/event cues, wind ambience; airport uses the shared licensed bridge music')

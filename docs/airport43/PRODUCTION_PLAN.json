@@ -1,0 +1,480 @@
+{
+  "version": 2,
+  "canonicalMaster": "art-source/airport43/master.png",
+  "logicalSize": [
+    1920,
+    1080
+  ],
+  "flightMethod": "20 complete airplane poses on a continuous surveyed path, constant runtime scale and rotation. Flight starts only after all45 full airport scenes render.",
+  "frames": [
+    {
+      "id": "terrain",
+      "stage": 0,
+      "label": "Terreno del futuro aeropuerto",
+      "source": "key-0.png",
+      "holdMs": 300
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL EDIT of this ONE terrain-preparation scene. Keep entire landscape, light, camera, full brown rough-graded runway strip, both parked pad machines and SAME whole grader at EXACT same position as input. No buildings, asphalt, painted airport markings, aircraft or passengers. Change ONLY the apron/terminal-site soil patch: reduce its brown graded portion from current LEFT HALF to LEFT QUARTER, restoring natural green ground to the rest. Keep outline of whole future apron fixed. Same grader's attached blade tilts slightly downward in a drawn complete pose, wheels/chassis stay absolutely fixed. ONE full opaque1672x941 scene, no UI/text/panels. This is earlier grading progress, not a finished airport.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/s1-02.png"
+      ]
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO asphalt, markings, apron paving, airport lights, fences or building foundations. Change ONLY: LEFT HALF of runway/apron footprint rough-graded; remainder green. Same whole grader farther RIGHT near x510,y610, drawn connected blade leveling soil. Right-pad excavator gently curls grounded bucket, chassis fixed.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png"
+      ]
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO asphalt, markings, apron paving, airport lights, fences or building foundations. Change ONLY: LEFT THREE QUARTERS rough-graded; far-right quarter still green. Same whole right-facing grader around x760,y590, real wheels grounded. Original excavator lifts bucket slightly with coherent hydraulics.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png"
+      ]
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene progress edit. Image1 is the END state of this stage and camera/geometry authority; Image2 is preceding stage; Image3 is canonical finished airport. ONE opaque native1672x941 full scene. Keep EXACT Andes, trees, camera, light, foreground, every structural footprint and runway endpoints. No mascot/UI/text/panels, no independent pasted structural or vehicle parts. Preserve each complete machine identity/ground contacts. No aircraft/passengers before inauguration. Change ONLY this intermediate construction state: Full footprint almost graded, small final far-right strip pending. Same whole grader reaches x1000,y580, blade just above leveled surface. Original pad machinery fixed; no airport structures yet.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-0.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/master.png"
+      ]
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. Finish grading the remaining small RIGHT-edge strip of runway/apron; same whole right-facing grader advances slightly, blade connected to ground, no buildings or asphalt. Excavator on original pad lowers whole attached bucket gently.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png"
+      ]
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "s1-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. Full rough grading complete. Same grader raises its attached blade slightly and slows near exact end-state position, leaving coherent tracks. No future buildings/asphalt. Original parked machines remain fixed.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-1.png"
+      ]
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "¡Una base firme!",
+      "source": "key-1.png",
+      "holdMs": 200
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only LEFT QUARTER of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only LEFT HALF of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only LEFT THREE QUARTERS of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only almost ALL of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only ALL of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "s2-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL complete-scene edit of Image1, the base-construction end state. Preserve COMPLETE low concrete terminal/tower foundation outlines EXACTLY unchanged: same corners, widths, footprint and position, do not shorten or relocate any footing. Keep camera, Andes, sky, trees, foreground, parked pad machines unchanged. Only ALL of runway/apron/taxiway surface is pale compacted aggregate, remainder rough brown soil (not green). Same complete roller keeps exact chassis/wheel anchors on its existing compacted apron patch, with a slightly different coherent full drawn steering/operator pose. No asphalt, airport paint, finished buildings, aircraft, passengers or UI. ONE opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-2.png"
+      ]
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "Preparamos las bases",
+      "source": "key-2.png",
+      "holdMs": 200
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO runway paint or finished buildings. Change ONLY: LEFT QUARTER of exact runway is fresh black asphalt; rest pale aggregate. Same complete paver as Image1 actively travels RIGHT at asphalt boundary near x420,y610, fully drawn right-facing working pose; same complete roller follows behind around x280,y620. Apron remains aggregate, fixed low building foundations.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO runway paint or finished buildings. Change ONLY: LEFT TWO THIRDS of runway black asphalt, final right third aggregate. Same complete RIGHT-facing paver reaches x1120,y560, complete roller follows at x980,y570. All wheels/tracks on existing runway surface; no painted markings.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO runway paint or finished buildings. Change ONLY: FULL runway black asphalt. Same paver near x1400,y535 begins a physically drawn turn toward the camera, coherent full chassis/tracks and screed, no separated parts. Same roller at x1280,y545. Foundations/apron unchanged.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No finished terminal, no tower above low foundations, no passenger cars, no passengers/aircraft. NO runway paint or finished buildings. Change ONLY: FULL runway black. Same paver finishes its drawn turnaround on the paved width and heads LEFT near x1250,y555, same model/cabin. Same full roller backs toward x1300,y550, supported drums. No airfield paint or buildings above low foundations.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. Runway now fully paved. The same complete paver continues a slow drawn turnaround on paved width, full chassis and hopper/screed connected. Roller follows on asphalt with actual grounded drums. No runway paint/buildings yet.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "s3-07.png",
+      "holdMs": 200,
+      "prompt": "Precise TINY LOCAL EDIT of this EXACT supplied full scene. Keep camera, all mountains/trees/sky/foreground, terminal/building foundations, every footprint corner, runway/apron boundaries and parked excavator plus orange truck on the original brown dirt pad ABSOLUTELY UNCHANGED. Do not move, widen, bend, repaint or reframe any road, apron, building or landscape. Do not add a new taxiway or change perspective. ONE complete opaque1672x941 scene, no UI/text/mascot/aircraft/passengers. Change ONLY the existing whole paver/roller operators' seated arms and heads slightly as they check their work. Both COMPLETE SAME vehicles retain EXACT same chassis/wheels/tracks, orientation, width and screen positions as input. No machine travel: the vehicles have stopped at the end of the pass. No asphalt markings or future buildings.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+      ]
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "¡Construimos la pista!",
+      "source": "key-3.png",
+      "holdMs": 200
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Same full runway, no paint. At EXACT final building footprint, only LOWER QUARTER of walls has risen; tower shaft first quarter height, fixed base corners. Same scaffold design, two whole PPE workers. No roof/glass yet. Keep machinery away from buildings; runway roller reverses gently RIGHT toward x1320,y550.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Terminal walls at HALF height following exact final footprint and bay divisions; tower shaft halfway up exact position. Same two complete workers with different working poses, PPE intact. No roof/glazing. Same whole small finishing roller on right runway around x1390,y545.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Terminal walls reach full final height, main arched roof frame partially installed at EXACT final roof ridge and side-wing positions. Tower structural shaft full height, control-room frame half complete. Same complete workers/scaffolds, not floating. Same roller farther right x1450,y540.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Terminal roof is mostly complete, last small right roofing section open; full exact walls/window frames, no glazing. Tower control room framing complete but unglazed. Same workers in coherent full drawn work poses; same roller approaches final x1500,y535. Keep all foundations/landscape fixed.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. Same terminal exact full walls and roof mostly complete, last open roof panel now being closed; tower frame full height, glazing still absent. Whole PPE workers move naturally along scaffold feet. Same small whole roller backs gently right along runway.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "s4-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. Roof/frame construction now complete exactly as target; glass openings still empty, scaffolds remain. Same whole workers pause to check plans in distinct full poses, small runway roller approaches end-state position. No passengers/aircraft.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-4.png"
+      ]
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "¡Levantamos el terminal!",
+      "source": "key-4.png",
+      "holdMs": 200
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Glazing fills first LEFT QUARTER of exact existing window openings; rest unglazed. Most scaffold remains, workers start tidying the forecourt. Apron/taxiway first left quarter paved, rest aggregate. Runway continuous black, first quarter left white markings. Same small whole roller on far-right paved edge.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: HALF exact terminal/tower glazing fitted, half scaffolds removed; same workers move toward service side without crossing structures. HALF apron/taxiway paving and LEFT HALF runway markings. Exact architecture fixed. Same roller reverses gently RIGHT along runway toward x1570,y530.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "s5-03",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: All glazing complete at exact master positions; only far-right scaffold remains, worker walking right in full pose. Three quarters connected apron/taxiway paved and yellow lines extend continuously behind paver; runway marks left half as next key. Fence and parking nearly complete. Roller near x1610,y525.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "s5-04",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: All building glass/roof complete, one small far-right scaffold section remains with one PPE worker removing it. Connected full apron/taxiway pavement and parking/access match master, final small right landscaping/lighting details pending. White runway markings left half only. Same roller near x1650,y520 partly exits right.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "s5-05",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-05.png",
+      "holdMs": 200,
+      "prompt": "Precise tiny LOCAL edit of this EXACT complete airport scene. Preserve EVERYTHING in the supplied image: exact terminal, glass, roof, parking, asphalt runway with only LEFT HALF white markings, yellow taxiway, apron, trees, mountains, sky, foreground and lighting. CRITICAL: KEEP the SAME YELLOW EXCAVATOR AND ORANGE DUMP TRUCK parked at exactly their existing right-hand BROWN DIRT service pad positions. The pad stays BROWN DIRT, do not pave it, replace machines, remove machines, change fences or add new roads. Keep existing small finishing roller at far right. Add ONLY ONE small complete worker in yellow helmet, orange vest and blue trousers walking naturally RIGHT beside terminal's service-side at x1370,y425, full feet on existing path. One coherent drawn walking pose. No other edits. No aircraft/passengers/mascot/UI/text. ONE complete opaque1672x941 scene with fixed camera.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "s5-07",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "s5-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. All scaffolds/workers have cleared. Terminal, apron, parking and taxiway match stage target. Last tiny landscaping/edge-light finish pending, right runway markings still absent. Same whole roller partly exits right, complete coherent visible portion.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+      ]
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "Conectamos el aeropuerto",
+      "source": "key-5.png",
+      "holdMs": 200
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "s6-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: Airport nearly complete; extend correct WHITE runway markings from left half to THREE QUARTERS, restore master's yellow taxiway guidance (do not invent an extra roadway). Same architecture and parking. Last small roller only tiny partial silhouette at far-right edge, exiting on its actual paved service connection.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "s6-02.png",
+      "holdMs": 200,
+      "prompt": "Precise TINY LOCAL EDIT of this EXACT supplied full scene. Keep camera, all mountains/trees/sky/foreground, terminal/building foundations, every footprint corner, runway/apron boundaries and parked excavator plus orange truck on the original brown dirt pad ABSOLUTELY UNCHANGED. Do not move, widen, bend, repaint or reframe any road, apron, building or landscape. Do not add a new taxiway or change perspective. ONE complete opaque1672x941 scene, no UI/text/mascot/aircraft/passengers. Change ONLY the final two SMALL runway edge light fixtures at the extreme RIGHT near x1550 and x1650: their lenses are not lit yet, all other edge lights keep input appearance. Preserve complete full white runway markings and exactly the existing yellow curved taxiway. No missing paving, people or vehicles.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "s6-03.png",
+      "holdMs": 200,
+      "prompt": "Precise TINY LOCAL EDIT of this EXACT supplied full scene. Keep camera, all mountains/trees/sky/foreground, terminal/building foundations, every footprint corner, runway/apron boundaries and parked excavator plus orange truck on the original brown dirt pad ABSOLUTELY UNCHANGED. Do not move, widen, bend, repaint or reframe any road, apron, building or landscape. Do not add a new taxiway or change perspective. ONE complete opaque1672x941 scene, no UI/text/mascot/aircraft/passengers. Change ONLY ONE existing small runway edge light lens at extreme RIGHT near x1650: it is now illuminated in warm yellow, while the neighboring right-hand light nearx1550 remains unlit. All other lights unchanged. Preserve all surfaces and exact yellow curved taxiway. No people or vehicles added.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "s6-04",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "s6-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. All runway paint and taxiway guidance complete; final right-side fence/lighting has one small finish remaining. Exact architecture and fixed landscapes; no plane or people yet.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "s6-06",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "s6-06.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the end state of this stage. Preserve exact camera, Andes, sky, every structural footprint, lighting and foreground. ONE opaque1672x941 complete scene. No mascot/UI/text/panels/independent structural or vehicle parts. No aircraft or passengers before inauguration. All surfaces and safety markings complete. Original excavator makes one gentle full attached-bucket cleanup pose on its parked service pad, chassis fixed. No moving machinery on runway, no people/aircraft.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "¡Nuestro aeropuerto está listo!",
+      "source": "key-6.png",
+      "holdMs": 400
+    },
+    {
+      "id": "inauguration-01",
+      "stage": 7,
+      "label": "¡Llegan nuestros pasajeros!",
+      "source": "inauguration-01.png",
+      "holdMs": 300,
+      "prompt": "Precise LOCAL inauguration edit of Image1, the completed airport WITHOUT aircraft. Keep every building, runway, taxiway, Andes, sky, camera, light, foreground and parked machine pixel coordinate fixed. ONE opaque1672x941 complete scene. No aircraft at all: the complete animated plane will be a separate whole character after this scene. Add ONLY three distinct small full passengers (adult with blue jacket and suitcase, adult with green top/backpack, child with orange backpack) and one ground marshaller with yellow vest/blue trousers, far scale by the terminal; no foreground workers/mascot/UI/text. Passengers appear just outside terminal doors, beginning to walk toward the marked boarding area; marshaller walks from service-side path.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-6.png"
+      ]
+    },
+    {
+      "id": "inauguration-02",
+      "stage": 7,
+      "label": "¡Llegan nuestros pasajeros!",
+      "source": "inauguration-02.png",
+      "holdMs": 300,
+      "prompt": "Precise TINY LOCAL edit of Image1. Preserve entire airport scene, same camera, all landscapes, terminal/tower geometry, shadows, foreground, parked yellow excavator and orange truck, apron/runway markings and exact positions unchanged. Preserve SAME three full passengers and SAME one ground marshaller, clothing colors, faces, body proportions, bags and apparent size. No new characters, aircraft, UI/text. ONE complete opaque1672x941 frame. Change ONLY these four whole drawn human poses: the blue-jacket adult/suitcase, green-jacket adult/backpack and orange-backpack child each take one short full-body natural step LEFT, shifting only10pixels each. Marshaller in yellow vest/blue trousers takes one short step LEFT along safe apron edge, raising one arm slightly. All feet grounded; no sliding, new roads or shadows elsewhere.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/inauguration-01.png"
+      ]
+    },
+    {
+      "id": "inauguration-03",
+      "stage": 7,
+      "label": "¡Nuestro primer vuelo!",
+      "source": "inauguration-03.png",
+      "holdMs": 600,
+      "prompt": "Precise TINY LOCAL edit of Image1. Preserve entire airport scene, same camera, all landscapes, terminal/tower geometry, shadows, foreground, parked yellow excavator and orange truck, apron/runway markings and exact positions unchanged. Preserve SAME three full passengers and SAME one ground marshaller, clothing colors, faces, body proportions, bags and apparent size. No new characters, aircraft, UI/text. ONE complete opaque1672x941 frame. Change ONLY these four whole drawn human poses: the blue-jacket adult/suitcase, green-jacket adult/backpack and orange-backpack child stand together happily about20pixels LEFT of their original position, baggage held consistently, looking toward first flight. Same marshaller stands safely about20pixels LEFT along apron edge waving one arm gently. All full bodies drawn, feet grounded, no new machines, no aircraft or passenger bus.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/inauguration-01.png"
+      ]
+    }
+  ]
+}

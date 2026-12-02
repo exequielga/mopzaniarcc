@@ -1,18 +1,65 @@
-import Phaser from'phaser';
-import{ART}from'../art';
-import{MissionSystem}from'../missions/MissionSystem';
-import{progression}from'../progression/ProgressionSystem';
-import{DIFFICULTIES}from'../gameplay/DifficultySystem';
-import type{DifficultyId}from'../gameplay/DifficultySystem';
-import{bindControls,brand,button,controls,screen,ui}from'../ui';
-export class MissionSelection extends Phaser.Scene{
- private difficulty:DifficultyId='constructor';
- constructor(){super('MissionSelection');}
- create():void{
-  this.cameras.main.setBackgroundColor('#0c407d');const missions=MissionSystem.available();
-  screen(`${brand()}${controls()}<section class="mission-selection"><h1 tabindex="-1">¿QUÉ CONSTRUIMOS HOY?</h1><div class="mission-cards">${missions.map(m=>{const path=ART.find(a=>a.key===m.thumbnail)!.path;return`<button class="mission-card" id="choose-${m.id}" data-mission="${m.id}"><span class="mission-thumbnail" style="background-image:url('${import.meta.env.BASE_URL}${path}')"></span><b>${m.name}</b><small>${m.environment==='water'?'Agua potable rural':m.environment==='airport'?'Infraestructura aeroportuaria':m.environment==='road'?'Obra vial':'Puente'}</small><span>RÉCORD ${progression().recordFor(m.id)}</span><em>${progression().progress.completed.includes(m.id)?'¡Obra completada!':'¡Tu próxima gran obra!'}</em></button>`;}).join('')}</div><div class="difficulty-picker" role="group" aria-label="Dificultad">${DIFFICULTIES.map(id=>`<button id="difficulty-${id}" aria-pressed="${id===this.difficulty}">${id.toUpperCase()}</button>`).join('')}</div><button id="selection-home" class="secondary-arcade">VOLVER AL INICIO</button></section>`,'mission-selection');
-  for(const mission of missions)button(`choose-${mission.id}`,()=>this.scene.start('MissionLoader',{missionId:mission.id,difficulty:this.difficulty}));
-  for(const id of DIFFICULTIES)button(`difficulty-${id}`,()=>{this.difficulty=id;for(const button of ui.querySelectorAll<HTMLButtonElement>('.difficulty-picker button'))button.setAttribute('aria-pressed',String(button.id===`difficulty-${id}`));});
-  button('selection-home',()=>this.scene.start('Menu'));bindControls(this);
+import Phaser from 'phaser';
+import { ART } from '../art';
+import { cinemaManifest } from '../bridge42b/CinemaAssets';
+import { MissionSystem } from '../missions/MissionSystem';
+import { progression } from '../progression/ProgressionSystem';
+import { DIFFICULTIES } from '../gameplay/DifficultySystem';
+import type { DifficultyId } from '../gameplay/DifficultySystem';
+import { buttonSound } from '../settings';
+import { bindControls, brand, button, controls, screen, ui } from '../ui';
+import './mission-selection.css';
+
+const copy = {
+ bridge: { title: 'Puente', text: '¡Conecta las dos orillas!' },
+ road: { title: 'Carretera', text: '¡Abre nuevos caminos!' },
+ water: { title: 'Agua potable', text: '¡Lleva agua a las familias!' },
+ airport: { title: 'Aeropuerto', text: '¡Conecta nuevos destinos!' },
+};
+const levels: Record<DifficultyId, string> = { explorador: 'Más tranquilo', constructor: 'El desafío clásico', experto: '¡A toda velocidad!' };
+const format = (n: number) => n.toLocaleString('es-CL');
+
+export class MissionSelection extends Phaser.Scene {
+ private difficulty: DifficultyId = 'constructor';
+ constructor() { super('MissionSelection'); }
+ create(): void {
+  this.cameras.main.setBackgroundColor('#10234d');
+  const missions = MissionSystem.available();
+  const progress = progression();
+  const completed = missions.filter(m => progress.progress.completed.includes(m.id)).length;
+  let leaving = false;
+  screen(`<div class="works-backdrop" aria-hidden="true"></div>${brand()}${controls()}
+   <section class="mission-selection works-selection" aria-labelledby="works-title">
+    <header class="works-heading"><div><p class="works-kicker">TU PRÓXIMA AVENTURA</p><h1 id="works-title" tabindex="-1">¿QUÉ CONSTRUIMOS HOY?</h1><p>Elige una obra y ayuda a Hormigón a construir Chile.</p></div><div class="works-progress"><strong>${completed} / ${missions.length}</strong><span>Obras completadas</span><progress value="${completed}" max="${Math.max(1,missions.length)}" aria-label="Obras completadas"></progress></div></header>
+    <div class="mission-cards works-grid" data-count="${missions.length}">${missions.map(m => {
+      const info = copy[m.environment];
+      const done = progress.progress.completed.includes(m.id);
+      const path = m.environment === 'bridge' ? cinemaManifest.frames.at(-1)?.path : ART.find(a => a.key === m.thumbnail)?.path;
+      return `<button class="mission-card works-card" id="choose-${m.id}" data-mission="${m.id}" data-environment="${m.environment}">
+       <span class="mission-thumbnail works-art">${path ? `<img src="${import.meta.env.BASE_URL}${path}" alt="" draggable="false">` : ''}<span class="works-status ${done ? 'is-complete' : ''}">${done ? '✓ COMPLETADA' : 'LISTA PARA JUGAR'}</span></span>
+       <span class="works-body"><b>${info.title}</b><small>${info.text}</small><span class="works-record">RÉCORD <strong>${format(progress.recordFor(m.id,this.difficulty))}</strong></span><span class="works-play">¡JUGAR! <span aria-hidden="true">▶</span></span></span>
+      </button>`;
+    }).join('')}${missions.length ? '' : '<p class="works-empty">Pronto tendremos nuevas aventuras.</p>'}</div>
+    <footer class="works-footer"><button id="selection-home" class="secondary-arcade">← VOLVER AL INICIO</button><div class="works-level"><span class="works-level-label">ELIGE TU DESAFÍO</span><div class="difficulty-picker" role="group" aria-label="Dificultad">${DIFFICULTIES.map(id => `<button id="difficulty-${id}" aria-pressed="${id === this.difficulty}"><b>${id.toUpperCase()}</b><small>${levels[id]}</small></button>`).join('')}</div></div></footer>
+   </section>`, 'mission-selection');
+  for (const img of ui.querySelectorAll<HTMLImageElement>('.works-art img')) {
+   const fallback = () => { img.hidden = true; };
+   img.addEventListener('error', fallback, { once: true });
+   if (img.complete && !img.naturalWidth) fallback();
+  }
+  for (const mission of missions) button(`choose-${mission.id}`, () => {
+   if (leaving) return; leaving = true; buttonSound(this);
+   this.scene.start('MissionLoader', { missionId: mission.id, difficulty: this.difficulty });
+  });
+  for (const id of DIFFICULTIES) button(`difficulty-${id}`, () => {
+   if (leaving) return;
+   this.difficulty = id; buttonSound(this);
+   for (const item of ui.querySelectorAll<HTMLButtonElement>('.difficulty-picker button')) item.setAttribute('aria-pressed', String(item.id === `difficulty-${id}`));
+   for (const mission of missions) {
+    const value = ui.querySelector(`#choose-${mission.id} .works-record strong`);
+    if (value) value.textContent = format(progress.recordFor(mission.id,id));
+   }
+  });
+  button('selection-home', () => { if (!leaving) { leaving = true; buttonSound(this); this.scene.start('Menu'); } });
+  bindControls(this);
  }
 }

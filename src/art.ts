@@ -17,6 +17,8 @@ const texture = (key: string, label: string, path: string, width: number, height
 export const COLLECTIBLES = ['profesionales', 'experiencia', 'recursos', 'documentos', 'banana', 'pez', 'calcetin', 'lata', 'estrella', 'reloj', 'escudo', 'iman'] as const;
 export const LABELS = ['Profesionales', 'Experiencia', 'Capacidad económica', 'Documentación', 'Cáscara de plátano', 'Pescado', 'Calcetín', 'Lata vacía', 'Estrella', 'Reloj', 'Escudo', 'Imán'] as const;
 export const ART: readonly ArtAsset[] = [
+  {key:'airport43-background',label:'Terreno del aeropuerto',path:'assets/airport43/terrain.webp',width:1920,height:1080},
+  {key:'airport43-thumbnail',label:'Aeropuerto regional terminado',path:'assets/airport43/master.webp',width:1920,height:1080},
   ...PHASE4_ART,
   ...PHASE3_ART,
   texture('sky', 'Cielo y nubes', 'environments/common/sky', 1672, 941),

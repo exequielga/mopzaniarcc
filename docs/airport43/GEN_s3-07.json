@@ -1,0 +1,12 @@
+{
+  "id": "s3-07",
+  "source": "s3-07.png",
+  "prompt": "Precise TINY LOCAL EDIT of this EXACT supplied full scene. Keep camera, all mountains/trees/sky/foreground, terminal/building foundations, every footprint corner, runway/apron boundaries and parked excavator plus orange truck on the original brown dirt pad ABSOLUTELY UNCHANGED. Do not move, widen, bend, repaint or reframe any road, apron, building or landscape. Do not add a new taxiway or change perspective. ONE complete opaque1672x941 scene, no UI/text/mascot/aircraft/passengers. Change ONLY the existing whole paver/roller operators' seated arms and heads slightly as they check their work. Both COMPLETE SAME vehicles retain EXACT same chassis/wheels/tracks, orientation, width and screen positions as input. No machine travel: the vehicles have stopped at the end of the pass. No asphalt markings or future buildings.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-3.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-f70fe7ba-152d-46bf-9282-23feadf7c90c.png",
+  "replacedRejectedSHA256": "7da4cc551da2fa479a892749cfb333150c51f75fe13c91f1f999620d6fef2c3c",
+  "rejectionReason": "Contact-sheet review: discontinuous vehicle position or changed pavement boundaries. Replaced with restricted local edit."
+}

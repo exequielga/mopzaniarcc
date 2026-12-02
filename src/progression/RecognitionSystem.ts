@@ -1,11 +1,11 @@
 import type{RoundResult}from'../missions/MissionFlow';
-export interface Recognition {id:string;name:string;description:string;texture:string;index:number;columns:number;}
+export interface Recognition {id:string;name:string;description:string;texture:string;index:number;columns:number;image?:string;}
 export const RECOGNITIONS:readonly Recognition[]=[
  {id:'explorer',name:'Explorador de Obras',description:'Tu primera aventura construyendo oportunidades.',texture:'recognitions',index:0,columns:2},
  {id:'bridge',name:'Constructor de Puentes',description:'Conectaste dos orillas en la misión.',texture:'recognitions4',index:0,columns:3},
  {id:'road',name:'Experto en Caminos',description:'Abriste un nuevo camino en la misión.',texture:'recognitions4',index:1,columns:3},
  {id:'water',name:'Guardián del Agua',description:'Llevaste agua a la comunidad de la misión.',texture:'recognitions4',index:2,columns:3},
- {id:'airport',name:'Constructor de Aeropuertos',description:'Conectaste nuevas regiones en la misión.',texture:'recognitions4',index:3,columns:3},
+ {id:'airport',name:'Constructor de Aeropuertos',description:'¡Conectaste Chile con tu nuevo aeropuerto!',texture:'recognitions4',index:3,columns:3,image:'assets/airport43/medal.webp'},
  {id:'combo',name:'Maestro de los Combos',description:'Conseguiste una racha de al menos quince requisitos.',texture:'recognitions4',index:4,columns:3},
  {id:'expert',name:'Experto en Requisitos',description:'Reuniste todas las categorías en una misión.',texture:'recognitions',index:1,columns:2},
  {id:'master',name:'Maestro de la Recolección',description:'Completaste una obra con al menos seis mil puntos.',texture:'recognitions',index:2,columns:2},

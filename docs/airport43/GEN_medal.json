@@ -1,0 +1,10 @@
+{
+  "source": "medal.png",
+  "prompt": "Use case: illustration-story. One single transparent-background reward medal for the airport level of this children's arcade game. Image1 is the existing collection: use the FIRST circular gold/blue bridge medal as shape/material/light/detail authority. Image2 is the actual airport architecture/plane identity. Create ONE circular gold medallion with sculpted warm-gold geometric rim, bright blue inner ring, small gold diamond/star jewel at top and bottom, crisp painted 2D highlights/shadows matching collection exactly. Center illustration is the orange-roof blue-glass Chilean regional terminal and control tower with connected runway, snowy Andes, and SAME white/turquoise/orange regional aircraft lifting toward upper-left. Whole coherent airplane, no airline logo. Joyful blue, green, gold. Same professional carved cartoon collection, no extra wings outside circle, no words/numbers/emojis/UI/panels. Native1024x1024 or larger, true transparent outer background with comfortable10% empty border. Do not include any other medal from reference, only ONE complete new airport medal.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/public/assets/production/fase4/recognitions4.webp",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/master.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-e75fd6a1-17d9-4f0d-b25d-eba39d974157.png"
+}

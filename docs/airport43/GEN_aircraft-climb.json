@@ -1,0 +1,11 @@
+{
+  "id": "aircraft-climb",
+  "source": "aircraft-climb.png",
+  "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four progressive takeoff CLIMB poses after liftoff. TOP LEFT width570px: nose14deg up toward LEFT, gear beginning to retract halfway, same elevated side perspective. TOP RIGHT width520px: nose18deg up-left, gear nearly retracted, begin shallow bank AWAY from viewer, tail more visible. BOTTOM LEFT width460px: nose22deg up-left, all gear fully inside closed bays, a little more rear three-quarter view. BOTTOM RIGHT width400px: nose24deg up-left, bank smoothly AWAY, coherent whole wings/two engines and receding perspective. Reduced sizes must be DRAWN into this common fixed-size sheet, not alternate crop dimensions.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-09e93e11-c852-4802-b652-3441f0441fc3.png"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "aircraft-far",
+  "source": "aircraft-far.png",
+  "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four progressively very distant WHOLE aircraft flight poses, all fixed 627x627 cells, center each tiny whole aircraft in cell. ALL gears retracted. Aircraft viewed from behind and side flying AWAY toward upper LEFT at shallow upward27deg heading. TOP LEFT actual drawn silhouette width155px. TOP RIGHT actual drawn silhouette110px. BOTTOM LEFT actual drawn silhouette75px. BOTTOM RIGHT actual drawn silhouette45px. Same intact airplane and turquoise/white/orange livery, wings/fin/two engines naturally simplified at distance; no extra floating pixels. Tiny sprites with large fully TRANSPARENT blank margins are intentional and required. The four visible drawn sizes must differ as specified; do NOT fill each cell with a large plane.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-84a8c23b-180c-4a4c-a5c4-70d53ede82ee.png"
+}

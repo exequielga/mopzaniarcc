@@ -10288,5 +10288,54 @@
     "reason": "Identical atlas metadata; independent bridge image uses shared frame coordinates at public/assets/menu42a/truck.json",
     "bytes": 1573,
     "sha256": "30e948df7e26d609e1ea723dbf2021d4e4264f9923515522c5406b649994a15e"
+  },
+  {
+    "path": "public/assets/production/fase4/aircraft.png",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 1654332,
+    "sha256": "c6da7cf275f5eec7d442a19aa1f9a1595a2d1691a8c60ad97ea09e26c7aca39a"
+  },
+  {
+    "path": "public/assets/production/fase4/aircraft.webp",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 294922,
+    "sha256": "fde7043d194904b4d1c18fbe7e6adf7ecd8ec4a833c2945965df6a980740c898"
+  },
+  {
+    "path": "public/assets/production/fase4/airport-kit.png",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 1837939,
+    "sha256": "021042e9d91f41d05f3cdeb99f226853bfe96fd1586840dc54b5ba88e325de4c"
+  },
+  {
+    "path": "public/assets/production/fase4/airport-kit.webp",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 373104,
+    "sha256": "0b17237bbfbf04bbfbdd416358edf45afc5ad892fdc7ede7ed281ed0ee81d626"
+  },
+  {
+    "path": "public/assets/production/fase4/airport-landscape.png",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 2031548,
+    "sha256": "700b2cb92c57fcecaeeed67f9854a736759d29596ef8a29a7304ed5e8cd3b1f1"
+  },
+  {
+    "path": "public/assets/production/fase4/airport-landscape.webp",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 1501806,
+    "sha256": "75e31526259d299995d390c81dc5860d5e5b9840d942732d9c16583958a695c6"
+  },
+  {
+    "path": "public/assets/audio/music/game-airport.wav",
+    "group": "airport43-replaced",
+    "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
+    "bytes": 365010,
+    "sha256": "8313fee895d1bdbaa33c7042943f7dd9f7d9c7d47a8ce35658282acb622dc05c"
   }
 ]

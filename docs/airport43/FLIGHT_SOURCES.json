@@ -1,0 +1,309 @@
+{
+  "method": "Complete original cell pixels; no pose rotation/resizing/assembly; lossless pixel-exact WebP",
+  "sourceSheets": 5,
+  "poses": [
+    {
+      "id": "aircraft-00",
+      "source": "art-source/airport43/aircraft-ground.png",
+      "sourceSHA256": "837beee264801e169e5e24acd65bd256321add68c269c03f106156ef798e1a08",
+      "cell": 0,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "e4d07c1bac0239d3068e8a0cabc1b7aab59290419f6f7aa7eb9c9f2e09ee50e8"
+    },
+    {
+      "id": "aircraft-01",
+      "source": "art-source/airport43/aircraft-ground.png",
+      "sourceSHA256": "837beee264801e169e5e24acd65bd256321add68c269c03f106156ef798e1a08",
+      "cell": 3,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "42b39a2ebe61c8bb3884a0cae0723e4f694c08b7f3467a7732d0d16e718f0c16"
+    },
+    {
+      "id": "aircraft-02",
+      "source": "art-source/airport43/aircraft-ground.png",
+      "sourceSHA256": "837beee264801e169e5e24acd65bd256321add68c269c03f106156ef798e1a08",
+      "cell": 1,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "37c75134b42f66cb37c1ac556f803d9f743443c7804fba66da3c95f12185d3d9"
+    },
+    {
+      "id": "aircraft-03",
+      "source": "art-source/airport43/aircraft-ground.png",
+      "sourceSHA256": "837beee264801e169e5e24acd65bd256321add68c269c03f106156ef798e1a08",
+      "cell": 2,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "276ca6d69bbf9ac704626fe3a79a8445ed575eb7403895f425cc7a0402a8243f"
+    },
+    {
+      "id": "aircraft-04",
+      "source": "art-source/airport43/aircraft-rotate.png",
+      "sourceSHA256": "d2f469273bb9797d0480a04bc2ece6a0980227f966f13daf85a6346a3a7a7afd",
+      "cell": 0,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "d9a6fdc41a1df7670f98d3a467ed0e38932ab2b7d87191d5e4b379effffa54aa"
+    },
+    {
+      "id": "aircraft-05",
+      "source": "art-source/airport43/aircraft-rotate.png",
+      "sourceSHA256": "d2f469273bb9797d0480a04bc2ece6a0980227f966f13daf85a6346a3a7a7afd",
+      "cell": 1,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "5a31c7ef0ebba12da3c3d6a9d7a0ac7c046ca693fd9ba2ce01b813e5d9c38ea4"
+    },
+    {
+      "id": "aircraft-06",
+      "source": "art-source/airport43/aircraft-rotate.png",
+      "sourceSHA256": "d2f469273bb9797d0480a04bc2ece6a0980227f966f13daf85a6346a3a7a7afd",
+      "cell": 2,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "464c086dee0ab525e257004bee5c0af053c0f5fb67084e7119f7e668fbc12ef8"
+    },
+    {
+      "id": "aircraft-07",
+      "source": "art-source/airport43/aircraft-rotate.png",
+      "sourceSHA256": "d2f469273bb9797d0480a04bc2ece6a0980227f966f13daf85a6346a3a7a7afd",
+      "cell": 3,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "565f55790020e7a8d303d56b72e92ebebfa494894acdcea279c2b9a2d681a1f2"
+    },
+    {
+      "id": "aircraft-08",
+      "source": "art-source/airport43/aircraft-climb.png",
+      "sourceSHA256": "ee8e35931821374f008a3aec18ceba47195a0b0ad3e9deb200f301265e91ef1e",
+      "cell": 0,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "0f98e5faa84fe0e79094a3121385e2eb8f5f90c6ae36f094e6e11a2b4775ed73"
+    },
+    {
+      "id": "aircraft-09",
+      "source": "art-source/airport43/aircraft-away.png",
+      "sourceSHA256": "9b5e6b6410506e0a9fe8618f055892a6959571ae830872c228617acc9c042777",
+      "cell": 0,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "b360a1f3086774bd35fce46291242ba5da0fdc1bd3676519bb3800b432a665b4"
+    },
+    {
+      "id": "aircraft-10",
+      "source": "art-source/airport43/aircraft-climb.png",
+      "sourceSHA256": "ee8e35931821374f008a3aec18ceba47195a0b0ad3e9deb200f301265e91ef1e",
+      "cell": 1,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "0fa389c924b26695f3241e9170898f33046c2a272a8d4f64e7405976f1eaaf6b"
+    },
+    {
+      "id": "aircraft-11",
+      "source": "art-source/airport43/aircraft-climb.png",
+      "sourceSHA256": "ee8e35931821374f008a3aec18ceba47195a0b0ad3e9deb200f301265e91ef1e",
+      "cell": 2,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "081c4b4459cd520e7029caf54e23836c89510738067ef2e384e16f99f690022b"
+    },
+    {
+      "id": "aircraft-12",
+      "source": "art-source/airport43/aircraft-climb.png",
+      "sourceSHA256": "ee8e35931821374f008a3aec18ceba47195a0b0ad3e9deb200f301265e91ef1e",
+      "cell": 3,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "4bd78363393a14a2795f6d2d8bed0255c8193601666d825c8f174bd5f08b2ee4"
+    },
+    {
+      "id": "aircraft-13",
+      "source": "art-source/airport43/aircraft-away.png",
+      "sourceSHA256": "9b5e6b6410506e0a9fe8618f055892a6959571ae830872c228617acc9c042777",
+      "cell": 1,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "71d914ecf95d2cc51b35a8d8a6782d63f8b8613f7c096e30b387c8e950ba1272"
+    },
+    {
+      "id": "aircraft-14",
+      "source": "art-source/airport43/aircraft-far.png",
+      "sourceSHA256": "4c5afa1350cacede0eb9354197cae461ff572b3e590fc1f8b9d713b4a4dc2932",
+      "cell": 0,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "1ab1ea72bc23bf70f4cf9e9ee6fe363fd8c279e0b843d2b0eeca3305485c6936"
+    },
+    {
+      "id": "aircraft-15",
+      "source": "art-source/airport43/aircraft-away.png",
+      "sourceSHA256": "9b5e6b6410506e0a9fe8618f055892a6959571ae830872c228617acc9c042777",
+      "cell": 2,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "2e0e10f90bb77362dfd4b3a70bbfe38dfaf936db6bb7f40a9508a522892339a3"
+    },
+    {
+      "id": "aircraft-16",
+      "source": "art-source/airport43/aircraft-far.png",
+      "sourceSHA256": "4c5afa1350cacede0eb9354197cae461ff572b3e590fc1f8b9d713b4a4dc2932",
+      "cell": 1,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "40a6e52680364673af8f77842c56fdc45eb3f66d1e2075ec6981b8cae16da30d"
+    },
+    {
+      "id": "aircraft-17",
+      "source": "art-source/airport43/aircraft-away.png",
+      "sourceSHA256": "9b5e6b6410506e0a9fe8618f055892a6959571ae830872c228617acc9c042777",
+      "cell": 3,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "3886d63bc11858b4ce4c21fa4b88d08089569867779f74bdce541ca141fda14a"
+    },
+    {
+      "id": "aircraft-18",
+      "source": "art-source/airport43/aircraft-far.png",
+      "sourceSHA256": "4c5afa1350cacede0eb9354197cae461ff572b3e590fc1f8b9d713b4a4dc2932",
+      "cell": 2,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "556264f07613e64586af77ce0c61dd6c3b6a2e237712a567d74241c7d5455559"
+    },
+    {
+      "id": "aircraft-19",
+      "source": "art-source/airport43/aircraft-far.png",
+      "sourceSHA256": "4c5afa1350cacede0eb9354197cae461ff572b3e590fc1f8b9d713b4a4dc2932",
+      "cell": 3,
+      "originalCellSize": [
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "8fdebb6d0e88ce2436d23645491613b53b659817d150cf78575c2b17b298499c"
+    }
+  ],
+  "atlasBytes": 2260640,
+  "atlasSHA256": "7f7f62a5ec00d3ace97549b8be24044cc09aa41ae80e48383520326982a6c728",
+  "decodedBytes": 32768000
+}

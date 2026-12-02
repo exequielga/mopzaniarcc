@@ -9,5 +9,9 @@ export interface MissionWorld {
  readonly view:ConstructionView;readonly shadow:Phaser.GameObjects.Image;
  update(delta:number):void;construction(elapsed:number):void;destroy():void;
  prepareConstruction?():void;
+ readonly readyForVictory?:boolean;
+ readonly constructionLabel?:string;
+ setPaused?(value:boolean):void;
+ presentResults?(hero:Phaser.GameObjects.Sprite):void;
  diagnostics():{environment:string;layers:number;components:number};
 }

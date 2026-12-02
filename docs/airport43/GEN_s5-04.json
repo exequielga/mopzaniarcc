@@ -1,0 +1,10 @@
+{
+  "id": "s5-04",
+  "source": "s5-04.png",
+  "prompt": "Precise LOCAL progress EDIT of this ONE scene (Image1). ONE complete opaque1672x941 scene, fixed camera. Use ONLY the provided stage state as visual authority; no future infrastructure. Preserve mountains, trees, sky, foreground and footprint coordinates. Complete coherent machine poses, real wheel/track contact, no parts animated independently. No mascot, UI, words, logos or panels. No aircraft or passengers in this construction state. Change ONLY: All building glass/roof complete, one small far-right scaffold section remains with one PPE worker removing it. Connected full apron/taxiway pavement and parking/access match master, final small right landscaping/lighting details pending. White runway markings left half only. Same roller near x1650,y520 partly exits right.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-25d49fef-ca1a-4ba0-a1d3-4c467924d3b2.png"
+}

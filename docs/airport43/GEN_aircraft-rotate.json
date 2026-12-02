@@ -1,0 +1,11 @@
+{
+  "id": "aircraft-rotate",
+  "source": "aircraft-rotate.png",
+  "prompt": "Create ONE transparent RGBA 1254x1254 sprite sheet with exactly FOUR COMPLETE aircraft poses, reading top-left, top-right, bottom-left, bottom-right, one intact aircraft per 627x627 cell. Reference1 supplies the aircraft identity; Reference2 supplies the approved complete ground poses. Same regional twin-engine jet: white upper fuselage, turquoise lower fuselage/tail/winglets, sweeping orange stripe, NINE oval cabin windows on visible side, same cockpit, ONE main wing each side, TWO under-wing turbofans (far engine can be naturally occluded), intact tail/horizontal stabilizers. Professional saturated illustrated cartoon game, same clean highlights, NO airline brand/text. Nose travels toward LEFT. Redraw complete coherent silhouettes/perspective for every pose, no detached gears/wings/engines. Transparent empty pixels outside silhouettes; no shadows, outlines of white/cyan debris, scenery, floor, motion blur, speed trails, labels or UI. Keep cell margins generous, complete nose/tail/wings in every cell. Four closely spaced progressive TAKEOFF poses. Aircraft width 580px in every cell. Camera elevated airport three-quarter side. TOP LEFT aligned running along leftward runway which slopes DOWN to the left by 4deg: all landing wheels on same projected ground line; fully grounded complete jet. TOP RIGHT nose rises4deg, main wheels retain baseline, nose wheel lifted, gear fully extended. BOTTOM LEFT nose rises9deg main wheels still touch same baseline, nose wheel higher, landing gear complete. BOTTOM RIGHT initial liftoff14deg, ALL wheels and gear still fully extended but whole aircraft now airborne. These are genuinely drawn changes in wing/cockpit/body perspective, not the same cutout rotated.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-reference.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/aircraft-ground.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-32e743f5-ea82-4321-bd3b-a118f2bc160f.png"
+}

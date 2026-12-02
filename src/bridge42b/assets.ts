@@ -13,11 +13,16 @@ export const bridgeManifest=JSON.parse(raw) as Manifest;
 export const bridgeUrl=(name:string):string=>name==='background'?worksiteUrl():allObjects().some(d=>d.id===name)?objectUrl(name as ItemKind):`${import.meta.env.BASE_URL}assets/bridge42b/${name}.webp`;
 export const itemFrame=(kind:ItemKind):string=>`objects-${String(bridgeManifest.items[kind]).padStart(2,'0')}`;
 export function loadBridge(scene:Phaser.Scene):void{
+ loadIllustratedActors(scene);
+ loadCinema(scene,cinemaManifest);
+ if(!scene.textures.exists('bridge42-background'))scene.load.image('bridge42-background',crewManifest.background.path);
+}
+/** Shared complete actors, controls and sound; no mission landscape or film. */
+export function loadIllustratedActors(scene:Phaser.Scene):void{
  loadCrew(scene);
  loadCrewStaging(scene);
- loadCinema(scene,cinemaManifest);
  for(const page of bridgeManifest.pages)if(page.key!=='bridge42-worker-walk'&&!scene.textures.exists(page.key))scene.load.atlas(page.key,page.image,page.data);
- for(const [key,image]of Object.entries(bridgeManifest.images))if(!['board','gold','blue'].includes(key)&&!scene.textures.exists('bridge42-'+key))scene.load.image('bridge42-'+key,key==='background'?crewManifest.background.path:image.path);
+ for(const [key,image]of Object.entries(bridgeManifest.images))if(!['board','gold','blue','background'].includes(key)&&!scene.textures.exists('bridge42-'+key))scene.load.image('bridge42-'+key,image.path);
  if(!scene.cache.audio.exists('bridge42-music'))scene.load.audio('bridge42-music','assets/bridge42b/audio/nano-hoedown.mp3');
  const sharedEffects:Record<string,string|undefined>={combo:'start',correct2:'confirm',go:'title'};
  for(const name of ['correct1','correct2','correct3','bad1','bad2','combo','power','requirement','countdown','go','tick','victory','pause','resume'])if(!scene.cache.audio.exists('bridge42-'+name)){

@@ -1,5 +1,11 @@
 # Inventario actual
 
+## Aeropuerto4.3
+
+Comparte con el puente el protagonista de122 poses, catálogo de13 objetos, interfaz, trabajadores, música y efectos comunes. `public/assets/airport43/manifest.json` contiene45 escenas completas y opacas; `flight.json`,20 poses completas del avión con rutas y ruedas calibradas. Las fuentes, prompts, hashes y licencias de procedencia están en `art-source/airport43/` y `docs/airport43/`. Los publicadores verifican píxelesRGB/RGBA exactos; las escenas originales de1670–1672×941–942 se adaptan a una referencia1920×1080 sin afirmar detalle nativo adicional. El atlas de vuelo conserva sus píxeles y alpha originales y usa escala/rotación constantes en ejecución.
+
+Los medios exclusivos antiguos del aeropuerto se retiraron después de una victoria real del reemplazo: seis imágenes y una pista sustituida por la música común existente. Listado y hashes en `docs/airport43/RETIRED.json`. Los atlas de medallas compartidos, carreteras/agua, fuentes, licencias y originales se conservan. Estado efectivamente probado y límites en el informe de validación de la fase4.3; la aprobación personal e institucional permanece separada.
+
 ## Partida del puente4.2-B
 
 Inventario base: [assets/bridge42b/manifest.json](../public/assets/bridge42b/manifest.json), con 122 poses corporales y canasto integrado. La revisión B.1 añade tres trabajadores, caminatas, fondo, pausa y catálogo de objetos en `assets/bridge42b1/`. La construcción utiliza 45 escenas completas vinculadas a sus fuentes mediante [D_MANIFEST_REVIEW.json](reconstruction/bridge-4-2b-1/D_MANIFEST_REVIEW.json). Ambiente, trabajadores y tres efectos idénticos al menú comparten archivos con claves separadas. [Guía vigente de carga y autoría](MANTENIMIENTO.md). Créditos en `public/assets/bridge42b/audio/CREDITS.json`. Los originales oficiales prevalecen; aprobación artística e institucional pendiente.
@@ -12,7 +18,7 @@ El manifiesto completo está en [public/data/asset-manifest.json](../public/data
 
 ## Arte integrado
 
-Las otras obras y el inspector mantienen 270 fotogramas y 29 clips. Maquinaria, ambiente, paisajes y reconocimientos están en `assets/production/fase3/` y `fase4/`; comparten componentes con carretera, agua y aeropuerto. El kit antiguo del puente conserva dependencias de inventario, maquinaria y compatibilidad, pero no sustituye la cinemática pública. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
+Carretera, agua y el inspector mantienen270 fotogramas y29 clips. Maquinaria, ambiente, paisajes y reconocimientos están en `assets/production/fase3/` y `fase4/`. El kit antiguo del puente conserva dependencias de inventario, maquinaria y compatibilidad, y no sustituye la cinemática pública. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
 
 | Ubicación | Contenido | Uso |
 | --- | --- | --- |

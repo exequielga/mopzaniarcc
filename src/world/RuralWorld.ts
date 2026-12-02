@@ -24,7 +24,7 @@ export class RuralWorld implements MissionWorld{
   this.ambient=new EnvironmentAnimationSystem(scene,mission.environment==='water'?860:roadY,false);
   // Common machinery is reused by composition, while work components and scenery differ.
   this.machines=new MachinerySystem(scene,this.view,{crane:mission.environment==='water',workY:1007,finalStage:mission.environment==='road'?this.finalStage:-1,...(mission.environment==='water'?{craneY:250,hoistThroughStage:6}:{})});
-  this.roadMachines=mission.environment==='road'||mission.environment==='airport'?new RoadMachinery(scene,roadY):undefined;
+  this.roadMachines=mission.environment==='road'?new RoadMachinery(scene,roadY):undefined;
   if(!scene.textures.exists('soft-contact-shadow')){const canvas=scene.textures.createCanvas('soft-contact-shadow',128,32)!;const g=canvas.context.createRadialGradient(64,16,1,64,16,62);g.addColorStop(0,'rgba(15,43,55,.45)');g.addColorStop(1,'rgba(15,43,55,0)');canvas.context.fillStyle=g;canvas.context.fillRect(0,0,128,32);canvas.refresh();}
   this.shadow=scene.add.image(960,1002,'soft-contact-shadow').setDepth(19).setScale(1.15,.7);
   this.cast=new SecondaryCast(scene);

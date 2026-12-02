@@ -1,0 +1,12 @@
+{
+  "id": "s5-05",
+  "source": "s5-05.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/key-5.png"
+  ],
+  "prompt": "Precise tiny LOCAL edit of this EXACT complete airport scene. Preserve EVERYTHING in the supplied image: exact terminal, glass, roof, parking, asphalt runway with only LEFT HALF white markings, yellow taxiway, apron, trees, mountains, sky, foreground and lighting. CRITICAL: KEEP the SAME YELLOW EXCAVATOR AND ORANGE DUMP TRUCK parked at exactly their existing right-hand BROWN DIRT service pad positions. The pad stays BROWN DIRT, do not pave it, replace machines, remove machines, change fences or add new roads. Keep existing small finishing roller at far right. Add ONLY ONE small complete worker in yellow helmet, orange vest and blue trousers walking naturally RIGHT beside terminal's service-side at x1370,y425, full feet on existing path. One coherent drawn walking pose. No other edits. No aircraft/passengers/mascot/UI/text. ONE complete opaque1672x941 scene with fixed camera.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-121e605b-4f3b-48f3-b196-b1de57282ae5.png",
+  "replacedRejectedSHA256": "aa40cf0242b4d01bc6f2c7fb435505f8624fcf42c30c8d2b34cd70c6be518555",
+  "rejectionReason": "Rejected image paved the original machinery pad and removed the parked excavator/truck. Replacement restricts edit to one full worker."
+}

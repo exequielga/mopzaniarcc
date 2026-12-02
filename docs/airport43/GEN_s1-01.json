@@ -1,0 +1,12 @@
+{
+  "id": "s1-01",
+  "source": "s1-01.png",
+  "prompt": "Precise LOCAL EDIT of this ONE terrain-preparation scene. Keep entire landscape, light, camera, full brown rough-graded runway strip, both parked pad machines and SAME whole grader at EXACT same position as input. No buildings, asphalt, painted airport markings, aircraft or passengers. Change ONLY the apron/terminal-site soil patch: reduce its brown graded portion from current LEFT HALF to LEFT QUARTER, restoring natural green ground to the rest. Keep outline of whole future apron fixed. Same grader's attached blade tilts slightly downward in a drawn complete pose, wheels/chassis stay absolutely fixed. ONE full opaque1672x941 scene, no UI/text/panels. This is earlier grading progress, not a finished airport.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/airport43/s1-02.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-ea232449-b251-431b-9088-f6940ed4c79c.png",
+  "replacedRejectedSHA256": "285d4b477d62da2cd7002a0c52e84fe3d09a1b6f64a0780f904239ed80e86dea",
+  "rejectionReason": "Ground progression/foundation footprint corrected against the stage's own reference."
+}
