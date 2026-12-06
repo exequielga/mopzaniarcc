@@ -8,10 +8,14 @@ import {CATEGORIES} from '../../src/gameplay/types';
 const config=gameplayConfig(JSON.parse(readFileSync('public/data/gameplay.json','utf8')));
 const manifest=JSON.parse(readFileSync('public/assets/bridge42b/manifest.json','utf8'));
 describe('Bridge 4.2-B presentation contract',()=>{
- it('keeps protected menu art and core rules outside the authorized A.1 composition and B.1 tutorial/audio bindings',()=>{
+ it('keeps protected menu art and rules outside authorized UI/input changes',()=>{
   const baseline=JSON.parse(readFileSync('docs/reconstruction/bridge-4-2b/BASELINE.json','utf8'));
   const correctedMenuFiles=['src/menu/MenuWorld.ts','src/menu/assets.ts','src/menu/manifest.generated.json','public/assets/menu42a/manifest.json','src/menu/MenuInterface.ts','src/menu/MenuAudio.ts'];
-  const paths=Object.keys(baseline).filter(p=>!correctedMenuFiles.includes(p)&&(p.startsWith('src/menu/')||p.startsWith('public/assets/menu42a/')||['src/scenes/Menu.ts','src/gameplay/ScoreSystem.ts','src/gameplay/CollisionSystem.ts','src/systems/WorldPauseSystem.ts','src/construction/ConstructionSystem.ts'].includes(p)));
+  //5.1 explicitly centralizes keyboard/pause input. WorldPauseSystem no longer
+  // owns a duplicate keyboard controller; its actual freeze/resume is tested
+  // in browser. Every art byte is additionally protected by the5.1 baseline.
+  const authorizedInput51=['src/systems/WorldPauseSystem.ts'];
+  const paths=Object.keys(baseline).filter(p=>!correctedMenuFiles.includes(p)&&!authorizedInput51.includes(p)&&(p.startsWith('src/menu/')||p.startsWith('public/assets/menu42a/')||['src/scenes/Menu.ts','src/gameplay/ScoreSystem.ts','src/gameplay/CollisionSystem.ts','src/systems/WorldPauseSystem.ts','src/construction/ConstructionSystem.ts'].includes(p)));
   expect(paths.length).toBeGreaterThan(20);
   for(const p of paths)expect(preservedContentHashes(p),p).toContain(baseline[p]);
  });

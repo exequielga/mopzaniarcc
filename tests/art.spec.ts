@@ -31,7 +31,7 @@ test('menú arcade, escena Phaser y arte independiente en producción', async ({
   await page.goto('./?dev=visual');
   await expect(page.locator('#ui')).toHaveAttribute('data-screen', 'showcase');
   await page.screenshot({ path: `${evidence}/mission-hud-1920x1080.png` });
-  await page.locator('canvas').screenshot({path:`${evidence}/world-no-hud-1920x1080.png`});
+  await page.locator('#game canvas').screenshot({path:`${evidence}/world-no-hud-1920x1080.png`});
   await page.getByRole('button', { name: 'VOLVER AL INICIO', exact: false }).click();
   expect(urls.some(path => /referencias|fondo\.svg|puente_\d|objetos\//.test(path))).toBe(false);
   expect(urls.filter(path => path.endsWith('.webp')).length).toBeGreaterThanOrEqual(10);

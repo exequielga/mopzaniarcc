@@ -23,8 +23,8 @@ test('FIT, escala y capturas reales en tres resoluciones y otras proporciones',a
  await open(page);await page.waitForTimeout(1200);
  for(const viewport of [{width:1920,height:1080},{width:1366,height:768},{width:1280,height:720},{width:844,height:390},{width:390,height:844}]){
   await page.setViewportSize(viewport);await page.waitForTimeout(120);const canvas=(await page.locator('#game canvas').boundingBox())!,ui=(await page.locator('#ui').boundingBox())!;
-  expect(Math.abs(canvas.width/canvas.height-16/9)).toBeLessThan(.01);expect(Math.abs(canvas.x-ui.x)).toBeLessThan(1);expect(Math.abs(canvas.y-ui.y)).toBeLessThan(1);expect(Math.abs(canvas.width-ui.width)).toBeLessThan(1);
-  for(const id of ['play','how-to','choose-work','sound']){const b=(await page.locator('#'+id).boundingBox())!;expect(b.x).toBeGreaterThanOrEqual(canvas.x-1);expect(b.y).toBeGreaterThanOrEqual(canvas.y-1);expect(b.x+b.width).toBeLessThanOrEqual(canvas.x+canvas.width+1);expect(b.y+b.height).toBeLessThanOrEqual(canvas.y+canvas.height+1);}
+  expect(Math.abs(canvas.width/canvas.height-16/9)).toBeLessThan(.01);if(viewport.width<1200||viewport.height<650){expect(ui.width).toBe(viewport.width);expect(ui.height).toBe(viewport.height);}else{expect(Math.abs(canvas.x-ui.x)).toBeLessThan(1);expect(Math.abs(canvas.y-ui.y)).toBeLessThan(1);expect(Math.abs(canvas.width-ui.width)).toBeLessThan(1);}
+  for(const id of ['play','how-to','choose-work','sound']){const b=(await page.locator('#'+id).boundingBox())!;expect(b.x).toBeGreaterThanOrEqual(ui.x-1);expect(b.y).toBeGreaterThanOrEqual(ui.y-1);expect(b.x+b.width).toBeLessThanOrEqual(ui.x+ui.width+1);expect(b.y+b.height).toBeLessThanOrEqual(ui.y+ui.height+1);}
   await page.screenshot({path:`${dir}/menu-${viewport.width}x${viewport.height}.png`});
  }
 });

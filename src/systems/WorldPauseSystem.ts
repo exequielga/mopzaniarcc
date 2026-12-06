@@ -5,12 +5,7 @@ import type{AudioSystem}from'./AudioSystem';
 export class WorldPauseSystem{
  private value=false;private began=0;private animations:Animation[]=[];
  get paused():boolean{return this.value;}
- private readonly key=(event:KeyboardEvent):void=>{
-  if(!this.value||event.repeat||!['p','escape'].includes(event.key.toLowerCase()))return;
-  if(event.target instanceof HTMLInputElement)return;
-  event.preventDefault();event.stopImmediatePropagation();this.resumeRequested();
- };
- constructor(private readonly scene:Phaser.Scene,private readonly audio:AudioSystem,private readonly root:HTMLElement,private readonly resumeRequested:()=>void){document.addEventListener('keydown',this.key,true);}
+ constructor(private readonly scene:Phaser.Scene,private readonly audio:AudioSystem,private readonly root:HTMLElement){}
  set(paused:boolean):boolean{
   if(paused===this.value)return false;this.value=paused;
   if(paused){
@@ -23,5 +18,5 @@ export class WorldPauseSystem{
   }
   return true;
  }
- destroy():void{document.removeEventListener('keydown',this.key,true);for(const a of this.animations)a.cancel();this.animations=[];this.value=false;}
+ destroy():void{for(const a of this.animations)a.cancel();this.animations=[];this.value=false;}
 }

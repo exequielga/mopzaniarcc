@@ -1,5 +1,10 @@
 # Inventario actual
 
+## Controles5.1
+
+Sin altas, sustituciones ni bajas de medios. `docs/controls51/ART_BASELINE.json` fija SHA-256 de los1.008 archivos de arte, audio y fuentes existentes; la prueba unitaria verifica todos. Flechas e icono de giro usan HTML/CSS/SVG ligero; el aviso de orientación reproduce las poses completas existentes, sin crear otro personaje. Se retiraron solo marcado/estilos del control táctil anterior y su entrada de mouse, conservando todos los recursos y licencias.
+
+
 ## Agua Potable Rural 4.5
 
 Comparte las122 poses jugables de Hormigón,13 objetos, HUD, reglas, controles, trabajadores y audio con las otras obras ilustradas. `assets/water45/manifest.json` contiene60 escenas completas, ocho etapas y11.040ms nominales de construcción. El terreno sin infraestructura es el fondo inicial; el maestro terminado sirve como miniatura y último fotograma, sin copia adicional. `ceremony.json` contiene84 dibujos completos de Hormigón,21 del niño llenando y cerrando su vaso y12 de una pareja celebrando. Los117 dibujos y las tres acciones deben completarse antes de resultados y medalla Guardián del Agua.

@@ -7,7 +7,7 @@ test('A.1 visible mascot stays prominent, planted and clear of unchanged control
  await page.goto('./?qa=1');await page.locator('#play').waitFor();await page.waitForTimeout(1000);
  const read=()=>page.evaluate(()=>(window as any).__MOPZANIA_MENU_QA__());const first=await read();
  for(const size of [{width:1920,height:1080},{width:1366,height:768},{width:1280,height:720}]){
-  await page.setViewportSize(size);await page.waitForTimeout(120);const s=await read(),canvas=(await page.locator('canvas').boundingBox())!,button=(await page.locator('#play').boundingBox())!;
+  await page.setViewportSize(size);await page.waitForTimeout(120);const s=await read(),canvas=(await page.locator('#game canvas').boundingBox())!,button=(await page.locator('#play').boundingBox())!;
   expect(s.world.hormigonVisibleBounds.height/1080).toBeGreaterThan(.35);expect(s.world.hormigonVisibleBounds.height/1080).toBeLessThan(.38);expect(s.world.hormigonVisibleBounds.right*canvas.width/1920+canvas.x).toBeLessThan(button.x);
   expect(s.world.hormigon.scaleX).toBe(first.world.hormigon.scaleX);expect(s.world.hormigon.scaleY).toBe(first.world.hormigon.scaleX);expect(s.world.hormigon.rotation).toBe(0);expect(Math.abs(s.world.hormigonVisibleBounds.bottom-995)).toBeLessThan(1.1);expect(s.world.road.debug).toBe(false);
  }

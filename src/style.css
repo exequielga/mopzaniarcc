@@ -117,8 +117,6 @@ td a { color: #a8e6ff; }
 .game-brand > b { font: 27px Lilita, sans-serif; color: #ffd52e; }
 .game-brand > span { font-size: 14px; font-weight: 1000; }
 .game-brand small { display: block; font-size: 10px; letter-spacing: 1px; }
-.touch-controls { position: absolute; left: 30px; right: 30px; bottom: 23px; display: flex; justify-content: space-between; pointer-events: none !important; }
-.touch-controls button { width: 100px; height: 90px; font: 53px Lilita, sans-serif; pointer-events: auto; touch-action: none; }
 .countdown { position: absolute; top: 302px; left: 550px; width: 820px; min-height: 410px; padding: 20px 30px; text-align: center; border-radius: 35px; background: #073b82ed; border: 4px solid #a8e8ff; box-shadow: 0 10px 0 #10234d; }
 .countdown > b { display: block; font: 150px Lilita, sans-serif; line-height: 1.05; color: #ffd52e; text-shadow: 0 7px 0 #10234d; }
 .countdown > span { display: block; font: 35px Lilita, sans-serif; }
@@ -205,7 +203,7 @@ td a { color: #a8e6ff; }
 .power-icon { display:inline-block; width:72px; height:72px; flex:none;background-image:url('/assets/production/fase4/powerups.webp');background-size:400% 200%; }
 .power-magnet { background-position:0 0; }.power-slow { background-position:33.333% 0; }.power-double { background-position:66.666% 0; }.power-shield { background-position:100% 0; }
 .round-event { position:absolute;top:315px;left:620px;max-width:750px;text-align:center;font:44px Lilita,sans-serif;color:#ffd440;-webkit-text-stroke:6px #073b82;paint-order:stroke fill;text-shadow:0 5px #12305a;pointer-events:none; }
-.showing-results .mission-hud,.showing-results .requirement-hud,.showing-results .touch-controls,.showing-results .game-brand { visibility:hidden; }
+.showing-results .mission-hud,.showing-results .requirement-hud,.showing-results .game-brand { visibility:hidden; }
 .result-world-title { position:absolute;left:85px;top:185px;width:700px;font:72px/1.05 Lilita,sans-serif;color:#ffd440;-webkit-text-stroke:9px #073b82;paint-order:stroke fill;text-shadow:0 6px #12305a;transform:rotate(-3deg);text-align:center; }
 .result-actions { display:flex;justify-content:center;gap:20px; }
 .mission-results .result-actions .secondary-arcade { margin:12px 0 0; }

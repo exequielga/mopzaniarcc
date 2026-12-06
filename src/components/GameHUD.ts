@@ -1,3 +1,4 @@
+import {controlHint} from '../input/InputManager';
 import { hud } from './Hud';
 import { bindControls, button, controls, screen, spriteIcon, ui } from '../ui';
 import type Phaser from 'phaser';
@@ -16,7 +17,7 @@ export function storeRecord(score: number): number {
 export class GameHUD {
   private previousScore=0;
   constructor(private readonly scene: Phaser.Scene, pause: ()=>void){
-    screen(`${hud()}${controls()}<div class="game-brand"><b>MOPZANIA</b><span>REGISTRO DE CONTRATISTAS Y CONSULTORES<small>MINISTERIO DE OBRAS PÚBLICAS</small></span></div><div class="touch-controls"><button id="touch-left" class="icon-button" aria-label="Mover a la izquierda">←</button><button id="touch-right" class="icon-button" aria-label="Mover a la derecha">→</button></div><div id="countdown" class="countdown"><b>3</b><span>¡ATRAPA LOS REQUISITOS!</span><small>← → / A D · Ratón o arrastre</small><div>${[0,1,2,3].map(i=>spriteIcon(i)).join('')}</div></div><div id="game-overlay"></div>`, 'game');
+    screen(`${hud()}${controls()}<div class="game-brand"><b>MOPZANIA</b><span>REGISTRO DE CONTRATISTAS Y CONSULTORES<small>MINISTERIO DE OBRAS PÚBLICAS</small></span></div><div id="countdown" class="countdown"><b>3</b><span>¡ATRAPA LOS REQUISITOS!</span><small>${controlHint()}</small><div>${[0,1,2,3].map(i=>spriteIcon(i)).join('')}</div></div><div id="game-overlay"></div>`, 'game');
     ui.querySelector('#pause-preview')?.setAttribute('aria-label','Pausar partida');
     ui.querySelector('.requirement-hud')?.setAttribute('aria-label','Requisitos para participar en obras públicas');
     button('pause-preview',pause);bindControls(scene);

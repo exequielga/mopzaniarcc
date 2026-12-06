@@ -1,0 +1,142 @@
+/* Native CSS pixels for controls and compact UI; approved world/frames stay FIT. */
+body {height:100vh;height:100dvh;}
+.audio-unavailable {position:absolute;top:90px;right:18px;max-width:280px;padding:8px 12px;background:#102b5b;color:#fff2ba;border:1px solid #ffe18b;border-radius:12px;font:14px/1.3 Nunito,sans-serif;}
+#ui.compact-ui .audio-unavailable {top:58px;right:12px;max-width:220px;font-size:12px;}
+#ui.compact-ui.showing-results .bridge-hud {visibility:hidden;}
+#game {bottom:auto;width:100%!important;height:calc(100% - var(--control-dock,0px))!important;}
+.control-dialog,.orientation-dialog {color:#fff7df;background:linear-gradient(145deg,#165e99,#102b5b);border:3px solid #ffe18b;border-radius:24px;font-family:Nunito,sans-serif;box-shadow:0 10px 40px #03172c99;padding:22px;width:min(540px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;}
+.control-dialog::backdrop,.orientation-dialog::backdrop {background:#061733dd;}
+.control-dialog h2,.orientation-dialog h2 {font:30px/1.1 Lilita,sans-serif;color:#ffe18b;margin:0 0 12px;}
+.control-dialog p {font-size:16px;}
+.control-dialog fieldset {border:0;padding:0;margin:12px 0;display:grid;gap:10px;}
+.control-dialog legend {font-weight:900;margin-bottom:8px;}
+.control-dialog label {display:flex;align-items:center;gap:12px;padding:12px;border:2px solid #84c8ef;border-radius:15px;min-height:64px;background:#0d3770;cursor:pointer;}
+.control-dialog input {width:22px;height:22px;accent-color:#ffd960;flex:none;}
+.control-dialog b {display:block;font-size:19px;}.control-dialog small {display:block;font-size:14px;margin-top:4px;}
+.control-dialog .compact,.orientation-dialog .compact {font-size:22px;min-height:48px;}
+.orientation-dialog {text-align:center;max-width:560px;padding:24px;}
+.orientation-dialog canvas {width:160px;height:160px;margin:0 auto;}
+.orientation-dialog .rotate-device {width:100px;height:80px;color:#ffd960;vertical-align:middle;}
+.orientation-dialog p {font-size:17px;line-height:1.4;}
+.orientation-dialog button[hidden] {display:none;}
+#ui.compact-ui {position:absolute;inset:0;width:100%;height:100%;transform:none;}
+#ui.compact-ui .loading,#ui.compact-ui .error-panel {padding:24px 16px;display:grid;align-content:center;justify-items:center;gap:10px;overflow:auto;}
+#ui.compact-ui .loading>span {font-size:20px;}#ui.compact-ui .loading h1,#ui.compact-ui .error-panel h1 {font-size:clamp(24px,4vw,40px);margin:0;}
+#ui.compact-ui .loading progress {width:min(900px,85vw);height:14px;}
+#ui.compact-ui .loading p,#ui.compact-ui .error-panel p {font-size:16px;max-width:700px;margin:0;}
+#ui.compact-ui .error-panel ul {font-size:12px;max-height:100px;max-width:85vw;margin:0;overflow-wrap:anywhere;}
+#ui.compact-ui .error-panel .primary {font-size:20px;padding:10px 16px;min-height:44px;}
+#ui.compact-ui button:focus-visible,#ui.compact-ui select:focus-visible {outline-width:3px;outline-offset:2px;}
+#ui.compact-ui .brand-bar {top:max(8px,env(safe-area-inset-top,0px));left:max(12px,env(safe-area-inset-left,0px));padding:8px 12px;gap:10px;border-radius:10px;}
+#ui.compact-ui .mop-mark b {font-size:22px;}#ui.compact-ui .mop-mark small {font-size:6px;letter-spacing:.4px;margin-top:2px;}
+#ui.compact-ui .institution {font-size:9px;padding-left:10px;}#ui.compact-ui .institution small {font-size:6px;letter-spacing:0;}
+#ui.compact-ui .utility-controls {top:max(8px,env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));gap:6px;}
+#ui.compact-ui .icon-button {width:44px;height:44px;border-width:2px;border-radius:12px;box-shadow:0 3px #10234d;}
+#ui.compact-ui .icon-button svg {width:24px;height:24px;}
+#ui.compact-ui .menu42-actions {left:27%;top:auto;bottom:40px;width:clamp(210px,31vw,300px);gap:7px;}
+#ui.compact-ui .menu42-play {width:100%;min-height:54px;}
+#ui.compact-ui .menu42-how,#ui.compact-ui .menu42-choose {width:90%;min-height:44px;display:grid;align-items:center;}
+#ui.compact-ui .menu42-sound {right:max(12px,env(safe-area-inset-right,0px));top:max(8px,env(safe-area-inset-top,0px));width:58px;}
+#ui.compact-ui .menu42-sound button {width:58px;min-height:44px;}#ui.compact-ui .menu42-sound span {font-size:11px;}
+#ui.compact-ui .menu42-tools {right:max(12px,env(safe-area-inset-right,0px));bottom:max(8px,env(safe-area-inset-bottom,0px));gap:6px;}
+#ui.compact-ui .menu42-footer {left:12px;right:170px;bottom:4px;gap:8px;max-height:30px;align-items:center;font-size:8px;letter-spacing:0;}
+#ui.compact-ui .menu42-footer>span {max-width:240px;}#ui.compact-ui .menu42-footer button {font-size:10px;min-height:30px;min-width:96px;}
+#ui.compact-ui .works-selection {inset:70px max(12px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));gap:9px;}
+#ui.compact-ui .works-heading {gap:8px;}#ui.compact-ui .works-kicker {font-size:10px;margin:0 0 3px;}
+#ui.compact-ui .works-selection h1 {font-size:clamp(22px,3vw,36px);text-shadow:0 2px #10234d;}
+#ui.compact-ui .works-heading p:not(.works-kicker) {font-size:13px;margin:4px 0 0;}
+#ui.compact-ui .works-progress {padding:6px 10px;min-width:86px;border-radius:12px;}
+#ui.compact-ui .works-progress strong {font-size:22px;}#ui.compact-ui .works-progress span {font-size:10px;}#ui.compact-ui .works-progress progress {height:5px;}
+#ui.compact-ui .works-selection .works-grid {gap:9px;}
+#ui.compact-ui .works-selection .works-card {border-width:2px;border-radius:16px;box-shadow:0 4px #071a3a;}
+#ui.compact-ui .works-selection .works-card .works-body {gap:5px;padding:8px;}
+#ui.compact-ui .works-selection .works-card b {font-size:clamp(16px,2.2vw,24px);}
+#ui.compact-ui .works-selection .works-card small {font-size:12px;min-height:30px;}
+#ui.compact-ui .works-status {font-size:9px;padding:4px 6px;top:5px;left:5px;}
+#ui.compact-ui .works-record {font-size:10px;padding-top:4px;}#ui.compact-ui .works-record strong {font-size:13px;}
+#ui.compact-ui .works-play {font-size:17px;min-height:44px;padding:6px;gap:8px;border-radius:10px;box-shadow:0 3px #b85e10;}
+#ui.compact-ui .works-footer {gap:8px;}#ui.compact-ui .works-selection #selection-home {font-size:12px;padding:8px 12px;min-height:44px;}
+#ui.compact-ui .works-level-label {font-size:10px;margin:0 0 3px;}#ui.compact-ui .works-selection .difficulty-picker {gap:5px;}
+#ui.compact-ui .works-selection .difficulty-picker button {min-width:80px;padding:5px 8px;min-height:44px;border-radius:10px;}
+#ui.compact-ui .works-selection .difficulty-picker b {font-size:12px;}#ui.compact-ui .works-selection .difficulty-picker small {font-size:10px;}
+#ui.compact-ui.bridge42-playing[data-screen="game"] .bridge-hud {inset:max(6px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) auto max(10px,env(safe-area-inset-left,0px));height:76px;gap:8px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .hud-score {position:absolute;top:0;left:0;width:100px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .hud-score span {font-size:10px;letter-spacing:.6px;}#ui.compact-ui.bridge42-playing .bridge-hud .hud-score b {font-size:24px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .hud-clock {top:0;}#ui.compact-ui.bridge42-playing .bridge-hud .hud-clock b {font-size:29px;}
+#ui.compact-ui.bridge42-playing #pause-preview {position:absolute;right:0;top:0;width:44px;height:44px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .requirement-hud {position:absolute;top:36px;left:0;right:54px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0;}
+#ui.compact-ui.bridge42-playing .bridge-hud .requirement-hud>div {display:grid;grid-template-columns:28px 1fr;grid-template-rows:18px 14px;width:auto;height:32px;gap:0 4px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .requirement-hud img {width:28px;height:28px;grid-row:1/3;}
+#ui.compact-ui.bridge42-playing .bridge-hud .requirement-hud b {font-size:18px;}
+#ui.compact-ui.bridge42-playing .bridge-hud .requirement-hud .requirement-name {grid-column:2;font:11px Nunito,sans-serif;font-weight:900;text-align:left;}
+#ui.compact-ui.bridge42-playing .bridge-countdown {width:min(86vw,640px);font-size:18px;}
+#ui.compact-ui.bridge42-playing .bridge-countdown h2 {font-size:28px;white-space:normal;}
+#ui.compact-ui.bridge42-playing .bridge-countdown p,#ui.compact-ui.bridge42-playing .bridge-countdown small {font-size:16px;}
+#ui.compact-ui.bridge42-playing .bridge-countdown img {width:130px;height:125px;}
+#ui.compact-ui.bridge42-playing .hud-combo {left:12px;top:84px;font-size:19px;}
+#ui.compact-ui.bridge42-playing .power-up-hud {top:82px;min-height:0;padding:4px 10px;border-radius:14px;gap:6px;font-size:13px;}
+#ui.compact-ui.bridge42-playing .power-up-hud img {width:30px;height:30px;}#ui.compact-ui .power-up-hud b {font-size:13px;}#ui.compact-ui .power-up-hud small {font-size:12px;}
+#ui.compact-ui.bridge42-playing .round-event {top:126px;font-size:16px;}
+#ui.compact-ui .capture-meaning {top:125px;left:8px;width:120px;padding:6px;border-width:2px;border-radius:12px;}
+#ui.compact-ui .capture-meaning img {width:36px;height:36px;}#ui.compact-ui .capture-meaning b {font-size:13px;}#ui.compact-ui .capture-meaning span {font-size:12px;}
+#ui.compact-ui .arcade-pause-panel {width:min(480px,calc(100vw - 24px));height:auto;max-height:calc(100dvh - 24px);overflow:auto;padding:18px;background:linear-gradient(#165e99,#102b5b);border:3px solid #ffe18b;border-radius:24px;filter:none;}
+#ui.compact-ui .arcade-pause-panel h2 {font-size:34px;margin:0 0 6px;}#ui.compact-ui .arcade-pause-panel>p {font-size:15px;margin:0 0 12px;}
+#ui.compact-ui .arcade-pause-actions {display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+#ui.compact-ui .arcade-pause-actions button {height:auto;min-height:44px;font-size:15px;border-radius:13px;box-shadow:0 3px #031c49;}
+#ui.compact-ui .arcade-pause-actions button.pause-primary {grid-column:1/-1;height:48px;font-size:22px;}
+#ui.compact-ui .interactive-build {right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(370px,50vw);padding:12px;border-width:2px;border-radius:18px;}
+#ui.compact-ui .build-step {font-size:11px;gap:5px;}#ui.compact-ui .build-step span {width:22px;height:22px;font-size:14px;}
+#ui.compact-ui .interactive-build h2 {font-size:24px;margin:8px 0 6px;}#ui.compact-ui .interactive-build p {font-size:15px;margin-bottom:8px;}
+#ui.compact-ui .interactive-build button {min-height:48px;font-size:21px;border-width:2px;border-radius:12px;}
+#ui.compact-ui .build-auto {margin:10px 0 4px;}#ui.compact-ui .interactive-build small {font-size:11px;}
+#ui.compact-ui.bridge42-playing.bridge42-cinema .mission-banner {left:max(12px,env(safe-area-inset-left,0px));right:auto;top:max(8px,env(safe-area-inset-top,0px));bottom:auto;width:min(460px,calc(100% - 84px));padding:8px 12px;border-width:2px;border-radius:14px;}
+#ui.compact-ui.bridge42-playing.bridge42-cinema .mission-banner>span {font-size:10px;}#ui.compact-ui.bridge42-playing.bridge42-cinema .mission-banner h2 {font-size:22px;margin:3px 0;}#ui.compact-ui.bridge42-playing.bridge42-cinema .mission-banner p {font-size:12px;}
+#ui.compact-ui .mission-results.victory-panel {left:auto;right:max(10px,env(safe-area-inset-right,0px));top:max(10px,env(safe-area-inset-top,0px));width:calc(50% - 20px);max-height:calc(100dvh - 20px);overflow:auto;padding:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 8px;border-width:2px;border-radius:20px;}
+#ui.compact-ui .victory-header,#ui.compact-ui .victory-requirement-title,#ui.compact-ui .victory-panel .result-requirements,#ui.compact-ui .victory-panel .result-message,#ui.compact-ui .result-navigation {grid-column:1/-1;}
+#ui.compact-ui .victory-panel .finish-eyebrow {font-size:10px;letter-spacing:.5px;}#ui.compact-ui .victory-panel .victory-header h2 {font-size:23px;margin:4px 0;text-shadow:0 2px #704510;}
+#ui.compact-ui .victory-panel .victory-header p {font-size:12px;line-height:1.2;margin:4px 0;}
+#ui.compact-ui .victory-medal-row {gap:5px;padding:2px;border:0;background:none;}
+#ui.compact-ui .victory-medal-stage {width:44px;height:44px;}#ui.compact-ui .victory-panel .result-award {width:44px;height:44px;}
+#ui.compact-ui .victory-medal-copy>span {font-size:9px;letter-spacing:0;}#ui.compact-ui .victory-panel .award-name {font-size:15px;margin:4px 0;}
+#ui.compact-ui .victory-medal-copy>p:last-child {display:none;}
+#ui.compact-ui .victory-panel .result-numbers {display:grid;grid-template-columns:1fr;margin:0;gap:3px;}
+#ui.compact-ui .victory-panel .result-numbers>div {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:4px;padding:2px 5px;border-width:1px;border-radius:8px;}
+#ui.compact-ui .victory-panel .result-numbers b {font-size:18px;white-space:nowrap;}#ui.compact-ui .victory-panel .result-numbers span {font-size:10px;line-height:1.05;min-width:0;overflow-wrap:anywhere;}
+#ui.compact-ui .victory-requirement-title {font-size:12px;margin:0;}
+#ui.compact-ui .victory-panel .result-requirements {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;}
+#ui.compact-ui .victory-panel .result-requirements>div {display:flex;align-items:center;padding:3px;min-height:34px;border-width:1px;border-radius:8px;gap:2px;}
+#ui.compact-ui .victory-panel .result-requirements .atlas-icon {width:22px;height:22px;}
+#ui.compact-ui .victory-panel .result-requirements span {font-size:0;}#ui.compact-ui .victory-panel .result-requirements b {font-size:11px;line-height:1.2;}
+#ui.compact-ui .victory-meter {display:none;}#ui.compact-ui .victory-panel .result-message {font-size:12px;margin:2px 0;}
+#ui.compact-ui .victory-panel #retry-round {width:100%;min-height:44px;font-size:21px;margin:2px 0;padding:6px;border-width:3px;border-radius:14px;box-shadow:0 4px #b85e10;}
+#ui.compact-ui .victory-panel .result-actions {margin:6px 0 0;gap:6px;}#ui.compact-ui .victory-panel .result-actions .secondary-arcade {min-height:44px;font-size:12px;padding:5px 7px;letter-spacing:0;border-width:2px;border-radius:11px;}
+#ui.compact-ui .learning-dialog {position:fixed;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);max-width:none;max-height:none;margin:0;transform:none;padding:12px;border-width:2px;border-radius:20px;overflow:auto;}
+#ui.compact-ui .learning-dialog header>span {font-size:12px;}#ui.compact-ui .learning-dialog h2 {font-size:24px;margin:10px 0;}
+#ui.compact-ui .learning-dialog p {font-size:15px;line-height:1.25;}#ui.compact-ui .learning-dialog small {font-size:12px;}
+#ui.compact-ui .tutorial-goal {grid-template-columns:90px 1fr 26%;gap:12px;}
+#ui.compact-ui .tutorial-goal canvas {width:90px;height:90px;}#ui.compact-ui .tutorial-goal figure img {width:100%;border-width:2px;border-radius:12px;}#ui.compact-ui .tutorial-goal figcaption {font-size:12px;margin:4px;}
+#ui.compact-ui .tutorial-story {margin:10px 0;padding:8px 10px;border-radius:12px;}
+#ui.compact-ui .tutorial-requirements {gap:8px;}#ui.compact-ui .tutorial-requirements article {padding:6px;border-width:2px;border-radius:14px;}#ui.compact-ui .tutorial-requirements img {width:55px;height:55px;}#ui.compact-ui .tutorial-requirements h3 {font-size:16px;margin-bottom:4px;}#ui.compact-ui .tutorial-requirements p {font-size:12px;}
+#ui.compact-ui .tutorial-avoid {gap:5px;margin-top:8px;padding:6px;}#ui.compact-ui .tutorial-avoid>b {font-size:12px;}#ui.compact-ui .tutorial-avoid img {width:32px;height:32px;}#ui.compact-ui .tutorial-avoid span {font-size:10px;}#ui.compact-ui .tutorial-avoid p {font-size:12px;}
+#ui.compact-ui .tutorial-primary {font-size:17px!important;min-width:150px;min-height:44px;padding:7px 12px;border-width:2px;border-radius:12px;box-shadow:0 3px #b96016;}
+#ui.compact-ui .tutorial-skip,#ui.compact-ui .tutorial-back {font-size:13px!important;min-height:44px;padding:7px 10px;border-width:2px;border-radius:12px;}
+#ui.compact-ui .learning-dialog footer {gap:8px;}#ui.compact-ui .learning-dialog footer>span {font-size:11px;}
+#ui.compact-ui .tutorial-practice {position:relative;grid-template-columns:minmax(0,1fr) 180px;gap:12px;}
+#ui.compact-ui .tutorial-practice canvas {width:100%;height:auto;max-height:calc(100dvh - 195px);aspect-ratio:16/9;object-fit:contain;border-width:2px;border-radius:12px;}
+#ui.compact-ui .tutorial-practice aside>b {font-size:13px;}#ui.compact-ui .tutorial-practice p {font-size:15px;}
+.tutorial-practice .direction-controls {position:static;grid-column:1/-1;padding:4px;}
+.practice-control-hint {text-align:center;font-weight:900;}
+@media(max-height:500px){#ui.compact-ui .menu42-footer>span {display:none;}#ui.compact-ui .victory-panel .result-message {display:none;}#ui.compact-ui .works-heading p:not(.works-kicker) {display:none;}#ui.compact-ui .works-kicker {display:none;}#ui.compact-ui .learning-dialog footer {position:sticky;bottom:0;background:#102b5b;padding-top:6px;}#ui.compact-ui .tutorial-practice .direction-controls {position:static;width:100%;grid-column:1/-1;}#ui.compact-ui .tutorial-practice canvas {max-height:calc(100dvh - 170px);}}
+@media(max-width:750px){#ui.compact-ui .works-selection .works-card small {display:none;}#ui.compact-ui .works-heading h1 {font-size:23px;}#ui.compact-ui .works-progress {display:none;}#ui.compact-ui .works-selection .difficulty-picker button {min-width:70px;}#ui.compact-ui .institution {display:none;}#ui.compact-ui .tutorial-practice {grid-template-columns:minmax(0,1fr) 150px;}#ui.compact-ui .tutorial-practice .direction-controls {width:100%;}}
+@media(max-height:500px){
+ #ui.compact-ui .learning-dialog[data-step="3"] h2 {font-size:22px;margin:4px 0 8px;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice {height:calc(100dvh - 195px);grid-template-rows:minmax(0,1fr) 64px;gap:8px;align-items:stretch;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice canvas {grid-column:1;grid-row:1/3;height:100%;max-height:none;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice aside {grid-column:2;grid-row:1;min-height:0;overflow:auto;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice aside p {font-size:14px;margin:6px 0;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice aside small {display:none;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .direction-controls {grid-column:2;grid-row:2;padding:0;gap:8px;}
+ #ui.compact-ui .learning-dialog[data-step="3"] .practice-control-hint {display:none;}
+ #ui.compact-ui .learning-dialog[data-step="3"] footer {margin-top:8px;}
+ #ui.compact-ui .learning-dialog[data-step="3"] footer>span {max-width:45%;font-size:12px;}
+}

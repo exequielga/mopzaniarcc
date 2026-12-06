@@ -1,9 +1,11 @@
+import {openControlSettings,toggleFullscreen} from '../input/ControlSettings';
 import type Phaser from 'phaser';
 import { preferences, savePreferences } from '../settings';
 import { glyph, instructions, screen, ui } from '../ui';
 import { menuUrl } from './assets';
 import type { MenuAudio } from './MenuAudio';
 import type { MenuWorld } from './MenuWorld';
+import {gameAudioAvailable} from '../platform/audioCapabilities';
 
 export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: MenuAudio, play: () => void, choose: () => void): void {
   screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
@@ -13,9 +15,13 @@ export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: Menu
       <button id="choose-work" class="menu42-button menu42-choose" aria-label="ELEGIR OBRA"><img src="${menuUrl('choose')}" alt="" draggable="false"></button>
     </nav>
     <div class="menu42-sound"><button id="sound" class="menu42-button" aria-label="${preferences.sound?'Desactivar':'Activar'} sonido" aria-pressed="${preferences.sound}"><img src="${menuUrl('sound')}" alt="" draggable="false"></button><span aria-hidden="true">SONIDO</span></div>
-    <div class="menu42-tools"><button id="motion" class="icon-button" aria-label="Reducir movimiento" aria-pressed="${preferences.reducedMotion}">${glyph('motion')}</button><button id="fullscreen" class="icon-button" aria-label="Pantalla completa">${glyph('fullscreen')}</button></div>
+    <div class="menu42-tools"><button id="control-settings" class="icon-button" aria-label="Configurar controles">${glyph('settings')}</button><button id="motion" class="icon-button" aria-label="Reducir movimiento" aria-pressed="${preferences.reducedMotion}">${glyph('motion')}</button><button id="fullscreen" class="icon-button" aria-label="Pantalla completa">${glyph('fullscreen')}</button></div>
     <footer class="menu42-footer"><span>MINISTERIO DE OBRAS PÚBLICAS · REGISTRO DE CONTRATISTAS Y CONSULTORES</span><button id="menu-credits">CRÉDITOS DE AUDIO</button></footer><p id="system-status" class="sr-only" role="status"></p>`, 'menu');
   ui.classList.toggle('reduced-motion', preferences.reducedMotion);
+  if(!gameAudioAvailable){
+    const sound=ui.querySelector<HTMLButtonElement>('#sound')!;sound.disabled=true;sound.setAttribute('aria-label','Audio no disponible en este navegador');sound.setAttribute('aria-pressed','false');
+    const note=document.createElement('p');note.className='audio-unavailable';note.setAttribute('role','status');note.textContent='Audio no disponible en este navegador. ¡Puedes seguir jugando!';ui.append(note);
+  }
   const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>(`#${id}`)!.addEventListener('click',action);};
   bind('play',play);
   bind('choose-work',choose);
@@ -28,7 +34,8 @@ export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: Menu
     ui.querySelector('#system-status')!.textContent=preferences.sound?'Sonido activado':'Sonido desactivado';
   });
   bind('motion',()=>{preferences.reducedMotion=!preferences.reducedMotion;savePreferences();world.setReducedMotion(preferences.reducedMotion);ui.classList.toggle('reduced-motion',preferences.reducedMotion);ui.querySelector('#motion')!.setAttribute('aria-pressed',String(preferences.reducedMotion));audio.effect('toggle');});
-  bind('fullscreen',()=>{const result=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();void result?.catch(()=>{ui.querySelector('#system-status')!.textContent='Este navegador no permitió activar pantalla completa.';});});
+  bind('control-settings',openControlSettings);
+  bind('fullscreen',()=>{void toggleFullscreen(ui.querySelector<HTMLElement>('#system-status'));});
   bind('menu-credits',()=>{
     audio.effect('confirm');const dialog=document.createElement('dialog');dialog.className='game-dialog menu42-credits';
     const heading=document.createElement('h2');heading.textContent='La música de nuestra aventura';dialog.append(heading);

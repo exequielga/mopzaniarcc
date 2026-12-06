@@ -5,8 +5,9 @@ for(const viewport of [{width:360,height:640},{width:844,height:390},{width:1280
     await page.setViewportSize(viewport);await page.goto('./');
     await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');
     await expect.poll(async()=>{
-      const canvas=await page.locator('canvas').boundingBox(),overlay=await page.locator('#ui').boundingBox();
-      return !!canvas&&!!overlay&&Math.abs(canvas.width/canvas.height-16/9)<.01&&Math.abs(canvas.x-overlay.x)<1&&Math.abs(canvas.y-overlay.y)<1&&Math.abs(canvas.width-overlay.width)<1;
+      const canvas=await page.locator('#game canvas').boundingBox(),overlay=await page.locator('#ui').boundingBox();
+      const {width,height}=viewport;
+      return !!canvas&&!!overlay&&Math.abs(canvas.width/canvas.height-16/9)<.01&&(width<1200||height<650?Math.abs(overlay.width-width)<1&&Math.abs(overlay.height-height)<1:Math.abs(canvas.x-overlay.x)<1&&Math.abs(canvas.y-overlay.y)<1&&Math.abs(canvas.width-overlay.width)<1);
     }).toBe(true);
     await page.getByRole('button',{name:'CÓMO JUGAR',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');
     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');

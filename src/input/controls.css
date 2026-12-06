@@ -1,0 +1,5 @@
+.direction-controls {position:absolute;inset:auto 0 max(12px,env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;padding:0 max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));pointer-events:none;z-index:30;}
+.direction-controls[hidden] {display:none!important;}
+.direction-controls button {display:grid;place-items:center;width:clamp(64px,12vmin,88px);height:clamp(64px,12vmin,88px);flex:none;border:3px solid #91ddff;border-radius:20px;background:linear-gradient(#176eb2,#0c356c);box-shadow:0 5px #051a3c,inset 0 2px #ffffff88;color:#fff4c2;font:45px/1 Lilita,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;pointer-events:auto;opacity:.96;}
+.direction-controls button[aria-pressed="true"] {background:linear-gradient(#ffe572,#ffac26);color:#10335d;border-color:#fff6c6;box-shadow:0 2px #855314;translate:0 3px;}
+.direction-controls button:disabled {opacity:.5;}

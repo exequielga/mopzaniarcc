@@ -1,3 +1,4 @@
+import {orientationBlocked} from '../platform/ResponsiveLayoutManager';
 import { WholeSceneCinema } from '../bridge42b/WholeSceneCinema';
 import { InteractiveConstruction } from '../construction/InteractiveConstruction';
 import Phaser from 'phaser';
@@ -103,8 +104,6 @@ export class GameScene extends Phaser.Scene {
     if(cue==='recognition')this.audioSystem.play('stamp');
   };
   private readonly onWaterStopped=():void=>{if(this.mission.environment==='water')this.audioSystem.setAmbience('wind');};
-  private readonly onBlur=():void=>{if(!this.paused&&this.flow.state!=='RESULTS')this.setPaused(true);};
-  private readonly onVisibility=():void=>{if(document.hidden)this.onBlur();};
   constructor(){super('Game');}
   create(data:{missionId?:string;difficulty?:string}={}): void {
     this.cameras.main.setViewport(0,0,1920,1080).setScroll(0,0);
@@ -131,13 +130,12 @@ export class GameScene extends Phaser.Scene {
     this.events.on('cinema-operation',this.onAircraftOperation);
     this.events.on('water-ceremony-cue',this.onWaterCue);
     this.events.on('water-flow-stopped',this.onWaterStopped);
-    this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui,()=>this.setPaused(false));
+    this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
     this.learning=new CollectionLearning(this,ui);
     if(this.illustrated)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
     this.pool=Array.from({length:28},()=>new FallingItem(this,this.illustrated));
-    this.inputSystem=new InputSystem(this,()=>this.movement.x,()=>this.setPaused(!this.paused));
-    window.addEventListener('blur',this.onBlur);document.addEventListener('visibilitychange',this.onVisibility);
+    this.inputSystem=new InputSystem(this,()=>this.movement.x,value=>this.setPaused(value));
     this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.cleanup());
     if(new URLSearchParams(window.location.search).get('qa')==='1'){
       (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__=()=>({...this.snapshot() as object,player:this.player.diagnostics(),requirementsCompletedAt:this.requirementsCompletedAt,contacts:this.receipts?.contacts??[],...(params.get('audit')==='1'?{worldState:worldSnapshot(this),audio:this.audioSystem.diagnostics()}:{}),timing:{intro:this.intro,countdown:this.countdown,lastNow:this.lastNow,now:performance.now(),phaseElapsed:this.phaseElapsed}});
@@ -163,7 +161,7 @@ export class GameScene extends Phaser.Scene {
       const number=Math.ceil(this.countdown/1000);
       if(number!==this.lastCountdown){this.lastCountdown=number;this.showCountdown(number===0?'¡VAMOS!':String(number));this.audioSystem.play(number===0?'go':'countdown');}
       this.player.update(wallDelta,0);
-      if(this.countdown===0){this.flow.advance('PLAYING');this.hud.start();this.clock.start(now);this.audioSystem.transition(`game-${this.mission.environment}`);}
+      if(this.countdown===0){this.flow.advance('PLAYING');this.inputSystem.capture(true);this.hud.start();this.clock.start(now);this.audioSystem.transition(`game-${this.mission.environment}`);}
       return;
     }
     const previousElapsed=this.clock.elapsed,delta=this.clock.tick(now);
@@ -227,10 +225,18 @@ export class GameScene extends Phaser.Scene {
   }
   private showCountdown(value:string):void{if(this.hud instanceof BridgeHUD)this.hud.countdown(value);else missionCountdown(value);}
   private setPaused(value: boolean): void {
-    if(this.flow.state==='RESULTS'||value===this.paused)return;
+    if(value===this.paused||(!value&&orientationBlocked()))return;
+    if(this.flow.state==='RESULTS'){
+      // Keep the result DOM and all awarded progress while orientation/focus
+      // suspends the complete scene. Resuming never rebuilds the celebration.
+      this.inputSystem.clear();this.inputSystem.setPaused(value);
+      this.world.setPaused?.(value);this.pauseSystem.set(value);
+      if(!value)this.lastNow=performance.now();
+      return;
+    }
     this.inputSystem.clear();
     if(!this.ended){if(value){this.priorState=this.flow.state;this.flow.advance('PAUSED');}else this.flow.advance(this.priorState);}
-    this.inputSystem.capture(!value);
+    this.inputSystem.setPaused(value);this.inputSystem.capture(!value&&!this.ended&&this.flow.state==='PLAYING');if(value)this.movement.velocity=0;
     ui.querySelector('#pause-preview')?.setAttribute('aria-label',value?'Reanudar partida':'Pausar partida');
     ui.querySelector('#pause-preview')?.setAttribute('aria-pressed',String(value));
     this.interactive?.setPaused(value);
@@ -243,7 +249,6 @@ export class GameScene extends Phaser.Scene {
     this.flow.finish(freezeResult(this.score,this.mission,this.clock.elapsed,this.seed,{powerUpsUsed:this.powers.used,protectedHits:this.powers.protectedHits,events:this.roundEvents.history}));this.phaseElapsed=0;
     this.powers.clear();this.roundEvents.clear();this.powerHUD.clear();this.movement.velocity=0;
     this.inputSystem.capture(false);
-    ui.querySelectorAll<HTMLButtonElement>('.touch-controls button').forEach(button=>{button.disabled=true;});
     this.inputSystem.clear();this.pool.forEach(item=>item.release());this.audioSystem.finishRound();this.audioSystem.play('finish');
     this.learning.clear();
     phaseBanner('¡Tiempo!','¡Veamos todo lo que conseguiste!',this.mission.name);
@@ -308,7 +313,7 @@ export class GameScene extends Phaser.Scene {
     this.player.request(this.flow.result!.complete?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);this.audioSystem.transition('results');
   }
   private snapshot(): unknown {
-    return {shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
+    return {input:this.inputSystem.diagnostics(),shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
   }
   private cleanup(): void {
     this.interactive?.destroy();this.interactive=undefined;
@@ -318,7 +323,6 @@ export class GameScene extends Phaser.Scene {
     this.events.off('water-ceremony-cue',this.onWaterCue);
     this.events.off('water-flow-stopped',this.onWaterStopped);
     this.flow.cancel();this.build?.cancel();this.tweens.killAll();ui.querySelectorAll('.requirement-flight').forEach(node=>{node.getAnimations().forEach(animation=>animation.cancel());node.remove();});
-    window.removeEventListener('blur',this.onBlur);document.removeEventListener('visibilitychange',this.onVisibility);
     this.learning.clear();this.pauseSystem.destroy();this.inputSystem.destroy();this.audioSystem.destroy();this.effects.destroy();this.player.destroy();this.powerHUD.destroy();this.powers.clear();this.roundEvents.clear();
     delete (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__;
   }

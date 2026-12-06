@@ -1,3 +1,4 @@
+import {PlayerControls} from './player-controls.mjs';
 import {chromium} from '@playwright/test';
 import {mkdir,writeFile,copyFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -17,6 +18,7 @@ const recorder=timestampCapture?await captureBrowserVideo(context,page,`${dir}/p
 page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
 page.on('response',r=>{requests.push({path:new URL(r.url()).pathname,status:r.status()});if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
 await page.route('**/*',r=>{assert.equal(new URL(r.request().url()).hostname,'127.0.0.1');return r.continue();});
+const controls=new PlayerControls(page);
 const read=()=>page.evaluate(()=>window.__MOPZANIA_QA__());
 const shot=(name,clip)=>page.screenshot({path:`${dir}/${name}.png`,...(clip?{clip}:{})});
 const heap=()=>page.evaluate(()=>performance.memory?{usedJSHeapSize:performance.memory.usedJSHeapSize,totalJSHeapSize:performance.memory.totalJSHeapSize,jsHeapSizeLimit:performance.memory.jsHeapSizeLimit}:null);
@@ -39,13 +41,13 @@ try{
   if(s.missionState==='PLAYING'){
    if(s.elapsed>8000&&!stages.has('playing')){stages.add('playing');await shot('partida');}
    if(s.power&&!stages.has(s.power.id)){stages.add(s.power.id);await shot(s.power.id);}
-   if(s.elapsed>3000&&!paused){paused=true;await page.keyboard.press('p');const a=await read();await shot('pausa');await page.waitForTimeout(1100);const b=await read();assert.equal(b.elapsed,a.elapsed);assert.deepEqual(b.worldState,a.worldState);await page.keyboard.press('p');}
+   if(s.elapsed>3000&&!paused){paused=true;await controls.release();await page.keyboard.press('p');const a=await read();await shot('pausa');await page.waitForTimeout(1100);const b=await read();assert.equal(b.elapsed,a.elapsed);assert.deepEqual(b.worldState,a.worldState);await page.keyboard.press('p');}
    const good=s.items.filter(i=>!['banana','calcetin','lata','pez'].includes(i.kind)&&i.y+42<s.basket.y-3).sort((a,b)=>a.arrivalAt-b.arrivalAt)[0];
    const bad=s.items.find(i=>['banana','calcetin','lata','pez'].includes(i.kind)&&i.y+42<s.basket.y+12&&i.y+42>s.basket.y-120&&Math.abs(i.x-s.basket.x)<110);
    let target=good?.x;if(bad&&(!good||good.arrivalAt-bad.arrivalAt>300))target=bad.x<960?bad.x+240:bad.x-240;
-   if(target!==undefined){const b=await page.locator('#game canvas').boundingBox();await page.mouse.move(b.x+(target-(s.basket.x-s.x))/1920*b.width,b.y+b.height*.7);}
+   if(target!==undefined)await controls.steer(s,target-(s.basket.x-s.x));else await controls.release();
   }
-  const panel=page.locator('.interactive-build:visible');
+  if(s.missionState!=='PLAYING')await controls.release();const panel=page.locator('.interactive-build:visible');
   if(await panel.isVisible()){if(record){await shot('interaccion-'+(actions.length+1));await page.waitForTimeout(900);}actions.push({title:await panel.getAttribute('aria-label'),button:await panel.locator('button').innerText(),at:Date.now()});await panel.locator('button').click();}
   if(s.missionState==='CONSTRUCTION'){
    const c=s.world.cinema;if(c&&!stages.has(c.visualStage)){stages.add(c.visualStage);await shot('construccion-'+c.visualStage);}

@@ -1,3 +1,4 @@
+import {PlayerControls} from '../scripts/player-controls.mjs';
 import {test,expect,type Page}from'@playwright/test';
 import {mkdir,writeFile}from'node:fs/promises';
 import {loadedMenuWithPausedClock} from './helpers/menu-clock';
@@ -16,10 +17,10 @@ test('veinte rondas incompletas reproducibles: sin aprobación ni construcción 
  for(let i=0;i<20;i++){
   await page.getByRole('button',{name:i===0?'¡JUGAR!':'¡JUGAR OTRA VEZ!',exact:true}).click({force:true});
   await page.clock.runFor(100);await waitPlaying(page);
-  const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+840/1920*box.width,box.y+box.height*.7);
+  const box=(await page.locator('#game canvas').boundingBox())!;await page.mouse.move(box.x+840/1920*box.width,box.y+box.height*.7);
   await page.clock.fastForward(60000);await page.clock.runFor(2200);
   for(let step=0;step<5&&(await qa(page)).missionState!=='RESULTS';step++)await page.clock.runFor(1500);
-  const state=await qa(page);rounds.push(state);expect(state.missionState).toBe('RESULTS');expect(state.result.complete).toBe(false);expect(state.constructionCount).toBe(0);expect(state.bridgeStage).toBe(0);expect(state.poolSize).toBe(28);expect(state.listeners).toBe(1);
+  const state=await qa(page);rounds.push(state);expect(state.missionState).toBe('RESULTS');expect(state.result.complete).toBe(false);expect(state.constructionCount).toBe(0);expect(state.bridgeStage).toBe(0);expect(state.poolSize).toBe(28);expect(state.listeners).toBe(0);
   expect(state.history).not.toContain('REGISTRATION_APPROVED');expect(state.history).not.toContain('SIMULATED_AWARD');expect(state.history).not.toContain('CONSTRUCTION');
   if(i===0)await page.screenshot({path:`${evidence}/incomplete-results.png`});
  }
@@ -29,13 +30,13 @@ test('salir durante la construcción vuelve al menú y libera la secuencia anter
  test.setTimeout(120000);await page.clock.install();await page.goto('./?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');
  await page.clock.pauseAt(await page.evaluate(()=>Date.now()+500));
  await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click({force:true});await page.clock.runFor(100);await waitPlaying(page);
- for(let tick=0;tick<320;tick++){
+ const controls=new PlayerControls(page);for(let tick=0;tick<900;tick++){
   const state=await qa(page);const target=state.items.filter(item=>item.y<state.basket.y).sort((a,b)=>a.arrivalAt-b.arrivalAt)[0];
   if(state.missionState!=='PLAYING')break;
-  if(target){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+target.x/1920*box.width,box.y+box.height*.7);}
-  await advance(page,200);
+  await controls.collect(state);
+  await page.clock.runFor(80);
  }
- expect((await qa(page)).result.complete).toBe(true);
+ await controls.release();expect((await qa(page)).result.complete).toBe(true);
  for(let i=0;i<10&&(await qa(page)).missionState!=='CONSTRUCTION';i++)await page.clock.runFor(1000);
  expect((await qa(page)).missionState).toBe('CONSTRUCTION');expect((await qa(page)).constructionCount).toBe(1);await page.screenshot({path:`${evidence}/construction-before-exit.png`});
  await page.getByRole('button',{name:'Pausar partida',exact:true}).click({force:true});await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click({force:true});await loadedMenuWithPausedClock(page);

@@ -1,3 +1,4 @@
+import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
 import {advanceConstruction} from './helpers/construction';
 import { test,expect,type Page } from '@playwright/test';
@@ -33,7 +34,7 @@ test('inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners dupli
   await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();
   for(let i=0;i<10;i++){
     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');
-    const current=await snapshot(page);expect(current.poolSize).toBe(28);expect(current.listeners).toBe(['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'].includes(current.missionId)?1:2);
+    const current=await snapshot(page);expect(current.poolSize).toBe(28);expect(current.listeners).toBe(0);
     await page.getByRole('button',{name:'Pausar partida',exact:true}).click();await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();
   }
   expect(errors).toEqual([]);
@@ -49,25 +50,25 @@ test('inspector reproduce, pausa, avanza y muestra los 29 clips reales',async({p
   await page.screenshot({path:`${evidence}/animation-lab.png`});
   await page.locator('#animation-select').selectOption('run');await page.getByRole('button',{name:'Pausar',exact:true}).click();await page.getByLabel('Mirar hacia la izquierda').check();await page.screenshot({path:`${evidence}/left-helmet.png`});
 });
-test('ratón y botones táctiles desplazan con aceleración, sin teletransporte',async({page})=>{
+test('ratón no mueve; teclado desplaza con aceleración, sin teletransporte',async({page})=>{
   await page.goto('./?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
-  const canvas=(await page.locator('canvas').boundingBox())!;
+  const canvas=(await page.locator('#game canvas').boundingBox())!;
   await page.mouse.move(canvas.x+canvas.width*.88,canvas.y+canvas.height*.7);const first=await snapshot(page);expect(first.x).toBeLessThan(1200);
-  await expect.poll(async()=>(await snapshot(page)).x).toBeGreaterThan(1500);
+  await page.waitForTimeout(400);expect((await snapshot(page)).x).toBe(first.x);await page.keyboard.down('ArrowRight');await expect.poll(async()=>(await snapshot(page)).x).toBeGreaterThan(1500);await page.keyboard.up('ArrowRight');
   await expect(page.getByRole('button',{name:'Mover a la izquierda',exact:true})).toBeHidden();await page.keyboard.down('ArrowLeft');await page.waitForTimeout(400);await page.keyboard.up('ArrowLeft');expect((await snapshot(page)).x).toBeLessThan(1500);
 });
 
-test('arrastre táctil real conserva el desplazamiento relativo al tocar',async({browser})=>{
+test('arrastre táctil no mueve; botones táctiles desplazan sin teletransporte',async({browser})=>{
   const context=await browser.newContext({storageState:returningPlayerStorage,hasTouch:true,viewport:{width:844,height:390}});
   const page=await context.newPage();
   try{
     await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).tap();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
-    const box=(await page.locator('canvas').boundingBox())!,cdp=await context.newCDPSession(page);
+    const box=(await page.locator('#game canvas').boundingBox())!,cdp=await context.newCDPSession(page);
     const x=box.x+box.width*.25,y=box.y+box.height*.72;
     await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
     const initial=await snapshot(page);expect(Math.abs(initial.x-960)).toBeLessThan(10);
     await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x+100,y}]});
-    await expect.poll(async()=>(await snapshot(page)).x).toBeGreaterThan(1200);
+    await page.waitForTimeout(300);expect((await snapshot(page)).x).toBe(initial.x);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const right=(await page.locator('#touch-right').boundingBox())!;await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:right.x+right.width/2,y:right.y+right.height/2}]});await expect.poll(async()=>(await snapshot(page)).x).toBeGreaterThan(1200);
     await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
     await page.screenshot({path:`${evidence}/touch-844x390.png`});
   }finally{await context.close();}
@@ -75,9 +76,9 @@ test('arrastre táctil real conserva el desplazamiento relativo al tocar',async(
 
 test('ronda completa REAL de 60 segundos, captura única, categorías, récord y vídeo',async({browser})=>{
   test.setTimeout(120000);
-  const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}});
+  const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},...(process.env.MOPZANIA_RECORD_LEGACY==='1'?{recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}:{})});
   await context.route('**/*',route=>{if(new URL(route.request().url()).hostname!=='127.0.0.1')throw new Error('Solicitud externa');return route.continue();});
-  const page=await context.newPage(),errors:string[]=[],samples:number[]=[],states=new Set<string>();
+  const page=await context.newPage(),controls=new PlayerControls(page),errors:string[]=[],samples:number[]=[],states=new Set<string>();
   page.on('pageerror',error=>errors.push(error.message));
   const video=page.video()!;
   let result:Snapshot|undefined;
@@ -90,11 +91,11 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
       expect(state.poolSize).toBe(28);expect(state.bridgeStage).toBe(0);
       if(state.state==='finished')break;
       const target=state.items.filter(item=>item.y<state.basket.y).sort((a,b)=>a.arrivalAt-b.arrivalAt)[0];
-      if(target){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+target.x/1920*box.width,box.y+box.height*.7);}
+      await controls.collect(state);
       if(state.elapsed>15000&&!screenshot){for(const viewport of [{width:1920,height:1080},{width:1366,height:768},{width:1280,height:720},{width:844,height:390}]){await page.setViewportSize(viewport);await page.screenshot({path:`${evidence}/gameplay-${viewport.width}x${viewport.height}.png`});}await page.setViewportSize({width:1280,height:720});screenshot=true;}
       await page.waitForTimeout(85);
     }
-    expect(result?.state).toBe('finished');expect(result?.elapsed).toBe(60000);expect(Date.now()-start).toBeGreaterThanOrEqual(59000);
+    await controls.release();expect(result?.state).toBe('finished');expect(result?.elapsed).toBe(60000);expect(Date.now()-start).toBeGreaterThanOrEqual(59000);
     expect(result!.score).toBeGreaterThan(1000);expect(result!.collected).toBeGreaterThan(15);expect(Object.values(result!.requirements)).toEqual([3,3,3,3]);
     expect(new Set(result!.collections.map(event=>event.id)).size).toBe(result!.collections.length);expect(result!.collections.length).toBe(result!.collected);expect(result!.collections.reduce((sum,event)=>sum+event.points,0)).toBe(result!.score);
     const frozen=JSON.stringify(result!.result),seen=new Set<string>(),postStart=Date.now();
@@ -115,12 +116,12 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
     expect(errors).toEqual([]);
     samples.sort((a,b)=>a-b);
     await writeFile(`${evidence}/performance.json`,JSON.stringify({environment:'Local Windows / Chrome headless / 1280x720 output, logical1920x1080; not reference kiosk hardware',sampleCount:samples.length,medianFPS:samples[Math.floor(samples.length*.5)],p10FPS:samples[Math.floor(samples.length*.1)],meanFPS:samples.reduce((a,b)=>a+b,0)/samples.length,wallDurationMs:Date.now()-start,activeDurationMs:60000,animationsSeen:[...states],final:result,errors},null,2));
-  }finally{await context.close();await copyFile(await video.path(),`${evidence}/full-round.webm`);}
+  }finally{await context.close();if(video)await copyFile(await video.path(),`${evidence}/full-round.webm`);}
 });
 
 test('grabación real del catálogo de animaciones y avance por fotograma',async({browser})=>{
   test.setTimeout(60000);
-  const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}});
+  const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},...(process.env.MOPZANIA_RECORD_LEGACY==='1'?{recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}:{})});
   const page=await context.newPage(),video=page.video()!;
   try{
     await page.goto('http://127.0.0.1:4173/mopzania/?dev=animations');await expect(page.locator('#ui')).toHaveAttribute('data-screen','animation-lab');
@@ -128,7 +129,7 @@ test('grabación real del catálogo de animaciones y avance por fotograma',async
       await page.locator('#animation-select').selectOption(name);await page.waitForTimeout(1500);
     }
     await page.getByRole('button',{name:'Pausar',exact:true}).click();await page.getByRole('button',{name:'Siguiente fotograma',exact:true}).click();
-  }finally{await context.close();await copyFile(await video.path(),`${evidence}/animation-catalog.webm`);}
+  }finally{await context.close();if(video)await copyFile(await video.path(),`${evidence}/animation-catalog.webm`);}
 });
 
 test('música y efectos solo comienzan por gesto, con controles independientes',async({page})=>{

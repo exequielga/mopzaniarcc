@@ -1,3 +1,4 @@
+import {PlayerControls} from '../scripts/player-controls.mjs';
 import {test,expect,type Page} from '@playwright/test';
 import {advanceConstruction} from './helpers/construction';
 import {writeFile,mkdir} from 'node:fs/promises';
@@ -6,10 +7,10 @@ test.beforeAll(async()=>{await mkdir(dir,{recursive:true});});
 const qa=(page:Page)=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());
 const choose=async(page:Page,id:string)=>{await page.locator('#choose-work').click();await page.locator('#choose-'+id).click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');};
 async function collectRound(page:Page){
- const deadline=Date.now()+70000;
- while(Date.now()<deadline){const s=await qa(page);if(s.state==='finished'){expect(s.elapsed).toBe(60000);expect(s.result.complete).toBe(true);return;}
+ const deadline=Date.now()+70000, controls=new PlayerControls(page);
+ while(Date.now()<deadline){const s=await qa(page);if(s.state==='finished'){await controls.release();expect(s.elapsed).toBe(60000);expect(s.result.complete).toBe(true);return;}
   const item=s.items.filter((i:any)=>!['banana','calcetin','lata','pez'].includes(i.kind)&&i.y+42<s.basket.y-3).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];
-  if(item){const box=(await page.locator('canvas').boundingBox())!;await page.mouse.move(box.x+(item.x-(s.basket.x-s.x))/1920*box.width,box.y+box.height*.7);}
+  await controls.collect(s);
   await page.waitForTimeout(65);
  }throw Error('La ronda no terminó dentro del límite real');
 }
@@ -27,20 +28,21 @@ async function win(page:Page){
  return{mission:s.missionId,score:s.score,actions,operations:[...operations],world:s.world,textures:s.textureCount,objects:s.sceneObjects,fps:s.fps};
 }
 
-test('cuatro obras, dos vueltas: ocho victorias reales, tres botones, medallas y caché estable',async({page})=>{
+test('cuatro obras, teclado y táctil: ocho victorias reales, tres botones, medallas y caché estable',async({browser})=>{
+ const context=await browser.newContext({hasTouch:true,viewport:{width:1280,height:720},storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}}),page=await context.newPage();
  test.setTimeout(1200000);const errors:string[]=[],rounds:any[]=[],requests:string[]=[];
  page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(new URL(r.url()).pathname));
- await page.goto('./?qa=1&audit=1&seed=42');await expect(page.locator('#play')).toBeVisible();
+ await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await expect(page.locator('#play')).toBeVisible();
  expect(requests.some(p=>p.includes('/airport43/manifest.json')||p.includes('/airport43/flight.json')||p.includes('/airport43/scene-'))).toBe(false);
  expect(requests.some(p=>p.includes('/road44/manifest.json')||p.includes('/road44/traffic.json')||p.includes('/road44/scene-'))).toBe(false);
  expect(requests.some(p=>p.includes('/water45/manifest.json')||p.includes('/water45/ceremony.json')||p.includes('/water45/scene-'))).toBe(false);
  for(const id of ['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER','MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER']){
-  await choose(page,id);rounds.push(await win(page));
+  await page.locator('#control-settings').click();await page.locator('input[value="'+(rounds.length<4?'keyboard':'touch')+'"]').check();await page.locator('#control-done').click();await choose(page,id);rounds.push({...await win(page),inputMode:(await qa(page)).input.mode});
   await page.locator('#finish-home').click();await expect(page.locator('#play')).toBeVisible();
  }
  for(let i=0;i<4;i++){expect(rounds[i+4].objects).toBe(rounds[i].objects);expect(rounds[i+4].textures).toBe(rounds[i].textures);}
  expect(errors).toEqual([]);
- await mkdir(dir,{recursive:true});await writeFile(dir+'/alternating-wins.json',JSON.stringify({method:'Eight ordinary real-time rounds; read-only snapshots; all three buttons clicked per victory',rounds,errors},null,2));
+ await mkdir(dir,{recursive:true});await writeFile(dir+'/alternating-wins.json',JSON.stringify({method:'Eight ordinary real-time rounds; read-only snapshots; all three buttons clicked per victory',rounds,errors},null,2));await context.close();
 });
 
 for(const autoMission of ['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'])test(`autoavance ${autoMission}: espera12 segundos, pausa y ninguna medalla prematura`,async({page})=>{
@@ -63,16 +65,16 @@ for(const failedMission of [{id:'MISSION_AIRPORT',ns:'airport43',badge:'airport'
  }
 });
 
-for(const touchMission of ['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'])test(`táctil ${touchMission}: arrastre, flechas, pausa, silencio y pantalla completa`,async({browser})=>{
+for(const touchMission of ['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'])test(`táctil ${touchMission}: sin arrastre, flechas, pausa, silencio y pantalla completa`,async({browser})=>{
  test.setTimeout(90000);
  const context=await browser.newContext({viewport:{width:844,height:390},hasTouch:true,storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}});const page=await context.newPage();
  try{
   await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await choose(page,touchMission);
   const start=(await qa(page)).x;const left=page.locator('#touch-left');await expect(left).toBeVisible();
   const box=(await left.boundingBox())!,cdp=await context.newCDPSession(page);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:box.x+box.width/2,y:box.y+box.height/2}]});await page.waitForTimeout(450);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const afterLeft=(await qa(page)).x;expect(afterLeft).toBeLessThan(start-100);
-  const canvas=(await page.locator('canvas').boundingBox())!;
-  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:canvas.x+canvas.width*.4,y:canvas.y+canvas.height*.7}]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:canvas.x+canvas.width*.75,y:canvas.y+canvas.height*.7}]});await page.waitForTimeout(400);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const afterDrag=(await qa(page)).x;expect(afterDrag).toBeGreaterThan(afterLeft+100);
-  await page.keyboard.down('ArrowRight');await page.waitForTimeout(300);await page.keyboard.up('ArrowRight');expect((await qa(page)).x).toBeGreaterThan(afterDrag);
+  const canvas=(await page.locator('#game canvas').boundingBox())!;
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:canvas.x+canvas.width*.4,y:canvas.y+canvas.height*.7}]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:canvas.x+canvas.width*.75,y:canvas.y+canvas.height*.7}]});await page.waitForTimeout(400);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const afterDrag=(await qa(page)).x;expect(Math.abs(afterDrag-afterLeft)).toBeLessThan(100);
+  await page.keyboard.down('ArrowRight');await page.waitForTimeout(300);await page.keyboard.up('ArrowRight');expect((await qa(page)).x).toBe(afterDrag);
   await page.locator('#pause-preview').click();const held=await qa(page);await page.waitForTimeout(400);expect((await qa(page)).elapsed).toBe(held.elapsed);
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.locator('#pause-music').click();const music=await page.locator('#pause-music').getAttribute('aria-pressed');await page.locator('#pause-music').click();expect(await page.locator('#pause-music').getAttribute('aria-pressed')).not.toBe(music);

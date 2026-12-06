@@ -6,7 +6,15 @@ Node >=22.12, versión de referencia en `.nvmrc`. Ejecutar `npm ci`, `npm run de
 
 Validación: `npm run typecheck`, `npm test`, `npm run build`, `npm run test:e2e`, `python scripts/verify-originals.py`. Playwright usa Chrome instalado y monta la distribución bajo `/mopzania/` para comprobar las rutas relativas. No abrir `index.html` mediante `file://`.
 
-Las pruebas que graban vídeo requieren también el FFmpeg de la versión fijada de Playwright: `npx playwright install ffmpeg`. Es una herramienta de pruebas, no una dependencia de ejecución del videojuego. La ausencia de `ffmpeg-1011` puede impedir crear la página aunque Chrome funcione; se debe instalar la revisión requerida, sin desactivar la grabación ni sus aserciones. En equipos que comparten caché entre proyectos, `PLAYWRIGHT_SKIP_BROWSER_GC=1` durante esa instalación conserva las otras revisiones instaladas.
+Las pruebas de vídeo generan dos clips breves de juego/catálogo con12 muestras decodificadas por clip y cuatro clips de reposo, movimiento, pausa y construcción con8 muestras por clip. Todos se regeneran con el juego actual; no dependen de entregables anteriores. Requieren el FFmpeg de la versión fijada de Playwright: `PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install ffmpeg` (adaptar la sintaxis de variable al shell). Las grabaciones históricas extensas se activan solo con `MOPZANIA_RECORD_LEGACY=1`; las aserciones funcionales siguen activas sin generar esos vídeos. Evidencia5.1: capturas reales y JSON ignorados en `docs/evidencias/controls51/`.
+
+## Controles multiplataforma5.1
+
+`src/input/` concentra teclado, contactos Pointer Events, configuración local y una sesión activa. No hay movimiento mediante mouse ni arrastre. Automático reconoce capacidades, no ancho/UA; teclado o táctil pueden seleccionarse en CONTROLES. Cada contacto tiene su ID: direcciones opuestas neutralizan; soltar uno conserva el otro. Se limpian en pausa, blur, visibility, orientación, reinicio y cambio de misión. Se conserva MovementSystem y sus límites, aceleración y colisiones.
+
+`ResponsiveLayoutManager` mantiene el mundo1920×1080 FIT y separa la interfaz compacta en píxeles CSS. Reserva espacio para flechas de64–88px y vuelve a medir el contenedor antes de refrescar Phaser. El aviso vertical reproduce las poses completas existentes y exige continuar explícitamente al volver a horizontal. Las áreas seguras y `dvh` tienen alternativas; no se bloquea globalmente el zoom. El tutorial utiliza la misma sesión y movimiento. Las direcciones se ocultan durante construcción y resultados.
+
+El contexto Web Audio se reanuda desde gestos válidos; no se crean pistas adicionales. Un motor que no exponga Web Audio estándar ni prefijado usa modo silencioso y un aviso visible, evitando el bloqueo observado en HTML5Audio del WebKit de Windows. Ese caso no acredita audio de Safari físico. `npm run test:e2e` sirve producción bajo `/mopzania/`; los drivers envían teclas/contactos reales y solo leen QA. `scripts/check-controls51*.mjs` verifican desarrollo/preview, plataformas, orientación y victorias sin nuevas grabaciones extensas.
 
 ## Mapa de carga
 
@@ -48,4 +56,4 @@ El historial contiene ZIP de más de 100 MiB, límite que [GitHub documenta para
 
 Se conservan los originales oficiales, `ORIGINAL_CHECKSUMS.json`, las licencias OFL de fuentes y las licencias CC0 de Kenney. Música: “Monkeys Spinning Monkeys” y “Nano Hoedown”, Kevin MacLeod (incompetech.com), CC BY 4.0. Fuentes y atribuciones completas en `public/assets/menu42a/audio.json`, créditos del menú y los textos de créditos preservados en `docs/reconstruction/`. Los sonidos sintetizados tienen sus generadores originales. El arte generado conserva su procedencia y el estado de aprobación documentado; esta limpieza no concede aprobación institucional.
 
-Medición separada de cinco categorías: `python scripts/measure_workspace.py water45`. Cuenta árbol de trabajo(sin .git, con salidas ignoradas), versionados presentes según índice, dependencias, distribución publicada e historial Git. Las categorías se solapan deliberadamente; los archivos nuevos sin indexar no se presentan como versionados y .git no es descarga del navegador.
+Medición separada de cinco categorías: `python scripts/measure_workspace.py controls51`. Cuenta árbol de trabajo(sin .git, con salidas ignoradas), versionados presentes según índice, dependencias, distribución publicada e historial Git. Las categorías se solapan deliberadamente; los archivos nuevos sin indexar no se presentan como versionados y .git no es descarga del navegador.
