@@ -1,0 +1,13 @@
+{
+  "id": "s4-07",
+  "base": "s4-07.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-07.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+  ],
+  "prompt": "LOCAL EDIT of Image1. Remove ONLY the continuous silver metal guardrail across the LOWER FOREGROUND and LEFT bend, restoring the bare shoulder/flowers visible in Image2. Preserve far-right supported guardrails, both whole finishing workers/cart, fully white-marked curved road, exact camera/villages/greenhouse/sky. No other change.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-b833c897-ba96-4e45-9ea5-91cc9bfb93bd.png",
+  "rejectedSHA256": "0d43d44f1933db3ef21e475bf2decbf541b1d81dfdb2248d71b8b3bbd539f9a8",
+  "reason": "Continuity repair, no return of retired machinery or invented foreground rails"
+}

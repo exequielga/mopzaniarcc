@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/assets/production/fase4/road-kit.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1543881,
+    "sha256": "e829a96bd758a53f60ecb81ad91e3bbb2a59bc8d5dfb2176f599ed05354bd3dc"
+  },
+  {
+    "path": "public/assets/production/fase4/road-kit.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 727924,
+    "sha256": "b8b594fc0425033ccc7ba7bca5171f3f88c55539fa6e4add2f12a494ecb31382"
+  },
+  {
+    "path": "public/assets/production/fase4/road-landscape.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 2454680,
+    "sha256": "7dbb3a863d54ca711be9844b50bd2abb35cde5727a9cbbe31e5d3406e7cfe6bf"
+  },
+  {
+    "path": "public/assets/production/fase4/road-landscape.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1791236,
+    "sha256": "3c862019ef2de19e90a7d1df54d2b095cf75b3f832cd2e04fdb03370ea93edb7"
+  },
+  {
+    "path": "public/assets/production/fase4/road-machinery.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1790440,
+    "sha256": "7a8b369144033264b953edf62d3449569afa5fc796a8a8c463357caf20aff829"
+  },
+  {
+    "path": "public/assets/production/fase4/road-machinery.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 481482,
+    "sha256": "9ac1e635269f99fd2adf02aa3e26eb95303c615cd7e8466b64d109700c1b36a3"
+  },
+  {
+    "path": "public/assets/audio/music/game-road.wav",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 365010,
+    "sha256": "51d093b1b855281b8f359ce14237f9f7b22397664736d41dd09298452ddd2dc7"
+  },
+  {
+    "path": "src/world/RoadMachinery.ts",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1716,
+    "sha256": "4a2fc21db5cf088c613a57bf2a4d5c2362ad5c91fa7a4e995026c8dd56a531bd"
+  }
+]

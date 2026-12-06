@@ -1,0 +1,16 @@
+{
+  "id": "s3-04",
+  "x": 900,
+  "y": 625,
+  "w": 320,
+  "extent": "LEFT three-fifths",
+  "truck": true,
+  "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x900,groundcontact y625,paintedwidth320px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. The complete paver facesRIGHT, advancing along the near lane. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers LEFT three-fifths of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Add SAME orange-cab/yellow-tipper3axle material-supply truck justAHEAD of paver on adjacent FARlane, whole connected grounded vehicle with supported tires, small correct perspective, no body overlap. Blueoperator/yellowhelmet. Truck is feeding the paver hopper. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-fedc6b67-ba2b-4644-bbc9-d0532fd11604.png",
+  "rejectedSHA256": "0adfe107d01b400fc48313ce031d4226e0622092ccaae284e24e9235e0bf2aa0",
+  "reason": "Coherent right-facing whole-machine progression and black asphalt behind paver"
+}

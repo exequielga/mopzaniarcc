@@ -1,0 +1,12 @@
+{
+  "id": "s5-01",
+  "base": "key-5.png",
+  "prompt": "LOCAL EDIT of this finished peaceful village landscape. Keep every road, white marking, sign, guardrail, house, resident, greenhouse and landscape unchanged. Add ONE tiny intact finishing worker ONLY at the extreme RIGHT edge(1635,650), yellow hardhat, orange safetyvest, blue trousers, full walking pose headingRIGHT offcanvas. Worker nativeheight70px. Only this tiny figure changes. Same complete opaque1672x941 image.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-2a8dde7a-cee6-43c4-9ee6-565dd74ef7b0.png",
+  "rejectedSHA256": "63c2dfb8f365f5abd19ba5622192ec04726b90db7cf613cc93367035d276463d",
+  "reason": "Continuity repair, no return of retired machinery or invented foreground rails"
+}

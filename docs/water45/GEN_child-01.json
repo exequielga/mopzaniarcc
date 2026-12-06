@@ -1,0 +1,235 @@
+{
+  "tool": "integrated ImageGen",
+  "canonicalIdentityReference": {
+    "path": "art-source/water45/child-00.png",
+    "sha256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a"
+  },
+  "pixelPolicy": "Original generated RGBA preserved byte-for-byte. No Python alpha cleanup, body assembly, creative compositing or contour editing. Cell bounds/prop anchors are technical measurements only.",
+  "approval": "Authoring candidate visually/technically inspected; root must check calibrated playback and scene compositing. No institutional approval or runtime test claimed.",
+  "id": "child-01",
+  "source": "art-source/water45/child-01.png",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "bytes": 2221248,
+  "sha256": "b9b14703cb50659c69a2ed211a91ee6bdce7beb528e681e2328004f9e8fdd435",
+  "alphaExtrema": [
+    0,
+    254
+  ],
+  "transparentPixels": 768259,
+  "visibleBoundsAtAlpha128": [
+    48,
+    17,
+    1484,
+    1003
+  ],
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "cells": [
+    {
+      "index": 0,
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        17,
+        460,
+        492
+      ],
+      "cellRGBASHA256": "88829a318b729f1c6e6d21c5f046e33b472754563b8d5ac4d0b64eb0fd9b3c78",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        248,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        148,
+        486
+      ]
+    },
+    {
+      "index": 1,
+      "sourceRect": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        22,
+        460,
+        492
+      ],
+      "cellRGBASHA256": "3f3dc0ee004b50909da79244e48c37a18b9230ccabc9ef957ed7ae46867d247f",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        247,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        147.5,
+        486
+      ]
+    },
+    {
+      "index": 2,
+      "sourceRect": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        26,
+        460,
+        492
+      ],
+      "cellRGBASHA256": "f8c235af976e76ae4f184711bc654de323e427bdb5aabcc606b9de966d5c5584",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        248,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        148,
+        486
+      ]
+    },
+    {
+      "index": 3,
+      "sourceRect": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        27,
+        460,
+        491
+      ],
+      "cellRGBASHA256": "9b6b898c1c6fa7f7fc0bedbb7ed015076012af94dc62493683ac4b78473c2979",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        248,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        148,
+        486
+      ]
+    },
+    {
+      "index": 4,
+      "sourceRect": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        27,
+        460,
+        491
+      ],
+      "cellRGBASHA256": "9b023f5254bb670239792e81f1148fd7df4bd63b19eaedfecd54b71a18af9700",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        247,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        147.5,
+        486
+      ]
+    },
+    {
+      "index": 5,
+      "sourceRect": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        48,
+        27,
+        460,
+        491
+      ],
+      "cellRGBASHA256": "4fe33cb02f87ecdb50b952a5d11508cc241edc8d65311515f1b560fe851de00d",
+      "pedestalLowerBoundsAtAlpha128": [
+        48,
+        340,
+        247,
+        486
+      ],
+      "pedestalBottomAnchor": [
+        147.5,
+        486
+      ]
+    }
+  ],
+  "prompt": "Use case complete-frame animation / identity preserve. Make ONE NEW production1536x1024 PNG sprite sheet with genuine RGBA transparency, exactly3columns x2rows, each512x512 square. Reference is exact boy-and-tap design and fixed layout authority. Use its bottom-right pose to continue action; all NEW drawings stay entirely INSIDE their cell with at least25transparentpixels on EVERY side, no object pixels may touch/cross x512 orx1024 dividers ory512 divider. No drawn grid or background. Exact same curly-haired boy, blueTshirt, olivepants, tanshoes, blue pipe with redcrosshandle and right-pointingsteelspout, paleconcrete pedestal/basin. Full boy+fulltap drawn together in eachcell. Same face/body size, plantedfeet aroundy480; fixed bluepipe centerx135, tapoutletx210y225; glass centeredx210 belowspout, rimaroundy260 bottomaroundy332. Single glass in his one holding hand, other hand contacting redhandle, onlytwoarms. Sequential SIX new frames: 0turnhandle glassEMPTY no water,1turnhandle glassEMPTY still no water,2firstTWO droplets from actualspout fall into emptyglass,3thin continuous water entersglass and makes only a VERY SHALLOW POOL atbase,4pool depth grows just a little,5pool reaches ONLY LOWER THIRD ofglass with UPPER TWO THIRDS CLEAR/EMPTY. Atend, waterdepth only about20pixels in a70pixel-tallglass, NOT half/full; this must leave obvious clear airspace above. Water falls from exact outletunderside straight intoopening and impacts the LOW poolsurface insideglass, no wateroutsideglass. Completebody naturally redrawn arm/wrist/shoulders/facialexpressions in eachframe, not detached handspin, no clothing/headshape/scalechanges or duplications. Vibrant polished2Dhandpaintedgameart; coherent glassreflections not mistaken for highwaterlevel. Transparent backgrounds must truly have alpha0 in corners/gutters, NOT opaque gradient/checkerboard. Preserve normal opaque character fills with antialiasing. No text, caption, otherpeople, floor or scenery.",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-aaf20059-3c4d-425f-bab5-bd4bfb5dafaa.png",
+  "actualReferences": [
+    "art-source/water45/child-00.png"
+  ],
+  "sequence": {
+    "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "frameRate": 12,
+    "phases": [
+      "opening-dry",
+      "opening-dry",
+      "first-drops",
+      "thin-flow",
+      "low-pool",
+      "low-fill"
+    ],
+    "allDrawingsComplete": true
+  },
+  "review": "Two dry opening drawings precede first droplets; a thin stream begins from the steel outlet only afterward and enters the one held glass. Last low water level is visibly below half. Both arms connect to complete body, glass under actual outlet. Clear margins and alpha0; no cell-edge silhouette crossing.",
+  "rejectedVariants": [
+    {
+      "sha256": "31e06004cd4b92b2482d060b198fb0bc569314251bfa5c4441c54e14d634b41e",
+      "reason": "Premature high level in opening sheet"
+    },
+    {
+      "sha256": "152ac4f7c6c791d3a4fd0e35b84b21b7a14a84fb189c6f1882be0d96363743b4",
+      "reason": "Corrective sheet shifted silhouettes across cell boundary"
+    },
+    {
+      "sha256": "c66c0f4793de0dc1f87024d4acec1efa142459125df4e8fae8b7d1f4481cb95e",
+      "reason": "Correction lost true alpha0 transparency"
+    }
+  ]
+}

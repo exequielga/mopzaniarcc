@@ -1,0 +1,12 @@
+{
+  "id": "s3-01",
+  "prompt": "Precise LOCAL cleanup of Image1 only. An EXTRA red-black-poncho resident was accidentally duplicated on the school sidewalk aroundx312,y500 (standing justleft of paver canopy). REMOVE that extra resident and restore the sidewalk/wall behind him. Preserve the ORIGINAL red-black-poncho resident atx380,y490, partly occluded behind paver, as Image2 establishes. Keep ALL machines/operators/helmet/bodyparts, asphalt progress, camera/scenery/buildings/greenhouse EXACTLY unchanged. Only remove that ONE duplicate resident. One complete opaque1672x941 image.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-01.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-02.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-1d0df121-fa9e-4a2f-9af4-5b115b9cf34a.png",
+  "rejectedSHA256": "0c4409b51057c65a788a94e66ce0758bf0e65efb6b8c0d74b2bf473d8e916f48",
+  "reason": "Remove duplicate school resident while preserving original behind paver"
+}

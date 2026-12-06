@@ -1,0 +1,58 @@
+[
+  {
+    "path": "public/assets/production/fase4/water-kit.png",
+    "group": "water45-replaced",
+    "bytes": 1472599,
+    "sha256": "b8066ed9c998cb0328505b39cb0cb03d19d508a47482cf41e20e958c78c9a941",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-kit.webp",
+    "group": "water45-replaced",
+    "bytes": 738268,
+    "sha256": "4193f5152cd104f752cd45cf50d7a24f745bff0b57ea9b3ecc18076a09863603",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-landscape.png",
+    "group": "water45-replaced",
+    "bytes": 2432295,
+    "sha256": "217f799aca0d97be2af98fdf4d82a00f89bd5abfb1832485b1ec43b77143f680",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-landscape.webp",
+    "group": "water45-replaced",
+    "bytes": 1798996,
+    "sha256": "c963ea241670c0522dccbfb23d52e564017b0380f703c9156d0eaf05260f647b",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/audio/music/game-water.wav",
+    "group": "water45-replaced",
+    "bytes": 365010,
+    "sha256": "d617846271f0cd571d393934b012d799707e13cb22bb2a282f60e4eb18de6bc9",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/RuralWorld.ts",
+    "group": "water45-replaced",
+    "bytes": 3826,
+    "sha256": "e4c467be344bdd940f64f570c35fafc9ce91a5cb16550ccd2bb7b7a3ea27b866",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/ModularView.ts",
+    "group": "water45-replaced",
+    "bytes": 1488,
+    "sha256": "231a390059327628188c4307e47a53dd030a00f61352d2ba05e2e8ee323daef3",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/mission-layouts.ts",
+    "group": "water45-replaced",
+    "bytes": 1169,
+    "sha256": "67d612cb3f0ae25f6a9349b7ea679e5b72e7fdfe5dc552efbfe500b4ef09bdf2",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  }
+]

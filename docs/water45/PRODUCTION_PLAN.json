@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "status": "All60selected complete native paintings present and internally reviewed; runtime/user acceptance separate",
+  "frameCount": 60,
+  "durationMs": 11040,
+  "logicalSize": [
+    1920,
+    1080
+  ],
+  "nativeSizeDeclared": [
+    1672,
+    941
+  ],
+  "method": "Individually generated complete scenes, no fades, interpolation or structural layers. Source master reused for final, no duplicate key7 file.",
+  "frames": [
+    {
+      "id": "key-0",
+      "stage": 0,
+      "label": "Una comunidad por conectar",
+      "source": "key-0.png",
+      "holdMs": 300,
+      "generationRecord": "docs/water45/GEN_key-0.json"
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-01.json"
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-02.json"
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-03.json"
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-04.json"
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-05.json"
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-06.json"
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "s1-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-07.json"
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "source": "key-1.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-1.json"
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-01.json"
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-04.json"
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-05.json"
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-02.json"
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-03.json"
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-06.json"
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "s2-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-07.json"
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "source": "key-2.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-2.json"
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-01.json"
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-02.json"
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-03.json"
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-04.json"
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-05.json"
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-06.json"
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-07.json"
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-08.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-08.json"
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-09.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-09.json"
+    },
+    {
+      "id": "s3-10",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-10.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-10.json"
+    },
+    {
+      "id": "s3-11",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "s3-11.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-11.json"
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "source": "key-3.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-3.json"
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-01.json"
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-02.json"
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-03.json"
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-04.json"
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-05.json"
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-06.json"
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-07.json"
+    },
+    {
+      "id": "s4-08",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-08.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-08.json"
+    },
+    {
+      "id": "s4-09",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-09.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-09.json"
+    },
+    {
+      "id": "s4-10",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-10.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-10.json"
+    },
+    {
+      "id": "s4-11",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-11.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-11.json"
+    },
+    {
+      "id": "s4-12",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-12.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-12.json"
+    },
+    {
+      "id": "s4-13",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "s4-13.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-13.json"
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "source": "key-4.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-4.json"
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-01.json"
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-02.json"
+    },
+    {
+      "id": "s5-03",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-03.json"
+    },
+    {
+      "id": "s5-04",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-04.json"
+    },
+    {
+      "id": "s5-05",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-05.json"
+    },
+    {
+      "id": "s5-06",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-06.json"
+    },
+    {
+      "id": "s5-07",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "s5-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-07.json"
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "source": "key-5.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-5.json"
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-01.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-01.json"
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-02.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-02.json"
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-03.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-03.json"
+    },
+    {
+      "id": "s6-04",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-04.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-04.json"
+    },
+    {
+      "id": "s6-05",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-05.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-05.json"
+    },
+    {
+      "id": "s6-06",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-06.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-06.json"
+    },
+    {
+      "id": "s6-07",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "s6-07.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-07.json"
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "source": "key-6.png",
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-6.json"
+    },
+    {
+      "id": "master",
+      "stage": 7,
+      "label": "Â¡La comunidad estÃ¡ conectada!",
+      "source": "master.png",
+      "holdMs": 300,
+      "generationRecord": "docs/water45/GEN_master.json"
+    }
+  ],
+  "stage2Review": "Supply intermediates ordered by actual masonry progress, not file numbering; completed shell/roof kept fixed for final trench-check cycle.",
+  "reviewRecord": "docs/water45/FRAME_REVIEW.json",
+  "sourceBytes": 175277574
+}

@@ -1,0 +1,16 @@
+{
+  "id": "s4-12",
+  "source": "art-source/water45/s4-12.png",
+  "refs": [
+    "art-source/water45/s4-11.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-fed3dd1c-9572-4073-9000-0877627dfc83.png",
+  "prompt": "Use case: precise-object-edit. Make one next COMPLETE full-scene final-installation animation drawing. Input is the EXACT selected scene; preserve EVERY existing pipe, valve, connector and its location/shape/color EXACTLY. The blue horizontal plant-to-tower connection remains joined in its exact place; NO new valve, pipe, wheel, tank or prop may appear on ground. Keep complete tank/tower/platform/ladder/footprints, full crane/rigging, sky/mountains/buildings/houses/residents and allworldpixels unchanged. Change ONLY complete fullbody pose of the SAMEtwoPPEtechnicians at their SAMEplantedfeet: clipboardworker raisesonewholearm brieflypointing UPattankwhileholdingboardwithotherhand; the other technician bendsknees slightlyandlookscloselyat THE SAME EXISTING horizontalbluevalve connection, handsstayatthatEXACTconnector, not on a newobject. All fullarms/legs/helmets/vests/tools/shadows remaincoherent, bodymovementdrawninsideframe. TANK fullyseated and completelystationary, wateroff. No material changes, newobjects, waterflow, UI/mascot or independentmovingparts. One whole native1672x941 paintedscene, same professionalcartoonrendering. This is a short natural inspection gesture after construction, not addedmechanics.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sourceSHA256": "527fbbfc383e7b86b6ab95ad72893d502011f6206c547d506157dc0098267ad5"
+}

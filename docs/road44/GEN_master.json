@@ -1,0 +1,12 @@
+{
+  "id": "master",
+  "source": "master.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/master.png"
+  ],
+  "prompt": "Precise LOCAL production refinement of this exact road master. Preserve camera, both villages, school/flag, market, people, Andes, tree canopy, sky, every highway curve, lanes/white markings/shoulders/guardrails/signs, flowers and entire foreground EXACTLY in place. Change ONLY the TWO vehicles: redraw the SAME intact yellow/orange school minibus about65 percent of its current apparent size, and the SAME turquoise family car about70 percent of its current apparent size, so they sit comfortably inside one lane and feel proportionate to road width and houses. Maintain each vehicle's grounded contact center at its current location and current direction: busRIGHT in near right-hand lane; carLEFT in far right-hand lane. Cleanly restore road surface behind their former silhouettes, preserve continuous center/edge lines. Correct coherent whole-vehicle shadows on road, same driver/passenger identities and vehicle models. No separated parts, new vehicles, UI/text/mascot, other scene changes or new roads. ONE opaque1672x941 full scene. This corrects vehicle-to-lane proportions before animation authoring; it is not a change of perspective or road geometry.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-136abf1d-a80a-4663-89d7-847c0ca2ecb3.png",
+  "replacedRejectedSHA256": "42b160ab905fabbd3b9a9dfd2226599763f49f8601c81b187e12cda139609239",
+  "rejectionReason": "Before animation: reduce overly prominent vehicles to fit the drawn lane width; retain geometry and full quality."
+}

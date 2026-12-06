@@ -1,0 +1,883 @@
+{
+  "method": "Original RGBA rectangles packed without any resizing, rotation, recoloring or vehicle assembly. Nonuniform gutter is surveyed explicitly. Pixel-exact lossless publication.",
+  "poses": [
+    {
+      "id": "bus-00",
+      "source": "art-source/road44/bus-0.png",
+      "sourceSHA256": "70069d20d888ed60b3451bf6abf47fda1d0fbbae432f38bc5f08fd6292700387",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "359e4e3a001d59ccda8cae43ed4390f4bb7521a136e2f4e1842fb0b563314d42",
+      "bounds": [
+        194,
+        287,
+        424,
+        479
+      ],
+      "wheels": [
+        [
+          297,
+          475
+        ],
+        [
+          391,
+          447
+        ]
+      ],
+      "pivot": [
+        344.0,
+        461.0
+      ]
+    },
+    {
+      "id": "bus-01",
+      "source": "art-source/road44/bus-0.png",
+      "sourceSHA256": "70069d20d888ed60b3451bf6abf47fda1d0fbbae432f38bc5f08fd6292700387",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "ff0643024072f0e9f727586a3d5c5ca0adda93533583e74b7de0f6b66972b3a8",
+      "bounds": [
+        173,
+        206,
+        473,
+        500
+      ],
+      "wheels": [
+        [
+          263,
+          498
+        ],
+        [
+          422,
+          497
+        ]
+      ],
+      "pivot": [
+        342.5,
+        497.5
+      ]
+    },
+    {
+      "id": "bus-02",
+      "source": "art-source/road44/bus-0.png",
+      "sourceSHA256": "70069d20d888ed60b3451bf6abf47fda1d0fbbae432f38bc5f08fd6292700387",
+      "sourceRect": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "20368978e5250a962f10c93057f219bab88804747c56c5ff316d38bc7accdf97",
+      "bounds": [
+        100,
+        209,
+        544,
+        502
+      ],
+      "wheels": [
+        [
+          188,
+          469
+        ],
+        [
+          348,
+          500
+        ]
+      ],
+      "pivot": [
+        268.0,
+        484.5
+      ]
+    },
+    {
+      "id": "bus-03",
+      "source": "art-source/road44/bus-0.png",
+      "sourceSHA256": "70069d20d888ed60b3451bf6abf47fda1d0fbbae432f38bc5f08fd6292700387",
+      "sourceRect": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "847e01341afdaf36204a256c16649a0fb991e150b4ebbb3bf07bff0515356b85",
+      "bounds": [
+        19,
+        199,
+        616,
+        506
+      ],
+      "wheels": [
+        [
+          158,
+          487
+        ],
+        [
+          415,
+          504
+        ]
+      ],
+      "pivot": [
+        286.5,
+        495.5
+      ]
+    },
+    {
+      "id": "bus-04",
+      "source": "art-source/road44/bus-1.png",
+      "sourceSHA256": "402f39aba534b9032f839889a543fd5ebfdc6ffb04144a31d44e9a3965b7594f",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "a29a92ee7ab2f980ada0c245f033ca8d95ccf7f61bc950219b3b428b8c5f89a7",
+      "bounds": [
+        60,
+        202,
+        590,
+        515
+      ],
+      "wheels": [
+        [
+          168,
+          496
+        ],
+        [
+          394,
+          513
+        ]
+      ],
+      "pivot": [
+        281.0,
+        504.5
+      ]
+    },
+    {
+      "id": "bus-05",
+      "source": "art-source/road44/bus-1.png",
+      "sourceSHA256": "402f39aba534b9032f839889a543fd5ebfdc6ffb04144a31d44e9a3965b7594f",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "64e19a9df4331cc12d90c3a3c6f753ff903ea2d9d40c73a447edda37faa00b34",
+      "bounds": [
+        26,
+        200,
+        597,
+        510
+      ],
+      "wheels": [
+        [
+          162,
+          508
+        ],
+        [
+          484,
+          508
+        ]
+      ],
+      "pivot": [
+        323.0,
+        508.0
+      ]
+    },
+    {
+      "id": "bus-06",
+      "source": "art-source/road44/bus-1.png",
+      "sourceSHA256": "402f39aba534b9032f839889a543fd5ebfdc6ffb04144a31d44e9a3965b7594f",
+      "sourceRect": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "f87d990d6e14c1ba836c0302eb48f77efdd26867dcf10b5acbdce1b9f2ddfb32",
+      "bounds": [
+        89,
+        159,
+        568,
+        488
+      ],
+      "wheels": [
+        [
+          292,
+          487
+        ],
+        [
+          496,
+          441
+        ]
+      ],
+      "pivot": [
+        394.0,
+        464.0
+      ]
+    },
+    {
+      "id": "bus-07",
+      "source": "art-source/road44/bus-1.png",
+      "sourceSHA256": "402f39aba534b9032f839889a543fd5ebfdc6ffb04144a31d44e9a3965b7594f",
+      "sourceRect": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "b929b05f20470f5257d14f9a2aba233ab82dbb6356be6da2fee50b49adb59148",
+      "bounds": [
+        140,
+        179,
+        460,
+        454
+      ],
+      "wheels": [
+        [
+          195,
+          443
+        ],
+        [
+          316,
+          452
+        ]
+      ],
+      "pivot": [
+        255.5,
+        447.5
+      ]
+    },
+    {
+      "id": "bus-08",
+      "source": "art-source/road44/bus-2.png",
+      "sourceSHA256": "21ad4383ae91859267228e9eb13e41a5b27873fb1fd950d9c0b94eefe41effce",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "15a6fe5f6112d6bd1a754ebe66f92ed27a9ccdb8f93c285f410f9177abc7fbd8",
+      "bounds": [
+        166,
+        162,
+        478,
+        528
+      ],
+      "wheels": [
+        [
+          223,
+          526
+        ],
+        [
+          418,
+          526
+        ]
+      ],
+      "pivot": [
+        320.5,
+        526.0
+      ]
+    },
+    {
+      "id": "bus-09",
+      "source": "art-source/road44/bus-2.png",
+      "sourceSHA256": "21ad4383ae91859267228e9eb13e41a5b27873fb1fd950d9c0b94eefe41effce",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "03859b583838579e50e616c9afa5254b1607f196d29ad74bb3f016d85cc87cac",
+      "bounds": [
+        178,
+        230,
+        436,
+        460
+      ],
+      "wheels": [
+        [
+          202,
+          405
+        ],
+        [
+          291,
+          459
+        ]
+      ],
+      "pivot": [
+        246.5,
+        432.0
+      ]
+    },
+    {
+      "id": "bus-10",
+      "source": "art-source/road44/bus-2.png",
+      "sourceSHA256": "21ad4383ae91859267228e9eb13e41a5b27873fb1fd950d9c0b94eefe41effce",
+      "sourceRect": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "daabd4abcfbe8e8782610ef2216a0a6a8eee6f08dc485b7d95344b0360de08c3",
+      "bounds": [
+        206,
+        228,
+        443,
+        416
+      ],
+      "wheels": [
+        [
+          242,
+          388
+        ],
+        [
+          340,
+          414
+        ]
+      ],
+      "pivot": [
+        291.0,
+        401.0
+      ]
+    },
+    {
+      "id": "bus-11",
+      "source": "art-source/road44/bus-2.png",
+      "sourceSHA256": "21ad4383ae91859267228e9eb13e41a5b27873fb1fd950d9c0b94eefe41effce",
+      "sourceRect": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "3ab9553aa66038916326770a655839f226231c31507f901efc4aaf8d33ff1820",
+      "bounds": [
+        244,
+        268,
+        396,
+        378
+      ],
+      "wheels": [
+        [
+          267,
+          366
+        ],
+        [
+          331,
+          376
+        ]
+      ],
+      "pivot": [
+        299.0,
+        371.0
+      ]
+    },
+    {
+      "id": "car-00",
+      "source": "art-source/road44/car-0.png",
+      "sourceSHA256": "68322b3c71ff65ca6088adaea808eef03c592b6e10f7020667e29cf1479e8e6c",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "ced6985f50981353e968ff0e6d0d5ed273c4c5334f79fe515d8e769159f0ffd5",
+      "bounds": [
+        207,
+        252,
+        458,
+        426
+      ],
+      "wheels": [
+        [
+          248,
+          390
+        ],
+        [
+          346,
+          424
+        ]
+      ],
+      "pivot": [
+        297.0,
+        407.0
+      ]
+    },
+    {
+      "id": "car-01",
+      "source": "art-source/road44/car-0.png",
+      "sourceSHA256": "68322b3c71ff65ca6088adaea808eef03c592b6e10f7020667e29cf1479e8e6c",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "a524551a261ea7bebe8243887434b91854c6ed0b6cc9c8e3f359e59a5c437424",
+      "bounds": [
+        166,
+        199,
+        458,
+        490
+      ],
+      "wheels": [
+        [
+          207,
+          487
+        ],
+        [
+          415,
+          488
+        ]
+      ],
+      "pivot": [
+        311.0,
+        487.5
+      ]
+    },
+    {
+      "id": "car-02",
+      "source": "art-source/road44/car-0.png",
+      "sourceSHA256": "68322b3c71ff65ca6088adaea808eef03c592b6e10f7020667e29cf1479e8e6c",
+      "sourceRect": [
+        0,
+        627,
+        570,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "4b3d73ab8d735f7459ebaf05047ef879d9f6164b88b011034c845e4f5823e8b6",
+      "bounds": [
+        78,
+        170,
+        537,
+        482
+      ],
+      "wheels": [
+        [
+          288,
+          479
+        ],
+        [
+          487,
+          428
+        ]
+      ],
+      "pivot": [
+        387.5,
+        453.5
+      ]
+    },
+    {
+      "id": "car-03",
+      "source": "art-source/road44/car-0.png",
+      "sourceSHA256": "68322b3c71ff65ca6088adaea808eef03c592b6e10f7020667e29cf1479e8e6c",
+      "sourceRect": [
+        570,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "99cedc8e8da3c7db5e158c62779161e66d272e7da008ea72fd1b75a65887d188",
+      "bounds": [
+        37,
+        142,
+        641,
+        511
+      ],
+      "wheels": [
+        [
+          312,
+          507
+        ],
+        [
+          584,
+          455
+        ]
+      ],
+      "pivot": [
+        448.0,
+        481.0
+      ]
+    },
+    {
+      "id": "car-04",
+      "source": "art-source/road44/car-1.png",
+      "sourceSHA256": "50ee4826fd82d444c0f34c6ed2c112871788be99ff0492bf121e711daf3c90a5",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "810fae83135beba10442251aaeeb240c983ff15d35776e862b749b299dd55912",
+      "bounds": [
+        34,
+        188,
+        624,
+        525
+      ],
+      "wheels": [
+        [
+          295,
+          523
+        ],
+        [
+          547,
+          493
+        ]
+      ],
+      "pivot": [
+        421.0,
+        508.0
+      ]
+    },
+    {
+      "id": "car-05",
+      "source": "art-source/road44/car-1.png",
+      "sourceSHA256": "50ee4826fd82d444c0f34c6ed2c112871788be99ff0492bf121e711daf3c90a5",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "3986a071e64e08c10d5b9dbcd4c4792caaff3b235cf6533f446a294641ab3b8b",
+      "bounds": [
+        15,
+        193,
+        614,
+        513
+      ],
+      "wheels": [
+        [
+          142,
+          510
+        ],
+        [
+          509,
+          511
+        ]
+      ],
+      "pivot": [
+        325.5,
+        510.5
+      ]
+    },
+    {
+      "id": "car-06",
+      "source": "art-source/road44/car-1.png",
+      "sourceSHA256": "50ee4826fd82d444c0f34c6ed2c112871788be99ff0492bf121e711daf3c90a5",
+      "sourceRect": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "d1dfe4ca09d738dc2fd3946100e6a6cfdd46b7ee273945905553b4f9d29d7023",
+      "bounds": [
+        54,
+        152,
+        618,
+        503
+      ],
+      "wheels": [
+        [
+          126,
+          462
+        ],
+        [
+          406,
+          501
+        ]
+      ],
+      "pivot": [
+        266.0,
+        481.5
+      ]
+    },
+    {
+      "id": "car-07",
+      "source": "art-source/road44/car-1.png",
+      "sourceSHA256": "50ee4826fd82d444c0f34c6ed2c112871788be99ff0492bf121e711daf3c90a5",
+      "sourceRect": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "8a6dc0320f5b629ef39002d2950e3e74c48c3b4b6c80530e597b4bd95b764838",
+      "bounds": [
+        150,
+        160,
+        524,
+        474
+      ],
+      "wheels": [
+        [
+          309,
+          472
+        ],
+        [
+          468,
+          442
+        ]
+      ],
+      "pivot": [
+        388.5,
+        457.0
+      ]
+    },
+    {
+      "id": "car-08",
+      "source": "art-source/road44/car-2.png",
+      "sourceSHA256": "bd73bc844970118643303252186bf3b8e0dabb8e22f202ae5d1d91a92f07f85f",
+      "sourceRect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "366efb4ef70dd2b4c89cf37440356a634b4a2f784ca02b9d5a9223c3cf2810b8",
+      "bounds": [
+        192,
+        198,
+        496,
+        530
+      ],
+      "wheels": [
+        [
+          240,
+          528
+        ],
+        [
+          452,
+          528
+        ]
+      ],
+      "pivot": [
+        346.0,
+        528.0
+      ]
+    },
+    {
+      "id": "car-09",
+      "source": "art-source/road44/car-2.png",
+      "sourceSHA256": "bd73bc844970118643303252186bf3b8e0dabb8e22f202ae5d1d91a92f07f85f",
+      "sourceRect": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "7dccc44467cc1a4a5d527580e8a0019131a2bdd5e251df8c0ffd321f4a522e56",
+      "bounds": [
+        190,
+        254,
+        467,
+        475
+      ],
+      "wheels": [
+        [
+          228,
+          469
+        ],
+        [
+          358,
+          473
+        ]
+      ],
+      "pivot": [
+        293.0,
+        471.0
+      ]
+    },
+    {
+      "id": "car-10",
+      "source": "art-source/road44/car-2.png",
+      "sourceSHA256": "bd73bc844970118643303252186bf3b8e0dabb8e22f202ae5d1d91a92f07f85f",
+      "sourceRect": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "f93ef8e0cfec40c8e381ab0406f7887b020007bd7de8480e57352de6e85dac84",
+      "bounds": [
+        213,
+        251,
+        477,
+        429
+      ],
+      "wheels": [
+        [
+          249,
+          419
+        ],
+        [
+          358,
+          427
+        ]
+      ],
+      "pivot": [
+        303.5,
+        423.0
+      ]
+    },
+    {
+      "id": "car-11",
+      "source": "art-source/road44/car-2.png",
+      "sourceSHA256": "bd73bc844970118643303252186bf3b8e0dabb8e22f202ae5d1d91a92f07f85f",
+      "sourceRect": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "packedOffset": [
+        6,
+        6
+      ],
+      "packedPixelsSHA256": "6e718dbdb8a25fc28be0bc2b22aef90515612af881cb73f1a6a247284673fe05",
+      "bounds": [
+        209,
+        278,
+        430,
+        408
+      ],
+      "wheels": [
+        [
+          301,
+          406
+        ],
+        [
+          400,
+          394
+        ]
+      ],
+      "pivot": [
+        350.5,
+        400.0
+      ]
+    }
+  ],
+  "atlases": [
+    {
+      "path": "assets/road44/vehicle-0.webp",
+      "sha256": "d921eeef731c5c4aff1560ca6155a287da049629607d163328bb42813ba6ece0",
+      "bytes": 1655910,
+      "decodedBytes": 28311552
+    },
+    {
+      "path": "assets/road44/vehicle-1.webp",
+      "sha256": "7d6f6dbcbb54d2ee19ecd1c0b445d7b58348cf452eb084b05c9b879cdcf4143a",
+      "bytes": 1812882,
+      "decodedBytes": 28311552
+    }
+  ]
+}

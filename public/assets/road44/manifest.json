@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "sceneId": "road",
+  "completionRole": "ready-for-first-journey",
+  "width": 1920,
+  "height": 1080,
+  "frames": [
+    {
+      "id": "terrain",
+      "stage": 0,
+      "label": "El camino por construir",
+      "holdMs": 300,
+      "path": "assets/road44/terrain.webp",
+      "sha256": "35522b04e7daabf03d0abd99d16729a8bc12abcc0c6d9264bef96e8e0a62def8",
+      "complete": false
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-58426d69eb5c01a6.webp",
+      "sha256": "fd17b89ae79ce4bb59db6122ae398e3f76e80643832941e78235aaa17d806959",
+      "complete": false
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d7f7b9b584524980.webp",
+      "sha256": "37fe1ab168bd85972e96cce57e8eb8f06c53c98b925ffb06f25e4f32ab339368",
+      "complete": false
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-33baa7e5bda994db.webp",
+      "sha256": "82d62900d5ef56a7698daa98d1c9adbc957658b607a25fd0ae2027a5f245ca56",
+      "complete": false
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fdd8a100e5db3374.webp",
+      "sha256": "f61d6b15643ed1618ed3fdfbe80029d2ba73a5feebeb0801b08282f18768abf3",
+      "complete": false
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-dfcbdea28db2027e.webp",
+      "sha256": "d1e83107ba14ddcef4e67864991b05d6fb1604c227874b4ff7b2acceb63ff2ec",
+      "complete": false
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2fd0d57d5ce3a1fc.webp",
+      "sha256": "80367ab642a8246085be37c832dbae39f97d4d3c461d5bab04116f23eeaf9590",
+      "complete": false
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-cc53d653c560f5f0.webp",
+      "sha256": "f9dee5b9f612f81977a6bd54455e2d6f8c4f98b0712eb904904516f4e363712c",
+      "complete": false
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5a4ec2d3f609d3b1.webp",
+      "sha256": "8dc074aa4810c687e4d9c16cb76d7ea57ecbbd80b8acb665f6e9163f1a4fb7c5",
+      "complete": false
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-1fb5fb57b09dcd8f.webp",
+      "sha256": "0148dde3f93b3c3f9fbb81a82500e4132a392a96827919bae9fba72e97fe2643",
+      "complete": false
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5d5e4278c74bd70d.webp",
+      "sha256": "4704e85141560c2d0ce75f05ec876c3496795cd1f7a62b7aa67a704368cf302a",
+      "complete": false
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fa3102c457f1ca16.webp",
+      "sha256": "a96ccd151e20e0448320a58b162b2bc373fc0ad80fef79d19768de343d2d0be4",
+      "complete": false
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-050bde92166c74de.webp",
+      "sha256": "f500a59bb1b4493931a4fa223cd27a71e1f233c911d618c7d2c26d3b40ef7a18",
+      "complete": false
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d9730a97fac0171a.webp",
+      "sha256": "adc4850c4502529f0d416b2030b2fa3ffc2fe21c295d7aee99f4b09878aa9a8d",
+      "complete": false
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-73b047870bafd67e.webp",
+      "sha256": "18a8321963c8981d4d7a1ccc7e2e793649aee4437afaedc50a7ea0e40bbbfcc6",
+      "complete": false
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-21aff9132d56256b.webp",
+      "sha256": "1bb34d2dbd2169043b5daf61f74d78f2d0ba712e7132ff7db20ef1a1389dd519",
+      "complete": false
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-a6282c0c93a0b6af.webp",
+      "sha256": "9c34739fdca31119a5898b11669cb26a59f44036f90fdec583b17b43f30d1fd4",
+      "complete": false
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-b0e6336949486734.webp",
+      "sha256": "6fa1326a0f5eec51d0c98efa68282d4704cd7da753501d97c8e4b4135d63e77f",
+      "complete": false
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-defa9bf10d5b8bda.webp",
+      "sha256": "cd0f4c6523dd67178948d6e57b0f91a14585c28cd347f4782e3ba7050620f10d",
+      "complete": false
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-4da4ecfe674570c7.webp",
+      "sha256": "0b48e96ef7da1f2ed5cd18123e5ff9da105ec10acd7bc5a8a2a1e26ac727a743",
+      "complete": false
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-baaad181bbcacfb1.webp",
+      "sha256": "65ccac6ce2ec8cd0f81b813267e8d728f4bab4d52313111a2ae6e56962a63f9c",
+      "complete": false
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-c2c8359d7c9cf1dc.webp",
+      "sha256": "a028e756b7fc3b0c391789b6376e236a9670645871465282737c5b7a060abee3",
+      "complete": false
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5efed173061ea0b2.webp",
+      "sha256": "5b205067f7fc2a5fa350438a3745e300feeeced9a8965591d00a4fe1b8a10ad3",
+      "complete": false
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-e724080b3f441702.webp",
+      "sha256": "334403a35e2608608a4ec53c2d8222c596279af79efe73e9a8f7267c81bf62bf",
+      "complete": false
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-c3a508312109d819.webp",
+      "sha256": "52063b7e71cca141eaae130467b8c17f7bc6118df1de0d0ae07e71df32660495",
+      "complete": false
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-944ee759d04d8cfa.webp",
+      "sha256": "3592212c8b36e0d7911ffdfce9d911b27a386e3731bf13ca05c37b2d89a93d2d",
+      "complete": false
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2d21c7dcffde1461.webp",
+      "sha256": "326f0d7b7676a36bfeeb353a92f4b0b2160bb5a5bdc05ea99f40a458f61234f5",
+      "complete": false
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-f1691c04f4f34d78.webp",
+      "sha256": "390a21d8908d9d1c28bff37532b3ef862025f7a0dfc936d21856e824907b73a4",
+      "complete": false
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-0798ba7e6648b6cd.webp",
+      "sha256": "9959aefde2ec428cb82f9bfd11d21786a412734c54d99ae79e0669500b770fcf",
+      "complete": false
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-df06f220abea0849.webp",
+      "sha256": "8afee72ab4be3c3d9d5a676f9fc20fb56f1070e15f00acdd78ae67d30a07de40",
+      "complete": false
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-18c6a1ed61c44357.webp",
+      "sha256": "589be9bf1fdc731cc2c2426747a0a2206855cca32486cbe57fadba3e7ae6f0d0",
+      "complete": false
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-6501f450d300f534.webp",
+      "sha256": "847e58c2970262060c9ab418ad8bffba0ea12e27399f3017b1e93b4870bc81f9",
+      "complete": false
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fe7285a1d21fdc2a.webp",
+      "sha256": "b217cd008a32d61b871521ba97a3acaa3fb6c4bc0c9491af7d64441b4b439e00",
+      "complete": false
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-266fb891643e41b5.webp",
+      "sha256": "4461822b756e3ba2e1ef90318b3abd28e6ad7f83b44ad9aafd0a08a05fdb586e",
+      "complete": false
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-1ff843099ca8d302.webp",
+      "sha256": "db7d6f391e9a10a93ca38e7712b71b9ee6eb1c23e26509f7cbfabf91be8c1cb2",
+      "complete": false
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-03e2e64a0503884b.webp",
+      "sha256": "a58df307ef3bdfb7c69188b0b1806d337ec6896304101d9fd11e358f6de5de12",
+      "complete": false
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d85cee05f1626fd2.webp",
+      "sha256": "321c98ca76ba903bba0a0ed149e58b26242d6c06bd2a932d5cf69bce2b8b95b6",
+      "complete": false
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2b4f7015db81b39b.webp",
+      "sha256": "892d2fb4b5a21d668545b36eb88c3410751d31823879e3b457c37ff3db13f8f8",
+      "complete": false
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-287a3500c249df1f.webp",
+      "sha256": "dfd544026469a23719b4f1c4007aac76aa70afc078259327f5d16b6ac17142d5",
+      "complete": false
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-e653b1fc2a07776c.webp",
+      "sha256": "f7b565e7f447d6b656d153799d1e908e1ae14efbbc9161188fff4151c4166e53",
+      "complete": false
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-01773f6e80e73ce8.webp",
+      "sha256": "b509d53a8b0b70ec38042420a72acef0fce3ce5dc8b9c57e1219ff23839c1a8a",
+      "complete": false
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-82bb2c19facf600e.webp",
+      "sha256": "f03f17c33be35b7557f6a35bd445c99ca10c913bd55ee700863919e92e9b1ecb",
+      "complete": false
+    },
+    {
+      "id": "s7-01",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-c35cb22ef280c517.webp",
+      "sha256": "3b37a62d9ace1fdb6693db2551d941930855ca86b88e27e1fd8111c57ef2c564",
+      "complete": false
+    },
+    {
+      "id": "s7-02",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-2eb0f5f399037ce1.webp",
+      "sha256": "a74abe6b5e944d0c4d98a4e4df75250d0c9cb95db5ab8ce294c30bf8ad125b07",
+      "complete": false
+    },
+    {
+      "id": "key-7",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-1cabf38e35708c64.webp",
+      "sha256": "807adbe402ca8e7f7ad871a8afb6b837d381ebc450842424b7c0d3be9acf6dd2",
+      "complete": true
+    }
+  ],
+  "finalFrameId": "key-7",
+  "finalGeometryVerified": true,
+  "geometryReference": "art-source/road44/master.png",
+  "nativeGenerationSize": [
+    1672,
+    941
+  ],
+  "presentationConversion": "One fixed whole-scene Lanczos adaptation to1920x1080; originals preserved, no extra native detail claimed.",
+  "reviewPolicy": "Internal visual and structural review. Personal/institutional approval remains separate."
+}

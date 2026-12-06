@@ -1,0 +1,20 @@
+{
+  "id": "s5-07",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "bytes": 2858402,
+  "sourceSHA256": "39929f05e16e59863bfcb0cfce356d923bf937c7ffc997767be7bae5adaab2c5",
+  "mode": "RGB",
+  "source": "art-source/water45/s5-07.png",
+  "refs": [
+    "art-source/water45/s5-06.png",
+    "art-source/water45/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-b6e5c909-113b-4b44-9f3f-1f36c4193e04.png",
+  "prompt": "Reference1 CURRENT frame is edit target, reference2 KEY5 immediate endpoint. Preserve all structures and restored sections. FINAL small restoration step: rough bare soil has become only a narrow low strip beside MIDRIGHTlane, NOopenhole or exposedpipe. Same three gray inspectioncovers exactly atmasterpositions, finishedgrass/edges smooth. Keep whole yellowroller and orange truck ALMOSTSTATIONARY at their near-key5 endpoint positions (rollercenteraboutx590, drumRIGHT; trucknearx1270y480), do not overshoot fartherup and jump back. Two SAME intact PPEworkers make a new final raking/leveling stroke then beginsettling towardkey5 poses, toolscontactsoil, groundedshadows. No extra workers, vanished structures or newlyopenedtrench. Must smoothly lead tokey5, not jump to a different camera.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing7of7 betweenpreviousstage andtargetkey5; NOTafade/collage. Almostkey5target: onlylastlowbaresoilstripbesidemidrightlane, NOopenholes/loosepipes. Wholerollerleftcenteronfirmsoil, truckheadedUPschoollane; twoPPEworkersfinishrakingwithcorrectcontact. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Final low bare strip narrows while all pipe network remains buried, gray covers and completed grass/edges retained. Same two PPE workers finish a different full raking stroke; whole roller/truck remain near endpoint positions, avoiding reverse jumps before key5. No extra people/machines or water.",
+  "scope": "Original complete opaque authoring source preserved without resizing, pixel edits, layers or interpolation. No PLAN/review/runtime/public changes; full sequence and institutional review separate."
+}

@@ -3,8 +3,8 @@ export interface Recognition {id:string;name:string;description:string;texture:s
 export const RECOGNITIONS:readonly Recognition[]=[
  {id:'explorer',name:'Explorador de Obras',description:'Tu primera aventura construyendo oportunidades.',texture:'recognitions',index:0,columns:2},
  {id:'bridge',name:'Constructor de Puentes',description:'Conectaste dos orillas en la misión.',texture:'recognitions4',index:0,columns:3},
- {id:'road',name:'Experto en Caminos',description:'Abriste un nuevo camino en la misión.',texture:'recognitions4',index:1,columns:3},
- {id:'water',name:'Guardián del Agua',description:'Llevaste agua a la comunidad de la misión.',texture:'recognitions4',index:2,columns:3},
+ {id:'road',name:'Constructor de caminos',description:'¡Conectaste a las familias con una nueva carretera!',texture:'recognitions4',index:1,columns:3,image:'assets/road44/medal.webp'},
+ {id:'water',name:'Guardián del Agua',description:'¡Llevaste agua potable a una comunidad!',texture:'recognitions4',index:2,columns:3,image:'assets/water45/medal.webp'},
  {id:'airport',name:'Constructor de Aeropuertos',description:'¡Conectaste Chile con tu nuevo aeropuerto!',texture:'recognitions4',index:3,columns:3,image:'assets/airport43/medal.webp'},
  {id:'combo',name:'Maestro de los Combos',description:'Conseguiste una racha de al menos quince requisitos.',texture:'recognitions4',index:4,columns:3},
  {id:'expert',name:'Experto en Requisitos',description:'Reuniste todas las categorías en una misión.',texture:'recognitions',index:1,columns:2},

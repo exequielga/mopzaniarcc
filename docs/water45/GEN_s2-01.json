@@ -1,0 +1,17 @@
+{
+  "id": "s2-01",
+  "source": "art-source/water45/s2-01.png",
+  "refs": [
+    "art-source/water45/key-1.png",
+    "art-source/water45/key-2.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-c03dea9f-20a1-48ca-b2f4-298a482c450a.png",
+  "prompt": "Use case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. This is one intermediate COMPLETE scene 1of7, between input1(previous stage) and input2(target key), not a collage/fade. Preserve exact community/camera and common colors. Progressive whole-drawing construction state: Empty trenches begin excavated along lane edge; wellhead blue pump on low concretepad, shelterposts only; treatmentfootprint has first low masonrycourses, towerfoundations low. Keep original calm residents in their exact doorway positions. No independent limbs, mechanical pieces or code-like geometric substitutes.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1670,
+    941
+  ],
+  "sourceSHA256": "39068752668f9e39d790d59694851c6f255fc4834adb8abd4f51d2ef3390b66d"
+}

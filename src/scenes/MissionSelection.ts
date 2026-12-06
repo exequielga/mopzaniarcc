@@ -11,8 +11,8 @@ import './mission-selection.css';
 
 const copy = {
  bridge: { title: 'Puente', text: '¡Conecta las dos orillas!' },
- road: { title: 'Carretera', text: '¡Abre nuevos caminos!' },
- water: { title: 'Agua potable', text: '¡Lleva agua a las familias!' },
+ road: { title: 'Carretera', text: '¡Abre nuevos caminos y conecta a las familias de Chile!' },
+ water: { title: 'Agua Potable Rural', text: '¡Lleva agua potable a las familias de Chile!' },
  airport: { title: 'Aeropuerto', text: '¡Conecta nuevos destinos!' },
 };
 const levels: Record<DifficultyId, string> = { explorador: 'Más tranquilo', constructor: 'El desafío clásico', experto: '¡A toda velocidad!' };

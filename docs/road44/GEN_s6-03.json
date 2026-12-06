@@ -1,0 +1,12 @@
+{
+  "id": "s6-03",
+  "base": "key-6.png",
+  "prompt": "LOCAL character gesture EDIT. Preserve exactly this peaceful finished village landscape and every existing object. Change ONLY the two existing residents' waving hands: red-black poncho man raises RIGHThand beside face, purple-dress woman bends LEFTelbow in greeting. Same little orange-jacket/bluebackpack child stays safely in schoolyard. Their feet, bodies, identities and all scenery stay unchanged. One complete opaque1672x941 frame.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-d6800dd9-ef9e-46e5-b868-574b5fe334b8.png",
+  "rejectedSHA256": "01d53a23fbff93c2cc46f5a585b2f62086bfa645d4e77334f47d0892fb8c6ded",
+  "reason": "Continuity repair, no return of retired machinery or invented foreground rails"
+}

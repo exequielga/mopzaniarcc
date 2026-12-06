@@ -1,0 +1,17 @@
+{
+  "id": "s4-07",
+  "source": "art-source/water45/s4-07.png",
+  "refs": [
+    "art-source/water45/s4-07.png",
+    "art-source/water45/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-59fc008b-5949-4b00-8053-15ad78d14e09.png",
+  "prompt": "Use case: precise-object-edit. Input1 is the exact full production frame to correct; input2 is ONLY the same blue water tank's true model/proportions. The WHOLE blue tank ininput1 is too small. Redraw only its complete cylinder, goldrail, attachedladder/lugs about15percent wider and15percenttaller, matching its≈180pixel physical diameter ininput2. Keep the tank bottom-center anchor EXACTLYatitscurrentposition justclearofpad, and preserve two coherent attachedliftingstraps fromONEhook to SAMEtoplugs. Cylinderkeepsroundproperproportions, not stretched/deformed; this is fullnative sourceart calibration. ALLtower/platform/legs/camera/buildings/people/landscape/pipework/crane body/wheels/stabilizerfeet stayEXACTLY unchanged. No newobject, waterflow, UI/mascot orscaledpartoverlay. One complete1672x941 paintedscene; same wholeobject identity and professionalcartoonrendering. Do not change tankhorizontalposition orgroundanchor, do not lift it more oraltertowerheight.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "sourceSHA256": "82181c7ed969d2572ad986538b4f92bcbb40ebd63326ea6435bde38c95e485c2"
+}

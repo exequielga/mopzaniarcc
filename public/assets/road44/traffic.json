@@ -1,0 +1,1230 @@
+{
+  "version": 1,
+  "frameSize": [
+    768,
+    768
+  ],
+  "pages": [
+    {
+      "key": "road44-vehicle-0",
+      "image": "assets/road44/vehicle-0.webp",
+      "data": "assets/road44/vehicle-0.json",
+      "width": 2304,
+      "height": 3072
+    },
+    {
+      "key": "road44-vehicle-1",
+      "image": "assets/road44/vehicle-1.webp",
+      "data": "assets/road44/vehicle-1.json",
+      "width": 2304,
+      "height": 3072
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "bus",
+      "scale": 0.32,
+      "lane": "outbound",
+      "poses": [
+        {
+          "id": "bus-00",
+          "frame": "bus-00",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "359e4e3a001d59ccda8cae43ed4390f4bb7521a136e2f4e1842fb0b563314d42",
+          "bounds": [
+            194,
+            287,
+            424,
+            479
+          ],
+          "pivot": [
+            344.0,
+            461.0
+          ],
+          "wheels": [
+            [
+              297,
+              475
+            ],
+            [
+              391,
+              447
+            ]
+          ],
+          "path": [
+            [
+              109.15619,
+              499.25611
+            ],
+            [
+              88.47397,
+              529.09671
+            ]
+          ],
+          "holdMs": 400,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-01",
+          "frame": "bus-01",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "ff0643024072f0e9f727586a3d5c5ca0adda93533583e74b7de0f6b66972b3a8",
+          "bounds": [
+            173,
+            206,
+            473,
+            500
+          ],
+          "pivot": [
+            342.5,
+            497.5
+          ],
+          "wheels": [
+            [
+              263,
+              498
+            ],
+            [
+              422,
+              497
+            ]
+          ],
+          "path": [
+            [
+              88.47397,
+              529.09671
+            ],
+            [
+              166.60682,
+              592.22104
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-02",
+          "frame": "bus-02",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "20368978e5250a962f10c93057f219bab88804747c56c5ff316d38bc7accdf97",
+          "bounds": [
+            100,
+            209,
+            544,
+            502
+          ],
+          "pivot": [
+            268.0,
+            484.5
+          ],
+          "wheels": [
+            [
+              188,
+              469
+            ],
+            [
+              348,
+              500
+            ]
+          ],
+          "path": [
+            [
+              166.60682,
+              592.22104
+            ],
+            [
+              436.62478,
+              706.99256
+            ]
+          ],
+          "holdMs": 650,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-03",
+          "frame": "bus-03",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "847e01341afdaf36204a256c16649a0fb991e150b4ebbb3bf07bff0515356b85",
+          "bounds": [
+            19,
+            199,
+            616,
+            506
+          ],
+          "pivot": [
+            286.5,
+            495.5
+          ],
+          "wheels": [
+            [
+              158,
+              487
+            ],
+            [
+              415,
+              504
+            ]
+          ],
+          "path": [
+            [
+              436.62478,
+              706.99256
+            ],
+            [
+              746.85817,
+              728.79915
+            ]
+          ],
+          "holdMs": 650,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-04",
+          "frame": "bus-04",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "a29a92ee7ab2f980ada0c245f033ca8d95ccf7f61bc950219b3b428b8c5f89a7",
+          "bounds": [
+            60,
+            202,
+            590,
+            515
+          ],
+          "pivot": [
+            281.0,
+            504.5
+          ],
+          "wheels": [
+            [
+              168,
+              496
+            ],
+            [
+              394,
+              513
+            ]
+          ],
+          "path": [
+            [
+              746.85817,
+              728.79915
+            ],
+            [
+              1057.09156,
+              721.91286
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-05",
+          "frame": "bus-05",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "64e19a9df4331cc12d90c3a3c6f753ff903ea2d9d40c73a447edda37faa00b34",
+          "bounds": [
+            26,
+            200,
+            597,
+            510
+          ],
+          "pivot": [
+            323.0,
+            508.0
+          ],
+          "wheels": [
+            [
+              162,
+              508
+            ],
+            [
+              484,
+              508
+            ]
+          ],
+          "path": [
+            [
+              1057.09156,
+              721.91286
+            ],
+            [
+              1332.85458,
+              681.74283
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-06",
+          "frame": "bus-06",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "f87d990d6e14c1ba836c0302eb48f77efdd26867dcf10b5acbdce1b9f2ddfb32",
+          "bounds": [
+            89,
+            159,
+            568,
+            488
+          ],
+          "pivot": [
+            394.0,
+            464.0
+          ],
+          "wheels": [
+            [
+              292,
+              487
+            ],
+            [
+              496,
+              441
+            ]
+          ],
+          "path": [
+            [
+              1332.85458,
+              681.74283
+            ],
+            [
+              1574.14722,
+              636.98193
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-07",
+          "frame": "bus-07",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "b929b05f20470f5257d14f9a2aba233ab82dbb6356be6da2fee50b49adb59148",
+          "bounds": [
+            140,
+            179,
+            460,
+            454
+          ],
+          "pivot": [
+            255.5,
+            447.5
+          ],
+          "wheels": [
+            [
+              195,
+              443
+            ],
+            [
+              316,
+              452
+            ]
+          ],
+          "path": [
+            [
+              1574.14722,
+              636.98193
+            ],
+            [
+              1746.4991,
+              560.08502
+            ]
+          ],
+          "holdMs": 550,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-08",
+          "frame": "bus-08",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "15a6fe5f6112d6bd1a754ebe66f92ed27a9ccdb8f93c285f410f9177abc7fbd8",
+          "bounds": [
+            166,
+            162,
+            478,
+            528
+          ],
+          "pivot": [
+            320.5,
+            526.0
+          ],
+          "wheels": [
+            [
+              223,
+              526
+            ],
+            [
+              418,
+              526
+            ]
+          ],
+          "path": [
+            [
+              1746.4991,
+              560.08502
+            ],
+            [
+              1700.5386,
+              519.91498
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-09",
+          "frame": "bus-09",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "03859b583838579e50e616c9afa5254b1607f196d29ad74bb3f016d85cc87cac",
+          "bounds": [
+            178,
+            230,
+            436,
+            460
+          ],
+          "pivot": [
+            246.5,
+            432.0
+          ],
+          "wheels": [
+            [
+              202,
+              405
+            ],
+            [
+              291,
+              459
+            ]
+          ],
+          "path": [
+            [
+              1700.5386,
+              519.91498
+            ],
+            [
+              1608.61759,
+              495.81296
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-10",
+          "frame": "bus-10",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "daabd4abcfbe8e8782610ef2216a0a6a8eee6f08dc485b7d95344b0360de08c3",
+          "bounds": [
+            206,
+            228,
+            443,
+            416
+          ],
+          "pivot": [
+            291.0,
+            401.0
+          ],
+          "wheels": [
+            [
+              242,
+              388
+            ],
+            [
+              340,
+              414
+            ]
+          ],
+          "path": [
+            [
+              1608.61759,
+              495.81296
+            ],
+            [
+              1516.69659,
+              477.44952
+            ]
+          ],
+          "holdMs": 500,
+          "label": "¡El minibús conecta la escuela con la comunidad!"
+        },
+        {
+          "id": "bus-11",
+          "frame": "bus-11",
+          "page": "road44-vehicle-0",
+          "pixelSHA256": "3ab9553aa66038916326770a655839f226231c31507f901efc4aaf8d33ff1820",
+          "bounds": [
+            244,
+            268,
+            396,
+            378
+          ],
+          "pivot": [
+            299.0,
+            371.0
+          ],
+          "wheels": [
+            [
+              267,
+              366
+            ],
+            [
+              331,
+              376
+            ]
+          ],
+          "path": [
+            [
+              1516.69659,
+              477.44952
+            ],
+            [
+              1516.69659,
+              477.44952
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡Llegamos a nuestra comunidad!"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "scale": 0.23,
+      "lane": "inbound",
+      "poses": [
+        {
+          "id": "car-00",
+          "frame": "car-00",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "ced6985f50981353e968ff0e6d0d5ed273c4c5334f79fe515d8e769159f0ffd5",
+          "bounds": [
+            207,
+            252,
+            458,
+            426
+          ],
+          "pivot": [
+            297.0,
+            407.0
+          ],
+          "wheels": [
+            [
+              248,
+              390
+            ],
+            [
+              346,
+              424
+            ]
+          ],
+          "path": [
+            [
+              1396.05027,
+              464.82465
+            ],
+            [
+              1625.85278,
+              510.73326
+            ]
+          ],
+          "holdMs": 400,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-01",
+          "frame": "car-01",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "a524551a261ea7bebe8243887434b91854c6ed0b6cc9c8e3f359e59a5c437424",
+          "bounds": [
+            166,
+            199,
+            458,
+            490
+          ],
+          "pivot": [
+            311.0,
+            487.5
+          ],
+          "wheels": [
+            [
+              207,
+              487
+            ],
+            [
+              415,
+              488
+            ]
+          ],
+          "path": [
+            [
+              1625.85278,
+              510.73326
+            ],
+            [
+              1654.5781,
+              549.75558
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-02",
+          "frame": "car-02",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "4b3d73ab8d735f7459ebaf05047ef879d9f6164b88b011034c845e4f5823e8b6",
+          "bounds": [
+            78,
+            170,
+            537,
+            482
+          ],
+          "pivot": [
+            387.5,
+            453.5
+          ],
+          "wheels": [
+            [
+              288,
+              479
+            ],
+            [
+              487,
+              428
+            ]
+          ],
+          "path": [
+            [
+              1654.5781,
+              549.75558
+            ],
+            [
+              1436.26571,
+              620.91392
+            ]
+          ],
+          "holdMs": 650,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-03",
+          "frame": "car-03",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "99cedc8e8da3c7db5e158c62779161e66d272e7da008ea72fd1b75a65887d188",
+          "bounds": [
+            37,
+            142,
+            641,
+            511
+          ],
+          "pivot": [
+            448.0,
+            481.0
+          ],
+          "wheels": [
+            [
+              312,
+              507
+            ],
+            [
+              584,
+              455
+            ]
+          ],
+          "path": [
+            [
+              1436.26571,
+              620.91392
+            ],
+            [
+              1149.01257,
+              664.5271
+            ]
+          ],
+          "holdMs": 650,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-04",
+          "frame": "car-04",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "810fae83135beba10442251aaeeb240c983ff15d35776e862b749b299dd55912",
+          "bounds": [
+            34,
+            188,
+            624,
+            525
+          ],
+          "pivot": [
+            421.0,
+            508.0
+          ],
+          "wheels": [
+            [
+              295,
+              523
+            ],
+            [
+              547,
+              493
+            ]
+          ],
+          "path": [
+            [
+              1149.01257,
+              664.5271
+            ],
+            [
+              873.24955,
+              687.4814
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-05",
+          "frame": "car-05",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "3986a071e64e08c10d5b9dbcd4c4792caaff3b235cf6533f446a294641ab3b8b",
+          "bounds": [
+            15,
+            193,
+            614,
+            513
+          ],
+          "pivot": [
+            325.5,
+            510.5
+          ],
+          "wheels": [
+            [
+              142,
+              510
+            ],
+            [
+              509,
+              511
+            ]
+          ],
+          "path": [
+            [
+              873.24955,
+              687.4814
+            ],
+            [
+              597.48654,
+              687.4814
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-06",
+          "frame": "car-06",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "d1dfe4ca09d738dc2fd3946100e6a6cfdd46b7ee273945905553b4f9d29d7023",
+          "bounds": [
+            54,
+            152,
+            618,
+            503
+          ],
+          "pivot": [
+            266.0,
+            481.5
+          ],
+          "wheels": [
+            [
+              126,
+              462
+            ],
+            [
+              406,
+              501
+            ]
+          ],
+          "path": [
+            [
+              597.48654,
+              687.4814
+            ],
+            [
+              344.70377,
+              641.57279
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-07",
+          "frame": "car-07",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "8a6dc0320f5b629ef39002d2950e3e74c48c3b4b6c80530e597b4bd95b764838",
+          "bounds": [
+            150,
+            160,
+            524,
+            474
+          ],
+          "pivot": [
+            388.5,
+            457.0
+          ],
+          "wheels": [
+            [
+              309,
+              472
+            ],
+            [
+              468,
+              442
+            ]
+          ],
+          "path": [
+            [
+              344.70377,
+              641.57279
+            ],
+            [
+              160.86176,
+              562.38045
+            ]
+          ],
+          "holdMs": 550,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-08",
+          "frame": "car-08",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "366efb4ef70dd2b4c89cf37440356a634b4a2f784ca02b9d5a9223c3cf2810b8",
+          "bounds": [
+            192,
+            198,
+            496,
+            530
+          ],
+          "pivot": [
+            346.0,
+            528.0
+          ],
+          "wheels": [
+            [
+              240,
+              528
+            ],
+            [
+              452,
+              528
+            ]
+          ],
+          "path": [
+            [
+              160.86176,
+              562.38045
+            ],
+            [
+              133.28546,
+              517.61955
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-09",
+          "frame": "car-09",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "7dccc44467cc1a4a5d527580e8a0019131a2bdd5e251df8c0ffd321f4a522e56",
+          "bounds": [
+            190,
+            254,
+            467,
+            475
+          ],
+          "pivot": [
+            293.0,
+            471.0
+          ],
+          "wheels": [
+            [
+              228,
+              469
+            ],
+            [
+              358,
+              473
+            ]
+          ],
+          "path": [
+            [
+              133.28546,
+              517.61955
+            ],
+            [
+              166.60682,
+              493.51753
+            ]
+          ],
+          "holdMs": 450,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-10",
+          "frame": "car-10",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "f93ef8e0cfec40c8e381ab0406f7887b020007bd7de8480e57352de6e85dac84",
+          "bounds": [
+            213,
+            251,
+            477,
+            429
+          ],
+          "pivot": [
+            303.5,
+            423.0
+          ],
+          "wheels": [
+            [
+              249,
+              419
+            ],
+            [
+              358,
+              427
+            ]
+          ],
+          "path": [
+            [
+              166.60682,
+              493.51753
+            ],
+            [
+              189.58707,
+              480.89267
+            ]
+          ],
+          "holdMs": 500,
+          "label": "¡Una familia llega a su destino!"
+        },
+        {
+          "id": "car-11",
+          "frame": "car-11",
+          "page": "road44-vehicle-1",
+          "pixelSHA256": "6e718dbdb8a25fc28be0bc2b22aef90515612af881cb73f1a6a247284673fe05",
+          "bounds": [
+            209,
+            278,
+            430,
+            408
+          ],
+          "pivot": [
+            350.5,
+            400.0
+          ],
+          "wheels": [
+            [
+              301,
+              406
+            ],
+            [
+              400,
+              394
+            ]
+          ],
+          "path": [
+            [
+              189.58707,
+              480.89267
+            ],
+            [
+              189.58707,
+              480.89267
+            ]
+          ],
+          "holdMs": 600,
+          "label": "¡Llegamos a nuestra comunidad!"
+        }
+      ]
+    }
+  ],
+  "pavedAreas": [
+    [
+      [
+        0.0,
+        495.81296
+      ],
+      [
+        0.0,
+        547.46015
+      ],
+      [
+        25.27828,
+        593.36876
+      ],
+      [
+        74.68582,
+        635.83422
+      ],
+      [
+        149.37163,
+        678.29968
+      ],
+      [
+        258.52783,
+        715.02657
+      ],
+      [
+        402.1544,
+        736.83316
+      ],
+      [
+        597.48654,
+        748.31031
+      ],
+      [
+        838.77917,
+        754.04888
+      ],
+      [
+        1080.07181,
+        742.57173
+      ],
+      [
+        1321.36445,
+        716.17428
+      ],
+      [
+        1539.67684,
+        684.03826
+      ],
+      [
+        1700.5386,
+        622.06164
+      ],
+      [
+        1813.14183,
+        573.8576
+      ],
+      [
+        1838.42011,
+        538.27843
+      ],
+      [
+        1798.20467,
+        509.58555
+      ],
+      [
+        1723.51885,
+        494.66525
+      ],
+      [
+        1608.61759,
+        482.04038
+      ],
+      [
+        1470.73609,
+        470.56323
+      ],
+      [
+        1470.73609,
+        486.63124
+      ],
+      [
+        1533.93178,
+        503.84697
+      ],
+      [
+        1562.65709,
+        519.91498
+      ],
+      [
+        1551.16697,
+        541.72157
+      ],
+      [
+        1493.71634,
+        570.41445
+      ],
+      [
+        1390.30521,
+        603.69819
+      ],
+      [
+        1252.4237,
+        631.24336
+      ],
+      [
+        1091.56194,
+        654.19766
+      ],
+      [
+        907.71993,
+        671.41339
+      ],
+      [
+        746.85817,
+        669.11796
+      ],
+      [
+        563.01616,
+        648.45909
+      ],
+      [
+        402.1544,
+        618.61849
+      ],
+      [
+        281.50808,
+        583.03932
+      ],
+      [
+        202.22621,
+        547.46015
+      ],
+      [
+        182.693,
+        519.91498
+      ],
+      [
+        190.73609,
+        501.55154
+      ],
+      [
+        214.86535,
+        485.48353
+      ],
+      [
+        248.18671,
+        476.30181
+      ],
+      [
+        244.73968,
+        463.67694
+      ],
+      [
+        172.35189,
+        463.67694
+      ],
+      [
+        103.41113,
+        478.59724
+      ],
+      [
+        40.21544,
+        487.77896
+      ]
+    ],
+    [
+      [
+        1376.51706,
+        452.19979
+      ],
+      [
+        1477.63016,
+        457.93836
+      ],
+      [
+        1585.63734,
+        484.33581
+      ],
+      [
+        1562.65709,
+        514.17641
+      ],
+      [
+        1459.24596,
+        490.07439
+      ],
+      [
+        1376.51706,
+        482.04038
+      ]
+    ]
+  ],
+  "foregroundOcclusions": [
+    {
+      "id": "left-sign",
+      "polygon": [
+        [
+          142.47756,
+          569.26674
+        ],
+        [
+          175.79892,
+          600.25505
+        ],
+        [
+          175.79892,
+          604.84591
+        ],
+        [
+          148.22262,
+          636.98193
+        ],
+        [
+          148.22262,
+          718.46971
+        ],
+        [
+          140.17953,
+          718.46971
+        ],
+        [
+          139.03052,
+          636.98193
+        ],
+        [
+          111.45422,
+          605.99362
+        ],
+        [
+          111.45422,
+          600.25505
+        ]
+      ]
+    },
+    {
+      "id": "right-sign",
+      "polygon": [
+        [
+          1713.17774,
+          525.65356
+        ],
+        [
+          1745.35009,
+          555.49416
+        ],
+        [
+          1745.35009,
+          560.08502
+        ],
+        [
+          1717.77379,
+          588.7779
+        ],
+        [
+          1717.77379,
+          663.37938
+        ],
+        [
+          1709.7307,
+          663.37938
+        ],
+        [
+          1709.7307,
+          588.7779
+        ],
+        [
+          1683.30341,
+          561.23273
+        ],
+        [
+          1683.30341,
+          555.49416
+        ]
+      ]
+    }
+  ],
+  "policy": "Traffic starts only after all45 construction drawings. Sequential safe journeys. Two whole models, fixed calibrated scale, no rotation, flipping, body assembly or scale animation. Last pose is held at destination, never removed. Foreground sign occlusion reuses the exact final full-scene canvas pixels, no duplicate image or redrawn sign."
+}

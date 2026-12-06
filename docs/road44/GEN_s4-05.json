@@ -1,0 +1,12 @@
+{
+  "id": "s4-05",
+  "prompt": "Precise LOCAL continuity repair. Image1 edit target. Image2 authoritative final road safety geometry. REMOVE the invented continuous metal guardrail from the ENTIRE NEAR LOWER FOREGROUND road edge and from the LEFT bend. Restore the same bare shoulder/soil/flowers visible in Image2 beneath it. The final design has metal guardrails ONLY on far-right bend/shoulder; preserve/draw those exact supported far-right rails asImage2. Preserve ALL other Image1 pixels visually unchanged: camera/roadbends/buildings/greenhouse/vegetation/people positions/clothes/helmets/whole linepaintcart and current partial white markings. Do not complete markings prematurely; only remove wrong foreground/left guardrail. No vehicles/newpeople/structures/panels. ONE complete opaque1672x941 painting.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-05.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-6e66c3fe-3339-4397-bcf9-6897e21ef00d.png",
+  "rejectedSHA256": "4e62af3bbdc4b2c7cfa4c7a54b0a2fd7b96d204fc5b7dda856c8b0ded1e7ccf6",
+  "reason": "Unapproved foreground guardrails would disappear in final road"
+}

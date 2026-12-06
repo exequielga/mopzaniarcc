@@ -2,29 +2,40 @@ import {chromium} from '@playwright/test';
 import {mkdir,writeFile,copyFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {captureBrowserAudio} from './browser-audio-capture.mjs';
+import {captureBrowserVideo} from './browser-video-capture.mjs';
 
 const arg=(name,fallback)=>process.argv.find(a=>a.startsWith(`--${name}=`))?.split('=').slice(1).join('=')??fallback;
 const mission=arg('mission','MISSION_AIRPORT'),base=arg('base','http://127.0.0.1:5173/');
 const dir=arg('out','test-results/airport43'),record=process.argv.includes('--record');
 await mkdir(dir,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
-const context=await browser.newContext({viewport:{width:1920,height:1080},...(record?{recordVideo:{dir:`${dir}/raw`,size:{width:1280,height:720}}}:{})});
+const timestampCapture=record&&mission==='MISSION_WATER';
+const context=await browser.newContext({viewport:{width:1920,height:1080},...(record&&!timestampCapture?{recordVideo:{dir:`${dir}/raw`,size:{width:1280,height:720}}}:{})});
 await captureBrowserAudio(context);await context.addInitScript(()=>localStorage.setItem('mopzania.tutorial.v2','seen'));
-const startedAt=Date.now(),page=await context.newPage(),video=page.video(),errors=[],requests=[],actions=[],fps=[],flightSamples=[],stages=new Set();
+const startedAt=Date.now(),page=await context.newPage(),video=page.video(),errors=[],requests=[],actions=[],fps=[],flightSamples=[],trafficSamples=[],ceremonySamples=[],performanceSamples=[],controlResponses=[],timings={},stages=new Set();
+const recorder=timestampCapture?await captureBrowserVideo(context,page,`${dir}/partida-completa-video.webm`):undefined;let videoReport;
 page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
 page.on('response',r=>{requests.push({path:new URL(r.url()).pathname,status:r.status()});if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
 await page.route('**/*',r=>{assert.equal(new URL(r.request().url()).hostname,'127.0.0.1');return r.continue();});
 const read=()=>page.evaluate(()=>window.__MOPZANIA_QA__());
-const shot=name=>page.screenshot({path:`${dir}/${name}.png`});
+const shot=(name,clip)=>page.screenshot({path:`${dir}/${name}.png`,...(clip?{clip}:{})});
+const heap=()=>page.evaluate(()=>performance.memory?{usedJSHeapSize:performance.memory.usedJSHeapSize,totalJSHeapSize:performance.memory.totalJSHeapSize,jsHeapSizeLimit:performance.memory.jsHeapSizeLimit}:null);
 let final,audio;
 try{
- await page.goto(base+'?qa=1&audit=1&seed=42');await page.locator('#play').waitFor();await shot('menu');
+ const navigationAt=Date.now();await page.goto(base+'?qa=1&audit=1&seed=42');await page.locator('#play').waitFor();timings.menuReadyMs=Date.now()-navigationAt;timings.menuJSHeap=await heap();await page.waitForTimeout(450);await shot('menu');
  await page.evaluate(()=>window.__BRIDGE_CAPTURE__.arm());await page.locator('#sound').click();
- await page.locator('#choose-work').click();await shot('seleccion');await page.locator('#choose-'+mission).click();
- await page.waitForFunction(()=>window.__MOPZANIA_QA__?.().missionState==='PLAYING');await shot('partida');
- const began=Date.now();let paused=false,buildPaused=false,flightPaused=false;
+ await page.locator('#choose-work').click();await page.locator('#choose-'+mission).waitFor();await page.waitForFunction(()=>{const images=[...document.querySelectorAll('.works-art img')];return images.length===4&&images.every(image=>image.complete&&image.naturalWidth>0&&!image.hidden);});await shot('seleccion');const chosenAt=Date.now();await page.locator('#choose-'+mission).click();
+ await page.waitForFunction(()=>typeof window.__MOPZANIA_QA__==='function');timings.sceneReadyAfterChooseMs=Date.now()-chosenAt;
+ const introduction=await read();if(['MISSION_INTRO','COUNTDOWN'].includes(introduction.missionState))await shot('introduccion');
+ await page.waitForFunction(()=>window.__MOPZANIA_QA__?.().world.cinema?.ready===true);timings.cinemaReadyAfterChooseMs=Date.now()-chosenAt;timings.preparationAfterSceneMs=timings.cinemaReadyAfterChooseMs-timings.sceneReadyAfterChooseMs;timings.sourcePreparationMs=(await read()).world.cinema.preparationMs;
+ await page.waitForFunction(()=>window.__MOPZANIA_QA__?.().missionState==='PLAYING');timings.playingAfterChooseMs=Date.now()-chosenAt;timings.beforeRoundJSHeap=await heap();await shot('partida');
+ if(mission==='MISSION_WATER')for(let i=0;i<6;i++){const s=await read(),key=i%2?'ArrowLeft':'ArrowRight',at=Date.now();await page.keyboard.down(key);await page.waitForFunction(x=>Math.abs(window.__MOPZANIA_QA__().x-x)>2,s.x);await page.keyboard.up(key);controlResponses.push(Date.now()-at);await page.waitForTimeout(40);}
+ const began=Date.now();let paused=false,buildPaused=false,flightPaused=false,trafficPaused=false,ceremonyPaused=false;
  while(Date.now()-began<150000){
   const s=await read();final=s;fps.push(s.fps);await page.evaluate(()=>window.__BRIDGE_CAPTURE__.sample());
+  const performancePhase=s.world.ceremony?.active?'celebration':s.missionState==='PLAYING'?'playing':s.missionState==='CONSTRUCTION'?'construction':s.missionState.toLowerCase();performanceSamples.push({at:Date.now()-startedAt,phase:performancePhase,fps:s.fps,textureRGBAEstimate:s.estimatedTextureBytes,objects:s.sceneObjects});
+  if(s.missionState==='PLAYING'&&s.elapsed>=20000&&!timings.duringRoundJSHeap)timings.duringRoundJSHeap=await heap();
+  if(s.world.ceremony?.active&&!timings.duringCeremonyJSHeap)timings.duringCeremonyJSHeap=await heap();
   if(s.missionState==='PLAYING'){
    if(s.elapsed>8000&&!stages.has('playing')){stages.add('playing');await shot('partida');}
    if(s.power&&!stages.has(s.power.id)){stages.add(s.power.id);await shot(s.power.id);}
@@ -35,7 +46,7 @@ try{
    if(target!==undefined){const b=await page.locator('#game canvas').boundingBox();await page.mouse.move(b.x+(target-(s.basket.x-s.x))/1920*b.width,b.y+b.height*.7);}
   }
   const panel=page.locator('.interactive-build:visible');
-  if(await panel.isVisible()){actions.push({title:await panel.getAttribute('aria-label'),button:await panel.locator('button').innerText(),at:Date.now()});await panel.locator('button').click();}
+  if(await panel.isVisible()){if(record){await shot('interaccion-'+(actions.length+1));await page.waitForTimeout(900);}actions.push({title:await panel.getAttribute('aria-label'),button:await panel.locator('button').innerText(),at:Date.now()});await panel.locator('button').click();}
   if(s.missionState==='CONSTRUCTION'){
    const c=s.world.cinema;if(c&&!stages.has(c.visualStage)){stages.add(c.visualStage);await shot('construccion-'+c.visualStage);}
    if(c?.frameIndex>8&&!buildPaused){buildPaused=true;await page.keyboard.press('p');const a=await read();await page.waitForTimeout(1300);const b=await read();assert.deepEqual(b.worldState,a.worldState);assert.deepEqual(b.world.cinema,a.world.cinema);await page.keyboard.press('p');}
@@ -44,6 +55,20 @@ try{
     flightSamples.push({at:Date.now()-startedAt,...plane});
     if(!stages.has('flight-'+plane.phase)){stages.add('flight-'+plane.phase);await shot('vuelo-'+plane.phase);}
     if(plane.phase==='taxi'&&!flightPaused){flightPaused=true;await page.keyboard.press('p');const a=await read();await page.waitForTimeout(1100);const b=await read();assert.deepEqual(b.world.aircraft,a.world.aircraft);assert.deepEqual(b.worldState,a.worldState);await page.keyboard.press('p');}
+   }
+   const traffic=s.world.traffic;
+   if(traffic?.active){
+    trafficSamples.push({at:Date.now()-startedAt,...traffic});
+    for(const vehicle of traffic.vehicles){const key='traffic-'+vehicle.id+'-'+vehicle.poseIndex;if([0,2,5,8,11].includes(vehicle.poseIndex)&&!stages.has(key)){stages.add(key);await shot('circulacion-'+vehicle.id+'-'+vehicle.poseIndex);}}
+    if(traffic.vehicles[0].poseIndex>=4&&!traffic.vehicles[0].complete&&!trafficPaused){trafficPaused=true;await page.keyboard.press('p');const a=await read();await page.waitForTimeout(1200);const b=await read();assert.deepEqual(b.world.traffic,a.world.traffic);assert.deepEqual(b.worldState,a.worldState);await page.keyboard.press('p');}
+   }
+   const ceremony=s.world.ceremony;
+   if(ceremony?.active){
+    assert.equal(actions.length,3);assert(c.complete,'The tap waits for every complete construction frame');const hero=ceremony.actors.find(a=>a.role==='hero'),child=ceremony.actors.find(a=>a.role==='child');
+    ceremonySamples.push({at:Date.now()-startedAt,phase:hero.phase,hero:hero.frameIndex,child:child.frameIndex,waterStarted:ceremony.waterStarted,complete:ceremony.complete});
+    if(!stages.has('ceremony-'+hero.phase)){stages.add('ceremony-'+hero.phase);await shot('agua-'+hero.phase);}
+    if([12,13,14].includes(child.frameIndex)&&!stages.has('water-level-'+child.frameIndex)){stages.add('water-level-'+child.frameIndex);await shot('llenado-'+child.frameIndex,{x:1150,y:650,width:500,height:400});}
+    if(child.active&&!child.complete&&!ceremonyPaused){ceremonyPaused=true;await page.keyboard.press('p');const a=await read();await shot('pausa-agua');await page.waitForTimeout(1200);const b=await read();assert.deepEqual(b.world.ceremony,a.world.ceremony);assert.deepEqual(b.worldState,a.worldState);await page.keyboard.press('p');}
    }
   }
   if(s.missionState==='VICTORY'&&!stages.has('victory')){stages.add('victory');await shot('inauguracion');}
@@ -55,10 +80,27 @@ try{
   assert.equal(final.world.readyForVictory,true);assert.equal(final.world.aircraft.complete,true);assert.equal(final.world.aircraft.drawnFrames.length,20);assert.equal(final.world.aircraft.visible,false);
   assert.equal(final.world.aircraft.phase,'departed');assert.equal(final.world.aircraft.rotation,0);assert.equal(final.world.aircraft.scaleX,.83);assert(flightPaused);
   const medal=await page.locator('.result-award').getAttribute('style');assert(medal.includes('airport43/medal.webp'));assert.equal(final.world.resultsPresented,true);
+ }
+ if(mission==='MISSION_ROAD'){
+  assert.equal(final.world.readyForVictory,true);assert.equal(final.world.traffic.complete,true);assert.equal(final.world.traffic.vehicles.length,2);assert(trafficPaused);
+  for(const vehicle of final.world.traffic.vehicles){assert.equal(vehicle.complete,true);assert.equal(vehicle.visible,true);assert.equal(vehicle.drawnFrames.length,12);assert.equal(vehicle.rotation,0);assert.equal(vehicle.flipX,false);}
+  assert.equal(final.world.resultsPresented,true);assert((await page.locator('.result-award').getAttribute('style')).includes('road44/medal.webp'));assert.equal(await page.locator('#victory-heading').innerText(),'¡MISIÓN COMPLETADA!');
+ }
+ if(mission==='MISSION_WATER'){
+  assert.equal(final.world.readyForVictory,true);assert.equal(final.world.ceremony.complete,true);assert.equal(final.world.ceremony.flowStopped,true);assert(final.world.ceremony.drawLog.every((f,i,log)=>f.atMs>=0&&(i===0||f.atMs>=log[i-1].atMs)));assert(!final.audio.sounds.some(sound=>sound.key==='sfx-water'&&sound.playing));assert.deepEqual(final.world.ceremony.actors.map(a=>a.drawnFrames.length),[84,21,12]);assert.equal(new Set(final.world.ceremony.cues.map(c=>c.cue)).size,6);assert(ceremonyPaused);
+  assert.equal(final.world.resultsPresented,true);assert((await page.locator('.result-award').getAttribute('style')).includes('water45/medal.webp'));assert.equal(await page.locator('#victory-heading').innerText(),'¡MISIÓN COMPLETADA!');
+  const frames={hero:new Set(),community:new Set()};for(let i=0;i<8;i++){const s=await read();for(const role of Object.keys(frames))frames[role].add(s.world.ceremony.actors.find(a=>a.role===role).frame);await page.waitForTimeout(140);}assert(frames.hero.size>1);assert(frames.community.size>1);
+ }
+ if(['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'].includes(mission)){
   for(const size of [{width:1366,height:768},{width:1280,height:720},{width:844,height:390}]){await page.setViewportSize(size);await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));await shot('resultados-'+size.width+'x'+size.height);for(const id of ['retry-round','other-work','finish-home']){const box=await page.locator('#'+id).boundingBox();assert(box.y+box.height<=size.height+1,JSON.stringify({size,id,box}));assert(box.x+box.width<=size.width+1,JSON.stringify({size,id,box}));}}
   await page.setViewportSize({width:1920,height:1080});
+  if(record){await page.waitForTimeout(1800);await shot('victoria');}
  }
+ final=await read();timings.resultsJSHeap=await heap();
  audio=await page.evaluate(()=>window.__BRIDGE_CAPTURE__.finish());await writeFile(`${dir}/audio.webm`,Buffer.from(audio.base64,'base64'));delete audio.base64;
- const summary={mission,base,method:'Actual 60-second round and real mouse/button inputs, including all three interactive construction actions. Read-only QA; no score, time or state injection.',startedAt,durationMs:Date.now()-startedAt,actions,final,flightSamples,fps:{samples:fps.length,mean:fps.reduce((a,b)=>a+b,0)/fps.length},audio,requests,errors};
+ const orderedFPS=[...fps].sort((a,b)=>a-b);
+ const phasePerformance=Object.fromEntries([...new Set(performanceSamples.map(s=>s.phase))].map(phase=>{const samples=performanceSamples.filter(s=>s.phase===phase),values=samples.map(s=>s.fps).sort((a,b)=>a-b);return[phase,{samples:values.length,meanFPS:values.reduce((a,b)=>a+b,0)/values.length,medianFPS:values[Math.floor(values.length*.5)],p10FPS:values[Math.floor(values.length*.1)],maxTextureRGBAEstimate:Math.max(...samples.map(s=>s.textureRGBAEstimate))}];}));
+ const finishedAt=Date.now();videoReport=await recorder?.stop();
+ const summary={mission,base,method:'Actual 60-second round and real mouse/keyboard/button inputs, including all three interactive construction actions. Read-only QA; no score, time or state injection.',startedAt,durationMs:finishedAt-startedAt,video:videoReport,timings,controlResponsesMs:controlResponses,controlResponseMethod:'Browser keydown to observed movement >2 logical pixels; includes automation/IPC/polling overhead, not hardware input latency.',actions,final,flightSamples,trafficSamples,ceremonySamples,phasePerformance,performanceSamples,fps:{samples:fps.length,mean:fps.reduce((a,b)=>a+b,0)/fps.length,median:orderedFPS[Math.floor(orderedFPS.length*.5)],p10:orderedFPS[Math.floor(orderedFPS.length*.1)],minimum:orderedFPS[0]},audio,requests,errors};
  await writeFile(`${dir}/validation.json`,JSON.stringify(summary,null,2));console.log(JSON.stringify({mission,score:final.score,frames:final.world.cinema.displayedFrames.length,actions:actions.map(a=>a.button),errors}));
-}finally{await context.close();if(video)await copyFile(await video.path(),`${dir}/partida-completa-video.webm`);await browser.close();}
+}finally{if(recorder&&!videoReport)await recorder.stop().catch(()=>{});await context.close();if(video)await copyFile(await video.path(),`${dir}/partida-completa-video.webm`);await browser.close();}

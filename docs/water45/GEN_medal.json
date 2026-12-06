@@ -1,0 +1,32 @@
+{
+  "id": "medal",
+  "source": "art-source/water45/medal.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "bytes": 1972701,
+  "sha256": "ce69b7e08cac44a0976f3c239270fe42f41f4bb6e6aa80ce244569f2ef55cf89",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "transparentPixels": 624671,
+  "visibleBoundsAtAlpha128": [
+    67,
+    8,
+    1180,
+    1230
+  ],
+  "prompt": "Use case: compositing, precise-object-edit. Production game asset: new Guardián del Agua medal from the SAME COLLECTION as references 1 and 2 (gold segmented round frame, azure inner rim, four-point gold star at top and bottom, same apparent proportions, highlights, depth and polished vibrant 2D painted cartoon rendering). Reference1 road medal: use its complete gold/blue frame as strict collection design authority; reference2 airport medal reinforces it; reference3 rural-water master supplies content/style. Create ONE centered complete insignia on genuine fully transparent RGBA, generous clear margin, square composition at highest useful native detail, no drop shadow outside the badge. Replace ONLY the inner landscape/content concept with a coherent simplified miniature of the reference3 water community: turquoise elevated cylindrical storage tank on concrete supports, little red-tiled treatment building with blue filters, Chilean Andes and rural houses; a crisp prominent clean cyan water droplet emblem in the upper center makes the water mission instantly recognizable, without hiding tank. Gold frame and blue inlay must feel identical to road/airport series. No text, numbers, letters, emojis, mascot, roads, airplanes or extra stars. No checkerboard painted into pixels, no opaque background. Full professionally illustrated badge, no component sheet.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-ffedd549-e614-483a-814c-a262b4fbcbc2.png",
+  "references": {
+    "art-source/water45/master.png": "97b30ff97483197a30019de0e3061ba59a612878b191b6df1eb810c0edc10c37",
+    "art-source/road44/medal.png": "cc93331693e38136d644ba1abdecab9dfad8406e1a342e0cb0f7470e0440de20",
+    "art-source/airport43/medal.png": "75ab6359054fb3d65c269ecd93724e940266cf032db378fc851e1546aa702dc0"
+  },
+  "review": "Complete gold/blue collection frame, water droplet, rural tank/treatment and Andes. True alpha0 outside badge, no text/emojis. Candidate technically inspected; personal/institutional approval remains pending.",
+  "production": "Authoring only; not integrated or published by this task."
+}

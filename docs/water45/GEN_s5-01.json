@@ -1,0 +1,20 @@
+{
+  "id": "s5-01",
+  "nativeSize": [
+    1670,
+    941
+  ],
+  "bytes": 2940748,
+  "sourceSHA256": "a74a27027db739952f3a6b7edebdf5472b510a97ac4140fb2d872f0eeb30cd1a",
+  "mode": "RGB",
+  "source": "art-source/water45/s5-01.png",
+  "refs": [
+    "art-source/water45/key-4.png",
+    "art-source/water45/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-cfc7042d-091e-4bba-a039-047937a761ea.png",
+  "prompt": "INPUT ROLES: reference1 is the CURRENT FRAME and exact EDIT TARGET. Reference2 is the ENDPOINT ONLY for infrastructure positions and appearance; do not blend or jump straight to it. Preserve every completed structure/landmark and existing painted people from reference1. Only make the small next construction motion described. Produce ONE opaque FULL SCENE, not a sheet, crop, dissolve or independent pieces.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing1of7 betweenpreviousstage andtargetkey5; NOTafade/collage. Completedtank/tower/plant EXACTmaster. Cranehook releasesfromtank toplugs andlifts clear, straps hangingcoherently; entirecraneRIGHTgroundstabilizersfixed. Backfill begins nearwell only, nofinalpipelineresurfacingyet. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Crane hook/slings released clear of already seated tank; complete body/stabilizers retained on soil. A distinct PPE backfill worker begins at near-well segment; rest of trench remains open and final landmarks fixed.",
+  "scope": "Authoring source only. No runtime/public publication, motion interpolation or image assembly. Original generated pixels/resolution preserved; institutional and full playback review separate."
+}

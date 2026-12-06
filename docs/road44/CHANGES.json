@@ -1,0 +1,983 @@
+{
+  "base": "eb520ae",
+  "method": "Current worktree paths and statuses relative to unchanged HEAD, including untracked files. No files staged or committed.",
+  "counts": {
+    "new": 193,
+    "modified": 42,
+    "deleted": 8
+  },
+  "files": [
+    {
+      "status": "M",
+      "path": "docs/ASSETS.md"
+    },
+    {
+      "status": "M",
+      "path": "docs/MANTENIMIENTO.md"
+    },
+    {
+      "status": "M",
+      "path": "docs/animation/ASSET_MANIFEST.json"
+    },
+    {
+      "status": "M",
+      "path": "docs/assets/ASSET_MANIFEST.json"
+    },
+    {
+      "status": "M",
+      "path": "docs/audit/deletion-plan.json"
+    },
+    {
+      "status": "M",
+      "path": "docs/audit/preservation.json"
+    },
+    {
+      "status": "M",
+      "path": "docs/missions/MISSION_DESIGN.md"
+    },
+    {
+      "status": "M",
+      "path": "docs/missions/ROAD.md"
+    },
+    {
+      "status": "M",
+      "path": "docs/phases/phase4-prompts.json"
+    },
+    {
+      "status": "M",
+      "path": "package-lock.json"
+    },
+    {
+      "status": "M",
+      "path": "package.json"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/audio/music/game-road.wav"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-kit.png"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-kit.webp"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-landscape.png"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-landscape.webp"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-machinery.png"
+    },
+    {
+      "status": "D",
+      "path": "public/assets/production/fase4/road-machinery.webp"
+    },
+    {
+      "status": "M",
+      "path": "public/data/asset-manifest.json"
+    },
+    {
+      "status": "M",
+      "path": "public/data/phase4-art.json"
+    },
+    {
+      "status": "M",
+      "path": "scripts/build-manifest.mjs"
+    },
+    {
+      "status": "M",
+      "path": "scripts/check-airport43.mjs"
+    },
+    {
+      "status": "M",
+      "path": "scripts/compose-phase4-audio.py"
+    },
+    {
+      "status": "M",
+      "path": "scripts/measure-airport43.py"
+    },
+    {
+      "status": "M",
+      "path": "scripts/prepare-phase4-art.py"
+    },
+    {
+      "status": "M",
+      "path": "scripts/review-airport-video.mjs"
+    },
+    {
+      "status": "M",
+      "path": "src/airport43/AircraftFlight.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/airport43/FlightModel.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/art.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/bridge42b/CinemaBridgeWorld.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/bridge42b/CinemaClock.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/bridge42b/WholeSceneCinema.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/components/MissionPresentation.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/missions/MissionSystem.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/phase4-art.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/progression/RecognitionSystem.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/scenes/Boot.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/scenes/GameScene.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/scenes/MissionLoader.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/scenes/MissionSelection.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/systems/AudioSystem.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/world/MissionWorldFactory.ts"
+    },
+    {
+      "status": "D",
+      "path": "src/world/RoadMachinery.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/world/RoadWorld.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/world/RuralWorld.ts"
+    },
+    {
+      "status": "M",
+      "path": "src/world/mission-layouts.ts"
+    },
+    {
+      "status": "M",
+      "path": "tests/airport43.spec.ts"
+    },
+    {
+      "status": "M",
+      "path": "tests/phase2.spec.ts"
+    },
+    {
+      "status": "M",
+      "path": "tests/phase4-regression.spec.ts"
+    },
+    {
+      "status": "M",
+      "path": "tests/phase4.spec.ts"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/README.md"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/bus-0.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/bus-1.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/bus-2.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/bus-reference.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/car-0.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/car-1.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/car-2.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/car-reference.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-0.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-1.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-2.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-3.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-4.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-5.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-6.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/key-7.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/master.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/medal.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-03.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-04.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-05.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-06.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s1-07.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-03.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-04.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-05.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-06.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s2-07.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-03.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-04.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-05.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-06.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-07.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-08.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s3-09.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-03.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-04.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-05.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-06.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s4-07.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s5-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s5-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s6-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s6-02.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s6-03.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s7-01.png"
+    },
+    {
+      "status": "??",
+      "path": "art-source/road44/s7-02.png"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/AUTHORING_CLEANUP.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/BRIEF.md"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/CHANGES.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/DIRECTION.md"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/FRAME_SOURCES.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_bus-0.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_bus-1.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_bus-2.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_car-0.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_car-1.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_car-2.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-0.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-1.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-2.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-3.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-4.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-5.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-6.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_key-7.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_master.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_medal.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-03.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-04.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-05.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-06.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s1-07.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-03.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-04.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-05.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-06.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s2-07.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-03.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-04.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-05.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-06.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-07.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-08.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s3-09.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-03.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-04.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-05.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-06.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s4-07.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s5-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s5-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s6-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s6-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s6-03.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s7-01.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/GEN_s7-02.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/PRODUCTION_PLAN.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/REFERENCES.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/RESOURCE_SUMMARY.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/RETIRED.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/RETIRO_PLAN.md"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/TRAFFIC_CALIBRATION.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/TRAFFIC_SOURCES.json"
+    },
+    {
+      "status": "??",
+      "path": "docs/road44/VALIDACION.md"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/manifest.json"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/master.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/medal.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-01773f6e80e73ce8.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-03e2e64a0503884b.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-050bde92166c74de.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-0798ba7e6648b6cd.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-18c6a1ed61c44357.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-1cabf38e35708c64.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-1fb5fb57b09dcd8f.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-1ff843099ca8d302.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-21aff9132d56256b.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-266fb891643e41b5.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-287a3500c249df1f.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-2b4f7015db81b39b.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-2d21c7dcffde1461.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-2eb0f5f399037ce1.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-2fd0d57d5ce3a1fc.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-33baa7e5bda994db.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-4da4ecfe674570c7.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-58426d69eb5c01a6.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-5a4ec2d3f609d3b1.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-5d5e4278c74bd70d.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-5efed173061ea0b2.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-6501f450d300f534.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-73b047870bafd67e.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-82bb2c19facf600e.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-944ee759d04d8cfa.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-a6282c0c93a0b6af.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-b0e6336949486734.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-baaad181bbcacfb1.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-c2c8359d7c9cf1dc.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-c35cb22ef280c517.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-c3a508312109d819.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-cc53d653c560f5f0.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-d7f7b9b584524980.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-d85cee05f1626fd2.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-d9730a97fac0171a.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-defa9bf10d5b8bda.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-df06f220abea0849.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-dfcbdea28db2027e.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-e653b1fc2a07776c.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-e724080b3f441702.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-f1691c04f4f34d78.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-fa3102c457f1ca16.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-fdd8a100e5db3374.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/scene-fe7285a1d21fdc2a.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/terrain.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/traffic.json"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/vehicle-0.json"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/vehicle-0.webp"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/vehicle-1.json"
+    },
+    {
+      "status": "??",
+      "path": "public/assets/road44/vehicle-1.webp"
+    },
+    {
+      "status": "??",
+      "path": "scripts/check-road44.mjs"
+    },
+    {
+      "status": "??",
+      "path": "scripts/measure_workspace.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/plan-road44.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/prepare-road44-references.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/prepare-road44-traffic.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/prepare-road44.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/retire-road44-legacy.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/review-road44-art.py"
+    },
+    {
+      "status": "??",
+      "path": "scripts/review-road44-video.mjs"
+    },
+    {
+      "status": "??",
+      "path": "scripts/survey-road44.py"
+    },
+    {
+      "status": "??",
+      "path": "src/animation/VehicleGeometry.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/animation/WholePoseActor.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/road44/IllustratedRoadWorld.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/road44/RoadTraffic.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/road44/TrafficModel.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/road44/assets.ts"
+    },
+    {
+      "status": "??",
+      "path": "src/road44/presentation.ts"
+    },
+    {
+      "status": "??",
+      "path": "tests/unit/road44.test.ts"
+    }
+  ]
+}

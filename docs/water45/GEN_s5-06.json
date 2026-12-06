@@ -1,0 +1,22 @@
+{
+  "id": "s5-06",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "bytes": 2868484,
+  "sourceSHA256": "55ecfa1ab95e7f1fbd24eaa10a7373435b354522784b67d0e4c9bf211537824c",
+  "mode": "RGB",
+  "source": "art-source/water45/s5-06.png",
+  "refs": [
+    "art-source/water45/s5-05.png",
+    "art-source/water45/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-da2c1e37-3dab-4570-9e16-df4fcd8ffe70.png",
+  "prompt": "Reference1 CURRENT s5-05 scene is the exact EDIT TARGET; reference2 KEY5 is the immediate future endpoint. Fix trajectory continuity: do NOT move the roller/truck past their endpoint locations and then force a backwards jump. Keep yellow roller near its reference1 left-center position (centeraboutx590), frontdrumRIGHT/operator same; it can finish only a VERY SHORT compaction step of atmost15pixels, not drive to tankcenter. Keep orange tipper paused near its current school-lane position (aboutx1270,y480), no far-upward teleport. The REAL CHANGE in this frame is progressive restoration: most rough backfill now smooth/restored, only narrow low bare midright strip remains; three gray covers at EXACTmasterpositions. Same two PPE rakers make new distinct wholebody raking strokes, one longerforwardreach, toolscontactsoil safely, do not clone. Preserve all buried pipes and completed structures, no reopenedtrench or consumerwater. Ignore generic 'farther up' wording below if it would overshoot endpoint: vehicles now pause while final leveling completes.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing6of7 betweenpreviousstage andtargetkey5; NOTafade/collage. Mostnetworkburied, flushgraycoversatEXACTmasterpositions, grassrestoredbehindwork. WholerollerprogressesRIGHTslightlyfromleftplant, truckfartherupaccesslane; workersrakeinnewcoherentpose. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Most surface restored and exact gray covers visible. Tipper and roller pause near endpoint positions rather than overshooting them; same two PPE workers make distinct long raking strokes on final low strip. Completed pipe network remains buried; final facility and actor identities preserved.",
+  "scope": "Original complete authoring source preserved without resize or pixel edits, no layers/interpolation. No runtime/public/PLAN/review mutations; full playback and institutional review separate.",
+  "replacedRejectedSHA256": "1d9060067fcbed20b094dfc18dacccb83587e0675dd8d8a7d49e01f5acf95ecd",
+  "rejectionReason": "Earlier variant moved truck and roller past endpoint key5 locations, forcing a backward trajectory jump; replaced by short compaction/pause while restoration progresses."
+}

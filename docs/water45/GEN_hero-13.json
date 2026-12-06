@@ -1,0 +1,25 @@
+{
+  "id": "hero-13",
+  "source": "art-source/water45/hero-13.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-66cf5c9b-a666-440a-9fc9-454bf50a115a.png",
+  "refs": [
+    "art-source/water45/hero-02.png",
+    "art-source/water45/medal.png"
+  ],
+  "prompt": "Use case identity-preserve. Production SIX COMPLETE WHOLE mascot+tap sequentialdrawings,1536x1024RGBA3columns x2rows512cells, genuine transparentalpha/gutters, no labels/scene/grid. EXACT correctedofficial ant: TINY TWO SOLIDBLACKDOTeyes (NOwhite sclera/eyebrows),simpleCnose,orangeface/headsize/bodyproportions; TWO LONGTHIN ASYMMETRICANGULARantennae(leftanglesoutleft,righttallerbendsleft), whitehelmetFRONTALCENTEREDLEVEL withhorizontalfrontbrim andblue/redfrontbadge, never sideways. Orangevest/silverstrips/thinorangelegs/feet, no basket. SameWHOLE CLOSED/DRY bluepipe tap/redhandle/paleconcretepedestal/catchbasin atRIGHT, fixedphysicalsize/location, baseline453. Fullantenna-to-feet silhouettes, noscale/rotationpulses/limbassembly/flips/pelvicmovement. Image2medal is exactrecognitiondesign: roundgold-blueinsignia, waterdrop/elevatedbluetank/Andes within, smalltop/bottomgoldstar, noletters. Draw it consistently as ONEcompletehandheldobject about90pxdiameter (~halfheadwidth), no inventedgenericcup/starcoin. Handsgripoutsideedgesnaturally, never coverface. Six contiguous18FPS LIFT AND PRESENT MEDAL poses. StartwithbothhandsgrippingSAME90pxcompletegoldwatermedal atlowerchest. f0holdsteady, f1elbowsliftgently, f2medalrisestoupperchest, f3armscomfortablyextendtowardviewer butmedalSIZEUNCHANGED, f4proudsmilefrontfullyreadablemedalcenteredbelowface, f5settledheroicpresentationpose. DiscdoesNOTcovermouth/helmet/face, handsremainoutsideedges, limbscomplete. Wholebodyandmedalredrawnaturalanticipation, notrigidtexturetranslation. Fixedbody/headsize, TWOasymmetricantennae/FRONTALlevelhelmet, stablefeet/baseline, sameclosedtapright. No water,confetti,otherprops,genericmedal orfloatingpieces.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Specific water medal, frontal helmet, black-dot eyes and two asymmetric antennae. Drawn presentation, no rotating/scaling medal parts; runtime review pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "bab1ea2e5ce8cbf741708ace610e39662eb4ec86aa73f1527429e06de6c10bde"
+}

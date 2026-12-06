@@ -1,0 +1,29 @@
+{
+  "id": "hero-07",
+  "source": "art-source/water45/hero-07.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-ebf8455d-4655-4a77-8cfc-9c55ac9851be.png",
+  "refs": [
+    "art-source/water45/hero-06.png",
+    "art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve, CORRECTIVE FULL-DRAWING EDIT. Firstimage is six-frame targethero-07. Image2shows preceding crouch/takeoff, image3OFFICIALcorrectfrontidentity. Fix allSIXtargetdrawings to be ONE CONTINUOUS AIRBORNE ASCENT→APEX→DESCENT sequence, withNO STANDING or floorcontact in ANY ofthe6cells. Previoussheet endswithfeetalreadyairbornearoundy425. Target f0feetbottom425 (continuetakeoff), f1feetbottom418,rising,f2feetbottom408,rising,f3feetbottom402,APEX,f4feetbottom412,descending,f5feetbottom425,descending. Kneesfoldnaturally tofit; fullbody actuallyredrawn withshoulder/elbow/knee/torso/antennaemotion, no rigidtranslationor scaling. DoNOTinclude anidle/standingpose atstart: that causes anunwantedlanding/resetmidjump. Keep SAMEappareadhead/bodysize andfaucetbaseline453. Fullantennatips/head/helmet/legs/feet muststayinsideeach512cell withtransparentmargin: modestjump, naturallegfolds, no croppedtips. Keep EXACT officialfrontface withTINY SOLIDBLACKDOTeyes (no white sclera/eyebrows),Cnose,orangeface, TWOlongthinASYMMETRICangularantennae (tallrightbendingleft,shortleftangular), WHITEHELMETFRONTALCENTEREDLEVEL/horizontalbrim/frontblue-redbadge, never tilted/sideways. Sameorangevestsilverstrips/thinlimbs/orangefeet, no basket. SAMEcompleteclosed/drybluepipetap/redhandle/paleconcretebase/basin atRIGHT mustbe PIXELSTABLE inallcells, fixedsameposition/scale andgroundbaseline453. No water/medal/newprops/background/grid/text. Strict3columnsx2rows1536x1024RGBA, genuine transparentalpha. Redrawcompletemascot+tapentities, no isolatedlimbs/mechanicalparts. This is a continuity correction of anexistinganimation, NOT alternatives/portraitvariants, no scalingpulses/hipthrusts. Blacksoles/feetclearlyoffthefloorentiresequence; f5willcontinueintoexistinglandingnextsheet.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "All6drawings airborne, official frontal helmet and black-dot eyes retained. Re-register and verify complete normal/slow playback before integration.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "previousGenerationPrompt": "Use case identity-preserve. Continue the EXACT CORRECTED FRONT-FACING mascot and WHOLE tap of reference. SIX complete sequentialfullbodydrawings,3columns x2rows,1536x1024RGBA,512cells, true transparentalpha, cleargutters/no labels. Helmet FRONT-FACING CENTERED LEVEL withhorizontalfrontbrim andblue/redfrontbadge, sameorangeface/blackeyes/Cnose/smile, TWOangularantennae fullyvisible. Head and helmet never turnsidelong; gaze toward tap with eyesonly. Samevestbodyproportions/scale/feet, wholebluepipe tap/redhandle/paleconcretepedestal/catchbasin fixed atRIGHT percell, baseline~453. Redraw entirebodyandprop withnatural motion, noparts/flips/scalepulses/pelvicgestures. Six contiguous18FPS ASCENT/APEX drawings of a SMALL fullbodyjoyjump, continuing lastframe of crouch/takeoff reference. f0bothfeetjustclearfloor15px, f1kneesgatherbodyrises20px, f2rises25px handsup, f3apexabout30px abovefloor joyfulopenmouth, f4briefapexarmsraisedkneesbent, f5startsdescending fewpixels armsbalancenaturally. Knees/elbows/torso/antennaereallyredrawn, not six rigid translations. Same apparent body/headsize; doNOTshrink tofit. Leave generous topmargin: antentipsnevercross tileboundaries (bendnaturallyslightlyifneeded likeofficial). Standingfloorbaseline453 stays reference; allbodyonlysmalljumpaboveit. SAMEtap remainsCLOSED anddry fixedatRIGHT, neverjumpwithmascot. No water,medal,basket,newprops, scale/rotation/mirroring changes. Keep frontalcorrecthelmet levelrelativehead inallframes; no sidewaysvisor. Entirefullentityineachcell.",
+  "replacedRejectedSHA256": "a303c6355d3870945455332fcddd1067811ae9dec8a2c43f097e28e0613901f2",
+  "editTargetProvenance": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-b1d9b5cf-3e98-4222-bc64-2fa2ad5ca56b.png",
+  "rejectionReason": "Slow review exposed an idle standing drawing between takeoff and apex. All6airborne drawings corrected in ImageGen, preserving84selected unique poses and original holds; no scale/translation substitute.",
+  "sourceSHA256": "b8b308edcb6a7013a69497703e5d4865ffe63f69632dfe91ee4632ee26a2eb02"
+}

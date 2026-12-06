@@ -1,5 +1,18 @@
 # Inventario actual
 
+## Agua Potable Rural 4.5
+
+Comparte las122 poses jugables de Hormigón,13 objetos, HUD, reglas, controles, trabajadores y audio con las otras obras ilustradas. `assets/water45/manifest.json` contiene60 escenas completas, ocho etapas y11.040ms nominales de construcción. El terreno sin infraestructura es el fondo inicial; el maestro terminado sirve como miniatura y último fotograma, sin copia adicional. `ceremony.json` contiene84 dibujos completos de Hormigón,21 del niño llenando y cerrando su vaso y12 de una pareja celebrando. Los117 dibujos y las tres acciones deben completarse antes de resultados y medalla Guardián del Agua.
+
+Fuentes nativas de escena1670–1672×941–942 y presentación1920×1080 declarada. Atlas RGBA nativos intactos, con un registro fijo por hoja para el grifo; sin piezas corporales, deformaciones ni pulsaciones de escala. `art-source/water45/README.md` explica regeneración, derechos y procedencia. Prompts, SHA, fuentes, calibración y revisión en `docs/water45/`. Ocho archivos exclusivos sustituidos se retiraron tras una victoria real; motivos y huellas en `RETIRED.json`. Los originales, recursos compartidos y herramientas de diagnóstico se conservan. El informe de validación distingue pruebas técnicas y aprobación personal pendiente.
+
+## Carretera 4.4
+
+Comparte122 poses de Hormigón,13 objetos, trabajadores, controles, HUD y música profesional con las misiones ilustradas. `public/assets/road44/manifest.json` registra45 escenas completas/9600 ms; `traffic.json`,12 poses enteras de minibús y12de vehículo familiar, contactos, recorridos y oclusión. No hay ruedas independientes ni montaje del camino por piezas. El maestro terminado se usa como miniatura; el juego comienza con el terreno sin construir. El último fotograma vacío sirve de fondo al tránsito. Las fuentes, prompts, regiones originales, SHA256 y calibración están en `art-source/road44/` y `docs/road44/`. Publicadores verifican WebP sin pérdida; las fuentes nativas≈1672×941 y la presentación fija1920×1080 se distinguen expresamente.
+
+Las señales en primer plano reutilizan los píxeles del mismo canvas final mediante máscaras, sin duplicar imágenes. Los dos atlas conservan píxeles RGBA originales sin reducir, girar ni ensamblar poses. Se retiraron seis medios exclusivos anteriores, una pista sustituida y RoadMachinery después de una victoria real del reemplazo; hashes y motivos en `docs/road44/RETIRED.json`. Agua y los recursos compartidos siguen operativos. La aprobación personal e institucional permanece pendiente.
+
+
 ## Aeropuerto4.3
 
 Comparte con el puente el protagonista de122 poses, catálogo de13 objetos, interfaz, trabajadores, música y efectos comunes. `public/assets/airport43/manifest.json` contiene45 escenas completas y opacas; `flight.json`,20 poses completas del avión con rutas y ruedas calibradas. Las fuentes, prompts, hashes y licencias de procedencia están en `art-source/airport43/` y `docs/airport43/`. Los publicadores verifican píxelesRGB/RGBA exactos; las escenas originales de1670–1672×941–942 se adaptan a una referencia1920×1080 sin afirmar detalle nativo adicional. El atlas de vuelo conserva sus píxeles y alpha originales y usa escala/rotación constantes en ejecución.
@@ -18,7 +31,7 @@ El manifiesto completo está en [public/data/asset-manifest.json](../public/data
 
 ## Arte integrado
 
-Carretera, agua y el inspector mantienen270 fotogramas y29 clips. Maquinaria, ambiente, paisajes y reconocimientos están en `assets/production/fase3/` y `fase4/`. El kit antiguo del puente conserva dependencias de inventario, maquinaria y compatibilidad, y no sustituye la cinemática pública. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
+Agua y el inspector mantienen270 fotogramas y29 clips. Maquinaria, ambiente, paisajes y reconocimientos están en `assets/production/fase3/` y `fase4/`. El kit antiguo del puente conserva dependencias de inventario, maquinaria y compatibilidad, y no sustituye la cinemática pública. Ver `docs/assets/ASSET_MANIFEST.json`, `docs/environment/LAYER_MANIFEST.json` y `docs/construction/COMPONENT_LAYOUT.json`.
 
 | Ubicación | Contenido | Uso |
 | --- | --- | --- |

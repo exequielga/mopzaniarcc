@@ -1,0 +1,24 @@
+{
+  "id": "child-00",
+  "source": "art-source/water45/child-00.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-3510e82a-60c5-47ff-8437-326f37b33233.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/master.png"
+  ],
+  "prompt": "Use case illustration-story. Production complete-actor animation sheet for same polished Chilean children's game, matching reference palette/contours/shading. SIX complete full-body sequential drawings, strict3columns x2rows of512x512, total1536x1024, truly transparentRGBA withgenerousgutters and no text/grid/background. ONE NEW DISTINCT Chilean boy ageabout10, shortcurlybrown hair, bright royalblue T-shirt, olivegreen trousers, tan shoes, warm friendly brown face; NOT any resident alreadypainted in reference, no helmet needed resident. Eachcell includes SAME WHOLE boy AND a full freestandingbluepipe tap fixed to paleconcretepedestal withsmallbasin, steelspout pointingRIGHT andredcrosshandle. TapatLEFT centerx135, topy200, spouttip(x205,y260), pedestalbottomy455; boyfeetcenterx350,y455; body/headsame size/identityeveryframe, complete head-to-shoes. Only one boy andone tap percell, no disembodiedhands. Boy holds SAME empty clear cylindricaldrinkingglass nearwaist in f0, beginsbringingitunderSTEELspout in f1-f3, steadyglassdirectlyunder outletf4, reachesredhandlewithfreehandf5; NOwater yet, glassempty. His arms/head/body redraw naturally through movement, face looksattap/glass, no scale/rotation shortcuts. Tap/model/gutter/footline unchanged. The tap-spout and vessel have clear physical spatialrelationship. No magicglow, isolatedwaterstripes, thirdarm, faucetoriginmistake, decorativeportraitvariants. These are first6 contiguousdrawings ofone waterfillingaction to be played at12FPS; futureframes will openflow/increaselevel/close.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Whole bodies and same whole tap; use measured fixed-tap anchor per pose to compensate framing, no limb transforms. Runtime review pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a"
+}

@@ -10337,5 +10337,117 @@
     "reason": "Airport4.3 replaces the exclusive modular art with full scenes/whole aircraft poses and replaces legacy airport music with the existing shared licensed track; loaders, manifests, interpolated routes and authoring audited.",
     "bytes": 365010,
     "sha256": "8313fee895d1bdbaa33c7042943f7dd9f7d9c7d47a8ce35658282acb622dc05c"
+  },
+  {
+    "path": "public/assets/production/fase4/road-kit.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1543881,
+    "sha256": "e829a96bd758a53f60ecb81ad91e3bbb2a59bc8d5dfb2176f599ed05354bd3dc"
+  },
+  {
+    "path": "public/assets/production/fase4/road-kit.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 727924,
+    "sha256": "b8b594fc0425033ccc7ba7bca5171f3f88c55539fa6e4add2f12a494ecb31382"
+  },
+  {
+    "path": "public/assets/production/fase4/road-landscape.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 2454680,
+    "sha256": "7dbb3a863d54ca711be9844b50bd2abb35cde5727a9cbbe31e5d3406e7cfe6bf"
+  },
+  {
+    "path": "public/assets/production/fase4/road-landscape.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1791236,
+    "sha256": "3c862019ef2de19e90a7d1df54d2b095cf75b3f832cd2e04fdb03370ea93edb7"
+  },
+  {
+    "path": "public/assets/production/fase4/road-machinery.png",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1790440,
+    "sha256": "7a8b369144033264b953edf62d3449569afa5fc796a8a8c463357caf20aff829"
+  },
+  {
+    "path": "public/assets/production/fase4/road-machinery.webp",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 481482,
+    "sha256": "9ac1e635269f99fd2adf02aa3e26eb95303c615cd7e8466b64d109700c1b36a3"
+  },
+  {
+    "path": "public/assets/audio/music/game-road.wav",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 365010,
+    "sha256": "51d093b1b855281b8f359ce14237f9f7b22397664736d41dd09298452ddd2dc7"
+  },
+  {
+    "path": "src/world/RoadMachinery.ts",
+    "group": "road44-replaced",
+    "reason": "Replaced by the reviewed full-scene road, complete vehicle poses and shared licensed music after a real45-scene/24-pose/3-action win. Runtime, interpolated routes, inventories, authoring and indirect references audited; Water and shared actors retained.",
+    "bytes": 1716,
+    "sha256": "4a2fc21db5cf088c613a57bf2a4d5c2362ad5c91fa7a4e995026c8dd56a531bd"
+  },
+  {
+    "path": "public/assets/production/fase4/water-kit.png",
+    "group": "water45-replaced",
+    "bytes": 1472599,
+    "sha256": "b8066ed9c998cb0328505b39cb0cb03d19d508a47482cf41e20e958c78c9a941",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-kit.webp",
+    "group": "water45-replaced",
+    "bytes": 738268,
+    "sha256": "4193f5152cd104f752cd45cf50d7a24f745bff0b57ea9b3ecc18076a09863603",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-landscape.png",
+    "group": "water45-replaced",
+    "bytes": 2432295,
+    "sha256": "217f799aca0d97be2af98fdf4d82a00f89bd5abfb1832485b1ec43b77143f680",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/production/fase4/water-landscape.webp",
+    "group": "water45-replaced",
+    "bytes": 1798996,
+    "sha256": "c963ea241670c0522dccbfb23d52e564017b0380f703c9156d0eaf05260f647b",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "public/assets/audio/music/game-water.wav",
+    "group": "water45-replaced",
+    "bytes": 365010,
+    "sha256": "d617846271f0cd571d393934b012d799707e13cb22bb2a282f60e4eb18de6bc9",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/RuralWorld.ts",
+    "group": "water45-replaced",
+    "bytes": 3826,
+    "sha256": "e4c467be344bdd940f64f570c35fafc9ce91a5cb16550ccd2bb7b7a3ea27b866",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/ModularView.ts",
+    "group": "water45-replaced",
+    "bytes": 1488,
+    "sha256": "231a390059327628188c4307e47a53dd030a00f61352d2ba05e2e8ee323daef3",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
+  },
+  {
+    "path": "src/world/mission-layouts.ts",
+    "group": "water45-replaced",
+    "bytes": 1169,
+    "sha256": "67d612cb3f0ae25f6a9349b7ea679e5b72e7fdfe5dc552efbfe500b4ef09bdf2",
+    "reason": "Water-only legacy replaced after a real60-second/60-scene/117-actor/three-action win. Loaders, manifests, interpolated routes, generators, tests and indirect references audited. Shared and uncertain resources retained."
   }
 ]

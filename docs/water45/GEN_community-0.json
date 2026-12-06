@@ -1,0 +1,168 @@
+{
+  "id": "community-0",
+  "source": "art-source/water45/community-0.png",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "bytes": 2298924,
+  "sha256": "9dad437d705436a8fa573cf8e829c4256fd826060901f86b17b9c1000fd07ad8",
+  "alphaExtrema": [
+    0,
+    254
+  ],
+  "transparentPixels": 872242,
+  "visibleBoundsAtAlpha128": [
+    55,
+    26,
+    1479,
+    992
+  ],
+  "cells": [
+    {
+      "index": 0,
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        55,
+        26,
+        452,
+        480
+      ],
+      "cellRGBASHA256": "dda93a2449283b573b3d1f0d28617f833be02edd6579bdd3e81d8eeb9f2fa52e"
+    },
+    {
+      "index": 1,
+      "sourceRect": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        57,
+        26,
+        453,
+        479
+      ],
+      "cellRGBASHA256": "d7baae0a936632862e456c52861c34ac75e81d02ac9c18af900333086232cb6b"
+    },
+    {
+      "index": 2,
+      "sourceRect": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        57,
+        26,
+        455,
+        479
+      ],
+      "cellRGBASHA256": "78cdc61b441e8a4401bb83743fb9e6a1cd6ab360e561409eeef915b70f5b4bdb"
+    },
+    {
+      "index": 3,
+      "sourceRect": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        56,
+        26,
+        454,
+        480
+      ],
+      "cellRGBASHA256": "19c46437185602644ea294151afad97cbdf56a5f90ca44f62bf93b705b8ff4fe"
+    },
+    {
+      "index": 4,
+      "sourceRect": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        56,
+        26,
+        454,
+        480
+      ],
+      "cellRGBASHA256": "5486bd3f29874416d64a288d65ea799bcaea0d1654c74ed2b47e40e9ed655c25"
+    },
+    {
+      "index": 5,
+      "sourceRect": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        57,
+        27,
+        454,
+        480
+      ],
+      "cellRGBASHA256": "e1fe9ddf6ce6c4f500539b785ef87a0f4ce0afbc822128622dfdcb3a2e78b0fb"
+    }
+  ],
+  "prompt": "BACKGROUND EXTRACTION / precise-object-edit of reference1 sprite sheet. Preserve this exact older farmer and older woman, identical faces/clothes/hat, positions/scales, six-cell3x2 square512 grid, all complete body drawings. TWO REQUIRED TECHNICAL CORRECTIONS ONLY: (1) Make ALL background and gutters REAL alpha=0 transparency. REMOVE the pale white/checker background pixels entirely. The result must be an actual RGBA PNG where transparent background contains NO white/gray painted checkerboard and every corner/gutter is fully transparent. Make character interiors normally opaque, not a semitransparent full-sheet wash. Preserve antialiased contours, but do not generate a visible background of any kind. (2) In bottom-middle cell ONLY, correct the older woman's arms: her RIGHT hand (viewer's LEFT side) stays raised giving the same gentle small greeting as in top-right/bottom-left cells; her LEFT hand stays resting near her waist on viewer's RIGHT. Do NOT alternate which arm waves. Same fingers/natural intact hand. All other five cells unchanged; farmer complete body unchanged in all six cells. No extra characters or detached pieces. Output exact1536x1024 three-by-two sheet on genuinely transparent background. Do not crop silhouettes, add shadow floors, text, cell lines, environment, redraw faces or change outfit.",
+  "initialPrompt": "Use case: illustration-story, style-transfer. Derive a PROFESSIONAL 2D GAME SPRITE SHEET matching the vibrant polished hand-painted cartoon rendering of the rural Chilean water-community reference. Reference master is STYLE/lighting authority only; output must be a NEW isolated sprite sheet, NOT the landscape and NOT any resident copied from it. One genuine RGBA transparent sheet, THREE COLUMNS by TWO ROWS, six equal SQUARE cells, ideally2304x1536 or highest native 3:2 resolution. Clear transparent gutters and at least8percent transparent margin around every complete pose; no cell lines, labels, text, background, environment or floor. Every cell contains the SAME TWO ENTIRE CHARACTERS at identical apparent scale and fixed places: LEFT friendly older Chilean farmer, brown wide-brim hat always worn, gray moustache, mustard long-sleeve button shirt, dark blue trousers, brown boots; RIGHT friendly older woman, gray hair in neat bun always visible, lavender long-sleeve blouse, calf-length blue skirt, dark sensible shoes. These are NEW residents distinct from people painted in master. Both whole bodies from hat/hair to soles must remain fully in cell with generous space between them, no overlap or touching each other. Three-quarter view gently facing viewer/center, upper-left warm sunlight, clear appealing silhouettes, dignified people, consistent faces/proportions/clothes throughout. Draw SIX UNIQUE progressive consecutive celebration poses, read LEFT→RIGHT top row then LEFT→RIGHT bottom row. Sequence is first half of a12-pose seamless small applause/wave loop at12FPS: cell0 anticipation smiling, hands low near chest; cell1 farmer lifts hands for clap while woman starts lifting right hand; cell2 farmer palms approach/meet naturally at chest, woman right forearm raised in greeting; cell3 farmer hands separate, woman gives gentle open-handed wave; cell4 farmer second approaching clap, woman waves slightly opposite direction; cell5 farmer palms meet second clap, woman hand starts returning. Keep feet anchored to SAME baseline at83percent of each cell, body centers fixed LEFT34percent and RIGHT68percent, gentle drawn torso/arm changes not scale pulses, stable head size, natural complete hands (not extra limbs), no jumps yet. All poses are independently DRAWN complete bodies, no separate parts, no artificial rotate/flip/resize poses. Smooth modest amplitudes suitable for senior people. Express warmth and communal joy.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-b4ac27e5-2e7f-42e4-bc4c-e5a7ec45af0e.png",
+  "references": {
+    "art-source/water45/master.png": "97b30ff97483197a30019de0e3061ba59a612878b191b6df1eb810c0edc10c37"
+  },
+  "replacedRejectedSHA256": "69290106454bfbed6cdb60ae3cdcce386019a5829ea2583244e6ad803863be10",
+  "rejectionReason": "First sheet had no alpha0 background (alpha191–251), and bottom-middle woman switched which arm waved. Builtin corrective edit restored actual transparent alpha and one consistent greeting arm; no rejected image copied to repository.",
+  "sequence": {
+    "globalIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "grid": [
+      3,
+      2
+    ],
+    "cellSize": [
+      512,
+      512
+    ],
+    "frameRate": 12,
+    "loopAcrossSheets": true,
+    "groundGuideY": 480,
+    "womanSolesY": [
+      477,
+      477,
+      477,
+      477,
+      477,
+      477
+    ],
+    "farmerSolesY": [
+      480,
+      479,
+      479,
+      480,
+      480,
+      480
+    ],
+    "method": "Six complete independently drawn paired bodies per sheet. Row-major rectangles preserve original RGBA pixels, no limb assembly, rotation, flips or scaling for motion."
+  },
+  "review": "Farmer hat/mustache/mustard shirt/blue trousers and older woman gray bun/lavender blouse/blue skirt remain coherent. One right-arm wave retained, offset clap and greeting phases. Actual transparent gutters, full silhouettes. Root must review compositing and runtime continuity; no institutional approval claimed."
+}

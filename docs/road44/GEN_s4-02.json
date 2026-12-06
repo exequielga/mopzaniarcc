@@ -1,0 +1,13 @@
+{
+  "id": "s4-02",
+  "stage": 4,
+  "label": "Señales y seguridad",
+  "source": "s4-02.png",
+  "holdMs": 200,
+  "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Finishing: entire asphalt fixed and complete. LEFT THIRD of exact roadway has final coherent WHITE center/edge markings; rest black road unpainted. Guardrails/signs installed progressively along existing shoulders with supported posts. SAME two complete PPE workers and same full line-paint cart progress a short natural working step phase2of7; helmets/vests/tools/limbs intact, never in gardens. Road-sign worker installs same supported sign near right shoulder. No heavy parked machines, no changed greenhouse. Keep same safe lane geometry.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-459198c6-e22e-4db7-aa74-ab709a4cc8b0.png"
+}

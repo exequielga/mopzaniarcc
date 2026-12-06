@@ -4,9 +4,6 @@ from PIL import Image
 import numpy as np,json
 root=Path('public/assets/production/fase4');assets=[]
 specs={
- 'road-landscape':(1,1,['band']),'road-kit':(3,3,['subgrade','base','asphalt','markings','rail','sign','house','shelter','verge']),
- 'road-machinery':(3,2,['grader','blade','tire','paver','tracks','hopper']),
- 'water-landscape':(1,1,['band']),'water-kit':(3,3,['pipe','elbow','tee','pump','foundation','leg','tank','platform','valve']),
  'powerups':(4,2,['magnet','slow','double','shield','magnet-field','slow-field','shield-field','shards']),
  'recognitions4':(3,2,['bridge','road','water','airport','combo','journey']),
  'secondary':(4,4,[f'engineer-review-{i}'for i in range(4)]+[f'engineer-point-{i}'for i in range(4)]+[f'worker-walk-{i}'for i in range(4)]+[f'worker-wave-{i}'for i in range(4)]),
@@ -17,16 +14,11 @@ for name,(cols,rows,names)in specs.items():
  im=Image.open(source).convert('RGBA');w,h=im.size;frames=[]
  for i,frame in enumerate(names):
   box=(round(i%cols*w/cols),round(i//cols*h/rows),round((i%cols+1)*w/cols),round((i//cols+1)*h/rows))
-  if name=='road-machinery':box=[(0,0,894,440),(895,0,1395,440),(1396,0,w,440),(0,441,803,h),(804,441,1306,h),(1307,441,w,h)][i]
-  if name=='water-kit':
-   xs=[4,458,855,w];ys=[4,370,814,h];box=(xs[i%3],ys[i//3],xs[i%3+1]-5,ys[i//3+1]-5)
   x0,y0,x1,y1=box;arr=np.asarray(im.crop(box));ys,xs=np.where(arr[:,:,3]>160)
   if not len(xs):raise ValueError(name+'/'+frame)
   x,y=max(x0,x0+int(xs.min())-2),max(y0,y0+int(ys.min())-2)
   right,bottom=min(x1,x0+int(xs.max())+3),min(y1,y0+int(ys.max())+3)
   frames.append(dict(name=frame,x=x,y=y,w=right-x,h=bottom-y))
- if name=='road-machinery':frames.extend([dict(name='sprocket-left',x=833,y=661,w=110,h=110),dict(name='sprocket-right',x=1160,y=650,w=125,h=125)])
- if name=='water-kit':frames.append(dict(name='valve-wheel',x=962,y=874,w=190,h=80))
  if name=='secondary':
   normalized=Image.new('RGBA',(1280,1600),(0,0,0,0));newframes=[]
   for i,frame in enumerate(frames):

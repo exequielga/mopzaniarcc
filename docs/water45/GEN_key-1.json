@@ -1,0 +1,17 @@
+{
+  "id": "key-1",
+  "source": "art-source/water45/key-1.png",
+  "refs": [
+    "art-source/water45/master.png",
+    "art-source/water45/key-3.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-a6c48d57-0e03-4986-ac61-e3de7cb69295.png",
+  "prompt": "Use case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. END stage1 preparation: all new final infrastructure absent. Bare-soil work site cleared only within the future left facility area. Shallow rectangular excavations for exact future treatment and tower footings; restrained survey markers. One entire yellow excavator at x470,y615 working into shallow well/foundation excavation; intact tracks on soil, bucket/arm whole and coherent. One orange whole tipper truck safely parked left of central path at x1030,y570, facingright. Two complete adult workers in yellow helmets/orange reflective vests/blue trousers at x700,y610 andx780,y610 checking a plan outside machinery reach. No well shelter, treatment walls, tank, finished pipes or large crater. Same community and foreground.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "sourceSHA256": "7950498bdfbf5fc64c6969a5054f7f10055c8c51140888cd0e7db5c84e2bfffe"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "bus-0",
+  "prompt": "Precise cleanup of Image1. Keep EXACT four intact yellow minibus bodies, identities, sizes, positions and orientations pixel visually unchanged. Remove ONLY faint rectangular GRID lines/dividers and any debris outside the four complete vehicle silhouettes. Absolutely clean alpha0 empty canvas. Do not add shadows/grid/background or change vehicles.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/bus-0.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-de312da8-f0ef-4382-ae9c-4f75f3ddeb0c.png",
+  "rejectedSHA256": "5235524f9f36b457a40eeea6bd730c63f9298e89174e3cc204533ffc7d663889"
+}

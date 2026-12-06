@@ -1,0 +1,1052 @@
+{
+  "status": "60 selected complete source paintings internally reviewed and integrity-checked; ready for publication and runtime validation",
+  "tool": "integrated ImageGen only; no API/CLI fallback",
+  "rejectedCandidates": [
+    {
+      "record": "constructionRejected_s3-05",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-fe4ae67b-9683-4991-ac55-2ae459b35731.png",
+      "reason": "A pipe branch appeared prematurely and disappeared next pose; redraw preserved installed route.",
+      "sha256": "00df020b94e30ae498c1ae5bfe907103ff27bb14882a7bc2374ff8fe9582c76d"
+    },
+    {
+      "record": "constructionRejected_s4-01",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-e0681941-581a-4dfd-a402-96f539fe03c5.png",
+      "reason": "Premature full tower and incoherent extra hook; replaced by explicit early construction state.",
+      "sha256": "4b3b8c23463943e8c249af60e2f80040e086c4392ad392549d356bf2a2ae2424"
+    },
+    {
+      "record": "constructionRejected_s4-02",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-4715970e-95cb-45ed-833a-14cfa491b5b5.png",
+      "reason": "Tank suspended before its support completed; replaced by empty-hook early construction state.",
+      "sha256": "20687b8ef006949c110d52f053fc4d66505502d9a82186a94dfc255816122a2b"
+    },
+    {
+      "record": "constructionRejectedRoof_s4-02",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-dff51ee2-7578-48d4-b295-bd25ea2c0b05.png",
+      "reason": "Roof progress reversed between poses; redraw retained previous roof tiles.",
+      "sha256": "954ec76bd317449ab65eb24431c2bff0c99b716c0a400c018a11d8225a47b27c"
+    },
+    {
+      "record": "constructionRejected_s4-03",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-f5cf8330-b1ae-489c-896c-14df8ce5572a.png",
+      "reason": "Formwork added to wrong building instead of central water-tower footings.",
+      "sha256": "686c49ebea6310ac035fb326f00762aee7e0abebf569374abe04b8d43391f9ef"
+    },
+    {
+      "record": "constructionRejected_s4-05",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-5034bd33-5d89-4580-a4c2-03030e5cb2c4.png",
+      "reason": "Tower height overshot final fixed platform level; redraw used same-height selected reference.",
+      "sha256": "d98d526febc8250694bd37d9db20057eaf05faca75e9f7a0053988e44b40d0b2"
+    },
+    {
+      "record": "constructionRejectedScale_s4-08",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-fd51ae1d-4616-4798-beb6-4652fbfa6247.png",
+      "reason": "Whole tank drawn too small relative to installed target; source-art registration corrected.",
+      "sha256": "8e123533f271f4dcfce00db816857e322b5eba7b54b057c9d78c434ff2503ac7"
+    },
+    {
+      "record": "constructionRejectedScale_s4-09",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-d5ac12e1-9127-43b9-aaea-b4d16aadbfff.png",
+      "reason": "Whole tank drawn too small relative to installed target; source-art registration corrected.",
+      "sha256": "458268fd271c50b3bc1ad4edf783d14c79fe32c5b78d5fef326b6115769220e8"
+    },
+    {
+      "record": "constructionRejected_s4-12",
+      "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-cd85d010-57ef-41ad-8a4c-460866eaf1c7.png",
+      "reason": "New unsupported ground valve replaced existing horizontal connection; redraw preserved actual pipework.",
+      "sha256": "615686770c2fa9a0367317c75610d2b6ed9c960148a47809d1807cfacebe9b00"
+    }
+  ],
+  "frameCount": 60,
+  "sourceBytes": 175277574,
+  "durationMs": 11040,
+  "stageCounts": [
+    1,
+    8,
+    8,
+    12,
+    14,
+    8,
+    8,
+    1
+  ],
+  "uniqueSourceHashes": 60,
+  "uniqueDecodedRGBHashes": 60,
+  "opaqueScenes": true,
+  "nativeSizes": [
+    [
+      1670,
+      941
+    ],
+    [
+      1670,
+      942
+    ],
+    [
+      1671,
+      941
+    ],
+    [
+      1672,
+      941
+    ]
+  ],
+  "frames": [
+    {
+      "id": "key-0",
+      "stage": 0,
+      "source": "art-source/water45/key-0.png",
+      "sha256": "92aad17adf458c9cffdfe938404e39f8aad9c83df6ed54b8f8cfb0eb4160018b",
+      "pixelsSHA256": "65d636d6be6434ffab6a1e9ce7e9421319d423027992321622efc74d1c47bc34",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2904075,
+      "holdMs": 300,
+      "generationRecord": "docs/water45/GEN_key-0.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "source": "art-source/water45/s1-01.png",
+      "sha256": "d02d3fea8a724070c757b7c8bbabfe3bf16efdd35f4ee099efdfe67b2589e4fc",
+      "pixelsSHA256": "14690b12930da6d8712e03703c123492d6fd38d77a490ba762826ea561c4764b",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2913595,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "source": "art-source/water45/s1-02.png",
+      "sha256": "1a5f7df12cf5c8132c11581dafb1fa9f89b32eb29548aae7a3b58868cb14b03f",
+      "pixelsSHA256": "a15e0fa34508bbed35105020c41ea59794db50c2951e317b406bf155fe962bc6",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2900091,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "source": "art-source/water45/s1-03.png",
+      "sha256": "824fd0e9d5f639efab8d7a316b49bbb8f72481ff852b3bbf4b5c8a4ccd33d24d",
+      "pixelsSHA256": "ea471a0b4246eac0e48ec89e9b7c9418ff01f8a90dc84186c9bc9234c32c52f4",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2903369,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "source": "art-source/water45/s1-04.png",
+      "sha256": "3463919c41d37014b4abcc74d1f3c2c1f353dba0ac118d9702e1c916f7fad3c5",
+      "pixelsSHA256": "2697865d046b4c053ea103f4dea09c8bf9780fe8654a6c3f2278313ed45a3b22",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2912138,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "source": "art-source/water45/s1-05.png",
+      "sha256": "f09fc3e84ec92dcd0726e580f0de9f93a5aceb48818e012d365135d22caedb1e",
+      "pixelsSHA256": "161ce53a318f6aef3a2a67fbe8bda2e92cb71082888232bd27434684f81ea263",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2902538,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "source": "art-source/water45/s1-06.png",
+      "sha256": "d2b85abe76d034cb9566d185741da55a6e3155c8d1dcfc879e8cbb60a517a268",
+      "pixelsSHA256": "9fad7540fb265f11bbce280e6e1f9801e006eca98c1a7774086edfac0e459789",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2913387,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "source": "art-source/water45/s1-07.png",
+      "sha256": "14510ec5eed74a460ae9ddcdf66210aea8efefa03015a81c5912fec0361fcf82",
+      "pixelsSHA256": "25bd078ee522f5ba0ff8f157897eb01bebe6765c5273cbc7996201acd8ef117a",
+      "nativeSize": [
+        1670,
+        942
+      ],
+      "bytes": 2918279,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s1-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "source": "art-source/water45/key-1.png",
+      "sha256": "7950498bdfbf5fc64c6969a5054f7f10055c8c51140888cd0e7db5c84e2bfffe",
+      "pixelsSHA256": "7861054a0cfdf91224b01deba535c699a3b5e32cbab7e4ec0957afa877abc29b",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2963819,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-1.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "source": "art-source/water45/s2-01.png",
+      "sha256": "39068752668f9e39d790d59694851c6f255fc4834adb8abd4f51d2ef3390b66d",
+      "pixelsSHA256": "cf0b81398cb5192869489ed291fc1e231b2f2cd3a045e514eb423a1e5f3e96ee",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2948818,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "source": "art-source/water45/s2-04.png",
+      "sha256": "041eae6fd696621c9ad9100ae43d9e84eb6064dd0c922e568bd69c6b144696fc",
+      "pixelsSHA256": "f1dd5cd4f09444675c29551232d0f153c5a8ffd138f98c5daa4a223124a3a037",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2939257,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "source": "art-source/water45/s2-05.png",
+      "sha256": "ff479236ab242b5f6273e566c317c6c5039793c482eb13a3694795a636ee39e7",
+      "pixelsSHA256": "a0f0acddda496fe44c6765b2517bac3ae6cce168f6746cd8e27ecce7ea71a96a",
+      "nativeSize": [
+        1670,
+        942
+      ],
+      "bytes": 2916625,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "source": "art-source/water45/s2-02.png",
+      "sha256": "6780e0c4192029c142408e1fb8e81ff2c107a05b10ec3fbd91042a099b6d1905",
+      "pixelsSHA256": "911f84e67ac7c6149d6c9677fe09d1b00323b56a638d7261e4be3685219e3f6f",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2939748,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "source": "art-source/water45/s2-03.png",
+      "sha256": "f9a1f6060528f0fa5065c716467a2f1a306f1560386ff1104da7d0a4743d6820",
+      "pixelsSHA256": "9a17769b58381d38cde756f121119bf797ccc208765ed9b97b50743a347500dd",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2946821,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "source": "art-source/water45/s2-06.png",
+      "sha256": "afdb56fc7d3144f5e126c8cdb98b91aedd9653930bff5a82b1d43dfeec9fef15",
+      "pixelsSHA256": "8c169f003cb0213acc7503517fcbd97902d1e9e4206cebafac99f28663e8bb4c",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2976317,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "source": "art-source/water45/s2-07.png",
+      "sha256": "608bd34db578c4b8cfd39c71f183f090be36a2f2f9dec2758111ea8f88d18870",
+      "pixelsSHA256": "05b1077a7c5656428e4aab30aaf432e02341e5c3c5590fe98b6b6c1780b6d6f0",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2930066,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s2-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "source": "art-source/water45/key-2.png",
+      "sha256": "a9d617e4e5ad36563ccfc2035a937379942c949ce7ccdeec2fd3d99d9fa12e6a",
+      "pixelsSHA256": "7f0376d3663210799e72c1350c6667d1cec16556e5efaf1d409b2780b1cc7421",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 3023647,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-2.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "source": "art-source/water45/s3-01.png",
+      "sha256": "623a258f8734cef4628f3f5d90ddd8e1f58b4d300c91c40d3a0483c10d26f0e0",
+      "pixelsSHA256": "c62c77c90bc8cc35eccfe02a93d6c9fbcf34d853e405d0fa4f1168e57e3479ce",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2970710,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "source": "art-source/water45/s3-02.png",
+      "sha256": "5d7914a1cf968daf1fc678b8a2c4cfc6e9d3284fa283565650b82429ac60198d",
+      "pixelsSHA256": "1469f1f298abd20149fd9d453e3fd081bc4dd895b392663a25aae0f07f1f7633",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2996026,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "source": "art-source/water45/s3-03.png",
+      "sha256": "40356dab648e9cc009d1b973c6cd9c920a323654d5960845d4703d9d7cbbee1b",
+      "pixelsSHA256": "330ad30e1f525b4c1595a2574880f8a129a86ec9dd7c6acaec7b5b8c9e35d31d",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2988117,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "source": "art-source/water45/s3-04.png",
+      "sha256": "4dd8871219dc05cd4df77cd781173d78223c6a1e76fceeff6a014d14a446ae51",
+      "pixelsSHA256": "18861899ba558e38d8238bfa819dcc888b55a1218c20ecdc00403fcebf74aa4a",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2963986,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "source": "art-source/water45/s3-05.png",
+      "sha256": "01956dca56c8c59db70bff1c3558bc0e09a6651b9b7105db92dcaab6ad2869bf",
+      "pixelsSHA256": "f3eae06a12dd3f28f7b721078eb82b7f411c119198a1db4163f8d54c7836bd6e",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2931568,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "source": "art-source/water45/s3-06.png",
+      "sha256": "9b8630ea9f9dfe19245d0c010212419d137d6b5a39e2453f74d2a569f8da23dc",
+      "pixelsSHA256": "e508275bcbac2b7ac04f6c92682fa45a8a3c5284211d32af4e0dfca4c6fd0f4b",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2933203,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "source": "art-source/water45/s3-07.png",
+      "sha256": "9d85cd0a12311f8724a5ebb5a84612afb1fbccb3a848c5689dde5a641de4e2bf",
+      "pixelsSHA256": "546ec8572b481baa560be677b12fd58bdcf8817911c12d0c5db8ae7598bef17d",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2962842,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "source": "art-source/water45/s3-08.png",
+      "sha256": "032265d90086a3616d425004dd7d258f943ebcd616ef99aebc379c6dd82358dd",
+      "pixelsSHA256": "3a3acb5bfb2b73662ca7391436d442222b802fb162223246d3ab830d5cedc6bd",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2912591,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-08.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "source": "art-source/water45/s3-09.png",
+      "sha256": "cc723cc7ec9177302ec67187299e400e27e14114eca291c5276b77a17b6991c7",
+      "pixelsSHA256": "b3e01924bc9168735fb6117bc99fe7e349c828c2f981f5ddb677b82bb50935d1",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2970951,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-09.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-10",
+      "stage": 3,
+      "source": "art-source/water45/s3-10.png",
+      "sha256": "126b6a0c79b3082ede9ac27a884b6177d2e5e1c82a956cde668078bf816ae5b7",
+      "pixelsSHA256": "b0555caf31cb146326f7cbee44ba117b4e2eff12f11fba54b19c2e9ec2b572ca",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2906675,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-10.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s3-11",
+      "stage": 3,
+      "source": "art-source/water45/s3-11.png",
+      "sha256": "2d7f931f0ea82ca0f91be8877db118cd0886cfad784feb8ab1ef7357777cde64",
+      "pixelsSHA256": "dbc1ce71a2b7f5b3178fc26e95ba1cfe84e166de72eb86788458a18373c37f25",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2932596,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s3-11.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "source": "art-source/water45/key-3.png",
+      "sha256": "fa098ded32c931c827dcfd35404f6e2f7a89688bba6696a5af4f194cd39383aa",
+      "pixelsSHA256": "d7abbf16d4d0332f8890f3331b140402ea73f8ccc7cde6f61431dbe5dcaffb15",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 3074196,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-3.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "source": "art-source/water45/s4-01.png",
+      "sha256": "da10cd54cf2a2ada2588c8c3a95ae70d5927fea157de3b473981bd244c1223cb",
+      "pixelsSHA256": "e366540d86654bd1ab6393c1cfb6673303e3332918c1dbf6b526207f6183f4f8",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2977518,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "source": "art-source/water45/s4-02.png",
+      "sha256": "2d6e57ab182dbdf7d88f6d3af17af8f4de23f275ce95252e48d801323ccc1e85",
+      "pixelsSHA256": "963a9927c41326e64fef18bc146fe8005ad9854d2b042b4611e19dc2586e9107",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2960053,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "source": "art-source/water45/s4-03.png",
+      "sha256": "ab57035c4c9a5067de6c2c05f85b60142b12c2255f6e9d6e560b3ae181d19c98",
+      "pixelsSHA256": "8cef7495b0c6ddfbb7718c9edd7dd7761cba36fdd44cd235dc210d589164513d",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2932421,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "source": "art-source/water45/s4-04.png",
+      "sha256": "f47cab05594f8f9082a21d6d5b585943a697b307802a6cdc4d532ee7a861332c",
+      "pixelsSHA256": "d33ab9fdc816bf26fc71dbb0993f4461e4a7d8fb4fb7bebc8f38b16c57349671",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2952820,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "source": "art-source/water45/s4-05.png",
+      "sha256": "306ce588948527b7dfbeeee2b95c481a02ee0b99ad2243919f007c02363c0e21",
+      "pixelsSHA256": "6469580fad14b2c9854f29669bcb07d66b1718bcaf1429ad65e264e25f8d8557",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2896329,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "source": "art-source/water45/s4-06.png",
+      "sha256": "0b9cacf0cf30ed28030ca1c6cbe8688cb45b07b72754c5f686877582da398f84",
+      "pixelsSHA256": "fed6081c3c6acf6f80e89ce1454eb705136e0a94be420d9f32942853f75aeb9a",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2871867,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "source": "art-source/water45/s4-07.png",
+      "sha256": "82181c7ed969d2572ad986538b4f92bcbb40ebd63326ea6435bde38c95e485c2",
+      "pixelsSHA256": "97156ceeb10557a93a76f1d989e83605be949d4901f2cd2fd28cd37ac6733e86",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2863484,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-08",
+      "stage": 4,
+      "source": "art-source/water45/s4-08.png",
+      "sha256": "1a4c03da873614a0dd19da61ad3690fa2d06d66ed10fdd89d16d1caced01b41c",
+      "pixelsSHA256": "6f48db00ebabd7df1abb8707a8dc1627dfe5e73c966ef60cdcae0861e38a58e3",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2835990,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-08.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-09",
+      "stage": 4,
+      "source": "art-source/water45/s4-09.png",
+      "sha256": "409f54d9aec0a76680a6a335fc63c7bcf40a12771bfad29bda0b720f1834d9ef",
+      "pixelsSHA256": "41e55c814f7f31465c54beff4b3bb650967b8c9e6d8da97cd2b003575c42a70b",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2857736,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-09.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-10",
+      "stage": 4,
+      "source": "art-source/water45/s4-10.png",
+      "sha256": "09aa479013bbc60cd935503ebffb74bfbed64696eff77df63eaefc97709d697a",
+      "pixelsSHA256": "89617ad17db29ef1b93603c6288122943b7c564b34449d2e186b253b8409005f",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2970114,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-10.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-11",
+      "stage": 4,
+      "source": "art-source/water45/s4-11.png",
+      "sha256": "a0402d4314c0d246e6212ef2417dc66631aa2f14d6e277df85bd9ed7b8b007aa",
+      "pixelsSHA256": "97d10e32cf7f0027748f3a4448795ddcda0a799f7fa458f8a42754e4c964686f",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2938593,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-11.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-12",
+      "stage": 4,
+      "source": "art-source/water45/s4-12.png",
+      "sha256": "527fbbfc383e7b86b6ab95ad72893d502011f6206c547d506157dc0098267ad5",
+      "pixelsSHA256": "b62396a7725e72dcafe5ead3f51a7da6e8a4a2dd19fa3ec480a6135f4135b413",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2935769,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-12.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s4-13",
+      "stage": 4,
+      "source": "art-source/water45/s4-13.png",
+      "sha256": "b6b42391cb4affaf018045b334c8272e99242e91113a85883ccdbc8d1f6e5e1a",
+      "pixelsSHA256": "7f351d15bfc5a0bfef5d41767b07d61730186169cdf624ad02e964ae838b5654",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2864569,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s4-13.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "source": "art-source/water45/key-4.png",
+      "sha256": "c32c0e51f3a42b5e4e1fe9eb16f28e28217530cac76c55250e58ffaa4016676e",
+      "pixelsSHA256": "a089f8158777c3bfd803f08de1ff75edf33915bd736ea81c80fb46ee3e81a6c4",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2968394,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-4.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "source": "art-source/water45/s5-01.png",
+      "sha256": "a74a27027db739952f3a6b7edebdf5472b510a97ac4140fb2d872f0eeb30cd1a",
+      "pixelsSHA256": "4595cfc74176b544eb7e2aa508451de99418586fb95dfc7a457c204f074bc7a6",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2940748,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "source": "art-source/water45/s5-02.png",
+      "sha256": "51fc584e5cf81cb705567d5bccdd72809ef84c266388b7d9fb672bed1d5d4e76",
+      "pixelsSHA256": "6d3b82ef151f0323e2011aaab3af910c62603840087b5321acb0a1fa0db477f1",
+      "nativeSize": [
+        1670,
+        942
+      ],
+      "bytes": 2914808,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-03",
+      "stage": 5,
+      "source": "art-source/water45/s5-03.png",
+      "sha256": "68d3d26876ec3968b369796f413c91f2b56d16d48bd33fe309aab57614b3bcfc",
+      "pixelsSHA256": "814fee4dd4c83563dec3b6f5c93be3fda797c85bc12e72718b4583dbe64b1361",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2927034,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-04",
+      "stage": 5,
+      "source": "art-source/water45/s5-04.png",
+      "sha256": "31e81338c2e37bc9e9835fdf344334353c89c937b70dcef959dad006f8282834",
+      "pixelsSHA256": "4ff03d5615a1adb9351f5b0d40a2d2bfa55117662a61dbe4c248c02d439203e5",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2877720,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-05",
+      "stage": 5,
+      "source": "art-source/water45/s5-05.png",
+      "sha256": "1035e6331a1d5f3ecdbb03db61b72951f8f2240b2a2e9ee5033439d5ca675a95",
+      "pixelsSHA256": "fec3251c0d4c18af661fe0ae61081d489df883c12d19217d8ae3258baaeab3ee",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2887262,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-06",
+      "stage": 5,
+      "source": "art-source/water45/s5-06.png",
+      "sha256": "55ecfa1ab95e7f1fbd24eaa10a7373435b354522784b67d0e4c9bf211537824c",
+      "pixelsSHA256": "4cf1fb2fadc4cffbaefe97fa2bc264d100a36aae68784b91d2486a2713350c02",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2868484,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s5-07",
+      "stage": 5,
+      "source": "art-source/water45/s5-07.png",
+      "sha256": "39929f05e16e59863bfcb0cfce356d923bf937c7ffc997767be7bae5adaab2c5",
+      "pixelsSHA256": "69391b87c70938008a0bd92fb73494d248a79344d63968474fe8ea39550f722b",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2858402,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s5-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "source": "art-source/water45/key-5.png",
+      "sha256": "fb6bf360ec6a345c2461fa45c17461c387dffe144b22fb571a6a3175cfc3563b",
+      "pixelsSHA256": "8874e5cbca205223ee42a1b1e3c6a8afbcfa267dc4bb1e443a3c8b11cbd6b240",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2890997,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-5.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "source": "art-source/water45/s6-01.png",
+      "sha256": "8bc78d66c827db024acb5ce3d0d63237fd36b9b7d2ea5148c4b9249dc4ced9f0",
+      "pixelsSHA256": "7242769f4b15db60f2caa31723d2e7201912b52383c4b25a69b6f5721402b7d2",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 2873417,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-01.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "source": "art-source/water45/s6-02.png",
+      "sha256": "9523d2c43b0ddf5d37dc8743a32db496249e548aa4faa39acaed4d6b7a04a82f",
+      "pixelsSHA256": "1ed41397b7c72a91fd3daa113300297e53391b2ed9a6ac68327d7f5d08b3e8e1",
+      "nativeSize": [
+        1670,
+        941
+      ],
+      "bytes": 2874499,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-02.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "source": "art-source/water45/s6-03.png",
+      "sha256": "ebca460a803411aca4e3e915bc54babf46782b96b6416eeec8e4a50f7848bad6",
+      "pixelsSHA256": "d102e5c0189083a2b2c1b08e06283f1046f8a6e392925c904c86c13788b1ef00",
+      "nativeSize": [
+        1670,
+        942
+      ],
+      "bytes": 2851951,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-03.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-04",
+      "stage": 6,
+      "source": "art-source/water45/s6-04.png",
+      "sha256": "8bb4bc83ccb0e38a029f3dedd12eb9b04243cf2b36ecf1ef39c027ee6775ef09",
+      "pixelsSHA256": "58d6443248b6cc38227ba0077de947bef6a50bd7516ff74019f50942483e5c9e",
+      "nativeSize": [
+        1670,
+        942
+      ],
+      "bytes": 2870640,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-04.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-05",
+      "stage": 6,
+      "source": "art-source/water45/s6-05.png",
+      "sha256": "493b0b74ea6c7d97f02db26843315169382c20284a62fba2cab14e0c53dfef02",
+      "pixelsSHA256": "6fa40dee5ed59cf7c9cd2d0889db0a4dc07f062558aabba8f0f0f052b3b0f19a",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2870094,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-05.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-06",
+      "stage": 6,
+      "source": "art-source/water45/s6-06.png",
+      "sha256": "22e8e6a62dcde4489d3f79964aade672dccb3c6569befddd00678ae902191705",
+      "pixelsSHA256": "bff100050aaeaf704beb523cd0788db93fd8e134dacb3264ee0d3ec14bd16c95",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2829388,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-06.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "s6-07",
+      "stage": 6,
+      "source": "art-source/water45/s6-07.png",
+      "sha256": "5689dd84b091f330a173e60ee8fddc070f1d95c7b472915d4dd37d9b348e0cd6",
+      "pixelsSHA256": "95eb3050a7911febe87347434878f178a76352e44ad321690372102250e8b92d",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2853527,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_s6-07.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "source": "art-source/water45/key-6.png",
+      "sha256": "07f59976f8453d83cc276fb06be46de0c20655ed8f9bf34b8226308bccda5d50",
+      "pixelsSHA256": "83deab49a468e89e171ab509632e2b3d844883244ab5a6fcd2284ad3e4c1f1d0",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2883670,
+      "holdMs": 180,
+      "generationRecord": "docs/water45/GEN_key-6.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    },
+    {
+      "id": "master",
+      "stage": 7,
+      "source": "art-source/water45/master.png",
+      "sha256": "97b30ff97483197a30019de0e3061ba59a612878b191b6df1eb810c0edc10c37",
+      "pixelsSHA256": "d7c8fb4f2c4b8f6801afd73554a12dca9bf6578f56ba9afbca038ebba99b31f3",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 2983225,
+      "holdMs": 300,
+      "generationRecord": "docs/water45/GEN_master.json",
+      "review": "Individually inspected whole scene; complete objects, fixed nominal world composition, source-art motion, water off."
+    }
+  ],
+  "sourceMethod": "Each native PNG is an individually generated complete painting. No fades, optical interpolation, procedural construction parts or edited production pixels. Contacts/crops are technical review only.",
+  "limits": "Internal source inspection is separate from normal/slow in-game playback, performance tests and user/institutional artistic acceptance.",
+  "reviewDateClient": "2026-12-05",
+  "contactsReviewed": [
+    "docs/evidencias/water45/authoring/construction-final-contact.jpg",
+    "docs/evidencias/water45/authoring/construction-stage4-contact.jpg",
+    "docs/evidencias/water45/authoring/construction-stage56-contact.jpg",
+    "docs/evidencias/water45/authoring/construction-tank-registration.png"
+  ],
+  "manualReview": {
+    "composition": "Nominal camera/horizon/landmarks and clear foreground retained through whole scene sequence; no procedural construction layers.",
+    "stage1": "Complete excavation cycle with fixed machine body/truck/worker anchors and drawn arm/bucket/hand changes.",
+    "stage2": "Order follows reviewed actual masonry state, not numeric source name; final shell retained for trench-check poses.",
+    "stage3": "Supported connected network and guided whole-pipe lift; premature branch candidate rejected before save.",
+    "stage4": "Central support grows on its footprint, crane feet visibly grounded, tank rests then lifts on connected slings before seating. Source-art diameter registration corrected and compared at1:1 native crops. Last poses preserve actual horizontal pipe connection.",
+    "stage5": "Crane retreats and leaves, backfill does not reopen, tipper/roller grounded, final positions held during finishing gestures.",
+    "stage6": "Roller exitsleft withoutflip, allmachinesgone froms6-04, technicians inspect with wholebody gestures; consumerwater remains off.",
+    "nativeSourceLimit": "1670–1672x941–942 actual generation sizes; final1920x1080 adaptation is not additional native detail.",
+    "approval": "Internal source review only. Normal/slow Phaser playback, complete real-round proof and personal/institutional approval remain the owning agents work."
+  },
+  "replacedSourceCalibrations": [
+    {
+      "id": "s4-05",
+      "sha256": "d756f01966361570c8bef112fe44b1758617f60174ef0f98c0cd7d27e5fd2da1",
+      "reason": "Whole tank drawn smaller than final target; replaced by a complete source-art redraw, no runtime object scaling or structural overlay."
+    },
+    {
+      "id": "s4-06",
+      "sha256": "97e86f6b6867aeff069419ecdee0f7f2d667bb67e41120151cf49f7a7e19fa29",
+      "reason": "Whole tank drawn smaller than final target; replaced by a complete source-art redraw, no runtime object scaling or structural overlay."
+    },
+    {
+      "id": "s4-07",
+      "sha256": "20f19d1f359ecc4ae16801a6a468e7e757cbdb1bf78537aa426b7a309777e9dc",
+      "reason": "Whole tank drawn smaller than final target; replaced by a complete source-art redraw, no runtime object scaling or structural overlay."
+    }
+  ],
+  "earlierReplacedSources": [
+    {
+      "id": "s2-02",
+      "sha256": "13ed5b95c974e05b87075965a85d4762e2eb071e2b1961f91a15b6e619f002bc",
+      "reason": "Earlier partial-wall frame replaced to keep roof/masonry progress monotonic in selected ordering."
+    },
+    {
+      "id": "s2-03",
+      "sha256": "5779c5ae69e8131e0b12774122c4d419055201bb8cdc22ab6f7856e5dd0619e3",
+      "reason": "Earlier partial-wall frame replaced to keep roof/masonry progress monotonic in selected ordering."
+    }
+  ],
+  "redundantEvidenceRemoved": [
+    {
+      "path": "docs/evidencias/water45/authoring/construction-progress.jpg",
+      "bytes": 1477701,
+      "reason": "Partial authoring contact superseded by reviewed complete60-frame contact"
+    }
+  ]
+}

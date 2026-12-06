@@ -33,7 +33,7 @@ test('inicio, teclado, giro, freno, pausa, sonido y reinicio sin listeners dupli
   await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();
   for(let i=0;i<10;i++){
     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');
-    const current=await snapshot(page);expect(current.poolSize).toBe(28);expect(current.listeners).toBe(['MISSION_BRIDGE','MISSION_AIRPORT'].includes(current.missionId)?1:2);
+    const current=await snapshot(page);expect(current.poolSize).toBe(28);expect(current.listeners).toBe(['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'].includes(current.missionId)?1:2);
     await page.getByRole('button',{name:'Pausar partida',exact:true}).click();await page.getByRole('button',{name:'VOLVER AL INICIO',exact:true}).click();
   }
   expect(errors).toEqual([]);

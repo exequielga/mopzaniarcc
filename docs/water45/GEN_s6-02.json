@@ -1,0 +1,20 @@
+{
+  "id": "s6-02",
+  "nativeSize": [
+    1670,
+    941
+  ],
+  "bytes": 2874499,
+  "sourceSHA256": "9523d2c43b0ddf5d37dc8743a32db496249e548aa4faa39acaed4d6b7a04a82f",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-02.png",
+  "refs": [
+    "art-source/water45/s6-01.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-de428a0a-a55c-43c2-8d29-c877252c63cf.png",
+  "prompt": "EDIT reference1 CURRENT selected frame, reference2 endpoint only. Continue same yellow roller reversing LEFT on firm lane, center nowaboutx375, SAME drum on RIGHT/driver facing RIGHT; no flipping or vehicle redesign. Truck goes a little farther UP school lane, partly naturally occluded near existing house edge, not through stairs/fences. Whole PPE workers walk LEFT from x970/x1110 to aboutx860/x1000 in NEW intact leg/arm poses, same faces/clothing/helmet; neither jumps to plant yet. Restored soil, buried distribution network, flush covers and all infrastructure remain finished with no fresh trenches.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing2of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Trucknearlyleavesschoollane, naturallypartoccludedbehindhouseedge, wholerollerfartherLEFTnearwellfence. FullPPEworkerswalkleftwithnewdistinctcompletearm/legposes. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Roller continues reversing left with same right-hand drum, truck follows receding curved lane, PPE pair progresses left in complete walking poses. Finished soil/pipes/gray covers and fixed infrastructure maintained; no water.",
+  "scope": "Authoring only; complete scene drawn as source, no layers/assembly/interpolation, original source resolution/pixels preserved. Full cinematic playback/institutional review separate."
+}

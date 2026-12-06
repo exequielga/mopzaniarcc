@@ -1,0 +1,12 @@
+{
+  "id": "s7-01",
+  "base": "key-7.png",
+  "prompt": "LOCAL character gesture EDIT. Preserve this exact peaceful completed village landscape, every existing object and lighting. Change ONLY orange-jacket/bluebackpack child's pose at the schoolyard shelter: raise right arm excitedly, both feet safely fixed inside schoolyard. Preserve the two residents and all scenery unchanged. One complete opaque1672x941 frame.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-7.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-e8f57641-ab9f-4d51-ba69-55bb9e7f6b78.png",
+  "rejectedSHA256": "890441c64ab65c786a95ed7e5c2f1eb63f3155df7794a4189fc2cb24fd6c76cd",
+  "reason": "Continuity repair, no return of retired machinery or invented foreground rails"
+}

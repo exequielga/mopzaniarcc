@@ -1,0 +1,17 @@
+{
+  "id": "s4-09",
+  "source": "art-source/water45/s4-09.png",
+  "refs": [
+    "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-d5ac12e1-9127-43b9-aaea-b4d16aadbfff.png",
+    "art-source/water45/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-aad23b7d-f785-4fe1-aaf0-ee745d959280.png",
+  "prompt": "Use case: precise-object-edit. Input1 is a production animation frame with one calibration error: its entire blue water tank was drawn too small. Input2 is ONLY the authority for the SAME tank's actual physical diameter/body proportions. Correct ONLY the WHOLE suspended blue tank in input1: redraw its same complete cylinder, gold guardrail, ladder and attached lifting lugs about15percent WIDER and15percentTALLER, to match input2's diameter ofabout180nativepixels and same complete design. Keep its bottom-center point at EXACTLY the SAME place asinput1, nohorizontaltranslation or heightchangeofthatanchor. Blue tank is NOT stretched/deformed; redraw fullconsistent whole-objectshape. Update the two taut slings coherently to its unchanged hook/toplugs. Keep tower/platform EXACTLY unchanged (samefullheight/footprint), crane body/boom/wheels/stabilizers EXACTLYfixed, every other imagepixel including village,people,well,plant,earth,pipe trenches,sky,mountains unchanged. This is source-art calibration to avoid sizepopping, NOT an animation effect. ONE completefullnative1672x941 frame, no UI/water/mascot or additionaltank. Same crisp professionalcartoon rendering.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sourceSHA256": "409f54d9aec0a76680a6a335fc63c7bcf40a12771bfad29bda0b720f1834d9ef"
+}

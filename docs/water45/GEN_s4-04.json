@@ -1,0 +1,16 @@
+{
+  "id": "s4-04",
+  "source": "art-source/water45/s4-04.png",
+  "refs": [
+    "art-source/water45/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-4a4e6908-efac-44b6-ad65-361014c0f70f.png",
+  "prompt": "Use case: precise-object-edit. Edit this EXACT complete water construction frame. The TARGET object to change is the LARGE CENTRAL WATER TOWER under the blue cylinder, on bare soil to the RIGHT of the treatment house. NOT the columns/windows of the treatment building. Keep all houses, school, landscape, camera, roads, residents, colors, well shelter, connected blue trench pipes and the ENTIRE treatment building EXACTLY unchanged. Remove the LARGE blue tank, platform, upper rail and ladder completely: no tank anywhere and NO suspended load. Keep the four fixed central tower foundations in their exact positions. Draw those FOUR CENTRAL concrete tower legs only to TWO-THIRDS final height, top near nativey400, with intact coherent complete construction formwork and supported crossbraces, anchored on their original foundations. Ground stays atnativey580. Treatment building columns must stay completelyunchanged. Keep the SAME complete crane atRIGHT on same visible firm serviceground with deployedstabilizerfeet, samebody/wheels/cab; lower its boom to 30degrees abovehorizontal pointingUPLEFT toward future tower, with exactlyONEemptyhook and no straps/load. Two distinct whole PPE workers stand safely atLEFT of tower nearplant, fullhands/legs/helmets/vests, inspecting construction. They do NOT float or stand underload. No other machinery/people, no tank/towerroof/waterflow/UI/mascot. ONE full native1672x941 professionallypainted scene. Infrastructure is still under construction, not complete.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1670,
+    941
+  ],
+  "sourceSHA256": "f47cab05594f8f9082a21d6d5b585943a697b307802a6cdc4d532ee7a861332c"
+}

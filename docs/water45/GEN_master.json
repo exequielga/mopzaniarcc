@@ -1,0 +1,17 @@
+{
+  "id": "master",
+  "source": "art-source/water45/master.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:/Users/exequ/.codex/generated_images/01a22425-9d37-7741-85a8-264bd19efb24/exec-964b3b29-0efa-4b93-869f-ee93d0f6812d.png",
+  "refs": [
+    "art-source/road44/master.png",
+    "art-source/airport43/master.png"
+  ],
+  "prompt": "Use case: illustration-story. Asset: ONE finished master painting for the existing Phaser children's game Hormigón: Registro en Acción, mission Agua Potable Rural. Input images 1 and2 are STYLE/PALETTE/PROPORTION references ONLY: the existing road and airport. Create a NEW distinct rural Chilean water-service community, matching their polished colorful 2D cartoon linework, rich painterly detail, vivid joyful sunlit Andes, atmospheric depth and upper-left lighting. A complete panoramic1920x1080 landscape, no UI, words, diagrams, labels, mascot or baked effects. FIXED stable camera with horizon at upper third. Foreground bottom30percent is clear ochre compacted-soil play area framed by restrained flowers/rocks at corners, large enough for existing mascot and falling objects; no infrastructure or people in that play area. In middle distance LEFT: a small protected groundwater wellhead in a fenced low hut; beside it a compact cream-and-terracotta treatment/pump building with restrained blue equipment and short genuinely connected service pipes. CENTER-left: one finished turquoise-blue cylindrical water storage tank on a complete elegant pale concrete elevated support structure, believable proportions, safe access ladder, coherent base/contact/shadows; tank visually prominent yet not towering out of frame. No exposed disconnected network: short infrastructure connections lead to buried distribution with flush inspection covers along access paths. RIGHT: three distinctive cheerful rural Chilean homes with gardens, plus a small recognizable community school and Chilean flag, all connected by one coherent rural access lane. Finished trenches backfilled and grass restored. Farmland and green hills behind; broad Chilean Andes skyline and luminous blue sky/clouds. Community portrayed with dignity; different recognizable residents near doorways at mid-distance, no duplicates, no people at the reserved foreground presentation positions. Water infrastructure reads as supply+basic treatment+storage+distribution to homes and school, rather than just one tank. No open water/fountains/flowing taps yet: runtime inauguration actors will be separate complete drawn entities. No heavy machinery or construction clutter in this final master. No impossible floating structures, generic geometric assets, flat vector shortcuts, highways/runways, diagram arrows, magical blue glow or pipes painted across the ground. High-quality full-scene illustration for production; all buildings and tank must have stable clear ground contact and consistent perspective. This is a whole new master composition, NOT a collage or modification of the reference villages.",
+  "review": "Internal composition review: protected well, treatment, elevated tank, buried-network covers, three homes and school, clear foreground. Personal/institutional approval pending.",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sourceSHA256": "97b30ff97483197a30019de0e3061ba59a612878b191b6df1eb810c0edc10c37"
+}

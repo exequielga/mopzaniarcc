@@ -24,7 +24,7 @@ export class Boot extends Phaser.Scene {
     this.load.json('gameplay','data/gameplay.json');
     this.load.json('object-catalog','data/object-catalog.json');
     this.load.json('animations','data/animations.json');
-    for (const asset of ART)if(!asset.path.includes('/airport43/')&&(!asset.path.includes('/fase4/')||['powerups','recognitions4','secondary'].includes(asset.key)))this.load.image(asset.key, asset.path);
+    for (const asset of ART)if(!asset.path.includes('/airport43/')&&!asset.path.includes('/road44/')&&!asset.path.includes('/water45/')&&(!asset.path.includes('/fase4/')||['powerups','recognitions4','secondary'].includes(asset.key)))this.load.image(asset.key, asset.path);
     for (const key of SOUNDS) this.load.audio(key, `assets/audio/${key}.wav`);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.load.off('loaderror');

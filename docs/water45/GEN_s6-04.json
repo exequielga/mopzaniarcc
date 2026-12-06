@@ -1,0 +1,20 @@
+{
+  "id": "s6-04",
+  "nativeSize": [
+    1670,
+    942
+  ],
+  "bytes": 2870640,
+  "sourceSHA256": "8bb4bc83ccb0e38a029f3dedd12eb9b04243cf2b36ecf1ef39c027ee6775ef09",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-04.png",
+  "refs": [
+    "art-source/water45/s6-03.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-2bce43d6-712f-4c5e-ba44-bef181042504.png",
+  "prompt": "Reference1 CURRENT selected scene is edit target. Roller has exited LEFT and must now be completely GONE; truck already gone, do NOT reintroduce any machines. Two SAME PPE walkers from currentx630/x800 finish approaching facilities: leftworker reaches bluepump atplant and begins fullbody kneel on firmsoil, rightworker steps near tankbase and takes small plainclipboard, anatomically complete hands/legs/shadows. Endpoint reference2 fixes facility geometry/inspection positions only. Keep complete master landscape, blue pipes correctly buried, exact flushcovers, no newbaretrench or water. Houses/doorway residents and tower/tank footprint never shift.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing4of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Allmachinesgone. Finishedmasterlandscape; onePPEworkerreachespumpandkneels, otherreachestankbaseholdingclipboard. No newwater/consumeractions. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "All machinery now gone. Same PPE pair reaches facilities: one whole body kneels by blue pump, one stands at tank base with clipboard. Finished terrain, architecture, residents, covers and fixed camera retained; dry pre-consumer commissioning scene.",
+  "scope": "Complete original authoring painting, original source pixels/resolution preserved. No runtime/public changes, layers, assembly or interpolation; full playback and institutional review separate."
+}

@@ -12,6 +12,7 @@ export interface MissionWorld {
  readonly readyForVictory?:boolean;
  readonly constructionLabel?:string;
  setPaused?(value:boolean):void;
+ startInauguration?(hero:Phaser.GameObjects.Sprite):void;
  presentResults?(hero:Phaser.GameObjects.Sprite):void;
  diagnostics():{environment:string;layers:number;components:number};
 }

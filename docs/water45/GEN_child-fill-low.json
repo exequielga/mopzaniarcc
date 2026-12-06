@@ -1,0 +1,93 @@
+{
+  "tool": "integrated ImageGen",
+  "canonicalIdentityReference": {
+    "path": "art-source/water45/child-00.png",
+    "sha256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a"
+  },
+  "pixelPolicy": "Original generated RGBA preserved byte-for-byte. No Python alpha cleanup, body assembly, creative compositing or contour editing. Cell bounds/prop anchors are technical measurements only.",
+  "approval": "Authoring candidate visually/technically inspected; root must check calibrated playback and scene compositing. No institutional approval or runtime test claimed.",
+  "id": "child-fill-low",
+  "source": "art-source/water45/child-fill-low.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "bytes": 1186990,
+  "sha256": "ad5e52e4e8740d3cbb46d0a7a45912ad0dcff7c32e4a1c9472d01d2982e3b0e7",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "transparentPixels": 969104,
+  "visibleBoundsAtAlpha128": [
+    74,
+    56,
+    1117,
+    1207
+  ],
+  "pedestalLowerBoundsAtAlpha128": [
+    74,
+    800,
+    563,
+    1200
+  ],
+  "pedestalBottomAnchor": [
+    318.5,
+    1200
+  ],
+  "prompt": "Draw ONE complete full-body animation keyframe of this exact boy and whole faucet, on a genuine transparent RGBA background. Square1024x1024 native detailed game art, no sheet, no panels or other poses. Preserve SAME child identity: curlybrown hair, brightblue Tshirt, olivecargo pants, tanshoes; onehandonredhandle, otherhandholds ONEclearcylindricalglass immediately belowexactRIGHT-pointingsteelspout. Same wholebluepipe and paleconcretepedestal/basin leftofboy. Entire boyandpedestal insideimagewithclearmargins. Fixedscale/stance/anchoring follows reference, no extraarm, no newwardrobe.\nMOST IMPORTANT: THE GLASS IS ONLY ONE THIRD FULL. A CLEAR HORIZONTAL PALE-BLUE WATER SURFACE at one-third height measured UP from the bottom. Water fills just LOWER THIRD, while UPPER TWO THIRDS are CLEAR EMPTY GLASS showing background/handbehind. Do NOT make half-full, nearlyfull or blueallthewaytotherim. A thin realcleanwater stream falls from underside ofSTEELnozzle exactly intoGLASSopening and down inside to the LOW water surface; tinyimpactatthatsurface, no spill outside. Childsmilesnaturallylookingatglass. This keyframe is LOW filling state; laterframeswillhalf-fill andthree-quarterfill. Sameprofessionallypolishedwarm2Dpaintedcartoonasreference. Background/corners actualalpha0transparent, no graybackdrop, coloredgradient, checkerboard, scenery, floor, text or symbols.",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-ffd98401-892c-4cb2-a9fb-6d199e16b1a8.png",
+  "referencePresentation": {
+    "source": "art-source/water45/child-00.png",
+    "sourceRect": [
+      1024,
+      512,
+      512,
+      512
+    ],
+    "method": "Technical reference crop of complete last pose, uniformly previewed384x384 on neutral gray; no project asset modified. ImageGen used this conversation image via num_last_images_to_include=1."
+  },
+  "sequence": {
+    "index": 12,
+    "frameRate": 12,
+    "phase": "filling-low",
+    "completeDrawing": true
+  },
+  "waterCalibration": {
+    "approximateManualSurvey": true,
+    "glassRimY": 583,
+    "glassBottomY": 740,
+    "waterSurfaceY": 695,
+    "nominalFraction": "one-third",
+    "spoutOutlet": [
+      484,
+      560
+    ],
+    "note": "Approximate visual guide; not a certified fluid-volume measurement."
+  },
+  "review": "A clearly low blue surface near glass base and large empty upper part; thin coherent stream from steel outlet into glass. Complete whole boy and entire tap/pedestal, native1254square preserved; tool returned1254 rather than requested1024.",
+  "rejectedSheetVariants": [
+    {
+      "sha256": "a82c0ce728de21628fe8110f10ab56a0d611fa06a778877d256c7c785fe2fe62",
+      "reason": "Filling study crossed cell boundaries and repeated levels"
+    },
+    {
+      "sha256": "6a177e80d6a290bf31b3ef6edd5199a84959b555cb24a74f6bfa77e04de498f0",
+      "reason": "Insufficient visible filling progression"
+    },
+    {
+      "sha256": "001a6145c74f003c343e7e7610fc1a5846d204a175c7fd76b58c59e5483ac8dd",
+      "reason": "Correction still repeated near-equal levels; used only as input study for closing sheet"
+    },
+    {
+      "sha256": "ce08249c7919bb19b62b22298a19ed54cadcfb3c7ca6c763a28c372c00e67e24",
+      "reason": "Single-reference sheet changed framing/scale and repeated levels"
+    },
+    {
+      "sha256": "457b3cf7abe6eb11f682075c8886a2f371ace8bf3c627aa0a2ae9af98c92dcae",
+      "reason": "Filling advanced then visibly decreased at row transition"
+    }
+  ],
+  "selectionPolicy": "Authorised change from six near-equal sheet levels to three distinct whole drawings; no child-02.png retained, no duplicates inserted to reach24frames."
+}

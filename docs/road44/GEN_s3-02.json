@@ -1,0 +1,17 @@
+{
+  "id": "s3-02",
+  "x": 400,
+  "y": 585,
+  "rollerX": 245,
+  "rollerY": 553,
+  "black": "from LEFT village around LEFT bend up to x400,y585",
+  "width": 230,
+  "prompt": "LOCAL EDIT of Image1. Preserve exact locked background/camera/curved road alignment/villages/greenhouse/light. Move the WHOLE asphalt paver from its existing right-hand location to centre x400,groundcontact y585, drawn width230px. The paver genuinely advancesRIGHT: redraw its intact hopper/front atRIGHT and trailing screed atLEFT, both tracks/cabin/helmetedblue operator all connected. Remove old paver at old position and restore road beneath. Move WHOLE roller behind it to x245,groundcontact y553, same intact model/operators. BLACKfinishedasphalt ONLY from LEFT village around LEFT bend up to x400,y585, behind the paver; the ENTIRE route ahead toward right village remains palegravel. The asphalt/gravel boundary meets under rear screed; no disconnected blackpatches. ONE continuous full painting, no parts or overlays. Same opaque1672x941. Only roadway operation changes.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-02.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-6c475078-3eb2-42cc-aec8-afbde4850687.png",
+  "rejectedSHA256": "f4d3d1eb69aeb70552011e2c3cc63e49b5f7b1c6c4b8cf00a02157dea2ba88ca",
+  "reason": "Whole paver must actually advance with paving boundary"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hero-03",
+  "source": "art-source/water45/hero-03.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-94019ae8-b099-46d7-a193-7fa8fddd6ca2.png",
+  "refs": [
+    "art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve. Correct ONLY mascot identity in firstimage's6frames. Firstimage is EDIT TARGET: keep all blue-tap/pedestal/waterdroplets/flow/basin timings, wholebody/handposes,6cells1536x1024RGBA and transparentbackground unchanged. SECONDimage is CORRECT OFFICIAL GAME MASCOT identity guide and overrides firstface/antennae. User requires exact official character: eyes are TWO TINY SOLIDBLACK DOTS with orange skin around them, NO WHITE SCLERA, no largecartoon eyes/eyebrows, no coloredirises. Nose is same simpleC, mouthmayexpress joy. Antennae EXACTLY as secondimage: TWO THIN ASYMMETRICAL LONG ANGULARORANGEantennae emerging correctly behindhelmet, LEFToneanglesoutleftthenback, RIGHToneextendsupthenbendsleft; NOT a symmetrical pair of shortroof-shapedV triangles. Keep same lengths/roots andstrokes asreferencewithalltipsinsidecell. Whitehelmet remainsFRONTALCENTEREDLEVEL horizontalbrim andfrontblue/redbadge; same official orangeheadsilhouette/headsize andsilverstriped orangevest. DO NOT redesign face, add expressive whiteeyes or symmetrical antennae. Restoreexactblackdoteyes/asymmetricantennae fromsecondimage in ALL6 whole-entitydrawings. Water andbodyposes arealreadyright andmustnotchange. No opaque background/grid/text, preserve genuineRGBA alpha. No partcollage: sixcomplete corrected drawings.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Selected official black-dot eyes, asymmetric antennae, frontal level helmet. Native whole drawings; registered tap alignment and normal/slow runtime review pending.",
+  "rejectedGeneratedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-98a0aa33-1cb1-4f30-abc1-917c03aa105f.png",
+  "rejectionReason": "First generation changed black-dot eyes to white cartoon eyes and made antennae symmetric. Corrected with ImageGen before copying selected output to repo.",
+  "firstGenerationPrompt": "Use case identity-preserve. Continue the EXACT CORRECTED FRONT-FACING mascot and WHOLE tap of reference. SIX complete sequentialfullbodydrawings,3columns x2rows,1536x1024RGBA,512cells, true transparentalpha, cleargutters/no labels. Helmet FRONT-FACING CENTERED LEVEL withhorizontalfrontbrim andblue/redfrontbadge, sameorangeface/blackeyes/Cnose/smile, TWOangularantennae fullyvisible. Head and helmet never turnsidelong; gaze toward tap with eyesonly. Samevestbodyproportions/scale/feet, wholebluepipe tap/redhandle/paleconcretepedestal/catchbasin fixed atRIGHT percell, baseline~453. Redraw entirebodyandprop withnatural motion, noparts/flips/scalepulses/pelvicgestures. Six successive18FPS frames immediately AFTER turningtap open: f0handfinishesredhandleturn, f1ONEfirstcleardropformsatEXACT steelspoutmouth, f2dropfallsverticallytoward catchbasin andsecondforms, f3thinrecognizablecontinuousstreamstartsatspoutandfallsINSIDE basin withtinycontactripple, f4steadycleanwaterstream tobasingrounded splash, f5steadyflow. No magicalblueglow andnodisembodiedwaterline; water physicallypainted as part ofwholeobjectineachframe. Mascot releaseshandle gradually (handdrawcomplete) and leansbackslightlywithsurprisedjoy, eyesfollowwater, mouthopenshappily, feetremainonfloor. Samefrontalcorrecthelmet/antennadetails inall6. TapgeometryandwateroriginMUSTnotmove; clearwaterstreamnotelsewhere, basinonlysplashcontact. Nochildor extra props. Image is a full-frame actorsequence, notoverlaidwaterparts.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "8b5d6a6408ce143a6dd124dbe219322462c64953c259259cd3b24733f76d6a86"
+}

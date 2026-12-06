@@ -1,0 +1,952 @@
+{
+  "durationMs": 9600,
+  "frameCount": 45,
+  "method": "45 separately drawn complete scenes. No layers, fades, optical interpolation, independently animated vehicle parts or geometric assembly. Pixel-exact lossless WebP after one fixed presentation conversion.",
+  "frames": [
+    {
+      "id": "terrain",
+      "stage": 0,
+      "label": "El camino por construir",
+      "holdMs": 300,
+      "path": "assets/road44/terrain.webp",
+      "sha256": "35522b04e7daabf03d0abd99d16729a8bc12abcc0c6d9264bef96e8e0a62def8",
+      "complete": false,
+      "source": "art-source/road44/key-0.png",
+      "sourceSHA256": "260eb99a2ff7b9d7800edf6ea5194bb3cae879491a90863932792aded007afe8",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "cc7e0022eff818bd963b38dc3975fc7624ec0fc5cafa6c3a7b0d3ff80868d5f4",
+      "bytes": 3019202
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-58426d69eb5c01a6.webp",
+      "sha256": "fd17b89ae79ce4bb59db6122ae398e3f76e80643832941e78235aaa17d806959",
+      "complete": false,
+      "source": "art-source/road44/s1-01.png",
+      "sourceSHA256": "3a0d01d291533996b6333314a80721c85d212ec4b8672e77dd442fff3773905c",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "58426d69eb5c01a6d5d17b912ecdd1e6523f3efaca10c3006c168418657a0437",
+      "bytes": 2989054
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d7f7b9b584524980.webp",
+      "sha256": "37fe1ab168bd85972e96cce57e8eb8f06c53c98b925ffb06f25e4f32ab339368",
+      "complete": false,
+      "source": "art-source/road44/s1-02.png",
+      "sourceSHA256": "d85a4401c04aa32df99d9086a021d5b4c83cfe50fba727a3cf38c8ea784c3eda",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "d7f7b9b58452498009aeb98d6dd1a32457e4a4359fbe68d76059726db30bb5b9",
+      "bytes": 2984424
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-33baa7e5bda994db.webp",
+      "sha256": "82d62900d5ef56a7698daa98d1c9adbc957658b607a25fd0ae2027a5f245ca56",
+      "complete": false,
+      "source": "art-source/road44/s1-03.png",
+      "sourceSHA256": "763203063cffb2b763754131874b5f1dfdebe2c26c83be02a0b3aa4b11e51dc0",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "33baa7e5bda994db95c3d414eced5447c921a413d739050dd74f55adc02413e8",
+      "bytes": 3039446
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fdd8a100e5db3374.webp",
+      "sha256": "f61d6b15643ed1618ed3fdfbe80029d2ba73a5feebeb0801b08282f18768abf3",
+      "complete": false,
+      "source": "art-source/road44/s1-04.png",
+      "sourceSHA256": "70717abac39af68f3d9c98dc7e292782d6b95bf0aae0b2c7a04de9f7a8290a9f",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "fdd8a100e5db33743cfa12f1d1b21e940aba424719d7dd58ecfb0c73a81bca3a",
+      "bytes": 3007244
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-dfcbdea28db2027e.webp",
+      "sha256": "d1e83107ba14ddcef4e67864991b05d6fb1604c227874b4ff7b2acceb63ff2ec",
+      "complete": false,
+      "source": "art-source/road44/s1-05.png",
+      "sourceSHA256": "ac90cfd7be687c15c9dcd819936ce9e97808b2ada13d29d3913baee9b7781828",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "dfcbdea28db2027eba17fc603e41f0a4b9d1e68410e53d97cde248c8c71fa027",
+      "bytes": 3005412
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2fd0d57d5ce3a1fc.webp",
+      "sha256": "80367ab642a8246085be37c832dbae39f97d4d3c461d5bab04116f23eeaf9590",
+      "complete": false,
+      "source": "art-source/road44/s1-06.png",
+      "sourceSHA256": "55308d611f7c218b678df2b84905bf49af1e62992c0314cb361a2d2b400ece71",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "2fd0d57d5ce3a1fc55ab7183c8a49ce5afb3a11de9b2de57abb6b569a9b3e791",
+      "bytes": 3028510
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-cc53d653c560f5f0.webp",
+      "sha256": "f9dee5b9f612f81977a6bd54455e2d6f8c4f98b0712eb904904516f4e363712c",
+      "complete": false,
+      "source": "art-source/road44/s1-07.png",
+      "sourceSHA256": "37e6427afedcc7a675180d4a2a98d8252cfe912d8762c2b4e4721fa1077243e3",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "cc53d653c560f5f0490f1b4a65e24c06993467ca4b7acf1d8add92131ac55e82",
+      "bytes": 2989944
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5a4ec2d3f609d3b1.webp",
+      "sha256": "8dc074aa4810c687e4d9c16cb76d7ea57ecbbd80b8acb665f6e9163f1a4fb7c5",
+      "complete": false,
+      "source": "art-source/road44/key-1.png",
+      "sourceSHA256": "2daf6dd5882e414e4c25279b077b8e56414303de1872f8ccd69d8c63a00a047b",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "5a4ec2d3f609d3b1b5b740ebd2ddff80915bbe6806290dbd4ed44edce3fc4d93",
+      "bytes": 3052774
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-1fb5fb57b09dcd8f.webp",
+      "sha256": "0148dde3f93b3c3f9fbb81a82500e4132a392a96827919bae9fba72e97fe2643",
+      "complete": false,
+      "source": "art-source/road44/s2-01.png",
+      "sourceSHA256": "696a827ecf9b49f19e9b0da43170df2b2bcf1737ec9b010517bc47a9fb7f3337",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "1fb5fb57b09dcd8f8839d90f91aa605c3549bfe361808064a2ad42c7e5125e86",
+      "bytes": 3030626
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5d5e4278c74bd70d.webp",
+      "sha256": "4704e85141560c2d0ce75f05ec876c3496795cd1f7a62b7aa67a704368cf302a",
+      "complete": false,
+      "source": "art-source/road44/s2-02.png",
+      "sourceSHA256": "7b1630c80430b1c1cdafd630b028d92b3ba8de964f02338c2d053e765391a22e",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "5d5e4278c74bd70d0f699a1065d66a53ecc522b295e6be8bd57386ec600751e7",
+      "bytes": 3064354
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fa3102c457f1ca16.webp",
+      "sha256": "a96ccd151e20e0448320a58b162b2bc373fc0ad80fef79d19768de343d2d0be4",
+      "complete": false,
+      "source": "art-source/road44/s2-03.png",
+      "sourceSHA256": "b49d28e23e110d9fd65357f4386922d57f3e60340e3cf8ea62d4bd92fb55870c",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "fa3102c457f1ca168a525c8ea9a8685d243ca1a762c6fd3abec067bf18d83e4c",
+      "bytes": 3038090
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-050bde92166c74de.webp",
+      "sha256": "f500a59bb1b4493931a4fa223cd27a71e1f233c911d618c7d2c26d3b40ef7a18",
+      "complete": false,
+      "source": "art-source/road44/s2-04.png",
+      "sourceSHA256": "79c0887562c661868c5acb871cdf0eda8b0c6e363009e921c37da51f1bc9b508",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "050bde92166c74deedf2785a2203dc8381f3cea8c7eed7b6499d14631808a589",
+      "bytes": 3027236
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d9730a97fac0171a.webp",
+      "sha256": "adc4850c4502529f0d416b2030b2fa3ffc2fe21c295d7aee99f4b09878aa9a8d",
+      "complete": false,
+      "source": "art-source/road44/s2-05.png",
+      "sourceSHA256": "a3247f14c7eaf3ee9afa89c46032d87e1837fa41ae6be468d2857877637ab943",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "d9730a97fac0171a47f6f78b252ecf57d36eea544aa287e07fc1d1e3fae36e2f",
+      "bytes": 3074716
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-73b047870bafd67e.webp",
+      "sha256": "18a8321963c8981d4d7a1ccc7e2e793649aee4437afaedc50a7ea0e40bbbfcc6",
+      "complete": false,
+      "source": "art-source/road44/s2-06.png",
+      "sourceSHA256": "1084eeb5687146b6ddc186ba6e6a2ce07f3c61923cfda30d126aeb19244e6fc1",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "73b047870bafd67e7c17f04a14fd75a18386edeb02dfc3a6b47c9348ba817b49",
+      "bytes": 3028988
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-21aff9132d56256b.webp",
+      "sha256": "1bb34d2dbd2169043b5daf61f74d78f2d0ba712e7132ff7db20ef1a1389dd519",
+      "complete": false,
+      "source": "art-source/road44/s2-07.png",
+      "sourceSHA256": "4053bef3fe7260906c43d336c4a1f78140acfd0ef1d3d17a733fccf80ea28f59",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "21aff9132d56256bfe40e8bb5b7b17faf2da4758289d42deb2b2b520d7c2d16b",
+      "bytes": 2898144
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-a6282c0c93a0b6af.webp",
+      "sha256": "9c34739fdca31119a5898b11669cb26a59f44036f90fdec583b17b43f30d1fd4",
+      "complete": false,
+      "source": "art-source/road44/key-2.png",
+      "sourceSHA256": "8fd78005cf665f54ff7c0ad86d6006ec896418b3abfefc09084642fe52291c58",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "a6282c0c93a0b6af94a3af3080792c34b43f5b36d29f500d43648cd010f1278e",
+      "bytes": 3045676
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-b0e6336949486734.webp",
+      "sha256": "6fa1326a0f5eec51d0c98efa68282d4704cd7da753501d97c8e4b4135d63e77f",
+      "complete": false,
+      "source": "art-source/road44/s3-01.png",
+      "sourceSHA256": "2afdf5cb81835cfdfba720b8c36d7571ed4f1d8b4064b65c36c72d395da423ba",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "b0e6336949486734a5f5caa48ddaa7f999f99ae035d96018973b1c41f13372fa",
+      "bytes": 3070034
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-defa9bf10d5b8bda.webp",
+      "sha256": "cd0f4c6523dd67178948d6e57b0f91a14585c28cd347f4782e3ba7050620f10d",
+      "complete": false,
+      "source": "art-source/road44/s3-02.png",
+      "sourceSHA256": "fe3108f28e5f9de6c856e3e7547082d3605936f4e25071dbf46d173bec011dfd",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "defa9bf10d5b8bdacb65b04b17d76d985cf18229574ab8796cdbb4647cac7f0c",
+      "bytes": 2992594
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-4da4ecfe674570c7.webp",
+      "sha256": "0b48e96ef7da1f2ed5cd18123e5ff9da105ec10acd7bc5a8a2a1e26ac727a743",
+      "complete": false,
+      "source": "art-source/road44/s3-03.png",
+      "sourceSHA256": "787c369dd7a987fb9a9b11e65a61cb563fdcb5635db0bb537c44088cf632517b",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "4da4ecfe674570c72c9febcfc6479db725e594ef145501af5fbb9d517f4ce860",
+      "bytes": 3035702
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-baaad181bbcacfb1.webp",
+      "sha256": "65ccac6ce2ec8cd0f81b813267e8d728f4bab4d52313111a2ae6e56962a63f9c",
+      "complete": false,
+      "source": "art-source/road44/s3-04.png",
+      "sourceSHA256": "4a07166446350d3a5a7b1584f3a63cd580e274d0fc4e0153237b644b34318c26",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "baaad181bbcacfb1ca04efbfada33721b1d73470269253f04d1ad095b63f6d55",
+      "bytes": 3019018
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-c2c8359d7c9cf1dc.webp",
+      "sha256": "a028e756b7fc3b0c391789b6376e236a9670645871465282737c5b7a060abee3",
+      "complete": false,
+      "source": "art-source/road44/s3-05.png",
+      "sourceSHA256": "b8addcaf0d8d31b0197936f13190e62b9cf3358835da64b1af2f74d9a55acffc",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "c2c8359d7c9cf1dc6e43054654f1d60dfbdd947f382120cf9562085126c6df26",
+      "bytes": 3026032
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-5efed173061ea0b2.webp",
+      "sha256": "5b205067f7fc2a5fa350438a3745e300feeeced9a8965591d00a4fe1b8a10ad3",
+      "complete": false,
+      "source": "art-source/road44/s3-06.png",
+      "sourceSHA256": "f0897444fee031c75f962acc8c9830c2a7f4cb523c997615aebdd081764cbb71",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "5efed173061ea0b2e78aae95d13b03d6b75d5245200950f9a23d049662f31a35",
+      "bytes": 3009938
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-e724080b3f441702.webp",
+      "sha256": "334403a35e2608608a4ec53c2d8222c596279af79efe73e9a8f7267c81bf62bf",
+      "complete": false,
+      "source": "art-source/road44/s3-07.png",
+      "sourceSHA256": "9be16bbb20a6874279aeb14c404fd6b63f0f4bb52942a741168450d08052c8c8",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "e724080b3f44170225ec3d2721d603d81e277ae730a9c0e60ea1255d6af3c836",
+      "bytes": 3043164
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-c3a508312109d819.webp",
+      "sha256": "52063b7e71cca141eaae130467b8c17f7bc6118df1de0d0ae07e71df32660495",
+      "complete": false,
+      "source": "art-source/road44/s3-08.png",
+      "sourceSHA256": "685a268709f30755454b3b155835e5d9b06567a375ec8b28eaee83f7d7004d41",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "c3a508312109d819802c4e5e1996c141eae4248ff1042e969472d5a1ae9d7975",
+      "bytes": 3012278
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-944ee759d04d8cfa.webp",
+      "sha256": "3592212c8b36e0d7911ffdfce9d911b27a386e3731bf13ca05c37b2d89a93d2d",
+      "complete": false,
+      "source": "art-source/road44/s3-09.png",
+      "sourceSHA256": "a4be25d1f1dffa7418e406e160327bbc9ad4e7dde9c57eaab50e96d29f79622a",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "944ee759d04d8cfae82ae8b77e65449bf29bf7a32a6b0bc878bf1a0e93a6ecc0",
+      "bytes": 2930752
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2d21c7dcffde1461.webp",
+      "sha256": "326f0d7b7676a36bfeeb353a92f4b0b2160bb5a5bdc05ea99f40a458f61234f5",
+      "complete": false,
+      "source": "art-source/road44/key-3.png",
+      "sourceSHA256": "850e5f71e36b8f424a9387d43f1e2947f394eaae0daf1e777a95f74d3978644f",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "2d21c7dcffde146125e3607ae36ca21ce0154bc55a4a76641d2c4bf8d3b41dab",
+      "bytes": 2968646
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-f1691c04f4f34d78.webp",
+      "sha256": "390a21d8908d9d1c28bff37532b3ef862025f7a0dfc936d21856e824907b73a4",
+      "complete": false,
+      "source": "art-source/road44/s4-01.png",
+      "sourceSHA256": "528becd440a64cf7ed655ec6cf03887d57b52059ba61a1b3a9ad0a415bed5eee",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "f1691c04f4f34d780d6e4cc7c9f81dd08b7a5a49038342e7ffc65e7e574f624a",
+      "bytes": 2869140
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-0798ba7e6648b6cd.webp",
+      "sha256": "9959aefde2ec428cb82f9bfd11d21786a412734c54d99ae79e0669500b770fcf",
+      "complete": false,
+      "source": "art-source/road44/s4-02.png",
+      "sourceSHA256": "89f6a5b022b9906314904fd646ff2b00fc38fd40aef03d3b3fc2208b8d9d3b6e",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "0798ba7e6648b6cd03be26f6bdf16e945020f83094c9b328ec1c99c26eb6c8c3",
+      "bytes": 2910920
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-df06f220abea0849.webp",
+      "sha256": "8afee72ab4be3c3d9d5a676f9fc20fb56f1070e15f00acdd78ae67d30a07de40",
+      "complete": false,
+      "source": "art-source/road44/s4-03.png",
+      "sourceSHA256": "ebab2b6123fda14768e84cf17463973768793b3368e76909edbfcc23abc8e2ea",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "df06f220abea08499694bc1b7cefeb2552438f725464bfd6f48d38df8d59d0f0",
+      "bytes": 2900492
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-18c6a1ed61c44357.webp",
+      "sha256": "589be9bf1fdc731cc2c2426747a0a2206855cca32486cbe57fadba3e7ae6f0d0",
+      "complete": false,
+      "source": "art-source/road44/s4-04.png",
+      "sourceSHA256": "8984b2dc3f746e78c389334d60a17af0b009273ae37d2ccab80387b19b3bde23",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "18c6a1ed61c4435723586dab35054ba8bc922b89cf911e88c8f03c3373dd4cb4",
+      "bytes": 2912154
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-6501f450d300f534.webp",
+      "sha256": "847e58c2970262060c9ab418ad8bffba0ea12e27399f3017b1e93b4870bc81f9",
+      "complete": false,
+      "source": "art-source/road44/s4-05.png",
+      "sourceSHA256": "cfda3d0f47fee72cfee69e828a11471d8a3cc849654581df92a432c9670cfc53",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "6501f450d300f534aaa5b7a335eafa6f89d0cd4fc6619879ada5c217517eff92",
+      "bytes": 2952348
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-fe7285a1d21fdc2a.webp",
+      "sha256": "b217cd008a32d61b871521ba97a3acaa3fb6c4bc0c9491af7d64441b4b439e00",
+      "complete": false,
+      "source": "art-source/road44/s4-06.png",
+      "sourceSHA256": "368cb8002bb7de4bcb295c14bd248238b88bc9292c980c6507ee9f83573dc764",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "fe7285a1d21fdc2a273c232a15f7d58f1ae929d7eceb325e2da88f8e09a022f6",
+      "bytes": 2944308
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-266fb891643e41b5.webp",
+      "sha256": "4461822b756e3ba2e1ef90318b3abd28e6ad7f83b44ad9aafd0a08a05fdb586e",
+      "complete": false,
+      "source": "art-source/road44/s4-07.png",
+      "sourceSHA256": "2a644addc8f3d16ec2db66788bfbc87579aace77f60ad0b41efd7d044975bf7f",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "266fb891643e41b5dcdec682c149ed7aa2936b7d1dbe9dfac40b7f530ea182b0",
+      "bytes": 2898876
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "holdMs": 200,
+      "path": "assets/road44/scene-1ff843099ca8d302.webp",
+      "sha256": "db7d6f391e9a10a93ca38e7712b71b9ee6eb1c23e26509f7cbfabf91be8c1cb2",
+      "complete": false,
+      "source": "art-source/road44/key-4.png",
+      "sourceSHA256": "a80e44332aa5ec34d7d9b15b9549308b3a56592afcd31c9452684552256df820",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "1ff843099ca8d3027afb12af35992dc8c36385d792428ab1dedf2fb5dce69195",
+      "bytes": 2953416
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-03e2e64a0503884b.webp",
+      "sha256": "a58df307ef3bdfb7c69188b0b1806d337ec6896304101d9fd11e358f6de5de12",
+      "complete": false,
+      "source": "art-source/road44/s5-01.png",
+      "sourceSHA256": "bee4f98e1136822ddcc3db8f62d2df36ba79f2c46efd407e2a5bf0023afec963",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "03e2e64a0503884b512c031ee7e22a85a5a56cb6e17dafe90eab1bf846e942b3",
+      "bytes": 2849302
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-d85cee05f1626fd2.webp",
+      "sha256": "321c98ca76ba903bba0a0ed149e58b26242d6c06bd2a932d5cf69bce2b8b95b6",
+      "complete": false,
+      "source": "art-source/road44/s5-02.png",
+      "sourceSHA256": "a4c1d070c2ade851b2df53f850b8c1f1a496904ae5b399fdc168abc90d056e95",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "d85cee05f1626fd29a56065759717bb7ed44a79e8ab8b6904018f137d1f7a23b",
+      "bytes": 2898840
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "holdMs": 200,
+      "path": "assets/road44/scene-2b4f7015db81b39b.webp",
+      "sha256": "892d2fb4b5a21d668545b36eb88c3410751d31823879e3b457c37ff3db13f8f8",
+      "complete": false,
+      "source": "art-source/road44/key-5.png",
+      "sourceSHA256": "5721535dde4dd4e6af0daa8a33a76379767191e297e33ffca089aad07a69a328",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "2b4f7015db81b39b9b19f0d2fc32cddef8b767d42894e729f284f80ac0a036f8",
+      "bytes": 2923930
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-287a3500c249df1f.webp",
+      "sha256": "dfd544026469a23719b4f1c4007aac76aa70afc078259327f5d16b6ac17142d5",
+      "complete": false,
+      "source": "art-source/road44/s6-01.png",
+      "sourceSHA256": "b4dd147a1ddc4e52ebe4c61f53a6b8024c17d27f681b8bfdb28c9cbd7a360924",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "287a3500c249df1f30a27e5e0c23c899d18f8173c93b46d74c9fa33cff1d9ac3",
+      "bytes": 2900542
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-e653b1fc2a07776c.webp",
+      "sha256": "f7b565e7f447d6b656d153799d1e908e1ae14efbbc9161188fff4151c4166e53",
+      "complete": false,
+      "source": "art-source/road44/s6-02.png",
+      "sourceSHA256": "37a19eb0045d5d59143b72b4df8461566960f254bf2bd63d635e02664d3a6c10",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "e653b1fc2a07776cd22636b9dc7eefd4ec15eb7aef4002775f4f0f3a3f8613a8",
+      "bytes": 2878034
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-01773f6e80e73ce8.webp",
+      "sha256": "b509d53a8b0b70ec38042420a72acef0fce3ce5dc8b9c57e1219ff23839c1a8a",
+      "complete": false,
+      "source": "art-source/road44/s6-03.png",
+      "sourceSHA256": "1b893499810c4833416d34b12c6f91c70f559ec45359e649fc6364de12ec57a6",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "01773f6e80e73ce82edc33f6651d97cae0259c7b1b3b6ef7a2aaaf97da1f2a36",
+      "bytes": 2906252
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "holdMs": 250,
+      "path": "assets/road44/scene-82bb2c19facf600e.webp",
+      "sha256": "f03f17c33be35b7557f6a35bd445c99ca10c913bd55ee700863919e92e9b1ecb",
+      "complete": false,
+      "source": "art-source/road44/key-6.png",
+      "sourceSHA256": "b59e6e8f5d688f23e36da92b2417bfa7d7ae66f991ce8f92c9ec140a27d2d1e2",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "82bb2c19facf600ef601a181ae8a8682075d1a5f262867fa4c16c50e1c8881ca",
+      "bytes": 2929244
+    },
+    {
+      "id": "s7-01",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-c35cb22ef280c517.webp",
+      "sha256": "3b37a62d9ace1fdb6693db2551d941930855ca86b88e27e1fd8111c57ef2c564",
+      "complete": false,
+      "source": "art-source/road44/s7-01.png",
+      "sourceSHA256": "63e95cbbab30099b67b91b5336199b8547633e3595c0b37793ec46ffb3f9e494",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "c35cb22ef280c517737d394944780fe18326a1fee4b7a3c6b4dc0c6842dda7b1",
+      "bytes": 2877720
+    },
+    {
+      "id": "s7-02",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-2eb0f5f399037ce1.webp",
+      "sha256": "a74abe6b5e944d0c4d98a4e4df75250d0c9cb95db5ab8ce294c30bf8ad125b07",
+      "complete": false,
+      "source": "art-source/road44/s7-02.png",
+      "sourceSHA256": "776647ab862e5ada4a7bd2a38dad5a4ba6130c11aea8e3ce4bd5d2fda76288d1",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "2eb0f5f399037ce157e1a5f2aeb00c2e98778c13bb71abf472f4137cb3a9fb19",
+      "bytes": 2884324
+    },
+    {
+      "id": "key-7",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "holdMs": 300,
+      "path": "assets/road44/scene-1cabf38e35708c64.webp",
+      "sha256": "807adbe402ca8e7f7ad871a8afb6b837d381ebc450842424b7c0d3be9acf6dd2",
+      "complete": true,
+      "source": "art-source/road44/key-7.png",
+      "sourceSHA256": "c56f5f573bad13583042e52b4a039d652040bc49d8f180e559d65a42effff170",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "referenceSize": [
+        1920,
+        1080
+      ],
+      "referencePixelsSHA256": "1cabf38e35708c64fa892308166d4265edf4ff192dfc5f3d84bdfb8702926d34",
+      "bytes": 2925486
+    }
+  ]
+}

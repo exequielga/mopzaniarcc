@@ -1,0 +1,65 @@
+{
+  "tool": "integrated ImageGen",
+  "canonicalIdentityReference": {
+    "path": "art-source/water45/child-00.png",
+    "sha256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a"
+  },
+  "pixelPolicy": "Original generated RGBA preserved byte-for-byte. No Python alpha cleanup, body assembly, creative compositing or contour editing. Cell bounds/prop anchors are technical measurements only.",
+  "approval": "Authoring candidate visually/technically inspected; root must check calibrated playback and scene compositing. No institutional approval or runtime test claimed.",
+  "id": "child-fill-high",
+  "source": "art-source/water45/child-fill-high.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "bytes": 1131084,
+  "sha256": "91f15cc47945839c62447fbf3127d89e29d37e73c93b63407172fb5d228dea59",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "transparentPixels": 968678,
+  "visibleBoundsAtAlpha128": [
+    75,
+    54,
+    1119,
+    1209
+  ],
+  "pedestalLowerBoundsAtAlpha128": [
+    75,
+    800,
+    565,
+    1201
+  ],
+  "pedestalBottomAnchor": [
+    320,
+    1201
+  ],
+  "prompt": "Next complete full-body keyframe of this EXACT boy with EXACT whole tap and pedestal, same native square composition and genuine RGBA transparency. Preserve same face/curlyhair/blueTshirt/olivepants/tanshoes, wholebody stance, fixedscale, botharms and singleglass, tap/pedestal shape andcoordinates. Onehand still onredhandle andother holds ONE glass underexactsteelspout, noextra fingers orhands. ADVANCE ONLY TO HIGH FILL: glassnow EXACTLY THREE-QUARTERS full. A clean horizontal/elliptical pale-bluewater surface aroundy620 in this1254square reference, visibly HIGHER thanprevious half-level aroundy655. Wateroccupies LOWER THREEQUARTERS; UPPER QUARTER stays CLEAR EMPTY GLASS, not brimfull oroverflowing. Thin physicallycoherent clearstream fallsfrom SAMEsteeloutletunderside downinsideglass ontoHIGHERsurface, tinycontainedimpactripple. No secondlowerwaterline, no wateroutsideglass ormagicalglow. Joyful face and smallnaturallydrawnwrist/shoulder/streamcontourvariation, not separateparts, bodytween, scalechange ormirror. This is lastfillingstate before closing, so keephandcontact andglassaligned, doNOTwithdrawglassorclosetapyet. Entireboyandpedestal with cleartransparentmargins, high-qualitywarm2Dpaintedgameart, no background/text/grid.",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-e83837df-f5c4-4407-8b1f-f93d0e3f9a88.png",
+  "actualReferences": [
+    {
+      "path": "art-source/water45/child-fill-mid.png",
+      "sha256": "9b0d706cb9dd92c9bcfa57843e4e66b95a3f8c87444f3c13c49ce6fd1e2b33e8"
+    }
+  ],
+  "sequence": {
+    "index": 14,
+    "frameRate": 12,
+    "phase": "filling-high",
+    "completeDrawing": true
+  },
+  "waterCalibration": {
+    "approximateManualSurvey": true,
+    "glassRimY": 583,
+    "glassBottomY": 740,
+    "waterSurfaceY": 620,
+    "nominalFraction": "three-quarters",
+    "spoutOutlet": [
+      484,
+      560
+    ]
+  },
+  "review": "Clearly higher surface near three-quarters, with empty rim headroom; stream still connects exact steel outlet to glass, no overflow. Low/mid/high source images have near-identical prop anchors and preserve all original pixels."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hero-01",
+  "source": "art-source/water45/hero-01.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-d94fbeb9-3672-4010-b230-f39dffaaf43f.png",
+  "refs": [
+    "art-source/water45/hero-02.png",
+    "referencias/hormigon_frontal.png"
+  ],
+  "prompt": "Use case identity-preserve, corrective edit. FIRSTimage is the EXACT target six-frame sheet whose body poses/tap/cells/positions must stay. SECONDimage shows CORRECT FRONTAL HELMET to copy consistently onto target. THIRDimage is official design authority. Correct ONLY the target mascot's head/helmet orientation: straight FRONT-FACING, centered, LEVEL whitehelmet dome and nearly HORIZONTAL frontbrim acrossforehead, frontblue/red badge onfront, no sideways peak/diagonal visor/tilted shell. TWO angular orangeantennae remain intact withsame lengths/roots, matching officialantdesign. Face front-facing too, gaze canlooktowardtap with eyes; never turn helmet sideways. Keep all SIX original complete body poses/limb bends and contact actions, source sizes, fixed bluepipe tap/redhandle/paleconcretebase and smallcatchbasin, footwear/baseline, relativepositions, lighting/scale,3x2layout1536x1024RGBA. No assembly/deformations/newprops. True transparentalpha, doNOTpaintbackground. All six corrected full drawings must retain entire antennae-to-feet silhouette. This correction is required by user before any runtime integration. Copy secondimage's fronthelmet consistently; do not preserve firstimage's incorrectly sideways helmet.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Frontal helmet correction selected after comparison; entire bodies and tap retained. Runtime and slow playback pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "previousGenerationPrompt": "Use case identity-preserve. Continue EXACT production sprite-sheet reference: same1536x1024 RGBA transparent, strict3columns x2rows of512x512, read left-right then nextrow. Six NEW full-body complete drawings, not pieces. Preserve the exact orange ant mascot identity/helmet/badge/TWO angular antennae/vest/face/size/outline, AND same COMPLETE blue pipe tap with redcrosshandle, steel spout and paleconcretebase/catchbasin in eachcell. Tap is completely FIXED percell atreference coordinates: redhandlecenter(386,230), basebottomy453, spoutleftedge~330,y290. Emptybackground REAL transparentalpha, no shadowedcoloredbackdrop orlabels, keep cellgutters and all antennae. Basket absent. SIX frames of ONE clear smooth forward step RIGHT to reach the tap: mascot wholebody shifts right by20px eachdraw, size unchanged: f0footcenterx200, f1x220, f2x240, f3x260, f4x280, f5x280. Groundbaseliney453 allframes. Feet naturallyalternate walk then settle, torso leansslightlytowardtap, rightarm reaches toward redhandle onlywhennear enough (f4/f5); in lastdraw hand actually TOUCHES redhandle, shouldertohandle distance anatomicallyshort. Otherarm balances naturally. TapmustNOTmove withmascot. No water yet. No rubberlongarm, extrahands, antennae/caploss, scaling/mirroring orlimbassembly. Draw all body and tap whole in eachcell, coherent anticipation ratherthan repeated idle. Firstdraw continues the last restingpose of reference then onestep RIGHT across sixframes at18FPS.",
+  "replacedRejectedSHA256": "ed7412959b3834db2722ae0d36777a1d85abba70a09b66c95282cbc1607ece7b",
+  "editTargetProvenance": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-915b9fe0-a3f3-4b86-a6ab-dd2ef771fcc8.png",
+  "rejectionReason": "User correction: sideways helmet. Replace with centered, level frontal helmet and official face; discarded bitmap not retained in project.",
+  "sourceSHA256": "45f679cbd6dd3ab36b579d1cb2d0e519622d6799c642603d46ff3a385fe41d5d"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s2-04",
+  "stage": 2,
+  "label": "¡Una base firme!",
+  "source": "s2-04.png",
+  "holdMs": 200,
+  "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT TWO THIRDS of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase4of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-42191d4a-5914-45e8-93ad-959b4910dd2f.png"
+}

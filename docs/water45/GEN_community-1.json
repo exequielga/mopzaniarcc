@@ -1,0 +1,166 @@
+{
+  "id": "community-1",
+  "source": "art-source/water45/community-1.png",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "bytes": 2267459,
+  "sha256": "04057cad5423a9b82a9db33fff0894f6042853c2c9af3632b21e6336f39eeb4a",
+  "alphaExtrema": [
+    0,
+    254
+  ],
+  "transparentPixels": 885576,
+  "visibleBoundsAtAlpha128": [
+    51,
+    26,
+    1478,
+    992
+  ],
+  "cells": [
+    {
+      "index": 0,
+      "sourceRect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        56,
+        26,
+        452,
+        479
+      ],
+      "cellRGBASHA256": "3d441f8e88e4862fe7b3db7969ee0e1eccba06ff0773aac27e281e9d69d99804"
+    },
+    {
+      "index": 1,
+      "sourceRect": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        50,
+        26,
+        449,
+        479
+      ],
+      "cellRGBASHA256": "223e054ea8de323a454375e7b2dbefa25b45294b14e3a4fc824e9eae237341d6"
+    },
+    {
+      "index": 2,
+      "sourceRect": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        50,
+        26,
+        450,
+        479
+      ],
+      "cellRGBASHA256": "9e53193f6e68f0dee59cfc5edbe57eaef17c6f3c18916afe492f981b71b3eba2"
+    },
+    {
+      "index": 3,
+      "sourceRect": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        51,
+        27,
+        454,
+        480
+      ],
+      "cellRGBASHA256": "daf443119d32cac2fa30cf463981b1471dcd2ff3f878671c885e75a8cb9fc887"
+    },
+    {
+      "index": 4,
+      "sourceRect": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        55,
+        27,
+        453,
+        480
+      ],
+      "cellRGBASHA256": "97f10477cce75140d487fd9c4b37a93d06e28970fd09759bb3ba32578020df46"
+    },
+    {
+      "index": 5,
+      "sourceRect": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "visibleBoundsAtAlpha128": [
+        56,
+        27,
+        454,
+        480
+      ],
+      "cellRGBASHA256": "00a25c6490665c632f1241670081b6f3857ff5c2273c9244c52d8535f19e04a4"
+    }
+  ],
+  "prompt": "Use case: identity-preserve / complete sprite-animation continuation. Reference1 is the approved FIRST SIX complete paired poses; reference2 is only the rendering style reference. Create the NEXT SIX distinct, smoothly consecutive poses of the SAME EXACT TWO older adults for a12-pose gentle applause/greeting loop at12FPS. Output ONE1536x1024 RGBA genuinely TRANSPARENT sprite sheet,3columns by2rows, six512x512 square cells, read row-major. MUST preserve exact faces, gray moustache/bun, brown farmer hat, mustard shirt/dark-blue trousers/brown boots, lavender blouse/blue skirt/dark shoes, body size and positions/foot baseline from reference1. They remain two distinct entire people side-by-side with a clear gap, fully in every cell. No changes of viewpoint, no flipping, scaling, new wardrobe or duplicated limbs. All background/gutters/corners alpha0, no painted checkerboard, no opaque/colored scenery, no floor or text. Continuation from reference1 bottom-right (farmer palms just met, woman right hand returning) toward reference1 top-left (relaxed anticipation): NEW cell0 farmer hands separate slightly after second clap, woman lowers RIGHT hand toward chest; cell1 farmer raises RIGHT hand gently to greet at shoulder height while woman begins bringing palms together for clap; cell2 farmer gives a modest open RIGHT-hand wave, woman palms meet naturally at chest; cell3 farmer's RIGHT hand waves a little inward, woman hands separate after clap; cell4 farmer lowers RIGHT hand toward relaxed initial position while woman lowers hands toward loosely clasped relaxed chest; cell5 both settle into nearly the first sheet's top-left anticipation with slightly different intermediate arms, so the cycle closes naturally. The same raised arm must never switch sides. Subtle drawn torso/shoulder and expression action, feet planted with same soles/baseline; never rotate separate limbs or animate via scale. Preserve complete sleeves/hands, all fingers normal. Highest-quality warm painted cartoon game art matching exact first sheet identities and Chilean master. Generous transparent margins around complete silhouettes.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-3d149d51-4223-4fe6-be65-9353be3e5be2.png",
+  "references": {
+    "art-source/water45/community-0.png": "9dad437d705436a8fa573cf8e829c4256fd826060901f86b17b9c1000fd07ad8",
+    "art-source/water45/master.png": "97b30ff97483197a30019de0e3061ba59a612878b191b6df1eb810c0edc10c37"
+  },
+  "sequence": {
+    "globalIndices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "grid": [
+      3,
+      2
+    ],
+    "cellSize": [
+      512,
+      512
+    ],
+    "frameRate": 12,
+    "loopAcrossSheets": true,
+    "groundGuideY": 480,
+    "womanSolesY": [
+      478,
+      478,
+      478,
+      478,
+      478,
+      478
+    ],
+    "farmerSolesY": [
+      479,
+      479,
+      479,
+      480,
+      480,
+      480
+    ],
+    "method": "Six continuation drawings of same complete paired bodies, second half of12-pose1-second cycle at12FPS; returns to anticipation."
+  },
+  "review": "Faces, clothing, positions, hat and bun match first sheet; farmer right-hand greeting and woman's clap are offset. Background/gutters alpha0; originals not retouched. Last/first poses intentionally compatible for loop; root runtime playback review pending."
+}

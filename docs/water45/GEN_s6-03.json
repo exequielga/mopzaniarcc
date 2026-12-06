@@ -1,0 +1,20 @@
+{
+  "id": "s6-03",
+  "nativeSize": [
+    1670,
+    942
+  ],
+  "bytes": 2851951,
+  "sourceSHA256": "ebca460a803411aca4e3e915bc54babf46782b96b6416eeec8e4a50f7848bad6",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-03.png",
+  "refs": [
+    "art-source/water45/s6-02.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-4c9dca8e-9762-4a7d-aed6-9df35bbf9405.png",
+  "prompt": "Reference1 CURRENT FRAME is edit target. Orange truck now exits/occludes beyond houses on upperlane and is GONE; don't put it elsewhere. Same compactroller continues reversing LEFT toward left edge, centeraboutx150, frontdrum STILLonRIGHT, sameoperator/model, wholebody grounded; no flip or parts. Whole PPE walkers move LEFT fromcurrentx850/x1000 to aboutx740/x875, slightly new body/arm/leg poses. Completed backfill/lawn/flushcovers stay finished; no trenches or extra machinery, residents/buildings fixed. This is still an intermediate walk toward facilities, not two teleporting inspection poses.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing3of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Truckgone; rollernearLEFTedge onlyremainingwholemachine, departingalonglane. PPEpairwalks towardplant/tank acrossrestoredfirmground withfeetshadows. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Truck has exited; complete roller reaches left edge while reversing, with same right-hand drum and operator. PPE pair approaches plant/tank through whole walking poses on restored lane, all construction terrain still finished and no exposed network/water.",
+  "scope": "Authoring only; complete painted scene with original pixels/resolution preserved, no layers/assembly/interpolation. Full playback/publication/institutional review separate."
+}

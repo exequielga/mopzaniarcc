@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "sceneId": "water",
+  "completionRole": "ready-for-inauguration",
+  "width": 1920,
+  "height": 1080,
+  "frames": [
+    {
+      "id": "key-0",
+      "stage": 0,
+      "label": "Una comunidad por conectar",
+      "holdMs": 300,
+      "path": "assets/water45/terrain.webp",
+      "sha256": "0396a7f7c3cab07e7d7858363b3c123a55770101d9234ee24f0ed2d3c611169e",
+      "complete": false
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-e8c34cacb442ed7d.webp",
+      "sha256": "8642a56635cf36b1ec4eb0081896110fda27e5b2b4e563f703687011c55e5a4f",
+      "complete": false
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-42ca1bac357cbfca.webp",
+      "sha256": "15b2c2131164ca2df57f5bbbdb8e6a556324aa931cf6114df8a3ef664d4a5c8d",
+      "complete": false
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-8e5397cb8916d662.webp",
+      "sha256": "634dd2b69093470e23d378fa873686407a9678d3cb4df9cb586b6fb552d31ea4",
+      "complete": false
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-c4f9c533df16a89e.webp",
+      "sha256": "0093cf6ca303bf3965783560afd8c62c7308ce305a27f7a74293b8c4c98046e4",
+      "complete": false
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-77e1e7e47be684a6.webp",
+      "sha256": "f005049c479a5c68b4b93092e57b728a51ec2bafbff04fa10858f135b6c7cdbf",
+      "complete": false
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-23aa5711bb920501.webp",
+      "sha256": "1ee2fe077b838044ae381e2feb65acc498d427ae11f20f4c6bd6f02c58a568f8",
+      "complete": false
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-434a49408b56b479.webp",
+      "sha256": "0bc998d67ace063455243be87fc9a2efeed577150f2e809736859f7bf5756bc9",
+      "complete": false
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "Â¡Preparamos el terreno!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-80e30322a3917fa5.webp",
+      "sha256": "22abdfb7220da766ae27ade8268ab8979fea5d70a301f52747f9ad87cb632dc5",
+      "complete": false
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-98de76f41077c3d9.webp",
+      "sha256": "a1cc3ab073204e2d6b14af0676387b4f977279f97a982e8d5bfc2977ed52bf80",
+      "complete": false
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-912c4e9efd0e4988.webp",
+      "sha256": "639ed92bf10ecc4ee4f1f04850c056f8061f3c3d92c67cc1f065c5d0b8b4eb1a",
+      "complete": false
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-b603dc0ede26bc8b.webp",
+      "sha256": "e624c02a0db1af7a2f43e9e3968dc41e808e92ba46f9982e140444a3834aafc8",
+      "complete": false
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-154bc90503c635e7.webp",
+      "sha256": "f6c9d1e30768579f6588d37809c08b3edbc289db88b68e944f7b9bf4fcbc0ce3",
+      "complete": false
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-aad3866c461f04da.webp",
+      "sha256": "83c75f823cf5bbe14449012e201a77e67ed395d1db620860a798fbf083d788fa",
+      "complete": false
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-e6155c566f563a63.webp",
+      "sha256": "f6a43648bb19b2f627775512a29bce3eaaa53314ef795a05a68f142e7cab42be",
+      "complete": false
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-f0b39b1e0e13cef8.webp",
+      "sha256": "f56839352ce93dea14897c5fcceb0cce8da4b952166092c013200246db4530bc",
+      "complete": false
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "Â¡Un abastecimiento seguro!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-3213f9ac9ff5d97c.webp",
+      "sha256": "4b9bf8fe1e9fae45a70c5fbbb5bb4e50c4e2c80f06e9595ba0702e756927e6a3",
+      "complete": false
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-8db139748de03c26.webp",
+      "sha256": "9bb0707a4b288dce360e9e79096c50772ed66e8090b82565e685e3cc95466867",
+      "complete": false
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-f6e8d1737c7c534d.webp",
+      "sha256": "fff106a6707dd27185c986fcac6a06e923ae1f5501e253ec51546086d23ea89f",
+      "complete": false
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-c083699d63b7a71a.webp",
+      "sha256": "27fc47f110e35db30e746be6afee0c0960a3c123f50418861b25b1c846796a10",
+      "complete": false
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-6c507f3a36e0963b.webp",
+      "sha256": "f25bc05c7f1fc436090ba59466c84571213baa2d6a5357241be868468497a6d0",
+      "complete": false
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-8768e10fee96afd2.webp",
+      "sha256": "016cec791adc7a9512ba6fdb48386760392218bbdbb375920446a3450eaf0d0a",
+      "complete": false
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-90370c0ef2cd623a.webp",
+      "sha256": "d88dc66be21932f0021c86264deca5e908c9813d7e50d4ac7b365a433930f39c",
+      "complete": false
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-837fb1781eb509b8.webp",
+      "sha256": "12d649a0df943c0167b02c0b75973d8d7770d73c02a173fc53ceb2b35b4e88ca",
+      "complete": false
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-29e793a787501c4a.webp",
+      "sha256": "31a13c21411f3dd09ee145861177310e2a5ae54d6495308dde21c963fcbdbed6",
+      "complete": false
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-89080a9138002437.webp",
+      "sha256": "7f422fd4788e444fd85105c350e16557afe67b6515c0c8c25a253baad7bd73e6",
+      "complete": false
+    },
+    {
+      "id": "s3-10",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-c1c7c878a3148010.webp",
+      "sha256": "c4527b7099c68ecb9a538011e498126964761e062cfb52b92b106dd02634988a",
+      "complete": false
+    },
+    {
+      "id": "s3-11",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-5351ce07aed2e58a.webp",
+      "sha256": "cd7b5dec7e41e3ebe07146f2bce5acd6ef1cca5b29b9e39bbb12da529083fa1f",
+      "complete": false
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "Â¡Conectamos las tuberÃ­as!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-95c31559aaa2b28d.webp",
+      "sha256": "706e770c9f85b038636de57f3e1fc583124f9a7f584ee428946fe5a74b717d63",
+      "complete": false
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-0de368ba896b7b65.webp",
+      "sha256": "186ec926e1592f7e8822c5bfa26345a0a92facc69ae19c01011ce242d8dd3ac0",
+      "complete": false
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-594ad7efb9e30fa3.webp",
+      "sha256": "bdb997a37a029f6cf5c78ee83e59860b63659adea58e7f441385e4dfc3a0f3de",
+      "complete": false
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-64190e9b9112630d.webp",
+      "sha256": "ae3e72ca2beffbe329fbde9b4d4344dc90a38c173d2b29c37630efa8cace83c7",
+      "complete": false
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-cc289d4b87936b29.webp",
+      "sha256": "af18fbadea704d4a612bb63cf04850e90f435a380451f5349e8a26568772364b",
+      "complete": false
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-83a77b39eb780ef9.webp",
+      "sha256": "a63b58d3efa044ebe60ad1a2d84286e1413d74073b6281908b2f575a2715f3ff",
+      "complete": false
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-17e4ff367485055f.webp",
+      "sha256": "754c4c219097ca6a9b3871f17a5815a2d4f9a74cffbead316a0b90f7e1d97b1b",
+      "complete": false
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-ec5eed4bd75d5712.webp",
+      "sha256": "858eeb6951255a957c482c3abcd3cd2cf370937b4e77a0fc2e068b9a8f4fafbd",
+      "complete": false
+    },
+    {
+      "id": "s4-08",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-537e4ba10a00645d.webp",
+      "sha256": "24940d9ea3624ebc1aa870258f25499ab3f573147ec92229a29040d8fec9b6a6",
+      "complete": false
+    },
+    {
+      "id": "s4-09",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-681d95c622d6de6f.webp",
+      "sha256": "b760807b246ea061da1e6ef5dabfbe86c7bbe0829f0185fef3c59c0c58e512a2",
+      "complete": false
+    },
+    {
+      "id": "s4-10",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-ccb731dec4b6266c.webp",
+      "sha256": "d0f9685a0e01422270e9dc1a333fae5bb290c36becc0ad624b87e5d611ad139e",
+      "complete": false
+    },
+    {
+      "id": "s4-11",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-afdf82bf06f99337.webp",
+      "sha256": "eb925625b6ea7bb20d1b02f65f7ecbdf4a70c9ef715ca2f84ceb8861a775329e",
+      "complete": false
+    },
+    {
+      "id": "s4-12",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-669638a410716016.webp",
+      "sha256": "da2342321e3c9ba8392fba6dd63219fd53d2f04a057a49e7de4050c8477b5a03",
+      "complete": false
+    },
+    {
+      "id": "s4-13",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-94d826ab4dbd5cff.webp",
+      "sha256": "ed5a514ac983994c0dd862d665351ca2c235751ed1adf8eaa5ee2bbc751a6699",
+      "complete": false
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "Â¡Construimos el sistema!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-c7e29ecd2597d50a.webp",
+      "sha256": "05b8f5ec96be1a609d9a312df12464c0df65c6fefea936e35b7e5d7911ffe0ef",
+      "complete": false
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-85014e4872573fef.webp",
+      "sha256": "46d01c0dc512b0d43cc3aeb39326dfea22f452a7ff697e2d92c8919885e97aae",
+      "complete": false
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-0fb158fea38ea50c.webp",
+      "sha256": "899ad0ed44cba8b15610f8e60b2ab40e350a82d28127e884458a8b094fdec36a",
+      "complete": false
+    },
+    {
+      "id": "s5-03",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-0842d34321ad4a5a.webp",
+      "sha256": "9a0a4d34b9e794235554b2e3ae919942afacda178bb76916f41d2c837a014341",
+      "complete": false
+    },
+    {
+      "id": "s5-04",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-48346cebe2ec7860.webp",
+      "sha256": "88e5de26cc9b0d8a697f56112f88fabad9a5bc3a977f813bee59af198c558ff4",
+      "complete": false
+    },
+    {
+      "id": "s5-05",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-bd0503b0f3dbe119.webp",
+      "sha256": "abab84991c10bf5b514d691089d41244e54c3531d15913c333a34fe5915043e7",
+      "complete": false
+    },
+    {
+      "id": "s5-06",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-3665b4b254f5d2ac.webp",
+      "sha256": "4f7a22e307152c6239d3b20d84fdb74ecfd15b32ec4d782deb4c6f010bdb211d",
+      "complete": false
+    },
+    {
+      "id": "s5-07",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-ec1698e04d480ea4.webp",
+      "sha256": "6ae09f5f33bb8279d002aa751a072d1e75880bacb8964cc3b62aca6afd229a6f",
+      "complete": false
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "Â¡Conectamos las viviendas!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-0c0590c658cf8ab5.webp",
+      "sha256": "0d70c62b7a0b8627c7b9da4c31522de6c404d676cbd9ccfb3617db5dc64916d1",
+      "complete": false
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-ff67c086c7d641b4.webp",
+      "sha256": "ab5e7e3cc655fe006d5096cd25c945f1cb94d46dbc84ad24cd14ee494f331a61",
+      "complete": false
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-e108cf6637d81335.webp",
+      "sha256": "ef762a105a0378ed6e5608777d8d1489a12d0afe09299eeb2516b3741e39286b",
+      "complete": false
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-46afe1c05427a8ef.webp",
+      "sha256": "165492cd0b85f2e458c4e4601bf245bf6b25fabfb9c25267b1305de589f4602f",
+      "complete": false
+    },
+    {
+      "id": "s6-04",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-f991629875a99ed7.webp",
+      "sha256": "733600dd3d00dbd37443c68b8eec641cc29233ba5783c596131463d4a96aead2",
+      "complete": false
+    },
+    {
+      "id": "s6-05",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-98d7ef8ff300c505.webp",
+      "sha256": "a4c2edb1ad3ff494c6b61abf2db338dcb025c7b7bee15f9a9ffc3594d154bfba",
+      "complete": false
+    },
+    {
+      "id": "s6-06",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-396638d1b6777954.webp",
+      "sha256": "9253327bb03277815adfc5a72bf65baf3bd51a96ffb74e9ccaf26b7a2e3a3702",
+      "complete": false
+    },
+    {
+      "id": "s6-07",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-79b4fd589ecfee97.webp",
+      "sha256": "490addaa3a40021136235632da173e486681a8714ecaeffe36554213443abdac",
+      "complete": false
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "Â¡Revisamos que todo estÃ© listo!",
+      "holdMs": 180,
+      "path": "assets/water45/scene-ecb5307aa0427f87.webp",
+      "sha256": "f2e6467b20cd217d86ac08f64fd7b802bb085ed78882b7241734605c130e1b06",
+      "complete": false
+    },
+    {
+      "id": "master",
+      "stage": 7,
+      "label": "Â¡La comunidad estÃ¡ conectada!",
+      "holdMs": 300,
+      "path": "assets/water45/master.webp",
+      "sha256": "f86447560f3a4d5e4837c7adcb44a93e954d4fc1d1b6e520bb8e361d3fd8eab4",
+      "complete": true
+    }
+  ],
+  "finalFrameId": "master",
+  "finalGeometryVerified": true,
+  "geometryReference": "art-source/water45/master.png",
+  "presentationConversion": "One fixed whole-scene Lanczos adaptation to1920x1080. Native dimensions preserved in source records; no extra native detail claimed.",
+  "reviewPolicy": "Internal visual review; personal and institutional approval remain separate."
+}

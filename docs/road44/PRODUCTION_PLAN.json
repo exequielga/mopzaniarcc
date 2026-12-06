@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "logicalSize": [
+    1920,
+    1080
+  ],
+  "master": "art-source/road44/master.png",
+  "method": "45 individually drawn complete construction/inauguration scenes; no pieces, fades, optical interpolation or transformed duplicates. Separate complete vehicle poses move continuously on surveyed lanes only after physical completion.",
+  "frames": [
+    {
+      "id": "terrain",
+      "stage": 0,
+      "label": "El camino por construir",
+      "source": "key-0.png",
+      "holdMs": 300,
+      "generationRecord": "docs/road44/GEN_key-0.json"
+    },
+    {
+      "id": "s1-01",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: LEFT QUARTER of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase1of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase1of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-01.json"
+    },
+    {
+      "id": "s1-02",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: LEFT THIRD of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase2of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase2of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-02.json"
+    },
+    {
+      "id": "s1-03",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: LEFT HALF of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase3of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase3of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-03.json"
+    },
+    {
+      "id": "s1-04",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: LEFT TWO THIRDS of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase4of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase4of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-04.json"
+    },
+    {
+      "id": "s1-05",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: LEFT THREE QUARTERS of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase5of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase5of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-05.json"
+    },
+    {
+      "id": "s1-06",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-06.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: almost ALL except final far-right bend of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase6of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase6of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-06.json"
+    },
+    {
+      "id": "s1-07",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "s1-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Terrain preparation: ALL of the exact curved highway corridor is rough graded brown earth; the remaining corridor retains low green terrain/survey stakes, NOT asphalt/paint. Keep a cleared connected work patch beneath the SAME complete excavator/truck. Excavator chassis/tracks stay anchored as target, only attached full arm/bucket works through a coherent digging stroke, pose phase7of7. Same orange-cab/yellow-box truck holds a stable entire chassis, tipper advances gradually through a real unloading/lowering pose phase7of7; tires touch brown soil. No aggregate, signs or finished barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-1.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s1-07.json"
+    },
+    {
+      "id": "key-1",
+      "stage": 1,
+      "label": "¡Preparemos el camino!",
+      "source": "key-1.png",
+      "holdMs": 200,
+      "generationRecord": "docs/road44/GEN_key-1.json"
+    },
+    {
+      "id": "s2-01",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT QUARTER of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase1of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-01.json"
+    },
+    {
+      "id": "s2-02",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT THIRD of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase2of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-02.json"
+    },
+    {
+      "id": "s2-03",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT HALF of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase3of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-03.json"
+    },
+    {
+      "id": "s2-04",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT TWO THIRDS of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase4of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-04.json"
+    },
+    {
+      "id": "s2-05",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: LEFT THREE QUARTERS of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase5of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-05.json"
+    },
+    {
+      "id": "s2-06",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-06.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: almost ALL except final far-right bend of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase6of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-06.json"
+    },
+    {
+      "id": "s2-07",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "s2-07.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Base construction: ALL of exact curved road corridor has pale compacted gravel; remaining part is rough brown soil, NEVER finished asphalt. SAME complete grader and roller keep their existing supported chassis anchors on a pale base work patch; grader blade/operator steering and roller drum tread/operator poses differ naturally, phase7of7. Preserve exact six-wheel grader design and blue cabins. No old excavator/truck parked in greenhouse or foreground; earthworks fleet has left. No highway paint/signs/barriers.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s2-07.json"
+    },
+    {
+      "id": "key-2",
+      "stage": 2,
+      "label": "¡Una base firme!",
+      "source": "key-2.png",
+      "holdMs": 200,
+      "generationRecord": "docs/road44/GEN_key-2.json"
+    },
+    {
+      "id": "s3-01",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL cleanup of Image1 only. An EXTRA red-black-poncho resident was accidentally duplicated on the school sidewalk aroundx312,y500 (standing justleft of paver canopy). REMOVE that extra resident and restore the sidewalk/wall behind him. Preserve the ORIGINAL red-black-poncho resident atx380,y490, partly occluded behind paver, as Image2 establishes. Keep ALL machines/operators/helmet/bodyparts, asphalt progress, camera/scenery/buildings/greenhouse EXACTLY unchanged. Only remove that ONE duplicate resident. One complete opaque1672x941 image.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-01.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-02.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-01.json"
+    },
+    {
+      "id": "s3-02",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-02.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT of Image1. Preserve exact locked background/camera/curved road alignment/villages/greenhouse/light. Move the WHOLE asphalt paver from its existing right-hand location to centre x400,groundcontact y585, drawn width230px. The paver genuinely advancesRIGHT: redraw its intact hopper/front atRIGHT and trailing screed atLEFT, both tracks/cabin/helmetedblue operator all connected. Remove old paver at old position and restore road beneath. Move WHOLE roller behind it to x245,groundcontact y553, same intact model/operators. BLACKfinishedasphalt ONLY from LEFT village around LEFT bend up to x400,y585, behind the paver; the ENTIRE route ahead toward right village remains palegravel. The asphalt/gravel boundary meets under rear screed; no disconnected blackpatches. ONE continuous full painting, no parts or overlays. Same opaque1672x941. Only roadway operation changes.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-02.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-02.json"
+    },
+    {
+      "id": "s3-03",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-03.png",
+      "holdMs": 200,
+      "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x760,groundcontact y625,paintedwidth320px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. The complete paver facesRIGHT, advancing along the near lane. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers LEFT half of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Only these two machines. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-03.json"
+    },
+    {
+      "id": "s3-04",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-04.png",
+      "holdMs": 200,
+      "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x900,groundcontact y625,paintedwidth320px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. The complete paver facesRIGHT, advancing along the near lane. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers LEFT three-fifths of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Add SAME orange-cab/yellow-tipper3axle material-supply truck justAHEAD of paver on adjacent FARlane, whole connected grounded vehicle with supported tires, small correct perspective, no body overlap. Blueoperator/yellowhelmet. Truck is feeding the paver hopper. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-04.json"
+    },
+    {
+      "id": "s3-05",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-05.png",
+      "holdMs": 200,
+      "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x1000,groundcontact y614,paintedwidth320px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. The complete paver facesRIGHT, advancing along the near lane. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers LEFT two-thirds of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Add SAME orange-cab/yellow-tipper3axle material-supply truck justAHEAD of paver on adjacent FARlane, whole connected grounded vehicle with supported tires, small correct perspective, no body overlap. Blueoperator/yellowhelmet. Truck is feeding the paver hopper. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-05.json"
+    },
+    {
+      "id": "s3-06",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-06.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT of Image1 ONLY: add the SAME complete orange-cab/yellow-tipper material truck shown in Image2, immediately AHEAD/RIGHT of the paver feeding its front hopper. Truck wheels supported on adjacentfar lane, distinct whole helmeted driver. Keep Image1 existing paver/roller positions, black asphalt progress, road geometry, landscape, buildings, greenhouse and residents EXACTLY unchanged. Only addition is this whole supply truck. One opaque1672x941 full scene.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-05.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-06.json"
+    },
+    {
+      "id": "s3-07",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-07.png",
+      "holdMs": 200,
+      "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x1260,groundcontact y570,paintedwidth260px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. The complete paver facesRIGHT, advancing along the near lane. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers ALL except far-right bend of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Add SAME orange-cab/yellow-tipper3axle material-supply truck justAHEAD of paver on adjacent FARlane, whole connected grounded vehicle with supported tires, small correct perspective, no body overlap. Blueoperator/yellowhelmet. Truck is feeding the paver hopper. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-07.json"
+    },
+    {
+      "id": "s3-08",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-08.png",
+      "holdMs": 200,
+      "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x1450,groundcontact y510,paintedwidth210px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. At the right-hand bend, redraw its whole body toward UPPERRIGHT following the local road tangent. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers ALL except final short right-village approach of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Only these two machines. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-08.json"
+    },
+    {
+      "id": "s3-09",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "s3-09.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT: NEXT moment after Image1. Existing paver advances around RIGHTbend toward MARKET, all four tracks/wheels grounded; draw SAME paver receding in whole REARthree-quarter pose atx1460,y450 native, noseUPPERLEFT, much smaller because it is by the distant village. SAME whole roller follows atx1510,y490 noseUP, grounded complete rearview. Remove their old positions restoring blackasphalt. ALL remaining palegravel now becomes blackasphalt, exact road footprint. Preserve every landscape/building/greenhouse/resident/camera pixel visually unchanged. This is final machine departure frame before an empty road. No whitepaint/guardrails. One complete opaque1672x941 painting.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-08.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s3-09.json"
+    },
+    {
+      "id": "key-3",
+      "stage": 3,
+      "label": "¡Pavimentamos la carretera!",
+      "source": "key-3.png",
+      "holdMs": 200,
+      "generationRecord": "docs/road44/GEN_key-3.json"
+    },
+    {
+      "id": "s4-01",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-01.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Finishing: entire asphalt fixed and complete. LEFT QUARTER of exact roadway has final coherent WHITE center/edge markings; rest black road unpainted. Guardrails/signs installed progressively along existing shoulders with supported posts. SAME two complete PPE workers and same full line-paint cart progress a short natural working step phase1of7; helmets/vests/tools/limbs intact, never in gardens. Road-sign worker installs same supported sign near right shoulder. No heavy parked machines, no changed greenhouse. Keep same safe lane geometry.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-01.json"
+    },
+    {
+      "id": "s4-02",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-02.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Finishing: entire asphalt fixed and complete. LEFT THIRD of exact roadway has final coherent WHITE center/edge markings; rest black road unpainted. Guardrails/signs installed progressively along existing shoulders with supported posts. SAME two complete PPE workers and same full line-paint cart progress a short natural working step phase2of7; helmets/vests/tools/limbs intact, never in gardens. Road-sign worker installs same supported sign near right shoulder. No heavy parked machines, no changed greenhouse. Keep same safe lane geometry.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-02.json"
+    },
+    {
+      "id": "s4-03",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-03.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Finishing: entire asphalt fixed and complete. LEFT HALF of exact roadway has final coherent WHITE center/edge markings; rest black road unpainted. Guardrails/signs installed progressively along existing shoulders with supported posts. SAME two complete PPE workers and same full line-paint cart progress a short natural working step phase3of7; helmets/vests/tools/limbs intact, never in gardens. Road-sign worker installs same supported sign near right shoulder. No heavy parked machines, no changed greenhouse. Keep same safe lane geometry.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-03.json"
+    },
+    {
+      "id": "s4-04",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-04.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL continuity repair. Image1 edit target. Image2 authoritative final road safety geometry. REMOVE the invented continuous metal guardrail from the ENTIRE NEAR LOWER FOREGROUND road edge and from the LEFT bend. Restore the same bare shoulder/soil/flowers visible in Image2 beneath it. The final design has metal guardrails ONLY on far-right bend/shoulder; preserve/draw those exact supported far-right rails asImage2. Preserve ALL other Image1 pixels visually unchanged: camera/roadbends/buildings/greenhouse/vegetation/people positions/clothes/helmets/whole linepaintcart and current partial white markings. Do not complete markings prematurely; only remove wrong foreground/left guardrail. No vehicles/newpeople/structures/panels. ONE complete opaque1672x941 painting.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-04.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-04.json"
+    },
+    {
+      "id": "s4-05",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-05.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL continuity repair. Image1 edit target. Image2 authoritative final road safety geometry. REMOVE the invented continuous metal guardrail from the ENTIRE NEAR LOWER FOREGROUND road edge and from the LEFT bend. Restore the same bare shoulder/soil/flowers visible in Image2 beneath it. The final design has metal guardrails ONLY on far-right bend/shoulder; preserve/draw those exact supported far-right rails asImage2. Preserve ALL other Image1 pixels visually unchanged: camera/roadbends/buildings/greenhouse/vegetation/people positions/clothes/helmets/whole linepaintcart and current partial white markings. Do not complete markings prematurely; only remove wrong foreground/left guardrail. No vehicles/newpeople/structures/panels. ONE complete opaque1672x941 painting.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-05.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-05.json"
+    },
+    {
+      "id": "s4-06",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-06.png",
+      "holdMs": 200,
+      "prompt": "Precise LOCAL continuity repair. Image1 edit target. Image2 authoritative final road safety geometry. REMOVE the invented continuous metal guardrail from the ENTIRE NEAR LOWER FOREGROUND road edge and from the LEFT bend. Restore the same bare shoulder/soil/flowers visible in Image2 beneath it. The final design has metal guardrails ONLY on far-right bend/shoulder; preserve/draw those exact supported far-right rails asImage2. Preserve ALL other Image1 pixels visually unchanged: camera/roadbends/buildings/greenhouse/vegetation/people positions/clothes/helmets/whole linepaintcart and current partial white markings. Do not complete markings prematurely; only remove wrong foreground/left guardrail. No vehicles/newpeople/structures/panels. ONE complete opaque1672x941 painting.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-06.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-06.json"
+    },
+    {
+      "id": "s4-07",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "s4-07.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT of Image1. Remove ONLY the continuous silver metal guardrail across the LOWER FOREGROUND and LEFT bend, restoring the bare shoulder/flowers visible in Image2. Preserve far-right supported guardrails, both whole finishing workers/cart, fully white-marked curved road, exact camera/villages/greenhouse/sky. No other change.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s4-07.png",
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s4-07.json"
+    },
+    {
+      "id": "key-4",
+      "stage": 4,
+      "label": "Señales y seguridad",
+      "source": "key-4.png",
+      "holdMs": 200,
+      "generationRecord": "docs/road44/GEN_key-4.json"
+    },
+    {
+      "id": "s5-01",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "source": "s5-01.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT of this finished peaceful village landscape. Keep every road, white marking, sign, guardrail, house, resident, greenhouse and landscape unchanged. Add ONE tiny intact finishing worker ONLY at the extreme RIGHT edge(1635,650), yellow hardhat, orange safetyvest, blue trousers, full walking pose headingRIGHT offcanvas. Worker nativeheight70px. Only this tiny figure changes. Same complete opaque1672x941 image.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-5.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s5-01.json"
+    },
+    {
+      "id": "s5-02",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "source": "s5-02.png",
+      "holdMs": 200,
+      "prompt": "LOCAL EDIT of this finished peaceful village landscape. Keep every road, white marking, sign, guardrail, house, resident, greenhouse and landscape unchanged. Add ONE tiny intact finishing worker ONLY at the extreme RIGHT edge(1665,650), yellow hardhat, orange safetyvest, blue trousers, next full walking pose headingRIGHT, partly leaving imageedge. Worker nativeheight70px. Only this tiny figure changes. Same complete opaque1672x941 image.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-5.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s5-02.json"
+    },
+    {
+      "id": "key-5",
+      "stage": 5,
+      "label": "¡Nuestra carretera está lista!",
+      "source": "key-5.png",
+      "holdMs": 200,
+      "generationRecord": "docs/road44/GEN_key-5.json"
+    },
+    {
+      "id": "s6-01",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "source": "s6-01.png",
+      "holdMs": 250,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Inauguration: completed empty road remains identical. Same school resident/red-black poncho and market woman/purple dress raise their arms gradually into welcoming waves, coherent full-body greeting pose1of3, feet fixed on same sidewalks. Same child/orange jacket/blue backpack takes a small natural walking step from school door toward schoolyard bus shelter, SAFE INSIDE courtyard. Maintain same identities/bags/proportions/shadows; no other people/traffic/ribbon.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-6.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s6-01.json"
+    },
+    {
+      "id": "s6-02",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "source": "s6-02.png",
+      "holdMs": 250,
+      "prompt": "Precise LOCAL progress edit of Image1, the selected end state of THIS construction stage. ONE complete opaque1672x941 scene. Preserve EXACT camera, Andes, sky, tree canopy, school/flag/stone walls, market/houses/greenhouse/gardens, village people identities/positions, lighting and foreground. The entire final road alignment, bends, widths and endpoints NEVER MOVE. Only edit road surface/construction operations described below. Complete coherently drawn machines/workers with correct ground contact; no detached wheels, tracks, blades, tipper boxes or other parts. No Hormigon, UI/text/panels, bus/car traffic, future buildings or reconfigured roads. Inauguration: completed empty road remains identical. Same school resident/red-black poncho and market woman/purple dress raise their arms gradually into welcoming waves, coherent full-body greeting pose2of3, feet fixed on same sidewalks. Same child/orange jacket/blue backpack takes a small natural walking step from school door toward schoolyard bus shelter, SAFE INSIDE courtyard. Maintain same identities/bags/proportions/shadows; no other people/traffic/ribbon.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-6.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s6-02.json"
+    },
+    {
+      "id": "s6-03",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "source": "s6-03.png",
+      "holdMs": 250,
+      "prompt": "LOCAL character gesture EDIT. Preserve exactly this peaceful finished village landscape and every existing object. Change ONLY the two existing residents' waving hands: red-black poncho man raises RIGHThand beside face, purple-dress woman bends LEFTelbow in greeting. Same little orange-jacket/bluebackpack child stays safely in schoolyard. Their feet, bodies, identities and all scenery stay unchanged. One complete opaque1672x941 frame.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-6.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s6-03.json"
+    },
+    {
+      "id": "key-6",
+      "stage": 6,
+      "label": "¡Abramos el camino!",
+      "source": "key-6.png",
+      "holdMs": 250,
+      "generationRecord": "docs/road44/GEN_key-6.json"
+    },
+    {
+      "id": "s7-01",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "source": "s7-01.png",
+      "holdMs": 300,
+      "prompt": "LOCAL character gesture EDIT. Preserve this exact peaceful completed village landscape, every existing object and lighting. Change ONLY orange-jacket/bluebackpack child's pose at the schoolyard shelter: raise right arm excitedly, both feet safely fixed inside schoolyard. Preserve the two residents and all scenery unchanged. One complete opaque1672x941 frame.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-7.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s7-01.json"
+    },
+    {
+      "id": "s7-02",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "source": "s7-02.png",
+      "holdMs": 300,
+      "prompt": "LOCAL character gesture EDIT. Preserve this exact peaceful completed village landscape, every existing object and lighting. Change ONLY orange-jacket/bluebackpack child's pose at schoolyard shelter: lower right arm and wave left hand beside face, feet safely fixed inside schoolyard. Preserve both residents and all scenery unchanged. One complete opaque1672x941 frame.",
+      "refs": [
+        "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-7.png"
+      ],
+      "generationRecord": "docs/road44/GEN_s7-02.json"
+    },
+    {
+      "id": "key-7",
+      "stage": 7,
+      "label": "¡Las familias estarán más cerca!",
+      "source": "key-7.png",
+      "holdMs": 300,
+      "generationRecord": "docs/road44/GEN_key-7.json"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ export class AudioSystem {
   private last = new Map<string, number>();
   private musicVolume = preferences.musicVolume;
   private effectsVolume = preferences.effectsVolume;
-  private readonly ambience:Phaser.Sound.BaseSound;
+  private ambience:Phaser.Sound.BaseSound;
   private readonly fading=new Set<Phaser.Sound.BaseSound>();
   private readonly cues=new Set<Phaser.Sound.BaseSound>();
   private worldPaused=false;private readonly suspended=new Set<Phaser.Sound.BaseSound>();
@@ -21,6 +21,11 @@ export class AudioSystem {
     scene.sound.on('unlocked',this.sync,this);
   }
   start(): void { this.sync(); }
+  setAmbience(name:'water'|'wind'):void{
+    const key=`sfx-${name}`;if(this.ambience.key===key)return;
+    const previous=this.ambience;this.suspended.delete(previous);previous.stop();previous.destroy();
+    this.ambience=this.scene.sound.add(key,{loop:true,volume:this.effectsVolume*.1});this.sync();
+  }
   private sync(): void {
     this.scene.sound.mute = !preferences.sound;
     this.applyCategoryMute();
@@ -51,7 +56,7 @@ export class AudioSystem {
     if(this.ambience instanceof Phaser.Sound.WebAudioSound)this.ambience.setVolume(this.effectsVolume*.1);
   }
   transition(name:'menu'|'construction'|'victory'|'results'|'game-bridge'|'game-road'|'game-water'|'game-airport'):void{
-    if(this.bridge&&(name==='game-bridge'||name==='game-airport')){this.sync();return;}
+    if(this.bridge&&(name==='game-bridge'||name==='game-airport'||name==='game-road'||name==='game-water')){this.sync();return;}
     const old=this.music;this.music=this.scene.sound.add(`music-${name}`,{loop:true,volume:this.musicVolume});
     if(old instanceof Phaser.Sound.WebAudioSound&&old.isPlaying){this.fading.add(old);const fade={volume:old.volume};this.scene.tweens.add({targets:fade,volume:0,duration:180,onUpdate:()=>old.setVolume(fade.volume),onComplete:()=>{this.fading.delete(old);old.destroy();}});}else old?.destroy();
     this.sync();

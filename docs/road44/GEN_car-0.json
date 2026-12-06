@@ -1,0 +1,10 @@
+{
+  "id": "car-0",
+  "prompt": "Correct production sprite-sheet of Image1: preserve same turquoise4door familySUV, roofrack, familyidentities, paintedstyle and four headings TLnoseleft? IMPORTANT TLnoseRIGHT/down25, TRnoseDOWNfront, BLnoseLEFT/down25, BRnoseLEFT/down10 asoriginal. EXACT1254square with4 independent cells627square. Current bottom vehicles cross cell edges. REDRAW each fully contained. TL center(313,313) totalvehiclewidth200px; TRcenter(940,313) width260px; BLcenter(313,940)width400px; BRcenter(940,940)width520px. Everypixel stays in owncell with>=40pxmargin. Empty alpha0 space around silhouette, NOgrid/debris/shadow/floor/labels. Draw whole tires and body intact, do not crop. Maintain increasing painted perspective scale as car approaches.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/car-0.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-b1439381-c265-4fdb-a08d-cbf1bf541025.png",
+  "rejectedSHA256": "172dd8ad9e3bd3b0986f0f36019aa2395877fd86bd30d6115dbb6c02c23fa41c"
+}

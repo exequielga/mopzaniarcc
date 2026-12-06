@@ -1,0 +1,20 @@
+{
+  "id": "s6-05",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "bytes": 2870094,
+  "sourceSHA256": "493b0b74ea6c7d97f02db26843315169382c20284a62fba2cab14e0c53dfef02",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-05.png",
+  "refs": [
+    "art-source/water45/s6-04.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-0dd57162-b0fd-46d6-b466-3a145339274f.png",
+  "prompt": "CURRENT selected reference1 is exactedit target. Preserve entire machinery-free finished landscape and finished infrastructure; NOconstructiontrucks/rollers/cranes or exposednetwork. Animate only the SAMEtwo complete inspectors. Kneeling technician makes a clear new COMPLETEbody/arm/hand pose, lifts hand from lowerbluepump to reach existing small WHITEcontrolpanel on treatmentwall (no newpanel), headtiltsup toseeit. Standing technician briefly looks down atclipboard then towardbluevalve, elbow/hand pose changes naturally. Bothyellowhelmets/orangevests/bluetrousers/feet/shadows remain; no detached arms, cloned bodies, waterflow, consumersdrinking ormascot. Follow target onlyforfixedscene geometry, not copyingidenticalposes.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing5of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Pumptechniciankneelsandreachescontrolpanel withcompletebodygesture, clipboardtechnicianlooksdownthenatvalve. Fixedidentities/clothing/helmet/proportions, clearcontact. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Complete kneeling technician reaches up with intact arm/hand to existing white control panel; standing technician changes head/clipboard gesture. Same PPE/ground contact and no machinery or water. Distinct drawn action within otherwise completed fixed scene.",
+  "scope": "Authoring only, original complete source pixels/resolution preserved. No runtime/public publication; full-sequence and institutional review separate."
+}

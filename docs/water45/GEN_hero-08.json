@@ -1,0 +1,25 @@
+{
+  "id": "hero-08",
+  "source": "art-source/water45/hero-08.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-e199ce02-f191-44c3-8563-db7dc9896d5d.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-07.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve. Six NEW consecutive WHOLE mascot+tap drawings,1536x1024RGBA3columns x2rows512cells, genuine transparentalpha and fullhead-to-feet margins. Preserve EXACT official ant identity of references: TWO TINY SOLIDBLACK DOT EYES (no white sclera/eyebrows/irises), simpleCnose, orangehead/sameheadsize, SAME TWO THIN ASYMMETRIC ANGULARantennae (longrightbendleft andshorterleftbend, NOTsymmetricalroofshapes), FRONTALCENTEREDLEVEL whitehardhat withnearlyhorizontalbrim andfrontblue/redbadge. Neverturnhelmetsideways. Samevestsilverstrips/thinlimbs/orangefeet, originalbodyproportions, whole bluepipe tap/redhandle/concretepedestal/catchbasin fixedRIGHT, baseline~453, no basket/text/props. Natural wholebody redraws, notpieces/flips/bodyrotation/scalepulses, no pelvicmovement. Six contiguous18FPS LANDING AND RECOVERY drawings completing the smalljoyjump fromref: f0descending withkneesbent/armsup feetabout25px abovefloor, f1feetabout10pxabovefloor elbowsbalance, f2bothsolesCONTACTfloor453withkneesslightlyflexed, f3kneesabsorbweight controlledcrouch, f4risesbackupright armscomepleasantlydown, f5settledjoyfulstance onfloor. Mascot BODYARTactuallychangesknee/elbow/torso/antennae, no sixtranslatedrigidcopies. Body/headsizeUNCHANGED, keepalltipsinsidecells. TapCLOSED/DRY stationaryatRIGHT throughout, no stream ormedal. Exactcorrectofficialblackdoteyes, asymmetrical antennae andfrontlevelhelmet inallcells. Matchreference's smalljump only; no bodydeformation or backwardfeet. Landing/recoverycoherent andnotpelvicthrust.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Selected complete bodies, frontal level helmet, black-dot eyes and asymmetric antennae. Whole-source registration and normal/slow playback pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "4639a80dd851da4fa5d1e92e877e73d16c810d425aa73aa6c7483fa50cf88a6c"
+}

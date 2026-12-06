@@ -1,0 +1,10 @@
+{
+  "id": "bus-1",
+  "source": "bus-1.png",
+  "prompt": "Production transparent RGBA1254x1254 sprite sheet of EXACTLY FOUR intact complete yellow/orange school minibus poses. Image1 identity and visual style reference. 2x2 cells627x627, TL/TR/BL/BR. Preserve same six blue passenger window bays, orange sweeping stripe, white roof vent, male driver in blue shirt, professional vibrant painted cartoon, dark navy contours, warm upper-left light, elevated shallow roadside camera. Draw genuine different whole-body perspectives; all wheels connected and grounded, no rotated/flipped/assembled copies. TL silhouettewidth600px: traveling RIGHT/down3degrees, almost side-on front-right view. TR width600px: traveling RIGHT at0degrees, full correct side view front atRIGHT, new tire tread/operator gesture. BL width520px: heading RIGHT/up10degrees, rear three-quarter, front remainsRIGHT. BR width400px: heading RIGHT/up25degrees, rear three-quarter moving away into bend. Drawn sizes deliberately differ for perspective progression; keep specified size difference. Each whole vehicle centered in own cell, entire silhouette within cell with generous clean transparent margins. No grid/divider/labels/text/logo, no background/scenery/floor/cast shadow/trails/blur or detached debris. Actual alpha0 transparency.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/bus-0.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-b6ebae3b-5580-4893-ba5f-080bfe762cfa.png"
+}

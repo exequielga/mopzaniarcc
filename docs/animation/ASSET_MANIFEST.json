@@ -8,6 +8,114 @@
   "animationManifest": "data/animations.json",
   "entries": [
     {
+      "id": "water45-background",
+      "path": "assets/water45/terrain.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Terreno del sistema de agua potable rural",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "art-source/water45/key-0.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2969572,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "water45-thumbnail",
+      "path": "assets/water45/master.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Agua potable para la comunidad",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "art-source/water45/master.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 3118108,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "road44-background",
+      "path": "assets/road44/terrain.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Terreno de la futura carretera",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "art-source/road44/key-0.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 3019202,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
+      "id": "road44-thumbnail",
+      "path": "assets/road44/master.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless",
+      "frames": 1,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Carretera entre escuela y comunidad",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "source": "art-source/road44/master.png",
+      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "bytes": 2966978,
+      "subframes": [],
+      "category": "environment-and-ui",
+      "depth": null,
+      "transparency": true,
+      "status": "Candidato integrado; pendiente de revisión artística e institucional",
+      "dependencies": [],
+      "installationPoints": []
+    },
+    {
       "id": "airport43-background",
       "path": "assets/airport43/terrain.webp",
       "dimensions": {
@@ -54,581 +162,6 @@
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "bytes": 2874726,
       "subframes": [],
-      "category": "environment-and-ui",
-      "depth": null,
-      "transparency": true,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "road-landscape",
-      "path": "assets/production/fase4/road-landscape.webp",
-      "dimensions": {
-        "width": 2172,
-        "height": 724
-      },
-      "format": "WebP lossless",
-      "frames": 1,
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "road-landscape",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "assets/production/fase4/road-landscape.png",
-      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 1791236,
-      "subframes": [
-        {
-          "id": "band",
-          "rect": {
-            "x": 0,
-            "y": 127,
-            "width": 2172,
-            "height": 597
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        }
-      ],
-      "category": "environment-and-ui",
-      "depth": null,
-      "transparency": true,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "road-kit",
-      "path": "assets/production/fase4/road-kit.webp",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
-      },
-      "format": "WebP lossless",
-      "frames": 9,
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "road-kit",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "assets/production/fase4/road-kit.png",
-      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 727924,
-      "subframes": [
-        {
-          "id": "subgrade",
-          "rect": {
-            "x": 3,
-            "y": 152,
-            "width": 333,
-            "height": 96
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "base",
-          "rect": {
-            "x": 349,
-            "y": 158,
-            "width": 326,
-            "height": 73
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "asphalt",
-          "rect": {
-            "x": 688,
-            "y": 158,
-            "width": 335,
-            "height": 73
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "markings",
-          "rect": {
-            "x": 11,
-            "y": 505,
-            "width": 321,
-            "height": 14
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "rail",
-          "rect": {
-            "x": 350,
-            "y": 476,
-            "width": 324,
-            "height": 79
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "sign",
-          "rect": {
-            "x": 775,
-            "y": 412,
-            "width": 160,
-            "height": 224
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "house",
-          "rect": {
-            "x": 4,
-            "y": 728,
-            "width": 335,
-            "height": 249
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "shelter",
-          "rect": {
-            "x": 352,
-            "y": 738,
-            "width": 323,
-            "height": 241
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "verge",
-          "rect": {
-            "x": 688,
-            "y": 750,
-            "width": 329,
-            "height": 226
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        }
-      ],
-      "category": "environment-and-ui",
-      "depth": null,
-      "transparency": true,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "road-machinery",
-      "path": "assets/production/fase4/road-machinery.webp",
-      "dimensions": {
-        "width": 1024,
-        "height": 512
-      },
-      "format": "WebP lossless",
-      "frames": 8,
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "road-machinery",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "assets/production/fase4/road-machinery.png",
-      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 481482,
-      "subframes": [
-        {
-          "id": "grader",
-          "rect": {
-            "x": 13,
-            "y": 29,
-            "width": 495,
-            "height": 192
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "blade",
-          "rect": {
-            "x": 521,
-            "y": 62,
-            "width": 273,
-            "height": 156
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "tire",
-          "rect": {
-            "x": 817,
-            "y": 27,
-            "width": 197,
-            "height": 205
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "paver",
-          "rect": {
-            "x": 3,
-            "y": 272,
-            "width": 450,
-            "height": 200
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "tracks",
-          "rect": {
-            "x": 467,
-            "y": 365,
-            "width": 279,
-            "height": 103
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "hopper",
-          "rect": {
-            "x": 761,
-            "y": 313,
-            "width": 259,
-            "height": 157
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "sprocket-left",
-          "rect": {
-            "x": 481,
-            "y": 382,
-            "width": 63,
-            "height": 63
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "sprocket-right",
-          "rect": {
-            "x": 670,
-            "y": 375,
-            "width": 72,
-            "height": 72
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        }
-      ],
-      "category": "environment-and-ui",
-      "depth": null,
-      "transparency": true,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "water-landscape",
-      "path": "assets/production/fase4/water-landscape.webp",
-      "dimensions": {
-        "width": 2172,
-        "height": 724
-      },
-      "format": "WebP lossless",
-      "frames": 1,
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "water-landscape",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "assets/production/fase4/water-landscape.png",
-      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 1798996,
-      "subframes": [
-        {
-          "id": "band",
-          "rect": {
-            "x": 0,
-            "y": 207,
-            "width": 2172,
-            "height": 517
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        }
-      ],
-      "category": "environment-and-ui",
-      "depth": null,
-      "transparency": true,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "water-kit",
-      "path": "assets/production/fase4/water-kit.webp",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
-      },
-      "format": "WebP lossless",
-      "frames": 10,
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "water-kit",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "assets/production/fase4/water-kit.png",
-      "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 738268,
-      "subframes": [
-        {
-          "id": "pipe",
-          "rect": {
-            "x": 7,
-            "y": 90,
-            "width": 348,
-            "height": 133
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "elbow",
-          "rect": {
-            "x": 407,
-            "y": 29,
-            "width": 255,
-            "height": 234
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "tee",
-          "rect": {
-            "x": 701,
-            "y": 29,
-            "width": 313,
-            "height": 216
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "pump",
-          "rect": {
-            "x": 11,
-            "y": 360,
-            "width": 344,
-            "height": 264
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "foundation",
-          "rect": {
-            "x": 376,
-            "y": 434,
-            "width": 318,
-            "height": 111
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "leg",
-          "rect": {
-            "x": 786,
-            "y": 308,
-            "width": 158,
-            "height": 335
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "tank",
-          "rect": {
-            "x": 3,
-            "y": 705,
-            "width": 363,
-            "height": 269
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "platform",
-          "rect": {
-            "x": 377,
-            "y": 785,
-            "width": 317,
-            "height": 158
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "valve",
-          "rect": {
-            "x": 698,
-            "y": 716,
-            "width": 281,
-            "height": 248
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        },
-        {
-          "id": "valve-wheel",
-          "rect": {
-            "x": 786,
-            "y": 714,
-            "width": 155,
-            "height": 65
-          },
-          "pivot": {
-            "x": 0.5,
-            "y": 0.5
-          },
-          "installationPoints": [],
-          "dependencies": []
-        }
-      ],
       "category": "environment-and-ui",
       "depth": null,
       "transparency": true,
@@ -4361,42 +3894,6 @@
       "installationPoints": []
     },
     {
-      "id": "music-game-road",
-      "path": "assets/audio/music/game-road.wav",
-      "format": "PCM WAV mono22050Hz",
-      "dimensions": null,
-      "frames": 0,
-      "pivot": null,
-      "use": "Partida road; carga selectiva",
-      "origin": "scripts/compose-phase4-audio.py",
-      "license": "Composición original del proyecto",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "category": "audio",
-      "depth": null,
-      "transparency": false,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
-      "id": "music-game-water",
-      "path": "assets/audio/music/game-water.wav",
-      "format": "PCM WAV mono22050Hz",
-      "dimensions": null,
-      "frames": 0,
-      "pivot": null,
-      "use": "Partida water; carga selectiva",
-      "origin": "scripts/compose-phase4-audio.py",
-      "license": "Composición original del proyecto",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "category": "audio",
-      "depth": null,
-      "transparency": false,
-      "status": "Candidato integrado; pendiente de revisión artística e institucional",
-      "dependencies": [],
-      "installationPoints": []
-    },
-    {
       "id": "sfx-wind",
       "path": "assets/audio/sfx/wind.wav",
       "format": "PCM WAV mono22050Hz",
@@ -5922,6 +5419,3406 @@
       "transparency": true
     },
     {
+      "id": "road44-scene-s1-01",
+      "path": "assets/road44/scene-58426d69eb5c01a6.webp",
+      "sha256": "fd17b89ae79ce4bb59db6122ae398e3f76e80643832941e78235aaa17d806959",
+      "bytes": 2989054,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-01.png",
+      "sourceSHA256": "3a0d01d291533996b6333314a80721c85d212ec4b8672e77dd442fff3773905c",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-02",
+      "path": "assets/road44/scene-d7f7b9b584524980.webp",
+      "sha256": "37fe1ab168bd85972e96cce57e8eb8f06c53c98b925ffb06f25e4f32ab339368",
+      "bytes": 2984424,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-02.png",
+      "sourceSHA256": "d85a4401c04aa32df99d9086a021d5b4c83cfe50fba727a3cf38c8ea784c3eda",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-03",
+      "path": "assets/road44/scene-33baa7e5bda994db.webp",
+      "sha256": "82d62900d5ef56a7698daa98d1c9adbc957658b607a25fd0ae2027a5f245ca56",
+      "bytes": 3039446,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-03.png",
+      "sourceSHA256": "763203063cffb2b763754131874b5f1dfdebe2c26c83be02a0b3aa4b11e51dc0",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-04",
+      "path": "assets/road44/scene-fdd8a100e5db3374.webp",
+      "sha256": "f61d6b15643ed1618ed3fdfbe80029d2ba73a5feebeb0801b08282f18768abf3",
+      "bytes": 3007244,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-04.png",
+      "sourceSHA256": "70717abac39af68f3d9c98dc7e292782d6b95bf0aae0b2c7a04de9f7a8290a9f",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-05",
+      "path": "assets/road44/scene-dfcbdea28db2027e.webp",
+      "sha256": "d1e83107ba14ddcef4e67864991b05d6fb1604c227874b4ff7b2acceb63ff2ec",
+      "bytes": 3005412,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-05.png",
+      "sourceSHA256": "ac90cfd7be687c15c9dcd819936ce9e97808b2ada13d29d3913baee9b7781828",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-06",
+      "path": "assets/road44/scene-2fd0d57d5ce3a1fc.webp",
+      "sha256": "80367ab642a8246085be37c832dbae39f97d4d3c461d5bab04116f23eeaf9590",
+      "bytes": 3028510,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-06.png",
+      "sourceSHA256": "55308d611f7c218b678df2b84905bf49af1e62992c0314cb361a2d2b400ece71",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s1-07",
+      "path": "assets/road44/scene-cc53d653c560f5f0.webp",
+      "sha256": "f9dee5b9f612f81977a6bd54455e2d6f8c4f98b0712eb904904516f4e363712c",
+      "bytes": 2989944,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s1-07.png",
+      "sourceSHA256": "37e6427afedcc7a675180d4a2a98d8252cfe912d8762c2b4e4721fa1077243e3",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-1",
+      "path": "assets/road44/scene-5a4ec2d3f609d3b1.webp",
+      "sha256": "8dc074aa4810c687e4d9c16cb76d7ea57ecbbd80b8acb665f6e9163f1a4fb7c5",
+      "bytes": 3052774,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-1.png",
+      "sourceSHA256": "2daf6dd5882e414e4c25279b077b8e56414303de1872f8ccd69d8c63a00a047b",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Preparemos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-01",
+      "path": "assets/road44/scene-1fb5fb57b09dcd8f.webp",
+      "sha256": "0148dde3f93b3c3f9fbb81a82500e4132a392a96827919bae9fba72e97fe2643",
+      "bytes": 3030626,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-01.png",
+      "sourceSHA256": "696a827ecf9b49f19e9b0da43170df2b2bcf1737ec9b010517bc47a9fb7f3337",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-02",
+      "path": "assets/road44/scene-5d5e4278c74bd70d.webp",
+      "sha256": "4704e85141560c2d0ce75f05ec876c3496795cd1f7a62b7aa67a704368cf302a",
+      "bytes": 3064354,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-02.png",
+      "sourceSHA256": "7b1630c80430b1c1cdafd630b028d92b3ba8de964f02338c2d053e765391a22e",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-03",
+      "path": "assets/road44/scene-fa3102c457f1ca16.webp",
+      "sha256": "a96ccd151e20e0448320a58b162b2bc373fc0ad80fef79d19768de343d2d0be4",
+      "bytes": 3038090,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-03.png",
+      "sourceSHA256": "b49d28e23e110d9fd65357f4386922d57f3e60340e3cf8ea62d4bd92fb55870c",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-04",
+      "path": "assets/road44/scene-050bde92166c74de.webp",
+      "sha256": "f500a59bb1b4493931a4fa223cd27a71e1f233c911d618c7d2c26d3b40ef7a18",
+      "bytes": 3027236,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-04.png",
+      "sourceSHA256": "79c0887562c661868c5acb871cdf0eda8b0c6e363009e921c37da51f1bc9b508",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-05",
+      "path": "assets/road44/scene-d9730a97fac0171a.webp",
+      "sha256": "adc4850c4502529f0d416b2030b2fa3ffc2fe21c295d7aee99f4b09878aa9a8d",
+      "bytes": 3074716,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-05.png",
+      "sourceSHA256": "a3247f14c7eaf3ee9afa89c46032d87e1837fa41ae6be468d2857877637ab943",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-06",
+      "path": "assets/road44/scene-73b047870bafd67e.webp",
+      "sha256": "18a8321963c8981d4d7a1ccc7e2e793649aee4437afaedc50a7ea0e40bbbfcc6",
+      "bytes": 3028988,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-06.png",
+      "sourceSHA256": "1084eeb5687146b6ddc186ba6e6a2ce07f3c61923cfda30d126aeb19244e6fc1",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s2-07",
+      "path": "assets/road44/scene-21aff9132d56256b.webp",
+      "sha256": "1bb34d2dbd2169043b5daf61f74d78f2d0ba712e7132ff7db20ef1a1389dd519",
+      "bytes": 2898144,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s2-07.png",
+      "sourceSHA256": "4053bef3fe7260906c43d336c4a1f78140acfd0ef1d3d17a733fccf80ea28f59",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-2",
+      "path": "assets/road44/scene-a6282c0c93a0b6af.webp",
+      "sha256": "9c34739fdca31119a5898b11669cb26a59f44036f90fdec583b17b43f30d1fd4",
+      "bytes": 3045676,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-2.png",
+      "sourceSHA256": "8fd78005cf665f54ff7c0ad86d6006ec896418b3abfefc09084642fe52291c58",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Una base firme!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-01",
+      "path": "assets/road44/scene-b0e6336949486734.webp",
+      "sha256": "6fa1326a0f5eec51d0c98efa68282d4704cd7da753501d97c8e4b4135d63e77f",
+      "bytes": 3070034,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-01.png",
+      "sourceSHA256": "2afdf5cb81835cfdfba720b8c36d7571ed4f1d8b4064b65c36c72d395da423ba",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-02",
+      "path": "assets/road44/scene-defa9bf10d5b8bda.webp",
+      "sha256": "cd0f4c6523dd67178948d6e57b0f91a14585c28cd347f4782e3ba7050620f10d",
+      "bytes": 2992594,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-02.png",
+      "sourceSHA256": "fe3108f28e5f9de6c856e3e7547082d3605936f4e25071dbf46d173bec011dfd",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-03",
+      "path": "assets/road44/scene-4da4ecfe674570c7.webp",
+      "sha256": "0b48e96ef7da1f2ed5cd18123e5ff9da105ec10acd7bc5a8a2a1e26ac727a743",
+      "bytes": 3035702,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-03.png",
+      "sourceSHA256": "787c369dd7a987fb9a9b11e65a61cb563fdcb5635db0bb537c44088cf632517b",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-04",
+      "path": "assets/road44/scene-baaad181bbcacfb1.webp",
+      "sha256": "65ccac6ce2ec8cd0f81b813267e8d728f4bab4d52313111a2ae6e56962a63f9c",
+      "bytes": 3019018,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-04.png",
+      "sourceSHA256": "4a07166446350d3a5a7b1584f3a63cd580e274d0fc4e0153237b644b34318c26",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-05",
+      "path": "assets/road44/scene-c2c8359d7c9cf1dc.webp",
+      "sha256": "a028e756b7fc3b0c391789b6376e236a9670645871465282737c5b7a060abee3",
+      "bytes": 3026032,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-05.png",
+      "sourceSHA256": "b8addcaf0d8d31b0197936f13190e62b9cf3358835da64b1af2f74d9a55acffc",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-06",
+      "path": "assets/road44/scene-5efed173061ea0b2.webp",
+      "sha256": "5b205067f7fc2a5fa350438a3745e300feeeced9a8965591d00a4fe1b8a10ad3",
+      "bytes": 3009938,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-06.png",
+      "sourceSHA256": "f0897444fee031c75f962acc8c9830c2a7f4cb523c997615aebdd081764cbb71",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-07",
+      "path": "assets/road44/scene-e724080b3f441702.webp",
+      "sha256": "334403a35e2608608a4ec53c2d8222c596279af79efe73e9a8f7267c81bf62bf",
+      "bytes": 3043164,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-07.png",
+      "sourceSHA256": "9be16bbb20a6874279aeb14c404fd6b63f0f4bb52942a741168450d08052c8c8",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-08",
+      "path": "assets/road44/scene-c3a508312109d819.webp",
+      "sha256": "52063b7e71cca141eaae130467b8c17f7bc6118df1de0d0ae07e71df32660495",
+      "bytes": 3012278,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-08.png",
+      "sourceSHA256": "685a268709f30755454b3b155835e5d9b06567a375ec8b28eaee83f7d7004d41",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s3-09",
+      "path": "assets/road44/scene-944ee759d04d8cfa.webp",
+      "sha256": "3592212c8b36e0d7911ffdfce9d911b27a386e3731bf13ca05c37b2d89a93d2d",
+      "bytes": 2930752,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s3-09.png",
+      "sourceSHA256": "a4be25d1f1dffa7418e406e160327bbc9ad4e7dde9c57eaab50e96d29f79622a",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-3",
+      "path": "assets/road44/scene-2d21c7dcffde1461.webp",
+      "sha256": "326f0d7b7676a36bfeeb353a92f4b0b2160bb5a5bdc05ea99f40a458f61234f5",
+      "bytes": 2968646,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-3.png",
+      "sourceSHA256": "850e5f71e36b8f424a9387d43f1e2947f394eaae0daf1e777a95f74d3978644f",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Pavimentamos la carretera!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-01",
+      "path": "assets/road44/scene-f1691c04f4f34d78.webp",
+      "sha256": "390a21d8908d9d1c28bff37532b3ef862025f7a0dfc936d21856e824907b73a4",
+      "bytes": 2869140,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-01.png",
+      "sourceSHA256": "528becd440a64cf7ed655ec6cf03887d57b52059ba61a1b3a9ad0a415bed5eee",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-02",
+      "path": "assets/road44/scene-0798ba7e6648b6cd.webp",
+      "sha256": "9959aefde2ec428cb82f9bfd11d21786a412734c54d99ae79e0669500b770fcf",
+      "bytes": 2910920,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-02.png",
+      "sourceSHA256": "89f6a5b022b9906314904fd646ff2b00fc38fd40aef03d3b3fc2208b8d9d3b6e",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-03",
+      "path": "assets/road44/scene-df06f220abea0849.webp",
+      "sha256": "8afee72ab4be3c3d9d5a676f9fc20fb56f1070e15f00acdd78ae67d30a07de40",
+      "bytes": 2900492,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-03.png",
+      "sourceSHA256": "ebab2b6123fda14768e84cf17463973768793b3368e76909edbfcc23abc8e2ea",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-04",
+      "path": "assets/road44/scene-18c6a1ed61c44357.webp",
+      "sha256": "589be9bf1fdc731cc2c2426747a0a2206855cca32486cbe57fadba3e7ae6f0d0",
+      "bytes": 2912154,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-04.png",
+      "sourceSHA256": "8984b2dc3f746e78c389334d60a17af0b009273ae37d2ccab80387b19b3bde23",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-05",
+      "path": "assets/road44/scene-6501f450d300f534.webp",
+      "sha256": "847e58c2970262060c9ab418ad8bffba0ea12e27399f3017b1e93b4870bc81f9",
+      "bytes": 2952348,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-05.png",
+      "sourceSHA256": "cfda3d0f47fee72cfee69e828a11471d8a3cc849654581df92a432c9670cfc53",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-06",
+      "path": "assets/road44/scene-fe7285a1d21fdc2a.webp",
+      "sha256": "b217cd008a32d61b871521ba97a3acaa3fb6c4bc0c9491af7d64441b4b439e00",
+      "bytes": 2944308,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-06.png",
+      "sourceSHA256": "368cb8002bb7de4bcb295c14bd248238b88bc9292c980c6507ee9f83573dc764",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s4-07",
+      "path": "assets/road44/scene-266fb891643e41b5.webp",
+      "sha256": "4461822b756e3ba2e1ef90318b3abd28e6ad7f83b44ad9aafd0a08a05fdb586e",
+      "bytes": 2898876,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s4-07.png",
+      "sourceSHA256": "2a644addc8f3d16ec2db66788bfbc87579aace77f60ad0b41efd7d044975bf7f",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-4",
+      "path": "assets/road44/scene-1ff843099ca8d302.webp",
+      "sha256": "db7d6f391e9a10a93ca38e7712b71b9ee6eb1c23e26509f7cbfabf91be8c1cb2",
+      "bytes": 2953416,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-4.png",
+      "sourceSHA256": "a80e44332aa5ec34d7d9b15b9549308b3a56592afcd31c9452684552256df820",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Señales y seguridad",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s5-01",
+      "path": "assets/road44/scene-03e2e64a0503884b.webp",
+      "sha256": "a58df307ef3bdfb7c69188b0b1806d337ec6896304101d9fd11e358f6de5de12",
+      "bytes": 2849302,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s5-01.png",
+      "sourceSHA256": "bee4f98e1136822ddcc3db8f62d2df36ba79f2c46efd407e2a5bf0023afec963",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Nuestra carretera está lista!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s5-02",
+      "path": "assets/road44/scene-d85cee05f1626fd2.webp",
+      "sha256": "321c98ca76ba903bba0a0ed149e58b26242d6c06bd2a932d5cf69bce2b8b95b6",
+      "bytes": 2898840,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s5-02.png",
+      "sourceSHA256": "a4c1d070c2ade851b2df53f850b8c1f1a496904ae5b399fdc168abc90d056e95",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Nuestra carretera está lista!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-5",
+      "path": "assets/road44/scene-2b4f7015db81b39b.webp",
+      "sha256": "892d2fb4b5a21d668545b36eb88c3410751d31823879e3b457c37ff3db13f8f8",
+      "bytes": 2923930,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-5.png",
+      "sourceSHA256": "5721535dde4dd4e6af0daa8a33a76379767191e297e33ffca089aad07a69a328",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Nuestra carretera está lista!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s6-01",
+      "path": "assets/road44/scene-287a3500c249df1f.webp",
+      "sha256": "dfd544026469a23719b4f1c4007aac76aa70afc078259327f5d16b6ac17142d5",
+      "bytes": 2900542,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s6-01.png",
+      "sourceSHA256": "b4dd147a1ddc4e52ebe4c61f53a6b8024c17d27f681b8bfdb28c9cbd7a360924",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Abramos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s6-02",
+      "path": "assets/road44/scene-e653b1fc2a07776c.webp",
+      "sha256": "f7b565e7f447d6b656d153799d1e908e1ae14efbbc9161188fff4151c4166e53",
+      "bytes": 2878034,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s6-02.png",
+      "sourceSHA256": "37a19eb0045d5d59143b72b4df8461566960f254bf2bd63d635e02664d3a6c10",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Abramos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s6-03",
+      "path": "assets/road44/scene-01773f6e80e73ce8.webp",
+      "sha256": "b509d53a8b0b70ec38042420a72acef0fce3ce5dc8b9c57e1219ff23839c1a8a",
+      "bytes": 2906252,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s6-03.png",
+      "sourceSHA256": "1b893499810c4833416d34b12c6f91c70f559ec45359e649fc6364de12ec57a6",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Abramos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-6",
+      "path": "assets/road44/scene-82bb2c19facf600e.webp",
+      "sha256": "f03f17c33be35b7557f6a35bd445c99ca10c913bd55ee700863919e92e9b1ecb",
+      "bytes": 2929244,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-6.png",
+      "sourceSHA256": "b59e6e8f5d688f23e36da92b2417bfa7d7ae66f991ce8f92c9ec140a27d2d1e2",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Abramos el camino!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s7-01",
+      "path": "assets/road44/scene-c35cb22ef280c517.webp",
+      "sha256": "3b37a62d9ace1fdb6693db2551d941930855ca86b88e27e1fd8111c57ef2c564",
+      "bytes": 2877720,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s7-01.png",
+      "sourceSHA256": "63e95cbbab30099b67b91b5336199b8547633e3595c0b37793ec46ffb3f9e494",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Las familias estarán más cerca!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-s7-02",
+      "path": "assets/road44/scene-2eb0f5f399037ce1.webp",
+      "sha256": "a74abe6b5e944d0c4d98a4e4df75250d0c9cb95db5ab8ce294c30bf8ad125b07",
+      "bytes": 2884324,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/s7-02.png",
+      "sourceSHA256": "776647ab862e5ada4a7bd2a38dad5a4ba6130c11aea8e3ce4bd5d2fda76288d1",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Las familias estarán más cerca!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-scene-key-7",
+      "path": "assets/road44/scene-1cabf38e35708c64.webp",
+      "sha256": "807adbe402ca8e7f7ad871a8afb6b837d381ebc450842424b7c0d3be9acf6dd2",
+      "bytes": 2925486,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/road44/key-7.png",
+      "sourceSHA256": "c56f5f573bad13583042e52b4a039d652040bc49d8f180e559d65a42effff170",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "¡Las familias estarán más cerca!",
+      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/road44 and docs/road44",
+      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "road44-vehicle-0",
+      "path": "assets/road44/vehicle-0.webp",
+      "bytes": 1655910,
+      "dimensions": {
+        "width": 2304,
+        "height": 3072
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 12,
+      "source": "docs/road44/TRAFFIC_SOURCES.json",
+      "pivot": "Per complete vehicle pose in assets/road44/traffic.json",
+      "use": "Complete vehicle poses and surveyed lane contacts; no independent wheels or body assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "road44-vehicle-1",
+      "path": "assets/road44/vehicle-1.webp",
+      "bytes": 1812882,
+      "dimensions": {
+        "width": 2304,
+        "height": 3072
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 12,
+      "source": "docs/road44/TRAFFIC_SOURCES.json",
+      "pivot": "Per complete vehicle pose in assets/road44/traffic.json",
+      "use": "Complete vehicle poses and surveyed lane contacts; no independent wheels or body assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "road44-medal",
+      "path": "assets/road44/medal.webp",
+      "bytes": 1554344,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 1,
+      "source": "art-source/road44/medal.png",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Constructor de caminos; only after the45 actual scene draws and both completed first journeys",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "ui",
+      "transparency": true
+    },
+    {
+      "id": "water45-scene-s1-01",
+      "path": "assets/water45/scene-e8c34cacb442ed7d.webp",
+      "sha256": "8642a56635cf36b1ec4eb0081896110fda27e5b2b4e563f703687011c55e5a4f",
+      "bytes": 3009980,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-01.png",
+      "sourceSHA256": "d02d3fea8a724070c757b7c8bbabfe3bf16efdd35f4ee099efdfe67b2589e4fc",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-02",
+      "path": "assets/water45/scene-42ca1bac357cbfca.webp",
+      "sha256": "15b2c2131164ca2df57f5bbbdb8e6a556324aa931cf6114df8a3ef664d4a5c8d",
+      "bytes": 2993278,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-02.png",
+      "sourceSHA256": "1a5f7df12cf5c8132c11581dafb1fa9f89b32eb29548aae7a3b58868cb14b03f",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-03",
+      "path": "assets/water45/scene-8e5397cb8916d662.webp",
+      "sha256": "634dd2b69093470e23d378fa873686407a9678d3cb4df9cb586b6fb552d31ea4",
+      "bytes": 3001770,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-03.png",
+      "sourceSHA256": "824fd0e9d5f639efab8d7a316b49bbb8f72481ff852b3bbf4b5c8a4ccd33d24d",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-04",
+      "path": "assets/water45/scene-c4f9c533df16a89e.webp",
+      "sha256": "0093cf6ca303bf3965783560afd8c62c7308ce305a27f7a74293b8c4c98046e4",
+      "bytes": 2993674,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-04.png",
+      "sourceSHA256": "3463919c41d37014b4abcc74d1f3c2c1f353dba0ac118d9702e1c916f7fad3c5",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-05",
+      "path": "assets/water45/scene-77e1e7e47be684a6.webp",
+      "sha256": "f005049c479a5c68b4b93092e57b728a51ec2bafbff04fa10858f135b6c7cdbf",
+      "bytes": 2990350,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-05.png",
+      "sourceSHA256": "f09fc3e84ec92dcd0726e580f0de9f93a5aceb48818e012d365135d22caedb1e",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-06",
+      "path": "assets/water45/scene-23aa5711bb920501.webp",
+      "sha256": "1ee2fe077b838044ae381e2feb65acc498d427ae11f20f4c6bd6f02c58a568f8",
+      "bytes": 3006458,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-06.png",
+      "sourceSHA256": "d2b85abe76d034cb9566d185741da55a6e3155c8d1dcfc879e8cbb60a517a268",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s1-07",
+      "path": "assets/water45/scene-434a49408b56b479.webp",
+      "sha256": "0bc998d67ace063455243be87fc9a2efeed577150f2e809736859f7bf5756bc9",
+      "bytes": 3016392,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s1-07.png",
+      "sourceSHA256": "14510ec5eed74a460ae9ddcdf66210aea8efefa03015a81c5912fec0361fcf82",
+      "nativeDimensions": [
+        1670,
+        942
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-1",
+      "path": "assets/water45/scene-80e30322a3917fa5.webp",
+      "sha256": "22abdfb7220da766ae27ade8268ab8979fea5d70a301f52747f9ad87cb632dc5",
+      "bytes": 3037418,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-1.png",
+      "sourceSHA256": "7950498bdfbf5fc64c6969a5054f7f10055c8c51140888cd0e7db5c84e2bfffe",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Preparamos el terreno!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-01",
+      "path": "assets/water45/scene-98de76f41077c3d9.webp",
+      "sha256": "a1cc3ab073204e2d6b14af0676387b4f977279f97a982e8d5bfc2977ed52bf80",
+      "bytes": 3051494,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-01.png",
+      "sourceSHA256": "39068752668f9e39d790d59694851c6f255fc4834adb8abd4f51d2ef3390b66d",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-04",
+      "path": "assets/water45/scene-912c4e9efd0e4988.webp",
+      "sha256": "639ed92bf10ecc4ee4f1f04850c056f8061f3c3d92c67cc1f065c5d0b8b4eb1a",
+      "bytes": 3000706,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-04.png",
+      "sourceSHA256": "041eae6fd696621c9ad9100ae43d9e84eb6064dd0c922e568bd69c6b144696fc",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-05",
+      "path": "assets/water45/scene-b603dc0ede26bc8b.webp",
+      "sha256": "e624c02a0db1af7a2f43e9e3968dc41e808e92ba46f9982e140444a3834aafc8",
+      "bytes": 3012110,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-05.png",
+      "sourceSHA256": "ff479236ab242b5f6273e566c317c6c5039793c482eb13a3694795a636ee39e7",
+      "nativeDimensions": [
+        1670,
+        942
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-02",
+      "path": "assets/water45/scene-154bc90503c635e7.webp",
+      "sha256": "f6c9d1e30768579f6588d37809c08b3edbc289db88b68e944f7b9bf4fcbc0ce3",
+      "bytes": 3042450,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-02.png",
+      "sourceSHA256": "6780e0c4192029c142408e1fb8e81ff2c107a05b10ec3fbd91042a099b6d1905",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-03",
+      "path": "assets/water45/scene-aad3866c461f04da.webp",
+      "sha256": "83c75f823cf5bbe14449012e201a77e67ed395d1db620860a798fbf083d788fa",
+      "bytes": 3051096,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-03.png",
+      "sourceSHA256": "f9a1f6060528f0fa5065c716467a2f1a306f1560386ff1104da7d0a4743d6820",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-06",
+      "path": "assets/water45/scene-e6155c566f563a63.webp",
+      "sha256": "f6a43648bb19b2f627775512a29bce3eaaa53314ef795a05a68f142e7cab42be",
+      "bytes": 3078746,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-06.png",
+      "sourceSHA256": "afdb56fc7d3144f5e126c8cdb98b91aedd9653930bff5a82b1d43dfeec9fef15",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s2-07",
+      "path": "assets/water45/scene-f0b39b1e0e13cef8.webp",
+      "sha256": "f56839352ce93dea14897c5fcceb0cce8da4b952166092c013200246db4530bc",
+      "bytes": 3051196,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s2-07.png",
+      "sourceSHA256": "608bd34db578c4b8cfd39c71f183f090be36a2f2f9dec2758111ea8f88d18870",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-2",
+      "path": "assets/water45/scene-3213f9ac9ff5d97c.webp",
+      "sha256": "4b9bf8fe1e9fae45a70c5fbbb5bb4e50c4e2c80f06e9595ba0702e756927e6a3",
+      "bytes": 3114838,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-2.png",
+      "sourceSHA256": "a9d617e4e5ad36563ccfc2035a937379942c949ce7ccdeec2fd3d99d9fa12e6a",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Un abastecimiento seguro!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-01",
+      "path": "assets/water45/scene-8db139748de03c26.webp",
+      "sha256": "9bb0707a4b288dce360e9e79096c50772ed66e8090b82565e685e3cc95466867",
+      "bytes": 3088764,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-01.png",
+      "sourceSHA256": "623a258f8734cef4628f3f5d90ddd8e1f58b4d300c91c40d3a0483c10d26f0e0",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-02",
+      "path": "assets/water45/scene-f6e8d1737c7c534d.webp",
+      "sha256": "fff106a6707dd27185c986fcac6a06e923ae1f5501e253ec51546086d23ea89f",
+      "bytes": 3085658,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-02.png",
+      "sourceSHA256": "5d7914a1cf968daf1fc678b8a2c4cfc6e9d3284fa283565650b82429ac60198d",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-03",
+      "path": "assets/water45/scene-c083699d63b7a71a.webp",
+      "sha256": "27fc47f110e35db30e746be6afee0c0960a3c123f50418861b25b1c846796a10",
+      "bytes": 3093310,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-03.png",
+      "sourceSHA256": "40356dab648e9cc009d1b973c6cd9c920a323654d5960845d4703d9d7cbbee1b",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-04",
+      "path": "assets/water45/scene-6c507f3a36e0963b.webp",
+      "sha256": "f25bc05c7f1fc436090ba59466c84571213baa2d6a5357241be868468497a6d0",
+      "bytes": 3066212,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-04.png",
+      "sourceSHA256": "4dd8871219dc05cd4df77cd781173d78223c6a1e76fceeff6a014d14a446ae51",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-05",
+      "path": "assets/water45/scene-8768e10fee96afd2.webp",
+      "sha256": "016cec791adc7a9512ba6fdb48386760392218bbdbb375920446a3450eaf0d0a",
+      "bytes": 3031244,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-05.png",
+      "sourceSHA256": "01956dca56c8c59db70bff1c3558bc0e09a6651b9b7105db92dcaab6ad2869bf",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-06",
+      "path": "assets/water45/scene-90370c0ef2cd623a.webp",
+      "sha256": "d88dc66be21932f0021c86264deca5e908c9813d7e50d4ac7b365a433930f39c",
+      "bytes": 3037288,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-06.png",
+      "sourceSHA256": "9b8630ea9f9dfe19245d0c010212419d137d6b5a39e2453f74d2a569f8da23dc",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-07",
+      "path": "assets/water45/scene-837fb1781eb509b8.webp",
+      "sha256": "12d649a0df943c0167b02c0b75973d8d7770d73c02a173fc53ceb2b35b4e88ca",
+      "bytes": 3054566,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-07.png",
+      "sourceSHA256": "9d85cd0a12311f8724a5ebb5a84612afb1fbccb3a848c5689dde5a641de4e2bf",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-08",
+      "path": "assets/water45/scene-29e793a787501c4a.webp",
+      "sha256": "31a13c21411f3dd09ee145861177310e2a5ae54d6495308dde21c963fcbdbed6",
+      "bytes": 3030156,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-08.png",
+      "sourceSHA256": "032265d90086a3616d425004dd7d258f943ebcd616ef99aebc379c6dd82358dd",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-09",
+      "path": "assets/water45/scene-89080a9138002437.webp",
+      "sha256": "7f422fd4788e444fd85105c350e16557afe67b6515c0c8c25a253baad7bd73e6",
+      "bytes": 3097192,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-09.png",
+      "sourceSHA256": "cc723cc7ec9177302ec67187299e400e27e14114eca291c5276b77a17b6991c7",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-10",
+      "path": "assets/water45/scene-c1c7c878a3148010.webp",
+      "sha256": "c4527b7099c68ecb9a538011e498126964761e062cfb52b92b106dd02634988a",
+      "bytes": 3029918,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-10.png",
+      "sourceSHA256": "126b6a0c79b3082ede9ac27a884b6177d2e5e1c82a956cde668078bf816ae5b7",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s3-11",
+      "path": "assets/water45/scene-5351ce07aed2e58a.webp",
+      "sha256": "cd7b5dec7e41e3ebe07146f2bce5acd6ef1cca5b29b9e39bbb12da529083fa1f",
+      "bytes": 3055120,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s3-11.png",
+      "sourceSHA256": "2d7f931f0ea82ca0f91be8877db118cd0886cfad784feb8ab1ef7357777cde64",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-3",
+      "path": "assets/water45/scene-95c31559aaa2b28d.webp",
+      "sha256": "706e770c9f85b038636de57f3e1fc583124f9a7f584ee428946fe5a74b717d63",
+      "bytes": 3117970,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-3.png",
+      "sourceSHA256": "fa098ded32c931c827dcfd35404f6e2f7a89688bba6696a5af4f194cd39383aa",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las tuberÃ­as!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-01",
+      "path": "assets/water45/scene-0de368ba896b7b65.webp",
+      "sha256": "186ec926e1592f7e8822c5bfa26345a0a92facc69ae19c01011ce242d8dd3ac0",
+      "bytes": 3032686,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-01.png",
+      "sourceSHA256": "da10cd54cf2a2ada2588c8c3a95ae70d5927fea157de3b473981bd244c1223cb",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-02",
+      "path": "assets/water45/scene-594ad7efb9e30fa3.webp",
+      "sha256": "bdb997a37a029f6cf5c78ee83e59860b63659adea58e7f441385e4dfc3a0f3de",
+      "bytes": 3018180,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-02.png",
+      "sourceSHA256": "2d6e57ab182dbdf7d88f6d3af17af8f4de23f275ce95252e48d801323ccc1e85",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-03",
+      "path": "assets/water45/scene-64190e9b9112630d.webp",
+      "sha256": "ae3e72ca2beffbe329fbde9b4d4344dc90a38c173d2b29c37630efa8cace83c7",
+      "bytes": 3049452,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-03.png",
+      "sourceSHA256": "ab57035c4c9a5067de6c2c05f85b60142b12c2255f6e9d6e560b3ae181d19c98",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-04",
+      "path": "assets/water45/scene-cc289d4b87936b29.webp",
+      "sha256": "af18fbadea704d4a612bb63cf04850e90f435a380451f5349e8a26568772364b",
+      "bytes": 3055076,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-04.png",
+      "sourceSHA256": "f47cab05594f8f9082a21d6d5b585943a697b307802a6cdc4d532ee7a861332c",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-05",
+      "path": "assets/water45/scene-83a77b39eb780ef9.webp",
+      "sha256": "a63b58d3efa044ebe60ad1a2d84286e1413d74073b6281908b2f575a2715f3ff",
+      "bytes": 3041940,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-05.png",
+      "sourceSHA256": "306ce588948527b7dfbeeee2b95c481a02ee0b99ad2243919f007c02363c0e21",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-06",
+      "path": "assets/water45/scene-17e4ff367485055f.webp",
+      "sha256": "754c4c219097ca6a9b3871f17a5815a2d4f9a74cffbead316a0b90f7e1d97b1b",
+      "bytes": 2986670,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-06.png",
+      "sourceSHA256": "0b9cacf0cf30ed28030ca1c6cbe8688cb45b07b72754c5f686877582da398f84",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-07",
+      "path": "assets/water45/scene-ec5eed4bd75d5712.webp",
+      "sha256": "858eeb6951255a957c482c3abcd3cd2cf370937b4e77a0fc2e068b9a8f4fafbd",
+      "bytes": 3000012,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-07.png",
+      "sourceSHA256": "82181c7ed969d2572ad986538b4f92bcbb40ebd63326ea6435bde38c95e485c2",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-08",
+      "path": "assets/water45/scene-537e4ba10a00645d.webp",
+      "sha256": "24940d9ea3624ebc1aa870258f25499ab3f573147ec92229a29040d8fec9b6a6",
+      "bytes": 2965868,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-08.png",
+      "sourceSHA256": "1a4c03da873614a0dd19da61ad3690fa2d06d66ed10fdd89d16d1caced01b41c",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-09",
+      "path": "assets/water45/scene-681d95c622d6de6f.webp",
+      "sha256": "b760807b246ea061da1e6ef5dabfbe86c7bbe0829f0185fef3c59c0c58e512a2",
+      "bytes": 3003610,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-09.png",
+      "sourceSHA256": "409f54d9aec0a76680a6a335fc63c7bcf40a12771bfad29bda0b720f1834d9ef",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-10",
+      "path": "assets/water45/scene-ccb731dec4b6266c.webp",
+      "sha256": "d0f9685a0e01422270e9dc1a333fae5bb290c36becc0ad624b87e5d611ad139e",
+      "bytes": 3105950,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-10.png",
+      "sourceSHA256": "09aa479013bbc60cd935503ebffb74bfbed64696eff77df63eaefc97709d697a",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-11",
+      "path": "assets/water45/scene-afdf82bf06f99337.webp",
+      "sha256": "eb925625b6ea7bb20d1b02f65f7ecbdf4a70c9ef715ca2f84ceb8861a775329e",
+      "bytes": 3063972,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-11.png",
+      "sourceSHA256": "a0402d4314c0d246e6212ef2417dc66631aa2f14d6e277df85bd9ed7b8b007aa",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-12",
+      "path": "assets/water45/scene-669638a410716016.webp",
+      "sha256": "da2342321e3c9ba8392fba6dd63219fd53d2f04a057a49e7de4050c8477b5a03",
+      "bytes": 3052228,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-12.png",
+      "sourceSHA256": "527fbbfc383e7b86b6ab95ad72893d502011f6206c547d506157dc0098267ad5",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s4-13",
+      "path": "assets/water45/scene-94d826ab4dbd5cff.webp",
+      "sha256": "ed5a514ac983994c0dd862d665351ca2c235751ed1adf8eaa5ee2bbc751a6699",
+      "bytes": 2991300,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s4-13.png",
+      "sourceSHA256": "b6b42391cb4affaf018045b334c8272e99242e91113a85883ccdbc8d1f6e5e1a",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-4",
+      "path": "assets/water45/scene-c7e29ecd2597d50a.webp",
+      "sha256": "05b8f5ec96be1a609d9a312df12464c0df65c6fefea936e35b7e5d7911ffe0ef",
+      "bytes": 3095970,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-4.png",
+      "sourceSHA256": "c32c0e51f3a42b5e4e1fe9eb16f28e28217530cac76c55250e58ffaa4016676e",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Construimos el sistema!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-01",
+      "path": "assets/water45/scene-85014e4872573fef.webp",
+      "sha256": "46d01c0dc512b0d43cc3aeb39326dfea22f452a7ff697e2d92c8919885e97aae",
+      "bytes": 3074934,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-01.png",
+      "sourceSHA256": "a74a27027db739952f3a6b7edebdf5472b510a97ac4140fb2d872f0eeb30cd1a",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-02",
+      "path": "assets/water45/scene-0fb158fea38ea50c.webp",
+      "sha256": "899ad0ed44cba8b15610f8e60b2ab40e350a82d28127e884458a8b094fdec36a",
+      "bytes": 3032514,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-02.png",
+      "sourceSHA256": "51fc584e5cf81cb705567d5bccdd72809ef84c266388b7d9fb672bed1d5d4e76",
+      "nativeDimensions": [
+        1670,
+        942
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-03",
+      "path": "assets/water45/scene-0842d34321ad4a5a.webp",
+      "sha256": "9a0a4d34b9e794235554b2e3ae919942afacda178bb76916f41d2c837a014341",
+      "bytes": 3066346,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-03.png",
+      "sourceSHA256": "68d3d26876ec3968b369796f413c91f2b56d16d48bd33fe309aab57614b3bcfc",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-04",
+      "path": "assets/water45/scene-48346cebe2ec7860.webp",
+      "sha256": "88e5de26cc9b0d8a697f56112f88fabad9a5bc3a977f813bee59af198c558ff4",
+      "bytes": 3014702,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-04.png",
+      "sourceSHA256": "31e81338c2e37bc9e9835fdf344334353c89c937b70dcef959dad006f8282834",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-05",
+      "path": "assets/water45/scene-bd0503b0f3dbe119.webp",
+      "sha256": "abab84991c10bf5b514d691089d41244e54c3531d15913c333a34fe5915043e7",
+      "bytes": 3053678,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-05.png",
+      "sourceSHA256": "1035e6331a1d5f3ecdbb03db61b72951f8f2240b2a2e9ee5033439d5ca675a95",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-06",
+      "path": "assets/water45/scene-3665b4b254f5d2ac.webp",
+      "sha256": "4f7a22e307152c6239d3b20d84fdb74ecfd15b32ec4d782deb4c6f010bdb211d",
+      "bytes": 2991352,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-06.png",
+      "sourceSHA256": "55ecfa1ab95e7f1fbd24eaa10a7373435b354522784b67d0e4c9bf211537824c",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s5-07",
+      "path": "assets/water45/scene-ec1698e04d480ea4.webp",
+      "sha256": "6ae09f5f33bb8279d002aa751a072d1e75880bacb8964cc3b62aca6afd229a6f",
+      "bytes": 3015434,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s5-07.png",
+      "sourceSHA256": "39929f05e16e59863bfcb0cfce356d923bf937c7ffc997767be7bae5adaab2c5",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-5",
+      "path": "assets/water45/scene-0c0590c658cf8ab5.webp",
+      "sha256": "0d70c62b7a0b8627c7b9da4c31522de6c404d676cbd9ccfb3617db5dc64916d1",
+      "bytes": 3032070,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-5.png",
+      "sourceSHA256": "fb6bf360ec6a345c2461fa45c17461c387dffe144b22fb571a6a3175cfc3563b",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Conectamos las viviendas!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-01",
+      "path": "assets/water45/scene-ff67c086c7d641b4.webp",
+      "sha256": "ab5e7e3cc655fe006d5096cd25c945f1cb94d46dbc84ad24cd14ee494f331a61",
+      "bytes": 3029278,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-01.png",
+      "sourceSHA256": "8bc78d66c827db024acb5ce3d0d63237fd36b9b7d2ea5148c4b9249dc4ced9f0",
+      "nativeDimensions": [
+        1671,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-02",
+      "path": "assets/water45/scene-e108cf6637d81335.webp",
+      "sha256": "ef762a105a0378ed6e5608777d8d1489a12d0afe09299eeb2516b3741e39286b",
+      "bytes": 3023954,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-02.png",
+      "sourceSHA256": "9523d2c43b0ddf5d37dc8743a32db496249e548aa4faa39acaed4d6b7a04a82f",
+      "nativeDimensions": [
+        1670,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-03",
+      "path": "assets/water45/scene-46afe1c05427a8ef.webp",
+      "sha256": "165492cd0b85f2e458c4e4601bf245bf6b25fabfb9c25267b1305de589f4602f",
+      "bytes": 3004668,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-03.png",
+      "sourceSHA256": "ebca460a803411aca4e3e915bc54babf46782b96b6416eeec8e4a50f7848bad6",
+      "nativeDimensions": [
+        1670,
+        942
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-04",
+      "path": "assets/water45/scene-f991629875a99ed7.webp",
+      "sha256": "733600dd3d00dbd37443c68b8eec641cc29233ba5783c596131463d4a96aead2",
+      "bytes": 2998936,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-04.png",
+      "sourceSHA256": "8bb4bc83ccb0e38a029f3dedd12eb9b04243cf2b36ecf1ef39c027ee6775ef09",
+      "nativeDimensions": [
+        1670,
+        942
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-05",
+      "path": "assets/water45/scene-98d7ef8ff300c505.webp",
+      "sha256": "a4c2edb1ad3ff494c6b61abf2db338dcb025c7b7bee15f9a9ffc3594d154bfba",
+      "bytes": 3014570,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-05.png",
+      "sourceSHA256": "493b0b74ea6c7d97f02db26843315169382c20284a62fba2cab14e0c53dfef02",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-06",
+      "path": "assets/water45/scene-396638d1b6777954.webp",
+      "sha256": "9253327bb03277815adfc5a72bf65baf3bd51a96ffb74e9ccaf26b7a2e3a3702",
+      "bytes": 2944012,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-06.png",
+      "sourceSHA256": "22e8e6a62dcde4489d3f79964aade672dccb3c6569befddd00678ae902191705",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-s6-07",
+      "path": "assets/water45/scene-79b4fd589ecfee97.webp",
+      "sha256": "490addaa3a40021136235632da173e486681a8714ecaeffe36554213443abdac",
+      "bytes": 2982024,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/s6-07.png",
+      "sourceSHA256": "5689dd84b091f330a173e60ee8fddc070f1d95c7b472915d4dd37d9b348e0cd6",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-scene-key-6",
+      "path": "assets/water45/scene-ecb5307aa0427f87.webp",
+      "sha256": "f2e6467b20cd217d86ac08f64fd7b802bb085ed78882b7241734605c130e1b06",
+      "bytes": 3018006,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "format": "WebP lossless pixel-exact",
+      "frames": 1,
+      "source": "art-source/water45/key-6.png",
+      "sourceSHA256": "07f59976f8453d83cc276fb06be46de0c20655ed8f9bf34b8226308bccda5d50",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Â¡Revisamos que todo estÃ© listo!",
+      "origin": "Integrated ImageGen; selected native paintings in art-source/water45; complete source records in docs/water45",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "environment",
+      "transparency": false
+    },
+    {
+      "id": "water45-hero-01",
+      "path": "assets/water45/hero-01.webp",
+      "sha256": "15cd64c8657b51f2647d4199b7d92a35b9defe937c3c4ebf993dac14ce8ec5f4",
+      "bytes": 1218482,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-01.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-02",
+      "path": "assets/water45/hero-02.webp",
+      "sha256": "6d0c3f7ed5aca2b014483a7aff1b7b40a1095dcc1dad1127622a5368d0d91f81",
+      "bytes": 1217834,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-02.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-03",
+      "path": "assets/water45/hero-03.webp",
+      "sha256": "f4eb291b0ac7ac84eed37bb32ca814308645721a878c38075e76aa7ae4384c25",
+      "bytes": 1248212,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-03.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-04",
+      "path": "assets/water45/hero-04.webp",
+      "sha256": "bb90b20b8a2ffc03c210537f321d1cc5b0a506cdf3fb1e562f239b597584c51f",
+      "bytes": 1265262,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-04.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-05",
+      "path": "assets/water45/hero-05.webp",
+      "sha256": "514673b745f6d52eb57b1dc53370508c2d14e139e0e86b66a0833eed63d800e8",
+      "bytes": 1260708,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-05.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-06",
+      "path": "assets/water45/hero-06.webp",
+      "sha256": "06e9a4cc5c1c704aba7dd1a069ddde25edcaf57e462839e3104a786738f2ebe3",
+      "bytes": 1240014,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-06.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-07",
+      "path": "assets/water45/hero-07.webp",
+      "sha256": "caac500fcdb889a78871bf74f3ca5636b04e638d76b87e05ac8dc8a87e5da112",
+      "bytes": 1221130,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-07.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-08",
+      "path": "assets/water45/hero-08.webp",
+      "sha256": "03681c3d46e7f0a7327072ca0eda418c65613335d2b84d3cd1dfe352f226af8f",
+      "bytes": 1245024,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-08.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-09",
+      "path": "assets/water45/hero-09.webp",
+      "sha256": "1f1ae2a7a293742ff6a9cf4f4543457d4c001cac00a50777fb210cc8c6f2c61f",
+      "bytes": 1228618,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-09.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-10",
+      "path": "assets/water45/hero-10.webp",
+      "sha256": "8239a62b9366813f2aa95960f18b10077cbbcff6d65ac86a8611916727549033",
+      "bytes": 1198782,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-10.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-11",
+      "path": "assets/water45/hero-11.webp",
+      "sha256": "aaed2e32ebae7da26751c9e48ad6c82df5a051b313fa19ae045cebae5dc5e4f7",
+      "bytes": 1196200,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-11.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-12",
+      "path": "assets/water45/hero-12.webp",
+      "sha256": "9731e59b3fe717e03e635843fd05a6272fc283dd74bbbb3f5260fb2242763b2f",
+      "bytes": 1318084,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-12.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-13",
+      "path": "assets/water45/hero-13.webp",
+      "sha256": "505bb3d3a9bb452e24bb938fb79c70af2c81a218bdf09f669673f474aec1864b",
+      "bytes": 1295526,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-13.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-hero-14",
+      "path": "assets/water45/hero-14.webp",
+      "sha256": "894467e5b12e516f0f550a2cee9ed07a7791ae26e4204a9e390011bfb878621e",
+      "bytes": 1296776,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/hero-14.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-00",
+      "path": "assets/water45/child-00.webp",
+      "sha256": "0dd2310901e2f0ea587347a09f6ad8419f4ca7d5138e9839243f82469e3db141",
+      "bytes": 1585310,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/child-00.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-01",
+      "path": "assets/water45/child-01.webp",
+      "sha256": "304f5e3e7bf172e0b8d868de383463d8c12d96ec3795c4e30ccfbede4fad13c6",
+      "bytes": 1543798,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/child-01.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-fill-low",
+      "path": "assets/water45/child-fill-low.webp",
+      "sha256": "1258aae9b4dad204ede834ada58d10c07f4054c8391bc1ee1f742e1a7f011fd5",
+      "bytes": 816040,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 1,
+      "source": "art-source/water45/child-fill-low.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-fill-mid",
+      "path": "assets/water45/child-fill-mid.webp",
+      "sha256": "df5152601b73051cc7187d7d4f7043b28858e1d44c34188e03c4942464619976",
+      "bytes": 790730,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 1,
+      "source": "art-source/water45/child-fill-mid.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-fill-high",
+      "path": "assets/water45/child-fill-high.webp",
+      "sha256": "437618fa61e53a97742e9b70f879541dc2a9ea1c5ce0fa4eeb4ba5c689a85a6f",
+      "bytes": 777616,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 1,
+      "source": "art-source/water45/child-fill-high.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-child-03",
+      "path": "assets/water45/child-03.webp",
+      "sha256": "bdd775ea998ee8564551210094f55fb9f0874477a858d0497b430c10658d8bc5",
+      "bytes": 1515496,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/child-03.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-community-0",
+      "path": "assets/water45/community-0.webp",
+      "sha256": "5fe65095819cfdffe45f3011cad47097645f4495a74a1d18f87f74f4f46a8d32",
+      "bytes": 1624776,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/community-0.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-community-1",
+      "path": "assets/water45/community-1.webp",
+      "sha256": "b956a76c9d15678a92c5e1cc2e0c99b20a89675738726d5de67d6ee280a4f43f",
+      "bytes": 1599446,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 6,
+      "source": "art-source/water45/community-1.png",
+      "calibration": "docs/water45/ACTOR_SOURCES.json",
+      "pivot": "Per complete drawing in assets/water45/ceremony.json",
+      "use": "Complete hero, child and community drawings; no body-part assembly",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; conservar derechos de Hormigón",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "water45-medal",
+      "path": "assets/water45/medal.webp",
+      "bytes": 1566046,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 1,
+      "source": "art-source/water45/medal.png",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "use": "Guardián del Agua; only after60 scene draws, three construction actions and117 actor drawings",
+      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "license": "Arte generado para el proyecto; derechos del personaje oficial conservados",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "ui",
+      "transparency": true
+    },
+    {
       "id": "bridge42b-background.webp",
       "path": "assets/bridge42b/background.webp",
       "use": "Bridge mission presentation 4.2-B",
@@ -7439,6 +10336,45 @@
       1920,
       1080
     ],
+    "personalApprovalPending": true
+  },
+  "road44": {
+    "construction": "assets/road44/manifest.json",
+    "traffic": "assets/road44/traffic.json",
+    "sources": "docs/road44/FRAME_SOURCES.json",
+    "calibration": "docs/road44/TRAFFIC_CALIBRATION.json",
+    "nativeSceneSize": [
+      1672,
+      941
+    ],
+    "referenceSize": [
+      1920,
+      1080
+    ],
+    "foregroundOcclusion": "Exact pixels from the final scene canvas; no duplicated image resources",
+    "personalApprovalPending": true
+  },
+  "water45": {
+    "construction": "assets/water45/manifest.json",
+    "ceremony": "assets/water45/ceremony.json",
+    "sources": "docs/water45/FRAME_SOURCES.json",
+    "calibration": "docs/water45/ACTOR_SOURCES.json",
+    "nativeSceneSizeRange": {
+      "width": [
+        1670,
+        1672
+      ],
+      "height": [
+        941,
+        942
+      ]
+    },
+    "referenceSize": [
+      1920,
+      1080
+    ],
+    "wholeSceneDrawings": 60,
+    "wholeActorDrawings": 117,
     "personalApprovalPending": true
   }
 }

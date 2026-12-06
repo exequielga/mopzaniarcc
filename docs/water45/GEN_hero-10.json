@@ -1,0 +1,24 @@
+{
+  "id": "hero-10",
+  "source": "art-source/water45/hero-10.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-ab5f040a-d23f-4837-a5d2-7c78d18d3f60.png",
+  "refs": [
+    "art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve. SIX sequential COMPLETE WHOLE mascot+tap drawings in strict3columns x2rows,1536x1024RGBA,512cells, realtransparentbackground/gutters. EXACT official orange ant ofreference: TWO TINY SOLIDBLACK DOT EYES(no white sclera/eyebrows/irises),simpleCnose,samehead/body proportions; TWO THIN ASYMMETRIC ANGULARorangeantennae,leftanglesoutleft,righttallerbendsleft. Whitehelmet FRONTFACING CENTERED LEVEL, nearlyhorizontalfrontbrim andblue/redfrontbadge; NEVER tilted or facing sideways. Sameorangevest/silverstrips,thinorangelegs/feet, no basket. Wholebluepipe tap/redcrosshandle/concretepedestal/catchbasin fixedatRIGHT percell andsamebaseline~453, tapCLOSEDandDRY. Keepfullantennatips-to-feet withinmargins, no words/grid/opaque background. Wholebodies redrawnaturally, no limbassembly/flips/scalepulses/rigidtranslation/pelvicgestures. Six contiguous18FPS drawings of warmcommunity GREETING afterclap. f0twohandscomeapartatUPPER CHESTafterapplause, f1rightarmstartsraising, f2rightpalmopensnearshoulder, f3rightarmraisedtosalute withnaturalelbowbend, f4smallsidewaveofwholehand/arm, f5wavecompletearmrelaxespartway. Leftarmbalances/restsatwaist, feetfixedgrounded, torso upright, smilejoyful, antennaesecondarymotionverysubtle. EachframeincludesentiremascotANDunchangedcompleteclosedtap. Face/helmetFRONTAL; lookingtowardcommunitywithdoteyesonly. Naturalanatomicalhands/arms, noextralimbs, no water/medal.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Front-facing centered level helmet and black-dot eyes preserved; whole drawn greeting/posture. Runtime transition review pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "51786e4d2e798630b9f36a1dd5b37a4e1de139922254b7990acac11c35b078f2"
+}

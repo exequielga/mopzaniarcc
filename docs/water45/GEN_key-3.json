@@ -1,0 +1,16 @@
+{
+  "id": "key-3",
+  "source": "art-source/water45/key-3.png",
+  "refs": [
+    "art-source/water45/master.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-0952295b-fe92-4495-b86e-4e2fc5d13620.png",
+  "prompt": "Use case precise-object-edit. Edit this EXACT water-service master into one COMPLETE construction scene, same1672x941 framing. Pixel-stable camera, Andes, clouds, upper-left tree canopy, sun, three homes, school/flag, residents, road/path, gardens, cornerflowers, foreground. Preserve all locations, perspective, lighting and scale. Lower30percent play area stays clear. No UI/text/mascot/diagrams, no assembled parts. Every machine/person is whole, grounded, intact PPE. Keep same final footprint of protected well(left), treatmentbuilding(leftcenter), elevatedtank(centerleft) and buried network to right homes/school. Changes ONLY in infrastructure construction zone and its soil. No flowing water or drinking before commissioning. TRENCH AND PIPE INSTALLATION at the end of stage3: protected wellhead and its low cream/terracotta shelter/fence completed at exact final left location. Treatmentbuilding is at masonry wall/roof-frame construction stage in its EXACT final footprint, not finished. Tank/tower not built yet; only correctly sized low foundations/formwork at final support foot positions. One continuous modest trench path runs from well/treatment past future tank and follows access-lane edge branching to each of three home service boundaries and school. Full blue distribution pipes laid on trench beds with real joined elbows and junctions; ends terminate at capped service connections, no floating/disconnected pipes. Pipes NOT crossing arbitrary foreground play space. One whole yellow excavator safely parked to LEFT of trench (not over homes/people), a whole small orange materialstruck parked on access soil with full lengths of pipes supported on bed, and two distinct whole adult PPE workers inyellowhelmets/orangevests/blueclothes physically guiding a suspended pipe with slings attached to excavatorbucket into trench; nobody under load. All shadows and ground contact clear. The construction activity is mid-distance below finaltank footprint, not giantforeground. Keep every final home/school/resident position exactly. No invented tank parts or extra machinery; clear educational connected network.",
+  "review": "Selected complete scene. Camera and community retained; final integration and individual intermediate review pending.",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sourceSHA256": "fa098ded32c931c827dcfd35404f6e2f7a89688bba6696a5af4f194cd39383aa"
+}

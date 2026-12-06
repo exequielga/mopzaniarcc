@@ -1,0 +1,24 @@
+{
+  "id": "hero-11",
+  "source": "art-source/water45/hero-11.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-2625d742-ccc5-4ffb-a88c-c7ea61e6b828.png",
+  "refs": [
+    "art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve. SIX sequential COMPLETE WHOLE mascot+tap drawings in strict3columns x2rows,1536x1024RGBA,512cells, realtransparentbackground/gutters. EXACT official orange ant ofreference: TWO TINY SOLIDBLACK DOT EYES(no white sclera/eyebrows/irises),simpleCnose,samehead/body proportions; TWO THIN ASYMMETRIC ANGULARorangeantennae,leftanglesoutleft,righttallerbendsleft. Whitehelmet FRONTFACING CENTERED LEVEL, nearlyhorizontalfrontbrim andblue/redfrontbadge; NEVER tilted or facing sideways. Sameorangevest/silverstrips,thinorangelegs/feet, no basket. Wholebluepipe tap/redcrosshandle/concretepedestal/catchbasin fixedatRIGHT percell andsamebaseline~453, tapCLOSEDandDRY. Keepfullantennatips-to-feet withinmargins, no words/grid/opaque background. Wholebodies redrawnaturally, no limbassembly/flips/scalepulses/rigidtranslation/pelvicgestures. Six contiguous18FPS PROUD HEROIC transition drawings. Startwarmwave, rightarmgraduallylowersandmascotstandswithproudchest/softknees; f0rightarmstillnearshoulder, f1lowers, f2handtowardhip, f3bothhandsnearhips confidently, f4onehandopensatUPPER CHESTinvitingrecognition, f5bothhandsheldcomfortablyforwardatUPPER CHESTreadytopresentamedalnextsequence. No medal yet. Sameapparentheightandstance, no pelvicthrusts/scale/bodyrotation, exactdoteyesandfrontalhelmet. Smoothwholebody/faceposturetransition; tapclosed/dryunchangedright, no newprops.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Front-facing centered level helmet and black-dot eyes preserved; whole drawn greeting/posture. Runtime transition review pending.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "113672db2f7b93c7cf23d537763dc27828f3b3aefa7815c11ef1545ac669b7e6"
+}

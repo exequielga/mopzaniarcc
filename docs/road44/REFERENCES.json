@@ -1,0 +1,147 @@
+{
+  "masterNativeSize": [
+    1672,
+    941
+  ],
+  "logicalSize": [
+    1920,
+    1080
+  ],
+  "masterSHA256": "35daf2ab2bba4230389593f680d66eb02018516cff60c25820a2cac3d52692de",
+  "identityCrops": [
+    {
+      "path": "art-source/road44/bus-reference.png",
+      "source": "art-source/road44/master.png",
+      "rect": [
+        510,
+        528,
+        716,
+        640
+      ],
+      "pixelsSHA256": "0f4eb85dc94d4bfa450bf6fdc3de329ae92ed10b54ade0d610f365c9b60b93fe",
+      "use": "Identity reference only; never a runtime vehicle crop"
+    },
+    {
+      "path": "art-source/road44/car-reference.png",
+      "source": "art-source/road44/master.png",
+      "rect": [
+        1135,
+        455,
+        1300,
+        553
+      ],
+      "pixelsSHA256": "ca959fdacdedcbdc8319341ffe45f1463184c48186a63bf7995fc82aa2a78f6b",
+      "use": "Identity reference only; never a runtime vehicle crop"
+    }
+  ],
+  "measuredPalettes": [
+    {
+      "source": "public/assets/bridge42b1/cinema/frame-044-1cd12b4f2a.webp",
+      "sha256": "abbfdb175123df96f412db19807149118deb41cfdb3ad69d661dfe9c34706875",
+      "colors": [
+        {
+          "hex": "#43b4f6",
+          "samples": 5834
+        },
+        {
+          "hex": "#70caf8",
+          "samples": 3738
+        },
+        {
+          "hex": "#f29a44",
+          "samples": 3700
+        },
+        {
+          "hex": "#564f3e",
+          "samples": 3628
+        },
+        {
+          "hex": "#be7e41",
+          "samples": 3406
+        },
+        {
+          "hex": "#f4a461",
+          "samples": 3140
+        },
+        {
+          "hex": "#ecb468",
+          "samples": 3099
+        },
+        {
+          "hex": "#4e7961",
+          "samples": 2476
+        },
+        {
+          "hex": "#6a9f97",
+          "samples": 2191
+        },
+        {
+          "hex": "#4ac3f2",
+          "samples": 2090
+        },
+        {
+          "hex": "#e6c26e",
+          "samples": 1862
+        },
+        {
+          "hex": "#c6ddc2",
+          "samples": 1700
+        }
+      ]
+    },
+    {
+      "source": "art-source/airport43/master.png",
+      "sha256": "45c2ba66bedce073f8bbdd1fe06ab1f5bb65ee3ca587b6f04e1edff282ca41d1",
+      "colors": [
+        {
+          "hex": "#f09842",
+          "samples": 5514
+        },
+        {
+          "hex": "#24acfb",
+          "samples": 4226
+        },
+        {
+          "hex": "#574e3a",
+          "samples": 4167
+        },
+        {
+          "hex": "#8f7d4a",
+          "samples": 4141
+        },
+        {
+          "hex": "#f1a160",
+          "samples": 3226
+        },
+        {
+          "hex": "#3dbafc",
+          "samples": 3198
+        },
+        {
+          "hex": "#f1ad6b",
+          "samples": 2932
+        },
+        {
+          "hex": "#83cfe8",
+          "samples": 2612
+        },
+        {
+          "hex": "#f0b674",
+          "samples": 1917
+        },
+        {
+          "hex": "#e4d984",
+          "samples": 1858
+        },
+        {
+          "hex": "#599e99",
+          "samples": 1585
+        },
+        {
+          "hex": "#95b468",
+          "samples": 1488
+        }
+      ]
+    }
+  ]
+}

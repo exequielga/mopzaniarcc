@@ -1,0 +1,13 @@
+{
+  "id": "key-2",
+  "source": "key-2.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-2.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/master.png"
+  ],
+  "prompt": "Precise LOCAL cleanup of Image1. Image1 is the edit target; Image2 is reference ONLY for the original far-right village greenhouse/garden and bare orange foreground soil. Preserve Image1's exact camera, ALL road curves/footprints and construction surface state, left school/flag/locality, right market/houses, sky/Andes/trees, lighting, active road machines or working people EXACTLY. Remove ONLY the PARKED yellow excavator and parked dump truck (not the active grader/roller/paver or line-paint workers). Restore original far-right GREENHOUSE/GARDEN exactly whereImage2 shows it; never replace original locality structures with a machinery pad. Restore bare original foreground soil where any parked machine was removed. KEEP complete active grader and roller and PALE AGGREGATE roadway exactly as Image1. NO black asphalt, road markings, signs or new safety rails fromImage2. Do NOT add bus/car/people/machines. No completed construction elements fromImage2 that are absent inImage1. ONE full opaque1672x941 scene; same geometry/perspective, no UI/text. Parked earthworks machines have left the site before these later stages.",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-e0f53f25-1f97-49d7-a606-cf8ef7e3add7.png",
+  "replacedRejectedSHA256": "6055453a7e51cca7f54e2e78fc50e20b0e817ea9d57c8196cebb09a31dfdea20",
+  "rejectionReason": "Key review: parked machinery replaced/obscured the original greenhouse or cluttered the foreground. Restore locality and clear completed earthworks machines."
+}

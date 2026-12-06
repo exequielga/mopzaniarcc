@@ -1,0 +1,10 @@
+{
+  "id": "key-7",
+  "source": "key-7.png",
+  "prompt": "Precise LOCAL full-scene edit of this immutable finished road master. ONE opaque1672x941 scene. Keep EXACT camera, every curve/road edge/shoulder, two villages/school/flag/market/stone walls, Andes/sky/trees/foreground and all lighting. No changing geometry, locality positions or perspective. Remove BOTH bus and turquoise car entirely; no vehicles moving before the first journey. No Hormigon, UI/text/captions or foreground duplicates of workers. FIRST JOURNEY READY: full empty finished road EXACTLY matches master, no vehicles painted (complete animated bus/car will be separate). Same school resident/red-black poncho and same market woman/purple dress smile and wave ONE arm in different coherent full-body greeting poses, all feet fixed on own sidewalks. Same ONE child/orange jacket/blue backpack stands safely a little farther along schoolyard toward bus shelter, not in road. Same bags, identities, proportions and shadows. No other people, ribbon or scenery changes. This full scene is the physical infrastructure completion reference and will remain behind the first vehicle journey.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/master.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-783c298f-98e7-4a81-95fe-121bad9e64f8.png"
+}

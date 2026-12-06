@@ -1,0 +1,22 @@
+{
+  "id": "s6-01",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "bytes": 2873417,
+  "sourceSHA256": "8bc78d66c827db024acb5ce3d0d63237fd36b9b7d2ea5148c4b9249dc4ced9f0",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-01.png",
+  "refs": [
+    "art-source/water45/key-5.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-6321aa25-7ad5-49da-8692-132ab1b4806f.png",
+  "prompt": "Precise small-motion correction from reference1 KEY5: KEEP THE COMPLETE YELLOW COMPACT ROLLER at its SAME apparent size, body orientation and model: its LARGE FRONT DRUM remains on the RIGHT as in reference1, driver faces RIGHT. It REVERSES a SHORT distance LEFT, shifting center from aboutx595 to x520, NOT all the way to left edge, do not mirror or turn vehicle. All wheels/drum on same firm lane. The orange truck moves only a short step UP school lane. Two raking PPE workers stop raking and start standing/walking slightly LEFT, but remain near their original x1000/x1120 positions (at most40pixels shift), no teleport toward plant yet; whole intact hands/legs/helmets. Finish restoring the last bare strip, keep ALL blue distribution pipes buried and exact completed landscape; residents and all buildings fixed. Reference2 defines inspection endpoint only; do NOT jump to that pose or remove machines early. Full scene, same stable camera and intact tank/plant, no consumer water, Hero, UI or new people. SAME OPAQUE1672x941 panorama, not sheet or layers.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing1of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Finishedsystem/landscapeEXACTmaster. WholerollercontinuesLEFTtowardexit andtruckfartherUPschoollane, wholemachinesgrounded. TwoPPEworkersstoprakingandstandupright; beginwalktowardfacility. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Complete roller reverses a short step left with front drum still on right and operator orientation/model retained. Truck continues uphill; two PPE workers start walking from prior raking positions. Ground remains restored and pipes buried; no water/mascot.",
+  "scope": "Authoring source only. No runtime/public publication, motion interpolation or image assembly. Original generated pixels/resolution preserved; institutional and full playback review separate.",
+  "replacedRejectedSHA256": "d4bfc969a0f8be9ffa303c6666c146950724ff6f1a2362d3bc5e6c3e89544d14",
+  "rejectionReason": "Initial roller jumped too far left and reversed body orientation abruptly; replaced by short coherent reverse with unchanged front-drum side."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "s1-03",
+  "source": "art-source/water45/s1-03.png",
+  "refs": [
+    "art-source/water45/key-1.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-6d674199-79d9-47ce-8d82-3ea30cbf0bdb.png",
+  "prompt": "Use case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. Make one full-scene successive excavation-cycle drawing. EVERYTHING including entireworksite/shallowexcavations, excavatorTRACKS/CAB position/model/size, orangeTRUCK parkedposition, twoPPEworkerfeet/clothing/plan positions, village/residents EXACTLY matches this referencekey1. Do NOT move workers or vehicles across ground, remove/addtruck, addtripod, alterfoundations. ONLY paint next physicallycoherent WHOLE excavator arm/bucket workingpose and small planreaderhand/headgesture. The machine is completely drawn into complete scene, no separateparts. Phase3of8, action: bucketcurlspartlyintoscoop. Both workers remainstanding withsameplan atsamefootanchors. Stable light/colors, no extraequipment.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1670,
+    941
+  ],
+  "sourceSHA256": "824fd0e9d5f639efab8d7a316b49bbb8f72481ff852b3bbf4b5c8a4ccd33d24d"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hero-05",
+  "source": "art-source/water45/hero-05.png",
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-e63cfac3-59eb-4a93-86be-53b8f3b4e45c.png",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-04.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-02.png"
+  ],
+  "prompt": "Use case identity-preserve. Six sequential WHOLE ENTITY drawnframes1536x1024RGBA3x2cells512, genuine transparentalpha/background, same fixedwhole bluepipe tap/redcrosshandle/concretepedestal/catchbasin atRIGHT. EXACT orangeant identity from correctedrefs: TINY SOLIDBLACKDOTeyes, NOwhiteeyes/eyebrows/irises, simpleCnose, orangeface, TWO THIN ASYMMETRICANGULARantennae (leftbendleft,righttallerbendsleft), whitehelmetFRONTALCENTEREDLEVEL withhorizontalbrim/frontblue-redbadge; never sideways. Samehead/body size, silverstripedorangevest/thinlegs/orangefeet, no basket. Alltips andfeet insidecell gutters baseline453, no labels/grid. Whole-body arms/knees/torso redrawn forreal motion; no limbassembly, mirroring, scale/rotationpulses,pelvicmovement or bodydesignchanges. Six contiguous18FPS TURNINGWATEROFF poses after benefit. Firstdraw continues lastopenarmssmileofrefwhilethinwaterstreamflowstobasin. f0rightarmstartsreachingbacktotap, f1handREACHESANDTOUCHESredhandle, f2handturnshandleclosedwithproperfullelbow/bodyposture andstreamnarrows, f3turncomplete lastthindribble/dropfallsinsidebasin, f4handreleaseshandle tapDRYwithNOwaterexceptquietbasin, f5handslowerpleasantly, proudsmile tapcompletelyCLOSED/DRY. Keepwateroriginexactsteelspout/directionvertical/contactripples; neverflowafterclosed. No magicwater,newprops,missinglimbs/antentips orhelmettilt. Endbodystancewillcontinueintojoyjump. Drawphysicallycoherenthand/handlecontact.",
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "review": "Complete drawings selected: correct frontal helmet, dot eyes and two asymmetric antennae. Tap-flow cutoff/normal and slow playback pending integration.",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "sourceSHA256": "b0a68536d770f4068e7fed8e374953fce5f71b19f36e9085d89a289ad033e6f3"
+}

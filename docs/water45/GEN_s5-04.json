@@ -1,0 +1,20 @@
+{
+  "id": "s5-04",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "bytes": 2877720,
+  "sourceSHA256": "31e81338c2e37bc9e9835fdf344334353c89c937b70dcef959dad006f8282834",
+  "mode": "RGB",
+  "source": "art-source/water45/s5-04.png",
+  "refs": [
+    "art-source/water45/s5-03.png",
+    "art-source/water45/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-7378daeb-ecdf-47b8-8d89-2f9e45933758.png",
+  "prompt": "Reference1 CURRENT FRAME is edit target. Preserve the already backfilled left/center segment and exact facility/landmarks. The yellow crane has exited up the lane and is now GONE, never reintroduce it. Same orange tipper stays at its current clear firm service position/cabRIGHT, and its WHOLE tilted rearbed unloads a modest gravity-falling soil stream downLEFT into the remaining trench edge, clear of people. All whole wheels still on firm soil, no floating cargo or impossible separate bed. Shovel worker stays safely toRIGHT clear of falling soil; the inspecting PPE pair starts leaving valve area to help finish soil, not cloned. Remaining right network begins being covered, no open segment reappears where covered.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing4of7 betweenpreviousstage andtargetkey5; NOTafade/collage. Crane gone. Wholeorangetruckdischargesmodestsoil besidetrench, rearbedraisedonhingeASDRAWNWHOLEvehicle, wheelsgrounded; soilfallsintotrenchclearofpeople. Halfnetworkbackfilled. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Crane has left. Same whole orange tipper raises its drawn bed and releases a modest gravity-falling load into remaining trench, wheels firm and workers clear. Network becomes covered; existing finished sections do not reopen. PPE pair walks to assist leveling; third shovel worker remains safely right.",
+  "scope": "Authoring only; complete painted scene with original pixels/resolution preserved, no layers/assembly/interpolation. Full playback/publication/institutional review separate."
+}

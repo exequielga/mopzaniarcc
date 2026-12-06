@@ -1,0 +1,20 @@
+{
+  "id": "s6-06",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "bytes": 2829388,
+  "sourceSHA256": "22e8e6a62dcde4489d3f79964aade672dccb3c6569befddd00678ae902191705",
+  "mode": "RGB",
+  "source": "art-source/water45/s6-06.png",
+  "refs": [
+    "art-source/water45/s6-05.png",
+    "art-source/water45/key-6.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-d44667cd-6b8c-499d-b1e4-be7e685efdb8.png",
+  "prompt": "Reference1 CURRENT selected inspection frame is edit target; reference2 fixes final geometry only. Keep machine-free master scene COMPLETELY unchanged, no tractors, trucks, rollers, cranes, pipes exposed or waterflow. SAME whole kneeling PPE technician moves hand back DOWN from wallpanel to the existing smallBLUEVALVE on pump connection, head looks down, intact shoulder/elbow/handbodypose. This is a commissioning check with supply still isolated, no consumer use. SAME standing clipboard technician lifts head to look toward elevatedtank, keeps clipboard and naturally changes one arm. Same clothing/helmets/proportions and grounded feet/knee/shadows; body not pasted parts. Do not create new gauges/taps/panels or alter houses/residents/camera/soil.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing6of7 betweenpreviousstage andtargetkey6; NOTafade/collage. Pumptechnicianadjustsfinalbluevalveusingwholehand/bodypose, clipboardtechnicianraiseshead towardtank. Structure/road/soil remainEXACTcompletedmaster, noopenflow. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Kneeling technician reaches back down to existing blue pump valve with whole arm/body; standing clipboard technician raises head toward tank. All machines remain absent, complete finished structures/covers/residents fixed, no consumer flow or mascot.",
+  "scope": "Original complete authoring source preserved without resize or pixel edits, no layers/interpolation. No runtime/public/PLAN/review mutations; full playback and institutional review separate."
+}

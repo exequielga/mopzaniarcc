@@ -1,0 +1,16 @@
+{
+  "id": "key-3",
+  "x": 0,
+  "y": 0,
+  "w": 0,
+  "extent": "ALL",
+  "truck": false,
+  "prompt": "LOCAL EDIT of Image1: the two whole machines have finished and LEFT the site. Remove BOTH machines and restore intact black asphalt beneath them. Finish the remaining palegravel curve with continuous blackasphalt. EXACT same road footprint, villages, greenhouse, residents, sky, foreground and camera. Empty fully black paved road, still ZERO white markings or guardrails. Complete opaque1672x941 image. Change only the pavement and removal of machines.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-4fc4bbe2-f0b3-4285-942f-f563ac0baea3.png",
+  "rejectedSHA256": "7ae5d5a32e90346bff657b582cc1669ef29e2c23883091a8508df4e59845b19c",
+  "reason": "Coherent right-facing whole-machine progression and black asphalt behind paver"
+}

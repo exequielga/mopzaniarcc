@@ -1,0 +1,41 @@
+{
+  "sceneFrames": 45,
+  "sceneHoldMs": 9600,
+  "vehicleModels": 2,
+  "vehiclePoses": 24,
+  "vehicleHoldMs": [
+    6500,
+    6500
+  ],
+  "sourceNativeSizes": [
+    [
+      1671,
+      941
+    ],
+    [
+      1672,
+      941
+    ]
+  ],
+  "presentationSize": [
+    1920,
+    1080
+  ],
+  "sources": {
+    "files": 56,
+    "bytes": 140895373,
+    "mediaFiles": 55,
+    "mediaBytes": 140893406
+  },
+  "served": {
+    "files": 53,
+    "bytes": 141785821,
+    "mediaFiles": 49,
+    "mediaBytes": 141737440
+  },
+  "filmBytes": 133747326,
+  "vehicleAtlasBytes": 3468792,
+  "vehicleDecodedBytes": 56623104,
+  "thumbnailBytes": 2966978,
+  "medalBytes": 1554344
+}

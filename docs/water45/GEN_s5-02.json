@@ -1,0 +1,20 @@
+{
+  "id": "s5-02",
+  "nativeSize": [
+    1670,
+    942
+  ],
+  "bytes": 2914808,
+  "sourceSHA256": "51fc584e5cf81cb705567d5bccdd72809ef84c266388b7d9fb672bed1d5d4e76",
+  "mode": "RGB",
+  "source": "art-source/water45/s5-02.png",
+  "refs": [
+    "art-source/water45/s5-01.png",
+    "art-source/water45/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-e84ce30b-f28c-4ce3-b0a1-8043447534bf.png",
+  "prompt": "Reference1 is the CURRENT SELECTED FRAME and exact edit target; reference2 is endpoint only, not a collage or jump to final state. Keep crane body and deployed stabilizers in place, now lower/retract boom diagonally to the RIGHT with slings hanging freely clear of tank; no moving or resizing seated tank/tower. Keep existing three distinct workers (do not clone), move them only slightly as soil is shoveled into the near-well segment. Start covering left pipe segment with soil, maintain open remaining network further right; no wholesale finished lawn yet.\nUse case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. ONE complete intermediate drawing2of7 betweenpreviousstage andtargetkey5; NOTafade/collage. Crane boomlowers/retractstowardRIGHT, allbody/wheels/feetcoherent. Well/planttrenchpartlybackfilled overburiedpipes, PPEworkers stepclearonfirmsoil. Maintain exacthomes/school/residents/worldlandmarks. Completeobjects/wholehumanPPEposes, actualconstructionmotion drawn insideframe. No independentparts, arbitraryscalejump orwaterflow.",
+  "review": "Whole crane body/stabilizers remain grounded while complete painted boom retracts/lower-right; seated tank and final facility geometry preserved. Near-well trench now backfilled, remaining rightward network still exposed, so work progresses rather than jumping to finished grass.",
+  "scope": "Authoring source only. No runtime/public publication, motion interpolation or image assembly. Original generated pixels/resolution preserved; institutional and full playback review separate."
+}

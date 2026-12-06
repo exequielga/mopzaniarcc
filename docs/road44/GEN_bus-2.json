@@ -1,0 +1,10 @@
+{
+  "id": "bus-2",
+  "prompt": "Correct only perspective progression of Image1's four SAME complete yellow minibus poses. EXACT1254square with independent2x2 cells627. REDRAW each genuinely more distant on same elevated camera, maintain existing orientations and whole vehicleidentity. TLrearviewnoseUP centered(313,313) complete silhouetteTOTALwidth260px/height300px maximum. TRrear3quarternoseLEFT/up centered(940,313) totalwidth200px. BLnoseLEFT/up20 centered(313,940) totalwidth160px. BRnoseLEFT/up10 centered(940,940) totalwidth120px. Mandatory strong painted size decrease toward destination; LOTS of empty alpha around tiny final pose. All wheels attached, distinct tread phases. Not four equally big vehicles. No grid, shadow, floor, text or debris. Truealpha0.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/bus-2.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-45af9d99-69a8-4360-822c-1e8ed3446e8c.png",
+  "rejectedSHA256": "8ef70c558f0531aae35026025adb18cade5202a364145e8911c2b0a58f0c0ed5"
+}

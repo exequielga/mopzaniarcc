@@ -1,0 +1,65 @@
+{
+  "tool": "integrated ImageGen",
+  "canonicalIdentityReference": {
+    "path": "art-source/water45/child-00.png",
+    "sha256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a"
+  },
+  "pixelPolicy": "Original generated RGBA preserved byte-for-byte. No Python alpha cleanup, body assembly, creative compositing or contour editing. Cell bounds/prop anchors are technical measurements only.",
+  "approval": "Authoring candidate visually/technically inspected; root must check calibrated playback and scene compositing. No institutional approval or runtime test claimed.",
+  "id": "child-fill-mid",
+  "source": "art-source/water45/child-fill-mid.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "bytes": 1151841,
+  "sha256": "9b0d706cb9dd92c9bcfa57843e4e66b95a3f8c87444f3c13c49ce6fd1e2b33e8",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "transparentPixels": 964055,
+  "visibleBoundsAtAlpha128": [
+    74,
+    54,
+    1119,
+    1208
+  ],
+  "pedestalLowerBoundsAtAlpha128": [
+    74,
+    800,
+    564,
+    1200
+  ],
+  "pedestalBottomAnchor": [
+    319,
+    1200
+  ],
+  "prompt": "Next complete full-body drawing of this EXACT boy with EXACT whole tap/pedestal and ONE glass, same square native size and transparent RGBA. Preserve exact face, curlyhair, blueTshirt, olivetrousers, tanshoes, stance, twoarms, tap/pedestal coordinates, scale, glassoutline/position and genuine alpha0 background. One hand remains on redhandle, the other grips single glass, no added fingers/hands. Change the visible action to MID-FILL:\nThe water has now risen from prior lowerthird to EXACTLY HALF-FULL. Draw a clear horizontal/elliptical blue water surface HALFWAY between the glass rim and its bottom, around y660 in this1254square reference. LOWER HALF contains cleanpale-bluewater, UPPER HALF is emptyclear glass. It MUST visibly be HIGHER than previous level aroundy695. Do not leave old lower surface or fill nearly to brim. Delicate realstream from underside of same steeloutlet through glassrim down to this highermiddle surface, small physically contained impact/ripple. A slightly changing joyful eyebrow/mouth reaction and fluidstream contour makes this a new independently drawn complete actionframe. No water outsideglass, magicglow, bodylimbassembly, scalechange, mirroredbody, text, background or otherpose. Whole boy and wholepedestal with clear margins, matching polished2Dpaintedcartoon.",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23e9d-911a-7a20-b322-4e69d5f1f578\\exec-90d91bf7-17f7-4818-8de5-e95112b83dd4.png",
+  "actualReferences": [
+    {
+      "path": "art-source/water45/child-fill-low.png",
+      "sha256": "ad5e52e4e8740d3cbb46d0a7a45912ad0dcff7c32e4a1c9472d01d2982e3b0e7"
+    }
+  ],
+  "sequence": {
+    "index": 13,
+    "frameRate": 12,
+    "phase": "filling-mid",
+    "completeDrawing": true
+  },
+  "waterCalibration": {
+    "approximateManualSurvey": true,
+    "glassRimY": 583,
+    "glassBottomY": 740,
+    "waterSurfaceY": 655,
+    "nominalFraction": "one-half",
+    "spoutOutlet": [
+      484,
+      560
+    ]
+  },
+  "review": "Water surface visibly higher than low state, near halfway; more open joyful mouth and changed stream/impact. Same complete model, body/tap anchor and one glass preserved; no external water or magical glow."
+}

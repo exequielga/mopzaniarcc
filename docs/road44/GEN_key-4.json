@@ -1,0 +1,12 @@
+{
+  "id": "key-4",
+  "prompt": "Precise complete scene edit. Image1 existing finishing workers scene is edit target. Image2 completed road is geometry/safety authority. Preserve EXACT Image1 camera, landscape, school, market, original greenhouse/garden, workers/paint cart positions, fullbody helmets/limbs/tools and all lighting. Finish ALL white centerline/edge markings across the FULL curved road and add EXACT supported finished safety guardrails/reflectorposts/signs of Image2, matching their positions/perspective. This is last finishing frame immediately before the empty complete road. Do not remove any existing correct road finishing elements. NO vehicles/heavy machinery, no new people, no changed villages/trees/buildings/foreground. ONE opaque1672x941 full painting, not layers/panels/collage.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-4.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/key-5.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-995a5b43-77af-49e6-83b2-f02d0804ecde.png",
+  "rejectedSHA256": "f55e20d20e0ff9f8998b7dd14b8497804f6681a404843af55fc669cd9ecd42c1",
+  "reason": "Guardrails must not disappear after final finishing drawings"
+}

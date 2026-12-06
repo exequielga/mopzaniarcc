@@ -1,0 +1,16 @@
+{
+  "id": "s3-08",
+  "x": 1450,
+  "y": 510,
+  "w": 210,
+  "extent": "ALL except final short right-village approach",
+  "truck": false,
+  "prompt": "LOCAL road operation EDIT of Image1. Preserve exact background/camera/road footprint/widths/Andes/villages/greenhouse/people/light. SAME whole RIGHT-facing paver model moves to centre x1450,groundcontact y510,paintedwidth210px. Hopper/front atRIGHT, screedrearLEFT, intact tracks/operator/yellowhelmet. At the right-hand bend, redraw its whole body toward UPPERRIGHT following the local road tangent. SAME whole roller follows approximately160pxBEHIND on newly pavedroad, supportingdrums and blue operator. Delete old machine positions and restore the current road surface there. BLACKasphalt covers ALL except final short right-village approach of this exact road, BEHIND the paver; paleGRAVEL remains ahead; boundary meets rear screed, not disconnected patches. Only these two machines. Road still has no whitepaint/safetyrails. ONE complete opaque1672x941 painting, only pavement and machine operations change.",
+  "refs": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/road44/s3-06.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a22425-9d37-7741-85a8-264bd19efb24\\exec-5a490535-5d36-4fc1-85ff-ce1fca712211.png",
+  "rejectedSHA256": "a51a0531573e161bedd89bf5875019c9915a1860047574928fad4305e7b288aa",
+  "reason": "Coherent right-facing whole-machine progression and black asphalt behind paver"
+}

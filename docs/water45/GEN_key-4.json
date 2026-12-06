@@ -1,0 +1,19 @@
+{
+  "id": "key-4",
+  "source": "art-source/water45/key-4.png",
+  "refs": [
+    "art-source/water45/master.png",
+    "art-source/water45/key-3.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-926ce9d3-a569-4364-99f6-bb843a17b7ce.png",
+  "prompt": "Use case precise-object-edit. Produce ONE COMPLETE construction frame of this exact existing water-mission master; same native1672x941 camera, framing, sky/clouds, Andes, tree canopy, village houses, school/flag, path, gardens, corner flowers, residents and lighting. Same rich polished cartoon2D style. Protectedwell left, treatment building leftcenter, elevated tank centerleft have EXACT final footprint and dimensions. Lower30percent foreground remains clear for gameplay. Edit ONLY infrastructure and construction action. No UI/text/mascot, drinking, waterflow, new houses, diagrams, toy machinery or separate pieces. Full adult PPE workers and whole machinery, grounded shadows/contact. No person beneath suspended load. END stage4 complete treatment/tank installation; same finished plant/tower/tank as MASTER. Keep exact supported blue pipe network/trenches from key3. IMPORTANT: one WHOLE MOBILECRANE on clear bare service soil at x1080,y650, TO RIGHT of tank and in FRONT of white house, NOT behind treatmentplant, NOT up on farm vegetation, NOT on roof. All four wheels and two deployed stabilizer feet touch same visible level ground with proper shadows. Crane car body is only about300pixelswide and150high, proportional to houses; boom extends diagonallyUPLEFT toward blue tank at x680,y250. Real hook and two straps attach tank'stop lugs; tank is already SEATED on its concreteplatform, never floating. Two adult PPE workers stand safely left of tank at ground toinspectvalve, no one beneath suspended load. Restore any misplaced left crane by preserving masterfields/building; no extra machine. Whole crane visible with sensible occlusion in front ofwhitehouse but not overhouse/people. No parked excavator/truck, no other changes.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "sourceSHA256": "c32c0e51f3a42b5e4e1fe9eb16f28e28217530cac76c55250e58ffaa4016676e",
+  "replacedRejectedSHA256": "fbf16aa2cb93e32cff0ae600f9c2ffbc4e4b46c9907042bca9da11e3f039b1c1",
+  "rejectionReason": "Crane support obscured behind treatment building on farm vegetation; replaced with visible full crane and deployed feet on clear service soil."
+}

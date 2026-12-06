@@ -1,0 +1,17 @@
+{
+  "id": "s4-01",
+  "source": "art-source/water45/s4-01.png",
+  "refs": [
+    "art-source/water45/key-3.png",
+    "art-source/water45/key-4.png"
+  ],
+  "tool": "integrated ImageGen",
+  "generatedSource": "C:\\Users\\exequ\\.codex\\generated_images\\01a23eaa-b2f4-7c22-bbb2-bfa4293e0941\\exec-f213e23b-025e-4580-a96a-3f890c875a0d.png",
+  "prompt": "Use case: precise-object-edit. Image1 is the EXACT scene to edit, with pipe trenches and low foundations. Image2 is ONLY a design reference for the entire yellow mobile crane and the eventual finished treatment building; do NOT copy its finished tower or tank. Keep image1 camera, mountains, houses, school, residents, paths, lighting and clear foreground identical. Create ONE full1672x941 painted scene, matching the same professional cartoon game style. Remove the excavator and pipe-carrying truck from image1. Replace them with ONE complete yellow mobile crane parked on visible firm soil RIGHT of future tower, in front of white house; all wheels and stabilizer feet grounded. Its boom is LOW, near horizontal, with exactly ONE EMPTY hook, carrying NOTHING. The large blue elevated tank is COMPLETELY ABSENT: no tank, no suspended load, no tower platform. Only short concrete foundation stubs about30pixels high (top atnativey550) stand on the original tower's EXACT foundation footprints. Their tops are well BELOW the eaves of the adjacent treatment building; not a full-height tower. No giant scaffolding. The treatment building retains full brick walls and timber roof; terracotta roof tiles now cover onequarter of that roof. Two whole, distinct PPE workers install tiles with full arms/bodies supported on roof framing. Two ground crew with helmets/vests remain safely beside plant, full shadows/feet. Keep the well shelter/fence and entire connected blue pipe network/trenches fromimage1 unchanged. No water flow, UI, mascot, diagram or added buildings. This shows EARLY treatment/tower construction, before any blue tank arrives.",
+  "review": "Complete scene internally inspected for composition, whole objects and construction action; publication and institutional review separate.",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sourceSHA256": "da10cd54cf2a2ada2588c8c3a95ae70d5927fea157de3b473981bd244c1223cb"
+}
