@@ -1,5 +1,5 @@
 import type{InputState}from'./InputState';
-export function directionButtons():string{return '<button type="button" id="touch-left" aria-label="Mover a la izquierda" aria-pressed="false">←</button><button type="button" id="touch-right" aria-label="Mover a la derecha" aria-pressed="false">→</button>';}
+export function directionButtons():string{return `<button type="button" id="touch-left" aria-label="Mover a la izquierda" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="m20 6-10 10 10 10"/></svg><span aria-hidden="true">IZQUIERDA</span></button><button type="button" id="touch-right" aria-label="Mover a la derecha" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="m12 6 10 10-10 10"/></svg><span aria-hidden="true">DERECHA</span></button>`;}
 export class TouchController {
  private readonly abort=new AbortController();private readonly captured=new Map<number,HTMLElement>();
  constructor(private readonly root:HTMLElement,private readonly state:InputState){
@@ -7,9 +7,11 @@ export class TouchController {
    const button=root.querySelector<HTMLElement>('#'+id)!;
    button.addEventListener('pointerdown',event=>{
     if(!state.enabled||state.mode!=='TOUCH'||!['touch','pen'].includes(event.pointerType))return;
-    event.preventDefault();state.pointer(event.pointerId,direction);this.captured.set(event.pointerId,button);button.setPointerCapture(event.pointerId);this.sync();
+    event.preventDefault();
+    try{button.setPointerCapture(event.pointerId);}catch{return;}
+    state.pointer(event.pointerId,direction);this.captured.set(event.pointerId,button);this.sync();
    },{signal:this.abort.signal});
-   for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,event=>{state.release((event as PointerEvent).pointerId);this.captured.delete((event as PointerEvent).pointerId);this.sync();},{signal:this.abort.signal});
+   for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,event=>{const id=(event as PointerEvent).pointerId;state.release(id);this.captured.delete(id);this.sync();},{signal:this.abort.signal});
    button.addEventListener('contextmenu',event=>event.preventDefault(),{signal:this.abort.signal});
   }
  }

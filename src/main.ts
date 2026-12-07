@@ -17,16 +17,10 @@ import{MissionLoader}from'./scenes/MissionLoader';
 import{MissionSelection}from'./scenes/MissionSelection';
 import './style.css';
 import './platform/responsive.css';
+import './platform/mobile-ux.css';
 
 const host = document.querySelector<HTMLElement>('#app');
 if (!host) throw new Error('Falta el contenedor principal');
-function fit(): void {
-  const scale = Math.min(window.innerWidth / WIDTH, window.innerHeight / HEIGHT);
-  host?.style.setProperty('--fit', String(scale));
-}
-fit();
-window.addEventListener('resize', fit);
-
 const disposeInput=initializeInput();
 const layout=new ResponsiveLayoutManager(host,document.querySelector<HTMLElement>('#ui')!);registerLayout(layout);
 const game = new Phaser.Game({
@@ -41,13 +35,9 @@ const game = new Phaser.Game({
   audio: { disableWebAudio: false, noAudio:!gameAudioAvailable },
   input:{touch:{capture:false}},
 });
-
 layout.bind(game);
 bindInputGesture(()=>{if(preferences.sound&&game.sound instanceof Phaser.Sound.WebAudioSoundManager&&game.sound.context.state!=='running'&&game.sound.context.state!=='closed')void game.sound.context.resume().catch(()=>{});});
-
 if (import.meta.hot) import.meta.hot.dispose(() => {
-  window.removeEventListener('resize', fit);
   layout.destroy();disposeInput();game.destroy(true);
 });
-
 if(new URLSearchParams(location.search).get('qa')==='1')Object.assign(window,{__MOPZANIA_INPUT_QA__:()=>({session:activeInput()?.diagnostics()??null,capabilities:deviceCapabilities.snapshot(),keyboardControllers:1})});
