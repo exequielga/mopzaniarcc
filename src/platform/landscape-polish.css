@@ -1,0 +1,119 @@
+/* 05-D.2-r2 — real visual viewport, not nominal device height.
+   Only landscape screens <= 550 CSS px are recomposed. Never scale buttons with the world. */
+#ux-release{display:none!important;}
+.hub-quick{grid-template-columns:repeat(6,minmax(0,1fr));}
+html.ux-short-landscape,html.ux-short-landscape body{overflow:hidden;overscroll-behavior:none;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .adventure-hub{
+ top:var(--safe-top);bottom:var(--safe-bottom);right:var(--safe-right);width:min(calc(100% - var(--safe-left) - var(--safe-right)),clamp(306px,49%,530px));
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto minmax(44px,1fr) minmax(44px,1fr) 48px;align-content:stretch;gap:6px;padding:9px;overflow:hidden;justify-content:initial;}
+#app.short-landscape #ui[data-screen="menu"] .hub-heading{grid-column:1/-1;gap:2px;}
+#app.short-landscape #ui[data-screen="menu"] .hub-heading h2{font-size:clamp(20px,3.4vw,31px);line-height:1.03;}
+#app.short-landscape #ui[data-screen="menu"] .hub-heading p,#app.short-landscape #ui[data-screen="menu"] .hub-footer{display:none;}
+#app.short-landscape #ui[data-screen="menu"] .hub-actions{display:contents;}
+#app.short-landscape #ui[data-screen="menu"] .hub-actions .menu42-button,#app.short-landscape #ui[data-screen="menu"] .hub-passport{grid-column:auto;min-height:44px;height:100%;min-width:0;padding:5px 8px;gap:6px;border-radius:12px;}
+#app.short-landscape #ui[data-screen="menu"] #play{grid-row:2;grid-column:1;}
+#app.short-landscape #ui[data-screen="menu"] #choose-work{grid-row:2;grid-column:2;}
+#app.short-landscape #ui[data-screen="menu"] #how-to{grid-row:3;grid-column:1;}
+#app.short-landscape #ui[data-screen="menu"] #menu-passport{grid-row:3;grid-column:2;}
+#app.short-landscape #ui[data-screen="menu"] .hub-actions strong,#app.short-landscape #ui[data-screen="menu"] .hub-passport strong{font-size:clamp(15px,2.5vw,23px);white-space:normal;}
+#app.short-landscape #ui[data-screen="menu"] .hub-actions small,#app.short-landscape #ui[data-screen="menu"] .hub-passport small{display:none;}
+#app.short-landscape #ui[data-screen="menu"] .hub-chevron{display:none;}
+#app.short-landscape #ui[data-screen="menu"] .hub-quick{grid-column:1/-1;grid-row:4;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;align-items:stretch;}
+#app.short-landscape #ui[data-screen="menu"] .hub-quick button{min-height:44px;min-width:0;padding:3px 0;}
+#app.short-landscape #ui[data-screen="menu"] .hub-quick button span{font-size:clamp(8px,1.25vw,11px);overflow-wrap:anywhere;}
+#app.short-landscape #ui[data-screen="menu"] .audio-unavailable{position:static;margin:0;font-size:10px;line-height:1.1;padding:2px 4px;}
+/* Prefer a more spacious primary action when there is room; no additional rows. */
+@media(min-height:360px){#app.short-landscape #ui.compact-ui[data-screen="menu"] .adventure-hub{padding:14px;gap:9px;}#app.short-landscape #ui[data-screen="menu"] .hub-actions small,#app.short-landscape #ui[data-screen="menu"] .hub-passport small{display:block;line-height:1.1;}}
+/* Mission choice: all four cards and difficulty fit the same frame. */
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector{inset:calc(var(--safe-top) + 46px) var(--safe-right) var(--safe-bottom) var(--safe-left);display:grid;grid-template-rows:auto 44px minmax(0,1fr);gap:5px;overflow:hidden;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-heading{grid-template-columns:auto minmax(0,1fr) auto;gap:7px;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-heading h1{font-size:clamp(19px,3vw,28px);line-height:1.05;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-kicker,#app.short-landscape #ui.compact-ui .adventure-selector .works-level-label,#app.short-landscape #ui.compact-ui .adventure-selector .works-card small,#app.short-landscape #ui.compact-ui .adventure-selector .difficulty-picker small{display:none;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-progress{min-height:44px;padding:4px 7px;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-progress>span:last-of-type{display:none;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-grid{grid-template-columns:repeat(4,minmax(0,1fr));min-height:0;height:100%;gap:6px;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-card{min-height:0;box-shadow:none;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-art{flex:1 1 0;min-height:0;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-card .works-body{flex:0 0 auto;gap:3px;padding:4px 5px;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-card b{font-size:clamp(12px,2.3vw,19px);line-height:1.03;overflow-wrap:normal;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-record{font-size:9px;padding-top:2px;}
+#app.short-landscape #ui.compact-ui .adventure-selector .works-play{min-height:44px;font-size:14px;box-shadow:none;padding:4px;}
+/* Keep the mission name and entire celebration visible in cinematic stages. */
+#app.short-landscape #ui.compact-ui[data-screen="game"] #mission-banner.mission-banner{position:absolute;top:var(--safe-top);bottom:auto;left:var(--safe-left);right:auto;width:min(65%,530px);max-width:calc(100% - var(--safe-left) - var(--safe-right) - 52px);padding:7px 10px;border-width:2px;border-radius:12px;text-align:left;box-shadow:0 3px 12px #061a3555;z-index:10;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] #mission-banner>span{display:block;white-space:normal;font:900 11px/1.1 Nunito,sans-serif;letter-spacing:.4px;color:#ffe288;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] #mission-banner h2{font:clamp(18px,3.2vw,28px)/1.08 Lilita,sans-serif;margin:3px 0;color:#fff7d9;text-shadow:0 2px #10234d;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] #mission-banner p{font:800 clamp(12px,1.8vw,16px)/1.2 Nunito,sans-serif;margin:0;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] .interactive-build{bottom:var(--safe-bottom);right:var(--safe-right);width:min(48%,360px);padding:8px 10px;box-shadow:none;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] .interactive-build h2{font-size:clamp(17px,2.7vw,23px);margin:5px 0;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] .interactive-build p{font-size:12px;margin:0 0 6px;}
+#app.short-landscape #ui.compact-ui[data-screen="game"] .interactive-build button{min-height:44px;font-size:17px;}
+/* Results: compact two-column interior. No vertical overflow; all primary actions on one row. */
+#app.short-landscape #ui.compact-ui.showing-results .mission-results.victory-panel{inset:var(--safe-top) var(--safe-right) var(--safe-bottom) auto;width:min(64%,570px);height:auto;max-height:none;min-height:0;margin:0;padding:9px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(44px,1fr) auto auto auto 44px;align-content:stretch;gap:5px 6px;overflow:visible;border:2px solid #ffd65a;border-radius:15px;box-shadow:0 3px 12px #061a3b99;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-header{grid-column:1/-1;min-width:0;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-header .finish-eyebrow{display:block;font:900 12px/1.1 Nunito,sans-serif;letter-spacing:.4px;color:#ffe17b;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-header h2{font:clamp(18px,3.3vw,27px)/1 Lilita,sans-serif;margin:3px 0;text-shadow:0 2px #704510;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-header p{font:800 12px/1.15 Nunito,sans-serif;margin:2px 0;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-header .victory-guardian{margin:2px 0;padding:3px;font-size:10px;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-medal-row{min-width:0;min-height:0;gap:5px;padding:4px;background:#ffffff0b;border:1px solid #ffffff25;border-radius:10px;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-medal-stage,#app.short-landscape #ui.compact-ui.showing-results .result-award{width:clamp(38px,7vw,62px);height:clamp(38px,7vw,62px);max-height:100%;margin:0;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-medal-copy>span{font:900 9px/1.1 Nunito,sans-serif;letter-spacing:0;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-medal-copy .award-name{font:clamp(12px,2vw,18px)/1.08 Lilita,sans-serif;margin:2px 0;overflow-wrap:break-word;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-medal-copy>p:last-child{display:none;}
+#app.short-landscape #ui.compact-ui.showing-results .result-numbers{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:2px;margin:0;min-width:0;min-height:0;}
+#app.short-landscape #ui.compact-ui.showing-results .result-numbers>div{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:2px 5px;border-width:1px;border-radius:6px;min-width:0;}
+#app.short-landscape #ui.compact-ui.showing-results .result-numbers b{font:clamp(13px,2.3vw,20px)/1 Lilita,sans-serif;text-shadow:none;}
+#app.short-landscape #ui.compact-ui.showing-results .result-numbers span{font:900 9px/1.05 Nunito,sans-serif;text-align:right;}
+#app.short-landscape #ui.compact-ui.showing-results .victory-requirement-title{grid-column:1/-1;font:900 11px/1.05 Nunito,sans-serif;margin:0;}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements{grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements>div{display:flex;min-height:26px;gap:2px;padding:2px 3px;border-width:1px;border-radius:6px;}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements .atlas-icon{width:20px;height:20px;}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements span{font-size:0;min-width:0;}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements b{font:900 10px/1.1 Nunito,sans-serif;}
+#app.short-landscape #ui.compact-ui.showing-results .result-message{grid-column:1/-1;display:block!important;font:900 12px/1.15 Nunito,sans-serif;margin:0;color:#fff2bf;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:5px;min-width:0;}
+#app.short-landscape #ui.compact-ui.showing-results .result-actions{display:contents;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation button{width:100%;min-width:0;min-height:44px;height:44px;white-space:normal;margin:0;padding:3px 5px;font:clamp(11px,1.9vw,16px)/1.08 Lilita,sans-serif;border-width:2px;border-radius:9px;box-shadow:none;touch-action:manipulation;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation #retry-round{grid-column:1;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation #other-work{grid-column:2;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation #finish-home{grid-column:3;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation:not(:has(#other-work)){grid-template-columns:1fr 1fr;}
+#app.short-landscape #ui.compact-ui.showing-results .result-navigation:not(:has(#other-work)) #finish-home{grid-column:2;}
+/* Pause and settings: actions use horizontal space instead of a scrolling vertical stack. */
+#app.short-landscape #ui.compact-ui .arcade-pause-panel{width:min(650px,calc(100% - var(--safe-left) - var(--safe-right)));max-height:none;min-height:0;height:auto;padding:10px;overflow:visible;}
+#app.short-landscape #ui.compact-ui .arcade-pause-panel h2{font-size:27px;margin:0 0 4px;}
+#app.short-landscape #ui.compact-ui .arcade-pause-panel>p{font-size:13px;margin:0 0 6px;}
+#app.short-landscape #ui.compact-ui .arcade-pause-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;}
+#app.short-landscape #ui.compact-ui .arcade-pause-actions button{font-size:13px;min-height:44px;height:44px;padding:3px 5px;}
+#app.short-landscape #ui.compact-ui .arcade-pause-actions .pause-primary{grid-column:1/-1;height:44px;font-size:20px;}
+html.ux-short-landscape .hub-settings[open],html.ux-short-landscape .control-dialog[open]{position:fixed;inset:0;margin:auto;width:min(670px,calc(var(--ux-viewport-width,100vw) - 32px));max-width:calc(var(--ux-viewport-width,100vw) - 32px);max-height:calc(var(--ux-viewport-height,100dvh) - 16px);padding:10px!important;overflow:visible;}
+html.ux-short-landscape .hub-settings header h2,html.ux-short-landscape .control-dialog h2{font-size:25px;margin:0 0 4px;}
+html.ux-short-landscape .settings-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:5px;}
+html.ux-short-landscape .settings-list button{min-height:44px;padding:5px 7px;gap:5px;}
+html.ux-short-landscape .settings-list b{font-size:13px;}
+html.ux-short-landscape .settings-list small{font-size:10px;}
+html.ux-short-landscape .control-dialog p{font-size:13px;margin:4px 0;}
+html.ux-short-landscape .control-dialog fieldset{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:5px 0;}
+html.ux-short-landscape .control-dialog label{padding:6px;gap:5px;min-height:70px;}
+html.ux-short-landscape .control-dialog b{font-size:14px;}
+html.ux-short-landscape .control-dialog small{font-size:11px;line-height:1.15;}
+html.ux-short-landscape .control-dialog .compact{min-height:44px;font-size:18px;box-shadow:none;padding:5px 14px;}
+/* Long educational/licensing texts can scroll independently; their navigation never moves off screen. */
+html.ux-short-landscape #ui.compact-ui .learning-dialog[open]{position:fixed;inset:0;margin:auto;width:calc(var(--ux-viewport-width,100vw) - 20px);height:calc(var(--ux-viewport-height,100dvh) - 20px);max-height:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:5px;padding:8px;overflow:hidden;transform:none;}
+html.ux-short-landscape .learning-dialog .tutorial-content{min-height:0;overflow:auto;overscroll-behavior:contain;}
+html.ux-short-landscape #ui.compact-ui .learning-dialog footer{position:static;margin:0;padding:0;gap:6px;}
+html.ux-short-landscape #ui.compact-ui .learning-dialog footer button,html.ux-short-landscape #ui.compact-ui .learning-dialog header button{min-height:44px;}
+html.ux-short-landscape #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice{height:auto;min-height:0;grid-template-rows:minmax(0,1fr) 56px;}
+html.ux-short-landscape #ui.compact-ui .learning-dialog[data-step="3"] .tutorial-practice canvas{height:auto;max-height:calc(var(--ux-viewport-height,100dvh) - 155px);object-fit:contain;}
+html.ux-short-landscape #ui.compact-ui .learning-dialog[data-step="3"] .direction-controls button{min-height:48px;height:48px;width:48px;}
+html.ux-short-landscape .grand-victory-dialog[open]{position:fixed;inset:0;margin:auto;width:calc(var(--ux-viewport-width,100vw) - 20px);height:calc(var(--ux-viewport-height,100dvh) - 20px);max-height:none;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:4px;padding:8px;overflow:hidden;}
+html.ux-short-landscape .grand-victory-dialog .gv-header,html.ux-short-landscape .grand-victory-dialog .gv-steps,html.ux-short-landscape .grand-victory-dialog .gv-footer{margin:0;}
+html.ux-short-landscape .grand-victory-dialog .gv-header h2{font-size:21px;}
+html.ux-short-landscape .grand-victory-dialog .gv-stage{min-height:0;overflow:auto;}
+html.ux-short-landscape .grand-victory-dialog .gv-shot{height:100%;width:100%;max-height:none;aspect-ratio:auto;}
+html.ux-short-landscape .grand-victory-dialog .gv-footer{flex-wrap:nowrap;gap:4px;}
+html.ux-short-landscape .grand-victory-dialog .gv-play-controls{flex-wrap:nowrap;gap:4px;}
+html.ux-short-landscape .grand-victory-dialog .gv-footer button{min-height:44px;font-size:11px;padding:4px 6px;}
+
+/* Technical credits: keep close action visible during reading. */
+html.ux-short-landscape .menu42-credits{max-height:calc(var(--ux-viewport-height,100dvh) - 20px);overflow:auto;}
+html.ux-short-landscape .menu42-credits>button:last-child{position:sticky;bottom:0;min-height:44px;box-shadow:none;z-index:2;}

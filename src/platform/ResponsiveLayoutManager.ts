@@ -9,14 +9,14 @@ export class ResponsiveLayoutManager {
  private readonly abort=new AbortController();private readonly observer:MutationObserver;
  private readonly resizeObserver:ResizeObserver|undefined;
  private readonly gate:HTMLDialogElement;private awaiting=false;private disposeHero:(()=>void)|undefined;private game:Phaser.Game|undefined;
- private previousWidth=innerWidth;private previousHeight=innerHeight;private queued=0;private signature='';private gateGeneration=0;private geometry:ViewportGeometry|undefined;private readonly release:HTMLElement;
+ private previousWidth=innerWidth;private previousHeight=innerHeight;private queued=0;private signature='';private gateGeneration=0;private geometry:ViewportGeometry|undefined;
  private readonly offControls:()=>void;
  constructor(private readonly host:HTMLElement,private readonly ui:HTMLElement){
   this.gate=document.createElement('dialog');this.gate.className='orientation-dialog';this.gate.setAttribute('aria-labelledby','orientation-heading');
   this.gate.innerHTML='<canvas width="384" height="384" aria-hidden="true"></canvas><svg class="rotate-device" viewBox="0 0 100 80" aria-hidden="true"><rect x="30" y="8" width="40" height="64" rx="7" fill="none" stroke="currentColor" stroke-width="5"/><path d="M15 50C-5 10 50-8 80 8m0-8v15H65M85 30c20 40-35 58-65 42m0 8V65h15" fill="none" stroke="currentColor" stroke-width="5"/></svg><h2 id="orientation-heading">¡Gira tu teléfono!</h2><p>Juega en horizontal para ver toda la obra.</p><button id="orientation-resume" class="arcade-button compact" hidden>¡CONTINUAR!</button>';
   this.gate.addEventListener('cancel',event=>event.preventDefault());
   this.gate.querySelector('#orientation-resume')!.addEventListener('click',()=>{this.awaiting=false;this.hideGate();activeInput()?.action('RESUME');this.refresh();});document.body.append(this.gate);
-  this.release=document.createElement('span');this.release.id='ux-release';this.release.textContent=UX_RELEASE;this.release.setAttribute('aria-label','Versión '+UX_RELEASE);host.append(this.release);document.documentElement.dataset.mopzaniaBuild=UX_RELEASE;
+  document.documentElement.dataset.mopzaniaBuild=UX_RELEASE;
   this.observer=new MutationObserver(()=>this.schedule());this.observer.observe(ui,{attributes:true,attributeFilter:['data-screen','class'],childList:true});this.observer.observe(host.querySelector('#game')!,{childList:true});
   this.resizeObserver=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(()=>this.schedule());this.resizeObserver?.observe(host);
   window.addEventListener('resize',()=>this.resized(),{signal:this.abort.signal});window.addEventListener('orientationchange',()=>this.resized(),{signal:this.abort.signal});window.visualViewport?.addEventListener('resize',()=>this.resized(),{signal:this.abort.signal});document.addEventListener('fullscreenchange',()=>this.resized(),{signal:this.abort.signal});
@@ -41,6 +41,11 @@ export class ResponsiveLayoutManager {
   }else if(this.awaiting&&gameScreen&&session?.paused){this.showGate(false);}
   else{this.awaiting=false;this.hideGate();}
   const compact=w<1200||h<650||touch||portrait;
+  const shortLandscape=w>h&&h<=550;
+  this.host.classList.toggle('short-landscape',shortLandscape);
+  document.documentElement.classList.toggle('ux-short-landscape',shortLandscape);
+  document.documentElement.style.setProperty('--ux-viewport-height',h+'px');
+  document.documentElement.style.setProperty('--ux-viewport-width',w+'px');
   const panoramic=compact&&!portrait&&gameScreen&&!this.ui.classList.contains('bridge42-cinema');
   const portraitMenu=portrait&&screen==='menu';
   this.host.dataset.screen=screen;this.host.classList.toggle('portrait-menu',portraitMenu);this.host.classList.toggle('portrait-ui',portrait);this.host.classList.toggle('live-mobile',panoramic);
@@ -65,7 +70,7 @@ export class ResponsiveLayoutManager {
   h.textContent=portrait?'¡Gira tu teléfono!':'¡Listos para seguir!';p.textContent=portrait?'Juega en horizontal para ver toda la obra. Tu partida está en pausa.':'Conservamos tus puntos y el tiempo de la partida.';button.hidden=portrait;
   if(!this.gate.open){this.gate.showModal();const generation=++this.gateGeneration;void animateTutorialHero(this.gate.querySelector('canvas')!).then(dispose=>{if(this.gate.open&&generation===this.gateGeneration)this.disposeHero=dispose;else dispose();}).catch(()=>{/* A failed illustration must not block the orientation prompt. */});}
  }
- destroy():void{cancelAnimationFrame(this.queued);this.abort.abort();this.observer.disconnect();this.resizeObserver?.disconnect();this.offControls();this.hideGate();this.gate.remove();this.release.remove();setGameplaySpawnFloor(130);}
+ destroy():void{cancelAnimationFrame(this.queued);this.abort.abort();this.observer.disconnect();this.resizeObserver?.disconnect();this.offControls();this.hideGate();this.gate.remove();document.documentElement.classList.remove('ux-short-landscape');document.documentElement.style.removeProperty('--ux-viewport-height');document.documentElement.style.removeProperty('--ux-viewport-width');setGameplaySpawnFloor(130);}
 }
 let layout:ResponsiveLayoutManager|undefined;
 export function registerLayout(value:ResponsiveLayoutManager):void{layout=value;}

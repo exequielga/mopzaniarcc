@@ -18,6 +18,7 @@ import{MissionSelection}from'./scenes/MissionSelection';
 import './style.css';
 import './platform/responsive.css';
 import './platform/mobile-ux.css';
+import './platform/landscape-polish.css';
 
 const host = document.querySelector<HTMLElement>('#app');
 if (!host) throw new Error('Falta el contenedor principal');
