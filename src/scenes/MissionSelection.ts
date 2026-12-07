@@ -8,6 +8,7 @@ import type { DifficultyId } from '../gameplay/DifficultySystem';
 import { buttonSound } from '../settings';
 import { bindControls, brand, button, controls, screen, ui } from '../ui';
 import './mission-selection.css';
+import {openPassport, passportGlyph} from '../passport/PassportView';
 
 const copy = {
  bridge: { title: 'Puente', text: '¡Conecta las dos orillas!' },
@@ -29,7 +30,7 @@ export class MissionSelection extends Phaser.Scene {
   let leaving = false;
   screen(`<div class="works-backdrop" aria-hidden="true"></div>${brand()}${controls()}
    <section class="mission-selection works-selection" aria-labelledby="works-title">
-    <header class="works-heading"><div><p class="works-kicker">TU PRÓXIMA AVENTURA</p><h1 id="works-title" tabindex="-1">¿QUÉ CONSTRUIMOS HOY?</h1><p>Elige una obra y ayuda a Hormigón a construir Chile.</p></div><div class="works-progress"><strong>${completed} / ${missions.length}</strong><span>Obras completadas</span><progress value="${completed}" max="${Math.max(1,missions.length)}" aria-label="Obras completadas"></progress></div></header>
+    <header class="works-heading"><div><p class="works-kicker">TU PRÓXIMA AVENTURA</p><h1 id="works-title" tabindex="-1">¿QUÉ CONSTRUIMOS HOY?</h1><p>Elige una obra y ayuda a Hormigón a construir Chile.</p></div><button id="selection-passport" class="works-progress passport-progress" aria-haspopup="dialog"><span class="passport-selector-label">${passportGlyph()} MIS MEDALLAS</span><strong>${completed} / ${missions.length}</strong><span>Obras completadas</span><progress value="${completed}" max="${Math.max(1,missions.length)}" aria-label="Obras completadas"></progress></button></header>
     <div class="mission-cards works-grid" data-count="${missions.length}">${missions.map(m => {
       const info = copy[m.environment];
       const done = progress.progress.completed.includes(m.id);
@@ -46,10 +47,12 @@ export class MissionSelection extends Phaser.Scene {
    img.addEventListener('error', fallback, { once: true });
    if (img.complete && !img.naturalWidth) fallback();
   }
-  for (const mission of missions) button(`choose-${mission.id}`, () => {
-   if (leaving) return; leaving = true; buttonSound(this);
-   this.scene.start('MissionLoader', { missionId: mission.id, difficulty: this.difficulty });
-  });
+  const launch = (missionId: string, difficulty: DifficultyId) => {
+   if (leaving || !missions.some(mission=>mission.id===missionId)) return; leaving = true; buttonSound(this);
+   this.scene.start('MissionLoader', { missionId, difficulty });
+  };
+  for (const mission of missions) button(`choose-${mission.id}`, () => launch(mission.id,this.difficulty));
+  button('selection-passport',()=>{if(!leaving){buttonSound(this);openPassport(this,ui,{difficulty:this.difficulty,play:launch});}});
   for (const id of DIFFICULTIES) button(`difficulty-${id}`, () => {
    if (leaving) return;
    this.difficulty = id; buttonSound(this);

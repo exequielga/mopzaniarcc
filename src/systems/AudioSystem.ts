@@ -62,13 +62,13 @@ export class AudioSystem {
     this.sync();
     if(preferences.sound&&!this.scene.sound.locked&&this.ambience.isPaused)this.ambience.resume();
   }
-  tension(active: boolean): void { if (this.music instanceof Phaser.Sound.WebAudioSound&&this.music.key!=='bridge42-music') this.music.setRate(active ? 1.06 : 1); }
+  tension(active: boolean): void { if (this.music instanceof Phaser.Sound.WebAudioSound) this.music.setRate(active ? (this.music.key==='bridge42-music'?1.04:1.06) : 1); }
   pause(paused:boolean):void{
     this.worldPaused=paused;
     if(paused){for(const sound of [this.music,this.ambience,...this.fading,...this.cues])if(sound?.isPlaying){this.suspended.add(sound);sound.pause();}}
     else{this.applyCategoryMute();for(const sound of this.suspended)if(sound.isPaused)sound.resume();this.suspended.clear();this.sync();}
   }
-  finishRound():void{this.music?.pause();this.ambience.pause();}
+  finishRound():void{this.tension(false);this.music?.pause();this.ambience.pause();}
   diagnostics():unknown{return{paused:this.worldPaused,sounds:[this.music,this.ambience,...this.fading,...this.cues].filter((s):s is Phaser.Sound.BaseSound=>!!s).map(s=>({key:s.key,playing:s.isPlaying,paused:s.isPaused,seek:s instanceof Phaser.Sound.WebAudioSound?s.seek:null}))};}
   destroy(): void { this.scene.events.off('audio-preference',this.sync,this);this.scene.sound.off('unlocked',this.sync,this); this.music?.destroy(); this.music=undefined;this.ambience.destroy();for(const sound of [...this.fading,...this.cues])sound.destroy();this.fading.clear();this.cues.clear();this.suspended.clear(); }
 }

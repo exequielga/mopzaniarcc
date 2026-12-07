@@ -1,3 +1,5 @@
+import {openGrandVictory} from '../grand-victory/GrandVictoryView';
+import {shouldCelebrateGrandVictory} from '../grand-victory/GrandVictoryModel';
 import {orientationBlocked} from '../platform/ResponsiveLayoutManager';
 import { WholeSceneCinema } from '../bridge42b/WholeSceneCinema';
 import { InteractiveConstruction } from '../construction/InteractiveConstruction';
@@ -15,6 +17,8 @@ import { isRequirement } from '../gameplay/types';
 import type { Basket, GameplayConfig } from '../gameplay/types';
 import { AudioSystem } from '../systems/AudioSystem';
 import { EffectsSystem } from '../systems/EffectsSystem';
+import { ArcadeFeedback } from '../arcade/ArcadeFeedback';
+import { capturePointsLabel } from '../arcade/ArcadeFeedbackModel';
 import { InputSystem } from '../systems/InputSystem';
 import type { MissionWorld } from '../world/MissionWorld';
 import {createMissionWorld}from'../world/MissionWorldFactory';
@@ -60,6 +64,7 @@ export class GameScene extends Phaser.Scene {
   private inputSystem!: InputSystem;
   private audioSystem!: AudioSystem;
   private effects!: EffectsSystem;
+  private arcade:ArcadeFeedback|undefined;
   private learning!:CollectionLearning;
   private movement!: MovementSystem;
   private score!: ScoreSystem;
@@ -132,6 +137,7 @@ export class GameScene extends Phaser.Scene {
     this.events.on('water-flow-stopped',this.onWaterStopped);
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
+    this.arcade=this.illustrated?new ArcadeFeedback(ui,progression().recordFor(this.mission.id,this.difficulty)):undefined;
     this.learning=new CollectionLearning(this,ui);
     if(this.illustrated)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
     this.pool=Array.from({length:28},()=>new FallingItem(this,this.illustrated));
@@ -201,15 +207,21 @@ export class GameScene extends Phaser.Scene {
           if(priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind])this.audioSystem.play('stamp');
         }
         this.collectionLog.push({id:event.id,kind:event.kind,points,score:this.score.score});
+        this.arcade?.capture(this.clock.elapsed,{
+          points,streak:this.score.streak,multiplier:this.score.multiplier,
+          requirement:isRequirement(event.kind),categoryCompleted:isRequirement(event.kind)&&priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind],
+          allComplete:this.score.complete,protectedHit,bad,bonus:isRequirement(event.kind)&&priorRequirement>=this.config.targets[event.kind],
+          combo:isRequirement(event.kind)&&this.config.comboThresholds.includes(this.score.streak),
+          ...(isPower(event.kind)?{powerLabel:objectDefinition(event.kind).collectMessage}:{})
+        });
         if(isPower(event.kind)){this.powers.activate(event.kind,this.clock.elapsed,event.id);this.player.request('powerup-activate');this.audioSystem.play(objectDefinition(event.kind).sound);this.effects.collect(contactX,basket.y,objectDefinition(event.kind).collectMessage);}
         else if(protectedHit){this.player.request('shield-impact',true);this.powerHUD.shieldImpact(contactX,basket.y-60);this.audioSystem.play('shield-impact');this.effects.collect(contactX,basket.y,'¡ESCUDO PROTECTOR!');}
         else{
           const combo=isRequirement(event.kind)&&this.config.comboThresholds.includes(this.score.streak);
           this.player.request(bad?'hit':event.kind==='estrella'?'star-catch':combo&&this.score.streak>=10?'super-combo':this.powers.active==='power-magnet'?'magnet-catch':'catch');
           this.audioSystem.play(combo?(this.score.streak>=10?'super-combo':'combo'):objectDefinition(event.kind).sound);
-          const comboText=['¡BUEN TRABAJO!','¡GRAN COMBO!','¡INCREÍBLE!','¡HORMIGÓN IMPARABLE!'][this.config.comboThresholds.indexOf(this.score.streak)];
           const bonus=isRequirement(event.kind)&&priorRequirement>=this.config.targets[event.kind];
-          this.effects.collect(contactX,basket.y,bonus?`¡BONIFICACIÓN! +${points}`:isRequirement(event.kind)?`${objectDefinition(event.kind).collectMessage} +${points}`:combo?comboText!:`${points>=0?'+':''}${points}${bad?' · ¡OTRO OBJETO!':''}`,bad);
+          this.effects.collect(contactX,basket.y,capturePointsLabel(points,bad,bonus),bad,combo);
           if(bad&&!preferences.reducedMotion)this.cameras.main.shake(70,.0008);
         }
         if(this.score.complete&&!this.requirementsEmitted){this.requirementsEmitted=true;this.requirementsCompletedAt=this.clock.elapsed;this.events.emit('requirements-complete',{...this.score.requirements});}
@@ -221,6 +233,7 @@ export class GameScene extends Phaser.Scene {
     this.hud.update(this.score,this.clock.remaining,this.config);
     if(!this.illustrated)planning(CATEGORIES.reduce((sum,key)=>sum+this.score.requirements[key]/this.config.targets[key],0)/4,this.mission.name);
     this.powerHUD.update(this.powers,this.roundEvents,basket,this.player.sprite.x);
+    this.arcade?.update({now:this.clock.elapsed,remaining:this.clock.remaining,score:this.score.score,streak:this.score.streak,multiplier:this.score.multiplier,power:this.powers.active,powerRemaining:this.powers.remaining});
     if(this.clock.state==='finished')this.finish();
   }
   private showCountdown(value:string):void{if(this.hud instanceof BridgeHUD)this.hud.countdown(value);else missionCountdown(value);}
@@ -247,6 +260,7 @@ export class GameScene extends Phaser.Scene {
   private finish(): void {
     if(this.ended)return;this.ended=true;
     this.flow.finish(freezeResult(this.score,this.mission,this.clock.elapsed,this.seed,{powerUpsUsed:this.powers.used,protectedHits:this.powers.protectedHits,events:this.roundEvents.history}));this.phaseElapsed=0;
+    this.arcade?.destroy();this.arcade=undefined;
     this.powers.clear();this.roundEvents.clear();this.powerHUD.clear();this.movement.velocity=0;
     this.inputSystem.capture(false);
     this.inputSystem.clear();this.pool.forEach(item=>item.release());this.audioSystem.finishRound();this.audioSystem.play('finish');
@@ -307,15 +321,20 @@ export class GameScene extends Phaser.Scene {
   private showResults():void{
     if(!this.flow.advance('RESULTS'))return;this.phaseElapsed=0;
     ui.classList.remove('bridge42-cinema');
-    if(this.flow.result!.complete)this.world.presentResults?.(this.player.sprite);
-    const progress=progression().record(this.flow.result!,this.difficulty);if(progress.newRecord)this.audioSystem.play('record');
-    results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked,constructionAvailable:this.world.view.availability!=='pending'});
-    this.player.request(this.flow.result!.complete?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);this.audioSystem.transition('results');
+    const constructionCompleted=this.flow.history.includes('VICTORY')&&this.world.view.availability!=='pending';
+    if(constructionCompleted)this.world.presentResults?.(this.player.sprite);
+    const progress=progression().record(this.flow.result!,this.difficulty,constructionCompleted);if(progress.newRecord)this.audioSystem.play('record');
+    results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked,constructionAvailable:constructionCompleted});
+    if(this.player instanceof BridgePlayer)this.player.presentResult(constructionCompleted,progress.newRecord);
+    else this.player.request(constructionCompleted?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);
+    this.audioSystem.transition('results');
+    if(shouldCelebrateGrandVictory(progression().progress,constructionCompleted,progress.unlocked))openGrandVictory(this,ui,progression().progress);
   }
   private snapshot(): unknown {
     return {input:this.inputSystem.diagnostics(),shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
   }
   private cleanup(): void {
+    this.arcade?.destroy();this.arcade=undefined;
     this.interactive?.destroy();this.interactive=undefined;
     this.receipts?.destroy();this.receipts=undefined;ui.classList.remove('bridge42-playing','bridge42-cinema');
     this.events.off('bridge-cinema-stage',this.onCinemaStage);

@@ -1,7 +1,7 @@
 import{describe,it,expect}from'vitest';
 import{readFileSync}from'node:fs';
 import{createHash}from'node:crypto';
-import{preservedContentHashes}from'../helpers/preservation';
+import{matchesPreservedMenuContent}from'../helpers/preservation';
 import{backgroundMap,roadEdges,roadLength,sampleRoad,truckAt,truckCycleMs,truckTravelMs,truckSpeed}from'../../src/menu/MenuRoad';
 describe('Menu A.1 measured composition and physical road',()=>{
  it('preserves the accepted menu art, composition and road while B.1 corrects gameplay',()=>{
@@ -9,7 +9,7 @@ describe('Menu A.1 measured composition and physical road',()=>{
   // the historical A.1 freeze of gameplay. The archived A.1 proof is retained.
   const baseline=JSON.parse(readFileSync('docs/reconstruction/bridge-4-2b-1/MENU_PRESERVADO.json','utf8'));
   expect(Object.keys(baseline).length).toBeGreaterThan(40);
-  for(const [path,hash]of Object.entries(baseline))expect(preservedContentHashes(path),path).toContain(hash);
+  for(const [path,hash]of Object.entries(baseline))expect(matchesPreservedMenuContent(path,hash),path).toBe(true);
  });
  it('uses native full poses above final size and keeps every visible pose within ground, screen and play-button clearance',()=>{
   const m=JSON.parse(readFileSync('public/assets/menu42a/manifest.json','utf8')),hero=m.frames.filter((f:any)=>f.key.startsWith('hormigon-'));

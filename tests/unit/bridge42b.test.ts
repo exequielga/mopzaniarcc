@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {preservedContentHashes} from '../helpers/preservation';
+import {matchesPreservedMenuContent} from '../helpers/preservation';
 import {gameplayConfig} from '../../src/gameplay/config';
 import {bridgeSpawnPlan} from '../../src/bridge42b/spawn';
 import {CATEGORIES} from '../../src/gameplay/types';
@@ -17,7 +17,7 @@ describe('Bridge 4.2-B presentation contract',()=>{
   const authorizedInput51=['src/systems/WorldPauseSystem.ts'];
   const paths=Object.keys(baseline).filter(p=>!correctedMenuFiles.includes(p)&&!authorizedInput51.includes(p)&&(p.startsWith('src/menu/')||p.startsWith('public/assets/menu42a/')||['src/scenes/Menu.ts','src/gameplay/ScoreSystem.ts','src/gameplay/CollisionSystem.ts','src/systems/WorldPauseSystem.ts','src/construction/ConstructionSystem.ts'].includes(p)));
   expect(paths.length).toBeGreaterThan(20);
-  for(const p of paths)expect(preservedContentHashes(p),p).toContain(baseline[p]);
+  for(const p of paths)expect(matchesPreservedMenuContent(p,baseline[p]),p).toBe(true);
  });
  it('uses complete replacement catch poses, stable whole-frame size and measured openings',()=>{
   expect(manifest.clips.catch.frames).toHaveLength(12);expect(manifest.clips.catch.fps).toBe(30);

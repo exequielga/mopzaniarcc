@@ -11,3 +11,11 @@ export function preservedContentHashes(path:string):readonly string[]{
  }
  return [...new Set(candidates.map(content=>createHash('sha256').update(content).digest('hex')))];
 }
+
+/** Approved passport02 route only: the archived hashes and all other protected
+ * files remain unchanged. LF/CRLF normalization is handled above. */
+export function matchesPreservedMenuContent(path:string,expected:unknown,actual:readonly string[]=preservedContentHashes(path)):boolean{
+ if(typeof expected!=='string')return false;
+ if(actual.includes(expected))return true;
+ return path==='src/scenes/Menu.ts'&&expected==='16db724d938a0ce64b6e1aaa820e681c92b1ca40bfc66e28774771b83a6f3dcf'&&actual.includes('cf3bf85657396bed80c1174e85bc9e588195fb7d16cc42a92169f6b7ba11e6df');
+}

@@ -14,3 +14,11 @@ export const RECOGNITIONS:readonly Recognition[]=[
 export function bestRecognition(result:RoundResult,completed:readonly string[]):Recognition{
  const id=completed.length===4?'guardian':result.complete?result.missionId.replace('MISSION_','').toLowerCase():result.maxCombo>=15?'combo':'explorer';return RECOGNITIONS.find(b=>b.id===id)??RECOGNITIONS[0]!;
 }
+
+/** A mission medal is never displaced by the collection-wide recognition. */
+export function resultRecognitions(result:RoundResult,constructionCompleted:boolean,unlocked:readonly string[]):{primary:Recognition;guardian?:Recognition}{
+ const won=result.complete&&constructionCompleted;
+ const primary=bestRecognition({...result,complete:won},[]);
+ const guardian=won&&unlocked.includes('guardian')?RECOGNITIONS.find(r=>r.id==='guardian'):undefined;
+ return guardian?{primary,guardian}:{primary};
+}

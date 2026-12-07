@@ -15,10 +15,10 @@ export class EffectsSystem {
     scene.events.on('hormigon-footstep',this.footstep,this);
   }
   private footstep(x: number,y: number): void {if(!preferences.reducedMotion)this.dust.explode(2,x,y);}
-  collect(x: number,y: number,label: string,bad=false): void {
-    if(!preferences.reducedMotion)this.stars.explode(bad?3:8,x,y);
+  collect(x: number,y: number,label: string,bad=false,emphasis=false): void {
+    if(!preferences.reducedMotion){if(bad)this.dust.explode(3,x,y);else this.stars.explode(emphasis?12:8,x,y);}
     const text=this.labels.find(value=>!value.active);if(!text)return;
-    text.setText(label).setPosition(x,y-40).setAlpha(1).setColor(bad?'#fff8e9':'#ffd52e').setVisible(true).setActive(true);
+    text.setText(label).setPosition(x,y-40).setAlpha(1).setColor(bad?'#ffdbb7':emphasis?'#fff4a8':'#ffd52e').setVisible(true).setActive(true);
     text.x=Phaser.Math.Clamp(x,24+text.width/2,1896-text.width/2);
     this.scene.tweens.add({targets:text,y:y-105,alpha:0,duration:preferences.reducedMotion?300:650,onComplete:()=>text.setActive(false).setVisible(false)});
   }

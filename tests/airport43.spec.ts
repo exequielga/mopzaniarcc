@@ -38,6 +38,16 @@ test('cuatro obras, teclado y táctil: ocho victorias reales, tres botones, meda
  expect(requests.some(p=>p.includes('/water45/manifest.json')||p.includes('/water45/ceremony.json')||p.includes('/water45/scene-'))).toBe(false);
  for(const id of ['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER','MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER']){
   await page.locator('#control-settings').click();await page.locator('input[value="'+(rounds.length<4?'keyboard':'touch')+'"]').check();await page.locator('#control-done').click();await choose(page,id);rounds.push({...await win(page),inputMode:(await qa(page)).input.mode});
+  await expect(page.locator('.victory-guardian')).toHaveCount(rounds.length===4?1:0);
+  if(rounds.length===4)await expect(page.locator('.victory-guardian')).toContainText('Guardián de las Obras de Chile');
+  if(id==='MISSION_BRIDGE')await expect(page.locator('.award-name')).toHaveText('Constructor de Puentes');
+  const grand=page.locator('.grand-victory-dialog');
+  await expect(grand).toHaveCount(rounds.length===4?1:0);
+  if(rounds.length===4){
+   if(await grand.locator('#grand-victory-skip').isVisible())await grand.locator('#grand-victory-skip').click();
+   await expect(grand.locator('.gv-award-copy h3')).toHaveText('Guardián de las Obras de Chile');
+   await grand.locator('#grand-victory-next').click();await expect(grand).toHaveCount(0);
+  }
   await page.locator('#finish-home').click();await expect(page.locator('#play')).toBeVisible();
  }
  for(let i=0;i<4;i++){expect(rounds[i+4].objects).toBe(rounds[i].objects);expect(rounds[i+4].textures).toBe(rounds[i].textures);}

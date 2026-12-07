@@ -36,7 +36,7 @@ export class Menu extends Phaser.Scene {
     menuInterface(this,this.world,this.audio,()=>{
       const params=new URLSearchParams(window.location.search),id=params.get('qa')==='1'?params.get('mission'):null;
       this.exit('MissionLoader',{missionId:id??MissionSystem.next(MissionSystem.lastPlayed).id});
-    },()=>this.exit('MissionSelection'));
+    },()=>this.exit('MissionSelection'),(missionId,difficulty)=>this.exit('MissionLoader',{missionId,difficulty}));
     this.time.delayedCall(280,()=>this.audio?.effect('title'));
     const qa=window as unknown as {__MOPZANIA_MENU_QA__?:()=>unknown};
     if(new URLSearchParams(window.location.search).get('qa')==='1')qa.__MOPZANIA_MENU_QA__=()=>({world:this.world?.diagnostics(),audio:this.audio?.diagnostics(),textures:this.textures.getTextureKeys().length,menuAnimations:Object.keys(menuManifest.clips).filter(key=>this.anims.exists(`menu42-${key}`)).length,ownedMenuSounds:this.sound.getAll('menu42-music').length,fps:this.game.loop.actualFps,leaving:this.leaving});

@@ -6,8 +6,10 @@ import { menuUrl } from './assets';
 import type { MenuAudio } from './MenuAudio';
 import type { MenuWorld } from './MenuWorld';
 import {gameAudioAvailable} from '../platform/audioCapabilities';
+import {openPassport, passportGlyph} from '../passport/PassportView';
+import type {DifficultyId} from '../gameplay/DifficultySystem';
 
-export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: MenuAudio, play: () => void, choose: () => void): void {
+export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: MenuAudio, play: () => void, choose: () => void, playMission: (missionId: string, difficulty: DifficultyId) => void): void {
   screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
     <nav class="menu42-actions" aria-label="Menú principal">
       <button id="play" class="menu42-button menu42-play" aria-label="¡JUGAR!"><img src="${menuUrl('play')}" alt="" draggable="false"></button>
@@ -15,6 +17,7 @@ export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: Menu
       <button id="choose-work" class="menu42-button menu42-choose" aria-label="ELEGIR OBRA"><img src="${menuUrl('choose')}" alt="" draggable="false"></button>
     </nav>
     <div class="menu42-sound"><button id="sound" class="menu42-button" aria-label="${preferences.sound?'Desactivar':'Activar'} sonido" aria-pressed="${preferences.sound}"><img src="${menuUrl('sound')}" alt="" draggable="false"></button><span aria-hidden="true">SONIDO</span></div>
+    <button id="menu-passport" class="passport-menu-button" aria-haspopup="dialog">${passportGlyph()} MIS MEDALLAS</button>
     <div class="menu42-tools"><button id="control-settings" class="icon-button" aria-label="Configurar controles">${glyph('settings')}</button><button id="motion" class="icon-button" aria-label="Reducir movimiento" aria-pressed="${preferences.reducedMotion}">${glyph('motion')}</button><button id="fullscreen" class="icon-button" aria-label="Pantalla completa">${glyph('fullscreen')}</button></div>
     <footer class="menu42-footer"><span>MINISTERIO DE OBRAS PÚBLICAS · REGISTRO DE CONTRATISTAS Y CONSULTORES</span><button id="menu-credits">CRÉDITOS DE AUDIO</button></footer><p id="system-status" class="sr-only" role="status"></p>`, 'menu');
   ui.classList.toggle('reduced-motion', preferences.reducedMotion);
@@ -25,6 +28,7 @@ export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: Menu
   const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>(`#${id}`)!.addEventListener('click',action);};
   bind('play',play);
   bind('choose-work',choose);
+  bind('menu-passport',()=>{audio.effect('confirm');world.react('wave');openPassport(scene,ui,{play:playMission});});
   bind('how-to',()=>{audio.effect('confirm');world.react('wave');instructions(scene,play);});
   bind('sound',()=>{
     preferences.sound=!preferences.sound;savePreferences();scene.sound.mute=!preferences.sound;

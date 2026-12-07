@@ -3,7 +3,8 @@ import type {MissionWorld} from '../world/MissionWorld';
 import {preferences} from '../settings';
 import {registerBridge,bridgeManifest} from './assets';
 import {HERO_GEOMETRY} from './HeroGeometry';
-import {sampleWorkerC} from './Crew';
+import {sampleWorkerC,crewManifest} from './Crew';
+import {RESULT_CREW,resultIdleFrame} from '../artistic/ResultArtModel';
 import {STAGING_TARGETS,stagingPose} from './CrewStaging';
 import {WholeSceneCinema} from './WholeSceneCinema';
 
@@ -28,7 +29,7 @@ export class CinemaBridgeWorld implements MissionWorld {
  private excavationRestAt:number|undefined;
  private readonly arrived=new Set<'a'|'b'>();
  private workerCState=sampleWorkerC(0);private lastOperation:string|undefined;
- private readonly background:Phaser.GameObjects.Image;private overview=false;
+ private readonly background:Phaser.GameObjects.Image;private overview=false;private overviewAt=0;
  constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly config:IllustratedWorksiteConfig={environment:'bridge',backgroundKey:'bridge42-background'}){
   registerBridge(scene);
   this.background=scene.add.image(960,540,config.backgroundKey).setDisplaySize(1920,1080).setDepth(0).setName((config.environment==='water'?'water45':config.environment==='road'?'road44':config.environment==='bridge'?'bridge42':'airport43')+'-landscape');
@@ -65,10 +66,28 @@ export class CinemaBridgeWorld implements MissionWorld {
   this.stagingAt=this.elapsed;this.stagingStarts={a:this.man.x,b:this.woman.x,c:this.walker.x};this.man.anims.stop();this.woman.anims.stop();
   const phase=this.elapsed%6800;this.excavationRestAt=phase<4800?this.elapsed+4800-phase:this.elapsed;
  }
+ /** Bridge now shares the established full-work results composition. */
+ presentResults(hero:Phaser.GameObjects.Sprite):void{
+  if(this.config.environment!=='bridge'||this.overview||!this.view.complete)return;
+  this.presentResultsOverview(hero,'¡Dos orillas conectadas!');
+ }
  presentResultsOverview(hero:Phaser.GameObjects.Sprite,caption:string):{scale:number;offset:readonly[number,number]}{
-  this.overview=true;this.background.setVisible(false);const layout=this.view.presentOverview(480,335,960,540,caption);
+  const layout=this.view.presentOverview(480,335,960,540,caption);
+  this.overview=true;this.overviewAt=this.elapsed;this.background.setVisible(false);
+  for(const sprite of this.ambient)sprite.setVisible(false);
+  for(const [role,actor,shade,clip] of [['a',this.man,this.manShadow,'worker-man'],['b',this.woman,this.womanShadow,'worker-woman']] as const){
+   const p=RESULT_CREW[role],c=bridgeManifest.clips[clip]!;actor.anims.stop();actor.setPosition(...p).setTexture(c.page,c.frames[0]!);shade.setPosition(...p);
+   if(!preferences.reducedMotion)actor.play('bridge42-'+clip);
+  }
+  this.settleOverviewCrew();
   this.scene.cameras.main.setViewport(0,0,960,1080).setScroll(0,0);hero.setScrollFactor(0);this.shadow.setScrollFactor(0);
   return layout;
+ }
+ private settleOverviewCrew():void{
+  const p=RESULT_CREW.c,c=crewManifest.clips.idle!;
+  const frame=c.frames[resultIdleFrame(this.elapsed-this.overviewAt,c.fps,c.frames.length,preferences.reducedMotion)]!;
+  this.walker.setPosition(...p);if(this.walker.texture.key!==c.page||this.walker.frame.name!==frame)this.walker.setTexture(c.page,frame);
+  this.walkerShadow.setPosition(...p);this.workerCState={x:p[0],y:p[1],page:c.page,frame,clip:'idle'};
  }
  private stageCrew():void{
   const from=this.stagingStarts;if(!from)return;const time=this.elapsed-this.stagingAt;
@@ -81,6 +100,7 @@ export class CinemaBridgeWorld implements MissionWorld {
  }
  update(delta:number):void{
   this.elapsed+=delta;
+  if(this.overview){this.settleOverviewCrew();this.scene.registry.set('ambient-time',this.elapsed);return;}
   if(!preferences.reducedMotion){
    if(this.config.environment!=='bridge')for(const [i,sprite]of this.ambient.entries())sprite.setPosition((i===0?180:620)+Math.sin(this.elapsed*.0008+i)*28,(i===0?800:750)+Math.sin(this.elapsed*.001+i)*10);
    if(!this.cinemaStarted&&this.config.standaloneMachinery!==false){const phase=this.elapsed%6800,index=this.excavationRestAt!==undefined&&this.elapsed>=this.excavationRestAt?0:phase<4800?Math.min(11,Math.floor(phase/400)):0;this.excavator.setFrame(`excavator-${String(index).padStart(2,'0')}`);}
@@ -88,7 +108,7 @@ export class CinemaBridgeWorld implements MissionWorld {
    else{this.workerCState=sampleWorkerC(this.elapsed);const c=this.workerCState;this.walker.setTexture(c.page,c.frame).setPosition(c.x,c.y);this.walkerShadow.setPosition(c.x,c.y);}
   }
   this.scene.registry.set('ambient-time',this.elapsed);
-  if(this.overview)for(const [actor,shade,x,y]of [[this.man,this.manShadow,150,780],[this.woman,this.womanShadow,320,787],[this.walker,this.walkerShadow,80,816]] as const){actor.setPosition(x,y);shade.setPosition(x,y);}
+  // Results choreography is isolated above; never walk in place or overwrite the parked poses.
  }
  construction(time:number):void{this.view.construct(time);}
  setPaused(value:boolean):void{this.view.setPaused(value);}

@@ -7,7 +7,7 @@ import {AircraftFlight} from '../airport43/AircraftFlight';
 export class AirportWorld extends IllustratedWorksite {
  private readonly flight:AircraftFlight;
  private resultsPresented=false;
- constructor(private readonly airportScene:Phaser.Scene){
+ constructor(airportScene:Phaser.Scene){
   super(airportScene,airportCinema(airportScene),{environment:'airport',backgroundKey:'airport43-background',standaloneMachinery:false});
   this.flight=new AircraftFlight(airportScene,airportScene.cache.json.get(AIRPORT_FLIGHT_KEY));
  }
@@ -17,9 +17,8 @@ export class AirportWorld extends IllustratedWorksite {
  override setPaused(value:boolean):void{super.setPaused(value);this.flight.setPaused(value);}
  presentResults(hero:Phaser.GameObjects.Sprite):void{
   if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;
-  // Reframe the completed terminal into the existing panel's uncovered half.
-  this.airportScene.cameras.main.setViewport(0,0,960,1080).setScroll(800,0);
-  hero.setScrollFactor(0);this.shadow.setScrollFactor(0);
+  // Present the complete final painting, not a cropped terminal.
+  this.presentResultsOverview(hero,'¡Chile conectado por aire!');
  }
  override diagnostics():ReturnType<IllustratedWorksite['diagnostics']>&{aircraft:Record<string,unknown>;readyForVictory:boolean;resultsPresented:boolean}{return{...super.diagnostics(),aircraft:this.flight.diagnostics(),readyForVictory:this.readyForVictory,resultsPresented:this.resultsPresented};}
  override destroy():void{this.flight?.destroy();super.destroy();}

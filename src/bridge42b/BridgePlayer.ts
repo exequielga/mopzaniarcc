@@ -4,6 +4,9 @@ import type {AnimationName} from '../animation/manifest';
 import type {Basket} from '../gameplay/types';
 import {bridgeManifest,registerBridge} from './assets';
 import {HERO_GEOMETRY,heroBasket,heroSpriteY} from './HeroGeometry';
+import {preferences} from '../settings';
+import {resultArtPlan} from '../artistic/ResultArtModel';
+import {ResultMascot} from '../artistic/ResultMascot';
 
 /** Whole illustrated frames only. No mirrored badge, modular limb or body tween. */
 export class BridgePlayer {
@@ -13,10 +16,13 @@ export class BridgePlayer {
  private readonly frames=new Map(bridgeManifest.frames.map(f=>[f.key,f]));
  private prepared=false;private anticipation=0;
  private clip='idle';
- constructor(scene:Phaser.Scene,x:number){
+ private resultMode=false;
+ private resultMascot:ResultMascot|undefined;
+ constructor(private readonly scene:Phaser.Scene,x:number){
   registerBridge(scene);const c=bridgeManifest.clips.idle!;
   this.sprite=scene.add.sprite(x,heroSpriteY(),c.page,c.frames[0]).setOrigin(.5,1).setScale(HERO_GEOMETRY.scale).setDepth(20).play('bridge42-idle');
   this.sprite.on(Phaser.Animations.Events.ANIMATION_COMPLETE,()=>{
+   if(this.resultMode)return; // retain the last complete celebration drawing
    if(this.machine.state==='hit'){this.request('recover',true);return;}
    this.prepared=false;this.machine.request(this.moving?'run':'idle',true);this.play(this.moving?`run-${this.direction<0?'left':'right'}`:'idle');
   });
@@ -39,11 +45,22 @@ export class BridgePlayer {
   const clip=name==='run'?`run-${this.direction<0?'left':'right'}`:name==='run-start'?this.direction<0?'start-left':'start':name==='run-stop'?this.direction<0?'stop-left':'stop':name==='turn'?'turn':['idle','blink','hit','recover'].includes(name)?name:['wave','celebrate','clap','victory-jump','record-celebration','mission-complete','trophy','encourage'].includes(name)?'celebrate':'idle';
   this.play(clip==='turn'&&this.direction>0?'turn-right':clip);
  }
+ /** Results-only: preserve the world position, scale and visibility. */
+ presentResult(won:boolean,record:boolean):void{
+  if(this.resultMode)return;
+  this.resultMode=true;this.prepared=false;this.moving=false;
+  const plan=resultArtPlan(won,record,preferences.reducedMotion);this.machine.request(plan.state,true);
+  this.sprite.anims.stop();this.sprite.anims.timeScale=1;
+  if(won){this.resultMascot=ResultMascot.create(this.scene,this.sprite,preferences.reducedMotion);if(this.resultMascot)return;}
+  if(plan.frame){const c=bridgeManifest.clips[plan.clip]!;this.clip=plan.clip;this.sprite.setTexture(c.page,plan.frame==='last'?c.frames.at(-1)!:c.frames[0]!);}
+  else this.play(plan.clip);
+ }
  prepareCatch():void{
   if(this.prepared||!['idle','run','blink','run-start','run-stop'].includes(this.machine.state))return;
   this.prepared=true;this.anticipation=0;this.machine.request('catch',true);this.play('catch');
  }
  update(delta:number,velocity:number):void{
+  if(this.resultMode){this.resultMascot?.update(delta);return;}
   const moving=Math.abs(velocity)>45,dir=moving?Math.sign(velocity):this.direction;
   if(this.prepared){
    this.anticipation+=delta;
@@ -67,6 +84,6 @@ export class BridgePlayer {
  }
  faceLeft(left:boolean):void{this.direction=left?-1:1;}
  pause(paused:boolean):void{if(paused)this.sprite.anims.pause();else this.sprite.anims.resume();}
- diagnostics():unknown{const f=this.frames.get(String(this.sprite.frame.name))!;return{x:this.sprite.x,y:this.sprite.y,scaleX:this.sprite.scaleX,scaleY:this.sprite.scaleY,rotation:this.sprite.rotation,originX:.5,originY:1,displayWidth:this.sprite.displayWidth,displayHeight:this.sprite.displayHeight,frameWidth:384,frameHeight:384,frame:f.key,animation:this.machine.state,clip:this.clip,starts:this.starts,basket:this.basket,visibleBounds:f.visibleBounds,prepared:this.prepared,geometry:HERO_GEOMETRY,art:'bridge42b-whole-entity'};}
- destroy():void{this.sprite.removeAllListeners();this.sprite.destroy();}
+ diagnostics():unknown{const f=this.frames.get(String(this.sprite.frame.name))!;return{x:this.sprite.x,y:this.sprite.y,scaleX:this.sprite.scaleX,scaleY:this.sprite.scaleY,rotation:this.sprite.rotation,originX:.5,originY:1,displayWidth:this.sprite.displayWidth,displayHeight:this.sprite.displayHeight,frameWidth:384,frameHeight:384,frame:f.key,animation:this.machine.state,clip:this.clip,resultMode:this.resultMode,resultMascot:this.resultMascot?.diagnostics()??null,starts:this.starts,basket:this.basket,visibleBounds:f.visibleBounds,prepared:this.prepared,geometry:HERO_GEOMETRY,art:'bridge42b-whole-entity'};}
+ destroy():void{this.resultMascot?.destroy();this.resultMascot=undefined;this.sprite.removeAllListeners();this.sprite.destroy();}
 }

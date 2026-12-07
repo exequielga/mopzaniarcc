@@ -1,0 +1,41 @@
+/* Scoped to active play. The existing illustration, controls and world are untouched. */
+#ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]) {
+ position:absolute;left:35px;top:106px;min-width:180px;max-width:330px;padding:8px 18px;
+ border:2px solid #ffd86c;border-radius:18px;background:linear-gradient(145deg,#1b5b91f5,#102b55f5);
+ box-shadow:0 5px 0 #09203c;line-height:1.08;display:grid;gap:3px;animation:none!important;
+}
+#ui.arcade04-active .hud-combo[hidden]{display:none!important}
+#ui.arcade04-active.bridge42-playing .hud-combo b{font:32px/1.05 Lilita,sans-serif;color:#ffdf65;white-space:nowrap}
+#ui.arcade04-active .arcade-combo-detail{font:900 17px/1.2 Nunito,sans-serif;color:#e0f5ff}
+#ui.arcade04-active .arcade-callout{position:absolute;right:35px;top:110px;width:clamp(245px,28%,420px);box-sizing:border-box;padding:12px 18px;background:linear-gradient(145deg,#17588bf5,#0b2852f7);border:2px solid #a9e4ff;border-radius:19px;box-shadow:0 5px 0 #08203b;display:grid;gap:5px;text-align:center;pointer-events:none;color:#fff8e9;z-index:5;overflow-wrap:anywhere}
+#ui .arcade-callout[hidden]{display:none!important}
+#ui.arcade04-active .arcade-callout strong{font:29px/1.08 Lilita,sans-serif;color:#ffdf65}
+#ui.arcade04-active .arcade-callout small{font:900 18px/1.2 Nunito,sans-serif;color:#e0f5ff}
+#ui.arcade04-active .arcade-callout[data-tone="success"]{border-color:#a6eda4;background:linear-gradient(145deg,#14675f,#10364b)}
+#ui.arcade04-active .arcade-callout[data-tone="power"]{border-color:#b3dfff;background:linear-gradient(145deg,#285c91,#22306b)}
+#ui.arcade04-active .arcade-callout[data-tone="combo"],#ui.arcade04-active .arcade-callout[data-tone="record"]{border-color:#ffda62}
+#ui.arcade04-active .arcade-callout[data-tone="final"]{border-color:#ffb96b}
+#ui.arcade04-active .hud-score b{transition:color .14s,text-shadow .14s}
+#ui.arcade04-active .hud-score[data-arcade-tone="success"] b,#ui.arcade04-active .hud-score[data-arcade-tone="combo"] b{color:#fff5b1;text-shadow:0 3px #103754,0 0 16px #ffce58}
+#ui.arcade04-active .hud-score[data-arcade-tone="power"] b{color:#b9ecff;text-shadow:0 3px #103754}
+#ui.arcade04-active .hud-score[data-arcade-tone="warning"] b{color:#ffd3af;text-shadow:0 3px #103754}
+#ui.arcade04-active .hud-clock.arcade-final::after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:5px;border-radius:5px;background:linear-gradient(to right,#ffda65 0 var(--arcade-final-left,100%),#17344b var(--arcade-final-left,100%) 100%);box-shadow:0 1px 0 #123754;pointer-events:none}
+#ui.arcade04-active #power-up:not([hidden]){position:absolute;overflow:hidden;padding-bottom:11px}
+#ui.arcade04-active #power-up:not([hidden])::after{content:'';position:absolute;bottom:3px;height:4px;left:12px;right:12px;border-radius:4px;background:linear-gradient(to right,#ffe070 0 var(--arcade-power-left,0%),#0a233e var(--arcade-power-left,0%) 100%);pointer-events:none}
+#ui.compact-ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]){left:max(10px,env(safe-area-inset-left,0px));top:82px;min-width:0;max-width:26%;padding:4px 8px;gap:1px;border-radius:11px;border-width:1px;box-shadow:0 2px #09203c}
+#ui.compact-ui.arcade04-active.bridge42-playing .hud-combo b{font-size:clamp(13px,2vw,19px)}
+#ui.compact-ui.arcade04-active .arcade-combo-detail{font-size:10px;line-height:1.15}
+#ui.compact-ui.arcade04-active .arcade-callout{right:max(10px,env(safe-area-inset-right,0px));top:82px;width:27%;min-width:0;padding:5px 6px;gap:2px;border-width:1px;border-radius:11px;box-shadow:0 2px #09203c}
+#ui.compact-ui.arcade04-active .arcade-callout strong{font-size:clamp(12px,2vw,18px)}
+#ui.compact-ui.arcade04-active .arcade-callout small{font-size:10px;line-height:1.15}
+#ui.compact-ui.arcade04-active.bridge42-playing #power-up:not([hidden]){width:auto;max-width:37%;box-sizing:border-box;padding:4px 8px 9px;gap:5px}
+#ui.compact-ui.arcade04-active #power-up:not([hidden])::after{height:3px;bottom:2px}
+#ui.compact-ui.arcade04-active .hud-clock.arcade-final::after{height:3px;bottom:-3px}
+#ui.reduced-motion.arcade04-active .hud-score b{transition:none}
+@media(prefers-reduced-motion:reduce){#ui.arcade04-active .hud-score b{transition:none}}
+
+/* Brief interface transitions only; no transformation of character drawings. */
+#ui.arcade04-ready:not(.reduced-motion) #countdown{animation:arcade04-enter .22s ease-out both}
+#ui.arcade04-active:not(.reduced-motion) .arcade-callout:not([hidden]){animation:arcade04-enter .18s ease-out both}
+@keyframes arcade04-enter{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#ui.arcade04-ready #countdown,#ui.arcade04-active .arcade-callout:not([hidden]){animation:none!important}}
