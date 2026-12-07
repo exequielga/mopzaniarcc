@@ -29,7 +29,7 @@ const game = new Phaser.Game({
   width: WIDTH,
   height: HEIGHT,
   backgroundColor: '#073b82',
-  scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH, expandParent:false,width: WIDTH, height: HEIGHT },
+  scale: { mode: Phaser.Scale.NONE, autoCenter: Phaser.Scale.NO_CENTER, expandParent:false,width: WIDTH, height: HEIGHT },
   render: { antialias: true, roundPixels: false },
   scene: [Boot, Preload, Menu, MissionSelection,MissionLoader,GameScene, Showcase, Preview, AnimationLab, ErrorScene],
   audio: { disableWebAudio: false, noAudio:!gameAudioAvailable },

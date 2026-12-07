@@ -1,64 +1,60 @@
 import {openControlSettings,toggleFullscreen} from '../input/ControlSettings';
 import type Phaser from 'phaser';
-import { preferences, savePreferences } from '../settings';
-import { glyph, instructions, screen, ui } from '../ui';
-import { menuUrl } from './assets';
-import type { MenuAudio } from './MenuAudio';
-import type { MenuWorld } from './MenuWorld';
+import {preferences,savePreferences} from '../settings';
+import {glyph,instructions,screen,ui} from '../ui';
+import type {MenuAudio} from './MenuAudio';
+import type {MenuWorld} from './MenuWorld';
 import {gameAudioAvailable} from '../platform/audioCapabilities';
-import {openPassport, passportGlyph} from '../passport/PassportView';
+import {openPassport,passportGlyph} from '../passport/PassportView';
 import type {DifficultyId} from '../gameplay/DifficultySystem';
 
-export function menuInterface(scene: Phaser.Scene, world: MenuWorld, audio: MenuAudio, play: () => void, choose: () => void, playMission: (missionId: string, difficulty: DifficultyId) => void): void {
-  screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
-    <nav class="menu42-actions" aria-label="Menú principal">
-      <button id="play" class="menu42-button menu42-play" aria-label="¡JUGAR!"><img src="${menuUrl('play')}" alt="" draggable="false"></button>
-      <button id="how-to" class="menu42-button menu42-how" aria-label="CÓMO JUGAR"><img src="${menuUrl('how')}" alt="" draggable="false"></button>
-      <button id="choose-work" class="menu42-button menu42-choose" aria-label="ELEGIR OBRA"><img src="${menuUrl('choose')}" alt="" draggable="false"></button>
-    </nav>
-    <div class="menu42-sound"><button id="sound" class="menu42-button" aria-label="${preferences.sound?'Desactivar':'Activar'} sonido" aria-pressed="${preferences.sound}"><img src="${menuUrl('sound')}" alt="" draggable="false"></button><span aria-hidden="true">SONIDO</span></div>
-    <button id="menu-passport" class="passport-menu-button" aria-haspopup="dialog">${passportGlyph()} MIS MEDALLAS</button>
-    <div class="menu42-tools"><button id="control-settings" class="icon-button" aria-label="Configurar controles">${glyph('settings')}</button><button id="motion" class="icon-button" aria-label="Reducir movimiento" aria-pressed="${preferences.reducedMotion}">${glyph('motion')}</button><button id="fullscreen" class="icon-button" aria-label="Pantalla completa">${glyph('fullscreen')}</button></div>
-    <footer class="menu42-footer"><span>MINISTERIO DE OBRAS PÚBLICAS · REGISTRO DE CONTRATISTAS Y CONSULTORES</span><button id="menu-credits">CRÉDITOS DE AUDIO</button></footer><p id="system-status" class="sr-only" role="status"></p>`, 'menu');
-  ui.classList.toggle('reduced-motion', preferences.reducedMotion);
-  if(!gameAudioAvailable){
-    const sound=ui.querySelector<HTMLButtonElement>('#sound')!;sound.disabled=true;sound.setAttribute('aria-label','Audio no disponible en este navegador');sound.setAttribute('aria-pressed','false');
-    const note=document.createElement('p');note.className='audio-unavailable';note.setAttribute('role','status');note.textContent='Audio no disponible en este navegador. ¡Puedes seguir jugando!';ui.append(note);
-  }
-  const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>(`#${id}`)!.addEventListener('click',action);};
-  bind('play',play);
-  bind('choose-work',choose);
-  bind('menu-passport',()=>{audio.effect('confirm');world.react('wave');openPassport(scene,ui,{play:playMission});});
-  bind('how-to',()=>{audio.effect('confirm');world.react('wave');instructions(scene,play);});
-  bind('sound',()=>{
-    preferences.sound=!preferences.sound;savePreferences();scene.sound.mute=!preferences.sound;
-    scene.events.emit('audio-preference');audio.activate();audio.effect('toggle');
-    const button=ui.querySelector<HTMLButtonElement>('#sound')!;
-    button.setAttribute('aria-pressed',String(preferences.sound));button.setAttribute('aria-label',`${preferences.sound?'Desactivar':'Activar'} sonido`);
-    ui.querySelector('#system-status')!.textContent=preferences.sound?'Sonido activado':'Sonido desactivado';
-  });
-  bind('motion',()=>{preferences.reducedMotion=!preferences.reducedMotion;savePreferences();world.setReducedMotion(preferences.reducedMotion);ui.classList.toggle('reduced-motion',preferences.reducedMotion);ui.querySelector('#motion')!.setAttribute('aria-pressed',String(preferences.reducedMotion));audio.effect('toggle');});
-  bind('control-settings',openControlSettings);
-  bind('fullscreen',()=>{void toggleFullscreen(ui.querySelector<HTMLElement>('#system-status'));});
-  bind('menu-credits',()=>{
-    audio.effect('confirm');const dialog=document.createElement('dialog');dialog.className='game-dialog menu42-credits';
-    const heading=document.createElement('h2');heading.textContent='La música de nuestra aventura';dialog.append(heading);
-    const music=audio.config.music;const text=document.createElement('p');text.textContent=music?music.attribution:'Música pendiente de incorporación.';dialog.append(text);
-    if(music&&!audio.musicAvailable){const note=document.createElement('p');note.textContent='La pista no está disponible en esta sesión. Puedes seguir jugando con los efectos.';dialog.append(note);}
-    for(const [label,url] of music?[['Fuente de la música',music.source],[music.license,music.licenseUrl]]:[]){const p=document.createElement('p');p.className='menu42-credit-source';if(url&&/^https:\/\//.test(url)){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label??url;p.append(a);}dialog.append(p);}
-    for(const line of ['MP3 original sin modificaciones; volumen de reproducción reducido.','Efectos de interfaz: Kenney · CC0 1.0 · kenney.nl','Ambiente y maquinaria: recursos sonoros originales del proyecto.']){const p=document.createElement('p');p.className='menu42-credit-source';p.textContent=line;dialog.append(p);}
-    const gameHeading=document.createElement('h3');gameHeading.textContent='Durante la partida';dialog.append(gameHeading);
-    const gameMusic=document.createElement('p');gameMusic.textContent='«Nano Hoedown» · Kevin MacLeod (incompetech.com) · CC BY 4.0. MP3 sin modificaciones; volumen de reproducción reducido.';dialog.append(gameMusic);
-    for(const [label,url] of [['Fuente de Nano Hoedown','https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500034'],['Licencia CC BY 4.0','https://creativecommons.org/licenses/by/4.0/']]){const p=document.createElement('p');p.className='menu42-credit-source';const a=document.createElement('a');a.href=url!;a.textContent=label!;a.target='_blank';a.rel='noopener noreferrer';p.append(a);dialog.append(p);}
-    const close=document.createElement('button');close.className='arcade-button compact';close.textContent='¡A JUGAR!';close.addEventListener('click',()=>dialog.close());dialog.append(close);dialog.addEventListener('close',()=>dialog.remove(),{once:true});ui.append(dialog);dialog.showModal();
-  });
-  const actions=Array.from(ui.querySelectorAll<HTMLButtonElement>('.menu42-actions button'));
-  for(const [index,button] of actions.entries()){
-    const react=():void=>{audio.effect('hover');world.react(index===0?'invite':index===1?'wave':'celebrate');};
-    button.addEventListener('pointerenter',react);button.addEventListener('focus',react);
-    button.addEventListener('keydown',(event:KeyboardEvent)=>{
-      if(!['ArrowDown','ArrowUp','Home','End'].includes(event.key))return;
-      event.preventDefault();const target=event.key==='Home'?0:event.key==='End'?actions.length-1:(index+(event.key==='ArrowDown'?1:-1)+actions.length)%actions.length;actions[target]!.focus();
-    });
-  }
+const icons={play:'<path d="M8 5v14l12-7z" fill="currentColor" stroke="none"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2.5-3 4m0 3h.01"/>',works:'<path d="M3 19h18M5 19V8l7-4 7 4v11M9 19v-6h6v6"/>',sliders:'<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/>'} as const;
+const symbol=(key:keyof typeof icons)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key]}</svg>`;
+export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio,play:()=>void,choose:()=>void,playMission:(missionId:string,difficulty:DifficultyId)=>void):void{
+ screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
+ <section class="adventure-hub" aria-label="Menú de aventuras">
+  <header class="hub-heading"><span class="hub-kicker">MOPZANIA · REGISTRO EN ACCIÓN</span><h2>¡A construir Chile!</h2><p>Elige cómo quieres comenzar.</p></header>
+  <nav class="menu42-actions hub-actions" aria-label="Menú principal">
+   <button id="play" class="menu42-button hub-primary" aria-label="¡JUGAR!">${symbol('play')}<span><strong>¡JUGAR!</strong><small>Continúa tu aventura</small></span></button>
+   <button id="how-to" class="menu42-button hub-secondary" aria-label="CÓMO JUGAR">${symbol('help')}<span><strong>Cómo jugar</strong><small>Aprende con Hormigón</small></span></button>
+   <button id="choose-work" class="menu42-button hub-secondary" aria-label="ELEGIR OBRA">${symbol('works')}<span><strong>Elegir obra</strong><small>4 aventuras</small></span></button>
+  </nav>
+  <button id="menu-passport" class="hub-passport" aria-haspopup="dialog">${passportGlyph()}<span><strong>Mis medallas</strong><small>Tu colección y tus récords</small></span><span class="hub-chevron" aria-hidden="true">›</span></button>
+  <div class="hub-quick" role="group" aria-label="Accesos rápidos"><button id="sound" aria-label="${preferences.sound?'Desactivar':'Activar'} sonido" aria-pressed="${preferences.sound}">${glyph('sound')}<span>Sonido</span></button><button id="control-settings" aria-label="Configurar controles">${glyph('settings')}<span>Control</span></button><button id="motion" aria-label="Reducir movimiento" aria-pressed="${preferences.reducedMotion}">${glyph('motion')}<span>Movimiento</span></button><button id="fullscreen" aria-label="Pantalla completa">${glyph('fullscreen')}<span>Pantalla</span></button><button id="settings-open" aria-haspopup="dialog" aria-label="Ajustes">${symbol('sliders')}<span>Ajustes</span></button></div>
+  <footer class="hub-footer"><span>Registro de Contratistas y Consultores · MOP</span><button id="menu-credits">Créditos de audio</button></footer>
+  <p id="system-status" class="sr-only" role="status"></p>
+ </section>`,'menu');
+ ui.classList.toggle('reduced-motion',preferences.reducedMotion);
+ if(!gameAudioAvailable){const sound=ui.querySelector<HTMLButtonElement>('#sound')!;sound.disabled=true;sound.setAttribute('aria-label','Audio no disponible en este navegador');sound.setAttribute('aria-pressed','false');const note=document.createElement('p');note.className='audio-unavailable';note.setAttribute('role','status');note.textContent='Audio no disponible en este navegador. ¡Puedes seguir jugando!';ui.querySelector('.adventure-hub')!.append(note);}
+ const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>('#'+id)!.addEventListener('click',action);};
+ bind('play',play);bind('choose-work',choose);
+ bind('menu-passport',()=>{audio.effect('confirm');world.react('wave');openPassport(scene,ui,{play:playMission});});
+ bind('how-to',()=>{audio.effect('confirm');world.react('wave');instructions(scene,play);});
+ bind('sound',()=>{preferences.sound=!preferences.sound;savePreferences();scene.sound.mute=!preferences.sound;scene.events.emit('audio-preference');audio.activate();audio.effect('toggle');const b=ui.querySelector<HTMLButtonElement>('#sound')!;b.setAttribute('aria-pressed',String(preferences.sound));b.setAttribute('aria-label',`${preferences.sound?'Desactivar':'Activar'} sonido`);ui.querySelector('#system-status')!.textContent=preferences.sound?'Sonido activado':'Sonido desactivado';});
+ bind('motion',()=>{preferences.reducedMotion=!preferences.reducedMotion;savePreferences();world.setReducedMotion(preferences.reducedMotion);ui.classList.toggle('reduced-motion',preferences.reducedMotion);ui.querySelector('#motion')!.setAttribute('aria-pressed',String(preferences.reducedMotion));audio.effect('toggle');});
+ bind('control-settings',openControlSettings);
+ bind('fullscreen',()=>{void toggleFullscreen(ui.querySelector<HTMLElement>('#system-status'));});
+ bind('settings-open',()=>{
+  if(document.querySelector('#hub-settings'))return;
+  const dialog=document.createElement('dialog');dialog.id='hub-settings';dialog.className='hub-settings game-dialog';dialog.setAttribute('aria-labelledby','hub-settings-title');
+  dialog.innerHTML=`<header><h2 id="hub-settings-title">Ajustes</h2><button type="button" data-close aria-label="Cerrar ajustes">✕</button></header><div class="settings-list"><button data-action="sound">${glyph('sound')}<span><b>Sonido</b><small>Música y efectos</small></span><em></em></button><button data-action="motion">${glyph('motion')}<span><b>Movimiento reducido</b><small>Menos animaciones</small></span><em></em></button><button data-action="control-settings">${glyph('settings')}<span><b>Modo de control</b><small>Automático, táctil o teclado</small></span><em>›</em></button><button data-action="fullscreen">${glyph('fullscreen')}<span><b>Pantalla completa</b><small>Si el navegador lo permite</small></span><em>›</em></button><button data-action="menu-credits">${symbol('help')}<span><b>Créditos</b><small>Música y licencias</small></span><em>›</em></button></div>`;
+  const sync=()=>{const sound=dialog.querySelector<HTMLButtonElement>('[data-action="sound"]')!,motion=dialog.querySelector<HTMLButtonElement>('[data-action="motion"]')!;sound.disabled=!gameAudioAvailable;for(const[b,value]of [[sound,preferences.sound&&gameAudioAvailable],[motion,preferences.reducedMotion]] as const){b.setAttribute('aria-pressed',String(value));b.querySelector('em')!.textContent=value?'Sí':'No';}};
+  dialog.querySelector('[data-close]')!.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{const target=(event.target as HTMLElement).closest<HTMLButtonElement>('[data-action]');const id=target?.dataset.action;if(!id||target?.disabled)return;if(id!=='sound'&&id!=='motion')dialog.close();ui.querySelector<HTMLButtonElement>('#'+id)?.click();sync();});
+  dialog.addEventListener('close',()=>{dialog.remove();},{once:true});ui.append(dialog);sync();dialog.showModal();
+ });
+ bind('menu-credits',()=>{
+  audio.effect('confirm');const dialog=document.createElement('dialog');dialog.className='game-dialog menu42-credits';
+  const heading=document.createElement('h2');heading.textContent='La música de nuestra aventura';dialog.append(heading);
+  const music=audio.config.music;const text=document.createElement('p');text.textContent=music?music.attribution:'Música pendiente de incorporación.';dialog.append(text);
+  if(music&&!audio.musicAvailable){const note=document.createElement('p');note.textContent='La pista no está disponible en esta sesión. Puedes seguir jugando con los efectos.';dialog.append(note);}
+  for(const [label,url] of music?[['Fuente de la música',music.source],[music.license,music.licenseUrl]]:[]){const p=document.createElement('p');p.className='menu42-credit-source';if(url&&/^https:\/\//.test(url)){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label??url;p.append(a);}dialog.append(p);}
+  for(const line of ['MP3 original sin modificaciones; volumen de reproducción reducido.','Efectos de interfaz: Kenney · CC0 1.0 · kenney.nl','Ambiente y maquinaria: recursos sonoros originales del proyecto.']){const p=document.createElement('p');p.className='menu42-credit-source';p.textContent=line;dialog.append(p);}
+  const gameHeading=document.createElement('h3');gameHeading.textContent='Durante la partida';dialog.append(gameHeading);
+  const gameMusic=document.createElement('p');gameMusic.textContent='«Nano Hoedown» · Kevin MacLeod (incompetech.com) · CC BY 4.0. MP3 sin modificaciones; volumen de reproducción reducido.';dialog.append(gameMusic);
+  for(const [label,url] of [['Fuente de Nano Hoedown','https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500034'],['Licencia CC BY 4.0','https://creativecommons.org/licenses/by/4.0/']]){const p=document.createElement('p');p.className='menu42-credit-source';const a=document.createElement('a');a.href=url!;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label!;p.append(a);dialog.append(p);}
+  const close=document.createElement('button');close.className='arcade-button compact';close.textContent='¡A JUGAR!';close.addEventListener('click',()=>dialog.close());dialog.append(close);dialog.addEventListener('close',()=>dialog.remove(),{once:true});ui.append(dialog);dialog.showModal();
+ });
+ const actions=Array.from(ui.querySelectorAll<HTMLButtonElement>('.hub-actions button'));
+ for(const[index,b]of actions.entries()){const react=()=>{audio.effect('hover');world.react(index===0?'invite':index===1?'wave':'celebrate');};b.addEventListener('pointerenter',react);b.addEventListener('focus',react);b.addEventListener('keydown',event=>{if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const target=event.key==='Home'?0:event.key==='End'?actions.length-1:(index+(['ArrowDown','ArrowRight'].includes(event.key)?1:-1)+actions.length)%actions.length;actions[target]!.focus();});}
 }
