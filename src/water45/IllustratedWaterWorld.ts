@@ -11,10 +11,10 @@ export class IllustratedWaterWorld extends IllustratedWorksite {
  }
  get readyForVictory():boolean{return this.view.complete&&this.ceremony.complete;}
  get constructionLabel():string{return this.ceremony.active?this.ceremony.label:this.view.label;}
- startInauguration(hero:Phaser.GameObjects.Sprite):void{if(!this.view.complete)throw new Error('El agua espera a que la infraestructura estÃ© terminada');this.ceremony.start(hero);}
+ startInauguration(hero:Phaser.GameObjects.Sprite):void{if(!this.view.complete)throw new Error('El agua espera a que la infraestructura esté terminada');this.ceremony.start(hero);}
  override update(delta:number):void{super.update(delta);this.ceremony.update(delta);if(this.ceremony.active)this.shadow.setVisible(false);}
  override setPaused(value:boolean):void{super.setPaused(value);this.ceremony.setPaused(value);}
- presentResults(hero:Phaser.GameObjects.Sprite):void{if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;this.presentResultsOverview(hero,'Â¡Agua potable para nuestra comunidad!');this.ceremony.presentResults();}
+ presentResults(hero:Phaser.GameObjects.Sprite):void{if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;this.presentResultsOverview(hero,'¡Agua potable para nuestra comunidad!');this.ceremony.presentResults();}
  override diagnostics():ReturnType<IllustratedWorksite['diagnostics']>&{ceremony:Record<string,unknown>;readyForVictory:boolean;resultsPresented:boolean}{return{...super.diagnostics(),ceremony:this.ceremony.diagnostics(),readyForVictory:this.readyForVictory,resultsPresented:this.resultsPresented};}
  override destroy():void{this.ceremony?.destroy();super.destroy();}
 }

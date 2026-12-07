@@ -14,7 +14,7 @@ export class IllustratedRoadWorld extends IllustratedWorksite {
  get constructionLabel():string{return this.traffic.active?this.traffic.label:this.view.label;}
  override update(delta:number):void{super.update(delta);if(this.view.complete&&!this.traffic.active){for(const item of this.traffic.foregroundOcclusions)this.view.addFinalForeground('road44-'+item.id,[item.polygon],6);this.traffic.start();}this.traffic.update(delta);}
  override setPaused(value:boolean):void{super.setPaused(value);this.traffic.setPaused(value);}
- presentResults(hero:Phaser.GameObjects.Sprite):void{if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;const layout=this.presentResultsOverview(hero,'Â¡Dos localidades conectadas!');this.traffic.presentOverview(layout);}
+ presentResults(hero:Phaser.GameObjects.Sprite):void{if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;const layout=this.presentResultsOverview(hero,'¡Dos localidades conectadas!');this.traffic.presentOverview(layout);}
  override diagnostics():ReturnType<IllustratedWorksite['diagnostics']>&{traffic:Record<string,unknown>;readyForVictory:boolean;resultsPresented:boolean}{return{...super.diagnostics(),traffic:this.traffic.diagnostics(),readyForVictory:this.readyForVictory,resultsPresented:this.resultsPresented};}
  override destroy():void{this.traffic?.destroy();super.destroy();}
 }
