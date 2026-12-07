@@ -1,0 +1,20 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Precise anatomy EDIT. Input1 is the exact target with an erroneous THIRD hand/loose finger cluster on the FAR LEFT OUTER SIDE OF THE GLASS; input2 is the corrected TWO-HAND reference. Remove ONLY the extra flesh-colored fingers outside the LEFT glass wall. Keep the correct hand on the red valve AND the correct single hand at the RIGHT/front of the cup visibly attached to its foreground forearm. Exactly TWO connected arms and TWO hands total, no detached far-side fingers behind the cup. Reconstruct unobstructed clear left glass wall and transparent background. Do not change boy face, curly hair, clothes, whole body, stance, lighting, prop geometry, camera, native details or object positions. SAME royal blue shirt/olive cargo trousers/tan boots, same complete tapLEFT and childRIGHT. Native genuine transparent RGBA, ONE complete boy/tap image, no panels. Preserve target water level and expression, not the reference water level. This is a required user correction, not a redesign. Target glass stays NEARLY FULL and its original happy expression stays.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-high.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-low.png"
+  ],
+  "editTarget": "art-source/water45/child-fill-high.png",
+  "reason": "Explicit user correction of3 hands",
+  "status": "Selected complete drawing correction; published losslessly; personal artistic approval remains separate",
+  "generatedFile": "exec-4e3cf471-7a4e-4411-97d9-eb8729626756.png",
+  "canonicalSource": "art-source/water45/child-fill-high.png",
+  "canonicalSHA256": "bc165765eb77e3487eb510a09d611399e7673262246328ca330982bc8a2797b3",
+  "selection": "Complete native single drawing selected",
+  "generatedSourceSHA256": "bc165765eb77e3487eb510a09d611399e7673262246328ca330982bc8a2797b3",
+  "referenceAlias": {
+    "originalTemporaryPath": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/child-fill-low-fixed.png",
+    "canonicalSameBytes": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-low.png"
+  }
+}

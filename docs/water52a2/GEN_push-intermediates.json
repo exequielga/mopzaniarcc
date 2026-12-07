@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: identity-preserve animation inbetweens. TWO action reference images show the SAME complete orange ant plus fixed faucet: image1 is low crouch, image2 is pushing up with knees more extended. Image3 is OFFICIAL identity authority. Create one NEW FOUR-FRAME production sheet, 2columns x2rows, total1024x1024, four512-squarecells on TRUE transparent alpha. This is NOT a copy of the reference poses. Draw four genuinely different, sequential WHOLE BODY intermediate poses between those endpoints, row-major. f0: one-fifth of the upward push, both knees still strongly bent, chest beginning to rise. f1: two-fifths of the push, knees opening, head and chest higher, arms swing forward a little. f2: three-fifths, body nearly halfway straight, heels beginning to lift, arms forward/up in the arc. f3: four-fifths, knees mostly extended, weight on forefeet, torso almost reaching image2. ALL feet retain contact with floor at y453, body rise comes from knee extension, not translating a rigid drawing. Draw all joints and silhouette naturally. Match head and helmet SIZE across all four cells (same as references), no squash/stretch or head-size drift. Front-facing centered level white helmet with horizontal brim and small red/blue front badge, exactly2 complete angular orange antennae, same warm orange ant, eyes/nose/mouth, orange vest/white reflective bands and lighting/black outlines. NO basket, extra limbs, medal, text or labels. In EACH cell keep the entire reference closed blue pipe with red crosshandle, silver faucet, pale concrete pedestal and small basin at the RIGHT, stationary with stem atx394 and groundbasey453. Ant to LEFT, complete body from both antenna tips to soles with margins. Keep faucet same camera/geometry/scale. No water or backdrop/glow. These FOUR new drawings must be usable in order between image1 and image2, not four copies, not the endpoint drawings. Professional subtle animation continuity.",
+  "references": [
+    "pilot/key-low-crouch.png: exact cell of hero-06",
+    "pilot/key-push.png: exact next cell of hero-06",
+    "referencias/hormigon_frontal.png"
+  ],
+  "method": "Four contiguous inbetweens for one selected interval instead of six independent intervals; endpoint pixels remain untouched.",
+  "status": "review pending"
+}

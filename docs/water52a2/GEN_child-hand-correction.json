@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "reason": "Explicit user steering: child has3 hands. Existing reference and in-flight new sheet inherit detached fingers at left side of glass. Reject uncorrected assets.",
+  "target": "art-source/water45/child-fill-low.png",
+  "prompt": "Precise anatomical correction of THIS EXISTING CHILD illustration. There is an ERROR: THREE HANDS are visible: one on the red valve, the correct hand at RIGHT/front of the glass attached to the foreground forearm, and an EXTRA DETACHED ROW OF FINGERS / EXTRA HAND on the FAR LEFT OUTER SIDE OF THE GLASS. REMOVE ONLY that extra left-side hand/finger cluster. Reconstruct the unobstructed clear LEFT glass wall and transparent background where the unattached extra fingers were. Exactly TWO hands must remain TOTAL: hand1 touches red valve on the arm extending from upper shoulder; hand2 is visibly connected to the single foreground forearm and grips ONLY the right/front side of the glass. Show a clear SINGLE palm, one thumb and four short curved fingers from that palm on front/right of cup, terminating before its far-left edge. NO flesh-colored detached fingers anywhere outside the left cup wall. No third palm, no separate hand behind the glass. Keep boy's entire exact curly hair/face/eyes/smile, royal blue T-shirt, olive cargo pants, tan boots, full TWO arms, stance, proportions, tap, red handle, silver spout, concrete pedestal/basin, same water stream and LOW water level, glass size/rim/position, lighting, camera and native details UNCHANGED. Do not generate multiple panels: ONE complete boy-and-tap full-body image like target, genuine transparent RGBA background. This is a user-required anatomy fix, not a redesign or creative variation. Remove the erroneous extra hand cleanly while keeping the correct two attached hands readable.",
+  "status": "Selected complete drawing correction; published losslessly; personal artistic approval remains separate",
+  "generatedFile": "exec-8f2cdd50-0017-46f7-b55c-6297d0520ff9.png",
+  "canonicalSource": "art-source/water45/child-fill-low.png",
+  "canonicalSHA256": "7e143120a50d6fe5c2fd51dcec3b7ac7cf44b2f9f89ebe599fbfcc424687985d",
+  "selection": "Complete native single drawing selected",
+  "generatedSourceSHA256": "7e143120a50d6fe5c2fd51dcec3b7ac7cf44b2f9f89ebe599fbfcc424687985d"
+}

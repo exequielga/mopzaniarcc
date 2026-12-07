@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Create FOUR NEW complete intermediate animation drawings BETWEEN input1 (thin flowing stream, hand on red valve) and input2 (last falling drop, valve closed), as a2x2 RGBA transparent sheet. Exact same curly brown-haired boy, face, royal-blue shirt, olive-green cargo trousers, tan laceboots, planted feet, size/proportions and fixed full blue tap/concretebase on LEFT. Whole boy head-to-both-boots and complete tap in EVERY cell. Exactly TWO connected hands and TWO arms total: raised hand stays on red valve and subtly finishes the turn; foreground hand supports FRONT/RIGHT side of SAME straight-sided cylindrical clear glass under spout; absolutely no detached hand/fingers on LEFT glass wall. Four genuine sequential inbetweens: thinning stream then broken stream, separated droplets then single small drop. Water comes exactly from spout and lands INSIDE same glass. Preserve approximately two-thirds filled glass level, never empty or drop it. Same glass rim, base, width,height and grip. Facial expression subtly shifts from concentration to satisfaction. Input2 is next key not to be copied. Never add background/halo/grid/text. Stable pipe/camera/floor, clear gutters. Render entire drawing in each cell, not body parts or transformations.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-child-closing.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-child-last-drop.png"
+  ],
+  "role": "child",
+  "insertAfter": "child-016",
+  "status": "awaiting visual review"
+}

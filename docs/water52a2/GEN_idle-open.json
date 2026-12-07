@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Four NEW complete whole-character frames of the SAME official orange cartoon Hormigon in a2x2 transparent sprite sheet. Input1 supporting motion reference: eyes closed, smiling, both hands hold round water medal at chest. Input2 authority final open-eyes KEY of same character and full tap. Animate the SECOND HALF of a calm joyful blink: four progressive reopening eyelid stages from barely open narrow slit, one-third open, two-thirds open, nearly fully open. EACH is genuinely different and strictly BETWEEN closed and final open eyes. Keep same head, TWO full antennae, centered level frontal WHITE helmet with blue/red badge, orange body/proportions, vest, boots, SAME MEDAL continuously supported by TWO hands at same position. Medal image stable, no new ribbons or accessories. Stable delighted face/mouth, both feet planted; subtle eyelid/antenna settling drawn in the WHOLE full body. Blue full pipe/red valve/silver spout and base to character RIGHT are fixed in each cell and CLOSED, no water. Exact same character scale/floor/camera, ample gutters, every full helmet/antenna/boot and whole pipe visible. No body scaling/pulsing/limb cutouts, no backdrop/shadows/labels/grid/checkerboard.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-idle-closed.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-idle-open.png"
+  ],
+  "role": "hero",
+  "insertAfter": "hero-082",
+  "status": "awaiting visual review"
+}

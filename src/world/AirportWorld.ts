@@ -14,7 +14,7 @@ export class AirportWorld extends IllustratedWorksite {
  get readyForVictory():boolean{return this.view.complete&&this.flight.complete;}
  get constructionLabel():string{return this.flight.active?this.flight.label:this.view.label;}
  override update(delta:number):void{super.update(delta);if(this.view.complete&&!this.flight.active)this.flight.start();this.flight.update(delta);}
- setPaused(value:boolean):void{this.flight.setPaused(value);}
+ override setPaused(value:boolean):void{super.setPaused(value);this.flight.setPaused(value);}
  presentResults(hero:Phaser.GameObjects.Sprite):void{
   if(this.resultsPresented||!this.readyForVictory)return;this.resultsPresented=true;
   // Reframe the completed terminal into the existing panel's uncovered half.

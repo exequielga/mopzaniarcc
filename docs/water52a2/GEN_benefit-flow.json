@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Author FOUR complete whole-character animation frames as2x2 RGBA transparent sheet for this exact existing children's game character. The reference is the sole identity and pose authority: orange Hormigon, dot eyes and round face, TWO full zigzag antennae, white level centered frontal helmet with blue/red badge, reflective orange vest, orange full legs and feet, both complete arms extended out at a comfortable slightly downward angle with open friendly palms, and full blue tap/concretebasin on character RIGHT. Keep the hero in the EXACT reference body pose and same proportions throughout these four drawings; no torso/hip/foot motion, no added fingers or limbs, no accessories or redesign. The active DRAWN ACTION is the WATER: four genuinely different successive stream surface highlights, two or three falling secondary drops, splash crown and concentric ripples in basin, ordered so frame4 flows smoothly into frame1. Main continuous narrow falling stream originates exactly at silver spout and ends inside basin. Splash stays inside basin; no floating water. Entire hero and entire closed-in-position tap/valve/base redrawn together in EACH full frame, fixed camera/size/ground plane/prop registration. Same smile with tiny natural cheek/antenna variations only, no anatomical change. No background, no halo, no text, no labels/grid/borders, transparent gutters around every full antenna and boot. This is a calm joyful loop while the family benefits, not a dance. Preserve exact top-down stream direction, variable drawn highlights and splash shapes give actual fluid motion without moving the pipe or scaling a body.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-flow.png"
+  ],
+  "role": "hero",
+  "insertAfter": "hero-023",
+  "status": "Rejected: visible change in body-to-tap proportions relative to original key; not published",
+  "rejectedGeneration": "exec-c7d0254a-44ee-454f-96a4-d329eb7c501b.png",
+  "generatedSourceSHA256": "d60eb6b01080f3affc2d5cbc10288d7ef4b133304240f7af80c4d212954cc09a"
+}

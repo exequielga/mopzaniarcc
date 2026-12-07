@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import type {ConstructionView} from '../world/MissionWorld';
 import type {InstalledPart} from '../world/BridgeView';
 import {CinemaClock,validateCinemaManifest,type CinemaFrame,type CinemaManifest} from './CinemaClock';
+import {BitmapWindow,type BitmapWindowOptions} from '../animation/BitmapWindow';
 
 export const cinemaCacheKey=(f:CinemaFrame):string=>(f.path.startsWith('assets/water45/')?'water':f.path.startsWith('assets/road44/')?'road':f.path.startsWith('assets/airport43/')?'airport':'bridge')+'-cinema-'+f.sha256.slice(0,20);
 export function releaseCinemaCache(scene:Phaser.Scene):void{for(const key of scene.cache.binary.getKeys())if(/^(bridge|airport|road|water)-cinema-/.test(key))scene.cache.binary.remove(key);}
@@ -11,8 +12,8 @@ export function loadCinema(scene:Phaser.Scene,raw:unknown):void{
 }
 
 /** One complete painted scene per frame. No bridge part sprites are created.
- * Compressed local resources remain in the binary cache; only current/next/final
- * bitmaps and one canvas texture are resident, avoiding a full GPU texture per frame. */
+ * Compressed sources stay in the binary cache. A bounded decode window and one
+ * canvas texture avoid a GPU texture for every complete scene. */
 export class WholeSceneCinema implements ConstructionView {
  readonly availability='ready' as const;
  readonly components:InstalledPart[]=[];
@@ -28,54 +29,56 @@ export class WholeSceneCinema implements ConstructionView {
  private readonly foreground:{image:Phaser.GameObjects.Image;shape:Phaser.GameObjects.Graphics;mask:Phaser.Display.Masks.GeometryMask}[]=[];
  private readonly surfaceKey:string;
  private readonly buffers=new Map<number,ArrayBuffer>();
- private readonly bitmaps=new Map<number,ImageBitmap>();
- private readonly decoding=new Map<number,Promise<void>>();
+ private readonly window:BitmapWindow<ImageBitmap>;
+ private paused=false;private failed=false;private verificationMs=0;
+ private missingIndex:number|undefined;private decodeMisses=0;
+ private pausedWindow:ReturnType<BitmapWindow<ImageBitmap>['diagnostics']>|undefined;
+ private readonly uploads:{index:number;cpuMs:number}[]=[];
  private ready=false;private active=false;private destroyed=false;private lastElapsed=0;
  private readonly preparationStartedAt=performance.now();private preparationMs:number|null=null;
  private lastRenderedId:string|undefined;
  private pendingDrawIndex:number|undefined;
  private readonly afterRender=():void=>{
-  if(this.destroyed||this.pendingDrawIndex===undefined||!this.scene.sys.isActive()||!this.scene.sys.isVisible())return;
+  if(this.destroyed||this.paused||this.pendingDrawIndex===undefined||!this.scene.sys.isActive()||!this.scene.sys.isVisible())return;
   const renderer=this.scene.game.renderer;
   if(renderer instanceof Phaser.Renderer.WebGL.WebGLRenderer&&renderer.gl.isContextLost())return;
   const index=this.pendingDrawIndex;this.pendingDrawIndex=undefined;this.clock.acknowledgeDraw(index);
+  this.missingIndex=undefined;
   this.lastRenderedId=this.manifestData.frames[index]!.id;
-  const final=this.manifestData.frames.length-1;
-  for(const [old,decoded]of this.bitmaps)if(old!==index&&old!==index+1&&old!==final){decoded.close();this.bitmaps.delete(old);}
-  void this.decode(index+1).catch(error=>{if(!this.destroyed)this.scene.scene.start('Error',{failures:[String(error)]});});
+  this.onFrame(this.manifestData.frames[index]!,index);
+  void this.window.setWindow(index).catch(error=>this.fail(error));
  };
- constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly onFrame:(frame:CinemaFrame,index:number)=>void){
+ constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly onFrame:(frame:CinemaFrame,index:number)=>void,private readonly onPrepareFrame?:(frame:CinemaFrame,index:number)=>void,options:BitmapWindowOptions={}){
   this.manifestData=validateCinemaManifest(raw);this.clock=new CinemaClock(this.manifestData.frames,this.manifestData.finalFrameId);
+  this.window=new BitmapWindow(this.manifestData.frames.length,this.manifestData.width*this.manifestData.height*4,index=>this.decode(index),options);
   const namespace=this.manifestData.sceneId??'bridge';this.surfaceKey=namespace+'-cinema-surface-'+scene.sys.settings.key;
-  if(scene.textures.exists(this.surfaceKey))throw new Error('La superficie cinematográfica anterior no se liberó');
+  if(scene.textures.exists(this.surfaceKey))throw new Error('La superficie cinematogrÃ¡fica anterior no se liberÃ³');
   const surface=scene.textures.createCanvas(this.surfaceKey,this.manifestData.width,this.manifestData.height);
-  if(!surface)throw new Error('No se pudo crear la superficie cinematográfica');this.surface=surface;
+  if(!surface)throw new Error('No se pudo crear la superficie cinematogrÃ¡fica');this.surface=surface;
   this.image=scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(1).setVisible(false).setName(namespace+'-whole-scene-cinema');
   scene.game.events.on(Phaser.Core.Events.POST_RENDER,this.afterRender);
-  void this.prepare().catch(error=>{if(!this.destroyed)this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});});
+  void this.prepare().catch(error=>this.fail(error));
  }
+ private fail(error:unknown):void{if(this.destroyed||this.failed)return;this.failed=true;this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});}
  private async prepare():Promise<void>{
   await Promise.all(this.manifestData.frames.map(async(f,index)=>{
    const data:unknown=this.scene.cache.binary.get(cinemaCacheKey(f));if(!(data instanceof ArrayBuffer))throw new Error('Falta el fotograma local: '+f.path);
    const digest=await crypto.subtle.digest('SHA-256',data),hash=[...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');
-   if(hash!==f.sha256){this.scene.cache.binary.remove(cinemaCacheKey(f));throw new Error('El fotograma no coincide con la versión verificada: '+f.path);}
+   if(hash!==f.sha256){this.scene.cache.binary.remove(cinemaCacheKey(f));throw new Error('El fotograma no coincide con la versiÃ³n verificada: '+f.path);}
    if(!this.destroyed)this.buffers.set(index,data);
   }));
   if(this.destroyed)return;
-  await Promise.all([this.decode(0),this.decode(1),this.decode(this.manifestData.frames.length-1)]);
+  this.verificationMs=performance.now()-this.preparationStartedAt;
+  await this.window.setWindow(0);
   if(!this.destroyed){this.preparationMs=performance.now()-this.preparationStartedAt;this.ready=true;}
  }
- private decode(index:number):Promise<void>{
-  if(index<0||index>=this.manifestData.frames.length||this.bitmaps.has(index)||this.destroyed)return Promise.resolve();
-  const existing=this.decoding.get(index);if(existing)return existing;
-  const data=this.buffers.get(index);if(!data)return Promise.reject(new Error('Fotograma sin verificar'));
-  const job=(async()=>{
-   const bitmap=await createImageBitmap(new Blob([data],{type:'image/webp'}));
-   if(this.destroyed){bitmap.close();return;}
-   if(bitmap.width!==this.manifestData.width||bitmap.height!==this.manifestData.height){bitmap.close();throw new Error('Dimensiones de escena cinematográfica incorrectas');}
-   this.bitmaps.set(index,bitmap);
-  })();this.decoding.set(index,job);void job.finally(()=>this.decoding.delete(index)).catch(()=>{});return job;
+ private async decode(index:number):Promise<ImageBitmap>{
+  const data=this.buffers.get(index);if(!data)throw new Error('Fotograma sin verificar');
+  const bitmap=await createImageBitmap(new Blob([data],{type:'image/webp'}));
+  if(bitmap.width!==this.manifestData.width||bitmap.height!==this.manifestData.height){bitmap.close();throw new Error('Dimensiones de escena cinematogrÃ¡fica incorrectas');}
+  return bitmap;
  }
+ setPaused(value:boolean):void{if(value===this.paused)return;this.paused=value;this.clock.setPaused(value);this.pausedWindow=value?this.window.diagnostics():undefined;}
  allowedStage=7;
  get nextStage():number|undefined{return this.clock.nextStage;}
  get complete():boolean{return this.ready&&this.clock.done&&this.lastRenderedId===this.manifestData.finalFrameId;}
@@ -84,7 +87,7 @@ export class WholeSceneCinema implements ConstructionView {
  get operation():CinemaFrame['operation']{return this.clock.frame?.operation;}
  /** Reframe the real final scene once for a results overview, never as animation. */
  addFinalForeground(name:string,polygons:readonly(readonly(readonly[number,number])[])[],depth:number):void{
-  if(!this.complete)throw new Error('La oclusión final requiere la obra completa');
+  if(!this.complete)throw new Error('La oclusiÃ³n final requiere la obra completa');
   const shape=this.scene.make.graphics({x:0,y:0},false).fillStyle(0xffffff);
   for(const polygon of polygons)shape.fillPoints(polygon.map(p=>new Phaser.Math.Vector2(p[0],p[1])),true);
   const mask=shape.createGeometryMask(),image=this.scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(depth).setMask(mask).setName(name);
@@ -106,22 +109,28 @@ export class WholeSceneCinema implements ConstructionView {
  pending(_elapsed:number):undefined{return undefined;}
  manifest():unknown{return [];}
  construct(elapsed:number):void{
-  if(this.destroyed||this.complete)return;
+  if(this.destroyed||this.paused||this.failed||this.complete)return;
   const delta=this.active?Math.max(0,elapsed-this.lastElapsed):0;this.active=true;this.lastElapsed=elapsed;
-  if(!this.ready||this.pendingDrawIndex!==undefined)return;
-  this.clock.update(delta,this.allowedStage);
+  if(!this.ready){this.clock.wait(delta,'resource');return;}
+  if(this.pendingDrawIndex!==undefined){this.clock.wait(delta,'presentation');return;}
+  if(this.clock.requestedIndex!==this.clock.displayedIndex&&!this.window.get(this.clock.requestedIndex)){
+   this.clock.wait(delta,'resource');void this.window.ensure(this.clock.requestedIndex).catch(error=>this.fail(error));return;
+  }
+  if(this.missingIndex===this.clock.requestedIndex)this.clock.wait(delta,'resource');
+  else this.clock.update(delta,this.allowedStage);
   const index=this.clock.requestedIndex;
   if(index!==this.clock.displayedIndex){
-   const bitmap=this.bitmaps.get(index);
+   const bitmap=this.window.get(index);
    if(bitmap){
+    this.onPrepareFrame?.(this.manifestData.frames[index]!,index);const began=performance.now();
     this.surface.context.clearRect(0,0,this.manifestData.width,this.manifestData.height);
     this.surface.context.drawImage(bitmap,0,0);this.surface.refresh();this.image.setVisible(true);
-    this.pendingDrawIndex=index;const frame=this.manifestData.frames[index]!;this.onFrame(frame,index);
-   }else void this.decode(index).catch(error=>{if(!this.destroyed)this.scene.scene.start('Error',{failures:[String(error)]});});
+    this.uploads.push({index,cpuMs:performance.now()-began});this.pendingDrawIndex=index;
+   }else{this.clock.wait(0,'resource');if(this.missingIndex!==index){this.decodeMisses++;this.missingIndex=index;}void this.window.ensure(index).catch(error=>this.fail(error));}
   }
  }
- diagnostics():unknown{return{ready:this.ready,preparationMs:this.preparationMs,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0};}
+ diagnostics():unknown{return{ready:this.ready,preparationMs:this.preparationMs,verificationMs:this.verificationMs,decodeMisses:this.decodeMisses,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0,timing:this.clock.diagnostics(),decode:this.pausedWindow??this.window.diagnostics(),canvasUpdates:[...this.uploads],compressedBytes:[...this.buffers.values()].reduce((n,b)=>n+b.byteLength,0)};}
  destroy():void{
-  if(this.destroyed)return;this.destroyed=true;this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);for(const bitmap of this.bitmaps.values())bitmap.close();this.bitmaps.clear();this.buffers.clear();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
+  if(this.destroyed)return;this.destroyed=true;this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);this.window.destroy();this.buffers.clear();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
  }
 }

@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Production animation EDIT preserving EXACT existing identity and style. Input1 previous key, input2 next key, input3 official Hormigón reference. Draw FOUR NEW whole-entity inbetweens as a2x2 transparent RGBA sheet, no labels/grid/backdrop/glow. Same complete orange ant atLEFT and same fixed CLOSED blue pipe/red crosshandle/silver spout/concretebase/basin atRIGHT in every cell, no water. Exactly2 intact angular antennae; centered frontal level white helmet/horizontalbrim/redbluebadge, same head size and orange reflective vest with white bands. Native whole-body drawings only, no separate limbs, transforms, duplicates or pelvic actions. Preserve body/prop proportions and floor contact; no anatomy or clothing changes. Make four subtle distinct contiguous poses strictly between endpoints, not copies and not overshooting. Every full body/antenna/foot/faucet entirely inside its own cell. Keep stable camera and clean true transparent edges. Natural complete-body clap and knee recovery between the two keys. f0 knees still bent and hands begin sweeping slightly inward/down from cheeks; f1 knees partly straighten as elbows lower and palms approach; f2 knees almost straight and hands nearly meet at chest, thumb shapes consistent with the existing rounded cartoon hands; f3 body almost upright, hands just short of contact matching image2 where the clap completes. Soft shoulder/antenna follow-through and joyful face. Keep BOTH feet firmly planted at same floor, no extra bounce, no rigid body translation. Do not close palms prematurely then reopen, and do not reach the endpoint before the final key.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-clap-before.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-clap-after.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "insertAfter": "hero-050",
+  "status": "review pending"
+}

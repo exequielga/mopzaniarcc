@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Identity-preserving complete-child animation. Input1 exact LOW-water key, input2 exact MID-water key of SAME curly brown-haired boy, royal-blue short sleeve T-shirt, OLIVE GREEN cargo trousers and TAN lace-up boots. Draw FOUR NEW whole-child-plus-faucet frames as2x2 transparent RGBA sheet, no backdrop/labels/grid. Same boy face/hair/skin/eyes/clothes/proportions/scale and same stable full blue pipe/red valve/silver spout/concretebase+basin atLEFT; boy atRIGHT, complete curls-to-both-boots in EVERY cell. Exactly TWO arms and TWO attached hands total: one hand remains on red valve; other hand holds the SAME straight-sided clear cylindrical glass directly under spout. Do not add detached far-side fingers or third hands. Preserve stable glass rim, width,height, grip and position. Continuous drawn water stream originates exactly at spout and ends INSIDE glass; four successive rising levels about25%,33%,41%,48%, strictly between refs. Subtle changing ripples/reflections at each higher surface, no blue line stretching, no floating water or spill. Face gradually opens its happy smile toward input2 with tiny natural changes, no redesign. Redraw the COMPLETE boy and FULL tap/glass/water in each frame, no limb assembly or body scaling, same planted feet/floor and camera. Four genuinely distinct filling drawings, no copies of the endpoints. True transparent alpha, clear coherent hand contact with valve and glass.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-low.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-mid.png"
+  ],
+  "role": "child",
+  "insertAfter": "child-012",
+  "status": "rejected: inherited third hand at left of glass; explicit user correction. No runtime integration.",
+  "rejectedGeneration": "exec-b14f4a4b-935a-4c81-801c-c455c930b215.png"
+}

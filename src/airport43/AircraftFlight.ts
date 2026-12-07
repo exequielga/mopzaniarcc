@@ -40,7 +40,7 @@ export class AircraftFlight {
   return x<points.at(-1)![0]?points.at(-1)![1]:points[0]![1];
  }
  diagnostics():Record<string,unknown>{
-  const p=this.pose(),sprite=this.actor.sprite;return{active:this.active,complete:this.finished,visible:sprite.visible,type:sprite.type,texture:sprite.texture.key,frame:sprite.frame.name,phase:this.finished?'departed':p.phase,poseIndex:this.actor.displayedIndex,drawnFrames:this.actor.drawnFrames,expectedFrames:this.data.poses.length,drawAcknowledgement:'post-render',rotation:sprite.rotation,scaleX:sprite.scaleX,scaleY:sprite.scaleY,flipX:sprite.flipX,anchor:[...this.actor.anchor],visibleBounds:this.actor.visibleBounds,onGround:p.onGround,mainGear:p.mainGear?mappedAircraftPoint(this.actor.anchor,p,p.mainGear,this.data.scale):null,noseGear:p.noseGear?mappedAircraftPoint(this.actor.anchor,p,p.noseGear,this.data.scale):null};
+  const p=this.pose(),sprite=this.actor.sprite;return{active:this.active,complete:this.finished,visible:sprite.visible,type:sprite.type,texture:sprite.texture.key,frame:sprite.frame.name,phase:this.finished?'departed':p.phase,poseIndex:this.actor.displayedIndex,drawnFrames:this.actor.drawnFrames,expectedFrames:this.data.poses.length,drawAcknowledgement:'post-render',playback:this.actor.diagnostics(),rotation:sprite.rotation,scaleX:sprite.scaleX,scaleY:sprite.scaleY,flipX:sprite.flipX,anchor:[...this.actor.anchor],visibleBounds:this.actor.visibleBounds,onGround:p.onGround,mainGear:p.mainGear?mappedAircraftPoint(this.actor.anchor,p,p.mainGear,this.data.scale):null,noseGear:p.noseGear?mappedAircraftPoint(this.actor.anchor,p,p.noseGear,this.data.scale):null};
  }
  destroy():void{if(this.disposed)return;this.disposed=true;this.actor.destroy();this.shadow.destroy();}
 }

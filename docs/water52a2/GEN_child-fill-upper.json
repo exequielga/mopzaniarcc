@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Animation authoring for an existing children's game, preserve the exact identity and rendering style of the TWO reference images. Produce FOUR NEW complete full-body boy-and-tap drawings arranged as a clean 2x2 sheet with transparent alpha and ample non-overlapping gutters. Each cell contains the SAME curly brown-haired boy with brown eyes, royal-blue short-sleeve shirt, OLIVE GREEN cargo trousers and TAN lace-up boots, blue full pipe with red valve, silver spout and concrete base/basin on LEFT, boy on RIGHT. Both boots and all curls visible in every cell. The same body proportions and size, fixed camera, planted feet and fixed tap, unchanged straight cylindrical transparent glass width,height,location under spout. EXACTLY TWO ARMS and TWO CONNECTED HANDS per boy: one hand connected to the raised arm on the red valve, the other connected to the foreground arm holding the FRONT/RIGHT side of the glass. No extra detached fingers or hand on the LEFT wall of the glass. Left outer glass wall remains clearly visible and unobstructed. Stream drawn from exact spout origin into glass, changes of ripples/reflections with each frame. Complete redraws, never separate limbs or cutout body parts. No backdrop, no halo, no labels, no borders, no printed checkerboard. Input1 is mid-water KEY and input2 high-water KEY. Make FOUR successive whole drawings strictly BETWEEN these keys, water levels about 56%,63%,70%,77%, monotonically rising. Same coherent valve grip and front/right cup grip. Tiny variations in ripples, stream and delighted facial expression, fixed glass and full tap. No copied endpoint drawings.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-mid.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-high.png"
+  ],
+  "role": "child",
+  "insertAfter": "child-013",
+  "status": "awaiting visual review"
+}

@@ -32,11 +32,12 @@ export class CinemaBridgeWorld implements MissionWorld {
  constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly config:IllustratedWorksiteConfig={environment:'bridge',backgroundKey:'bridge42-background'}){
   registerBridge(scene);
   this.background=scene.add.image(960,540,config.backgroundKey).setDisplaySize(1920,1080).setDepth(0).setName((config.environment==='water'?'water45':config.environment==='road'?'road44':config.environment==='bridge'?'bridge42':'airport43')+'-landscape');
-  this.view=new WholeSceneCinema(scene,raw,(frame,index)=>{
-   if(index===0){this.cinemaStarted=true;for(const sprite of this.ambient)if(sprite.x>700)sprite.setVisible(false);}
-   if(frame.stage>=(config.initialMachines?.hideAtStage??0)){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);}
+  this.view=new WholeSceneCinema(scene,raw,frame=>{
    if(frame.stage!==this.lastVisualStage){this.lastVisualStage=frame.stage;scene.events.emit('bridge-cinema-stage',frame.stage);}
    if(frame.operation!==this.lastOperation){this.lastOperation=frame.operation;if(frame.operation)scene.events.emit('cinema-operation',frame.operation);}
+  },(frame,index)=>{
+   if(index===0){this.cinemaStarted=true;for(const sprite of this.ambient)if(sprite.x>700)sprite.setVisible(false);}
+   if(frame.stage>=(config.initialMachines?.hideAtStage??0)){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);}
   });
   const entity=(x:number,y:number,page:string,frame:string,width:number,depth:number,baseline?:number):Phaser.GameObjects.Sprite=>{
    const s=scene.add.sprite(x,y,page,frame).setDepth(depth);s.setOrigin(.5,baseline===undefined?1:baseline/s.height);s.setScale(width/s.width);return s;
@@ -90,6 +91,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   if(this.overview)for(const [actor,shade,x,y]of [[this.man,this.manShadow,150,780],[this.woman,this.womanShadow,320,787],[this.walker,this.walkerShadow,80,816]] as const){actor.setPosition(x,y);shade.setPosition(x,y);}
  }
  construction(time:number):void{this.view.construct(time);}
+ setPaused(value:boolean):void{this.view.setPaused(value);}
  diagnostics():{environment:string;layers:number;components:number;cinema:Record<string,unknown>;worksite:Record<string,unknown>}{
   if(this.config.environment!=='bridge')return{environment:this.config.environment,layers:8,components:0,cinema:{...this.view.diagnostics() as Record<string,unknown>,status:'ready',trafficEnabled:false},worksite:{machineryMode:'embedded-whole-scenes',standaloneMachinesVisible:this.excavator.visible||this.truck.visible,workerC:{...this.workerCState}}};
   return{environment:this.config.environment,layers:8,components:0,cinema:{...this.view.diagnostics() as Record<string,unknown>,status:'ready',trafficEnabled:false},worksite:{truckParked:true,truckX:this.truck.x,truckY:this.truck.y,workerC:{...this.workerCState},machineGroundY:this.excavator.y}};

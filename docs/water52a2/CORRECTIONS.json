@@ -1,0 +1,126 @@
+{
+  "reason": "Petición del usuario: ¿por qué tiene tres manos? Corrección anatómica mediante selección de dibujos completos.",
+  "replacedPoseIDs": [
+    "child-005",
+    "child-012",
+    "child-013",
+    "child-014"
+  ],
+  "records": [
+    {
+      "path": "art-source/water45/child-00.png",
+      "beforeSHA256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a",
+      "afterSHA256": "23e9bed11e3a41d8347befc149c84c1ffe9eb475f65eda5765c7321edcbfd765",
+      "reason": "Explicit user correction: detached third hand left of cup",
+      "kind": "authoring-source"
+    },
+    {
+      "path": "public/assets/water45/child-00.webp",
+      "beforeSHA256": "0dd2310901e2f0ea587347a09f6ad8419f4ca7d5138e9839243f82469e3db141",
+      "afterSHA256": "e004cde0d7960a1ec3f12fac2d3a164f2a1adea55d546c587f1cf4a38685d823",
+      "reason": "Lossless publication of corrected complete drawings",
+      "kind": "served"
+    },
+    {
+      "path": "art-source/water45/child-fill-low.png",
+      "beforeSHA256": "ad5e52e4e8740d3cbb46d0a7a45912ad0dcff7c32e4a1c9472d01d2982e3b0e7",
+      "afterSHA256": "7e143120a50d6fe5c2fd51dcec3b7ac7cf44b2f9f89ebe599fbfcc424687985d",
+      "reason": "Explicit user correction: detached third hand left of cup",
+      "kind": "authoring-source"
+    },
+    {
+      "path": "public/assets/water45/child-fill-low.webp",
+      "beforeSHA256": "1258aae9b4dad204ede834ada58d10c07f4054c8391bc1ee1f742e1a7f011fd5",
+      "afterSHA256": "a52cfe63ba26fe9825762f7f71d4ce79442805663e35f1468a5c00281665b0f8",
+      "reason": "Lossless publication of corrected complete drawings",
+      "kind": "served"
+    },
+    {
+      "path": "art-source/water45/child-fill-mid.png",
+      "beforeSHA256": "9b0d706cb9dd92c9bcfa57843e4e66b95a3f8c87444f3c13c49ce6fd1e2b33e8",
+      "afterSHA256": "ce2d42f626dea6e0e9ab82b112147c2271b9641bca0a5777704a6c4e82c67b97",
+      "reason": "Explicit user correction: detached third hand left of cup",
+      "kind": "authoring-source"
+    },
+    {
+      "path": "public/assets/water45/child-fill-mid.webp",
+      "beforeSHA256": "df5152601b73051cc7187d7d4f7043b28858e1d44c34188e03c4942464619976",
+      "afterSHA256": "3ffd238d8c5f4d9c6e6abea4a69e2867465059aca093695f9c3d5c4b19324e90",
+      "reason": "Lossless publication of corrected complete drawings",
+      "kind": "served"
+    },
+    {
+      "path": "art-source/water45/child-fill-high.png",
+      "beforeSHA256": "91f15cc47945839c62447fbf3127d89e29d37e73c93b63407172fb5d228dea59",
+      "afterSHA256": "bc165765eb77e3487eb510a09d611399e7673262246328ca330982bc8a2797b3",
+      "reason": "Explicit user correction: detached third hand left of cup",
+      "kind": "authoring-source"
+    },
+    {
+      "path": "public/assets/water45/child-fill-high.webp",
+      "beforeSHA256": "437618fa61e53a97742e9b70f879541dc2a9ea1c5ce0fa4eeb4ba5c689a85a6f",
+      "afterSHA256": "0492e6b70becddd7c9f7be0244fb4ecbf06622869685a44699785da7e03a62a7",
+      "reason": "Lossless publication of corrected complete drawings",
+      "kind": "served"
+    }
+  ],
+  "roiChecks": [
+    {
+      "source": "art-source/water45/child-00.png",
+      "changedCompleteFrames": [
+        5
+      ],
+      "roi": [
+        158,
+        230,
+        185,
+        320
+      ],
+      "detachedSkinPixelsBefore": 178,
+      "detachedSkinPixelsAfter": 0
+    },
+    {
+      "source": "art-source/water45/child-fill-low.png",
+      "changedCompleteFrames": [
+        0
+      ],
+      "roi": [
+        400,
+        615,
+        438,
+        730
+      ],
+      "detachedSkinPixelsBefore": 1199,
+      "detachedSkinPixelsAfter": 0
+    },
+    {
+      "source": "art-source/water45/child-fill-mid.png",
+      "changedCompleteFrames": [
+        0
+      ],
+      "roi": [
+        400,
+        615,
+        438,
+        730
+      ],
+      "detachedSkinPixelsBefore": 1322,
+      "detachedSkinPixelsAfter": 0
+    },
+    {
+      "source": "art-source/water45/child-fill-high.png",
+      "changedCompleteFrames": [
+        0
+      ],
+      "roi": [
+        400,
+        615,
+        438,
+        730
+      ],
+      "detachedSkinPixelsBefore": 1299,
+      "detachedSkinPixelsAfter": 0
+    }
+  ],
+  "visualReview": "Each corrected whole drawing inspected: one hand on valve and one connected hand holding cup; no detached left-side fingers. ROI checks supplement visual review, not automatic full anatomy detection."
+}

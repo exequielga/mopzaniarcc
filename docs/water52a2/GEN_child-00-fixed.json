@@ -1,0 +1,21 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Precise anatomical correction of IMAGE1 SIX-frame sheet. Keep EXACT3columns x2rows,1536x1024 transparent RGBA, same complete poses, frame positions and dimensions. Edit ONLY BOTTOM-RIGHT cell(index5): remove the EXTRA detached LEFT-side fingers/third hand at the glass. That cell must have exactlyTWO hands: one touching the red valve, ONE correct cup hand at RIGHT/front connected to the foreground arm. Clear LEFT outer cup wall must have NO loose flesh-colored fingers. Restore that clear glass edge/background cleanly. Images2/3 demonstrate correct two-hand anatomy; do NOT copy their poses/water into the target. Keep cells0,1,2,3,4 UNCHANGED (they already have two hands), preserve all six whole boy bodies/curly faces/royalblue shirts/olivepants/tanboots, fixed blue tap/redhandle/silver spout/concretebase, camera, lighting, original EMPTY glasses and NO water in this approach sheet. Do not invent new frames, add a limb, change face/clothing or rearrange grid. Native exact1536x1024, no resizing/cropping of canvas or antenna-like added props. Required user correction of erroneous third hand, same original artwork otherwise.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-00.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-01.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-low.png"
+  ],
+  "editTarget": "art-source/water45/child-00.png",
+  "reason": "Explicit user correction of3 hands",
+  "status": "Selected complete drawing correction; published losslessly; personal artistic approval remains separate",
+  "generatedFile": "exec-04b79392-1d23-4d57-bc77-43ebe90c2b86.png",
+  "canonicalSource": "art-source/water45/child-00.png",
+  "canonicalSHA256": "23e9bed11e3a41d8347befc149c84c1ffe9eb475f65eda5765c7321edcbfd765",
+  "selection": "Only complete cell5 selected; five original cells preserved pixel-exact",
+  "generatedSourceSHA256": "2a88ea057e8d2235005d78d51de7fd3278593ddeac7dfac73a854362bd8cef8b",
+  "referenceAlias": {
+    "originalTemporaryPath": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/child-fill-low-fixed.png",
+    "canonicalSameBytes": "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/child-fill-low.png"
+  }
+}

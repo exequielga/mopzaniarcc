@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Production FOUR NEW whole-body inbetweens, row-major2x2 native transparent sheet, same established orange ant Hormigón as refs (not redesign). Input1 previous exact key, input2 next exact key, input3 official identity. Match head/body/prop proportions, small black eyes/simple curved nose/smiling mouth, orange vest with WHITE bands, TWO full angular orange antennae, centered FRONT-FACING LEVEL white helmet/horizontal brim/redbluefrontbadge. Entire antLEFT and unchanged whole blue pipe/redhandle/silverfaucet/concretebase+basinRIGHT in every cell, closed/no water. No text/grid/backdrop/glow/clipping/extra accessories, no duplicate poses, no pelvis thrust. Same fixed tap and floor, body action encoded in complete drawings with natural joints; no rigid-image motion or scale effects. Frames must lie strictly between the two keys and connect naturally, no endpoint overshoot. Smoothly LOWER AND BRING THE HANDS TOGETHER at the LOW VEST/WAIST to prepare a medal presentation. NO medal visible yet. f0 open palms still near chest but elbows begin lowering;f1 hands move partway toward lower vest, palms turn inward;f2 forearms approach each other before lower abdomen ABOVE the leg fork;f3 hands almost meet at waist as in image2, leaving a small gap. Keep trunk and hips upright and STILL, feet planted. This is a gentle hand/forearm movement preparing retrieval of an occluded award, NOT crotch grabbing or a dance gesture. Head and helmet stay same orientation and size; no bobbing body. Do not lower hands below the waist.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-medal-before.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-medal-hands-low.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "insertAfter": "hero-065",
+  "status": "review pending"
+}

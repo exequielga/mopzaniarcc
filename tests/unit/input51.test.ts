@@ -3,7 +3,14 @@ import{InputState}from'../../src/input/InputState';
 import{resolveControlMode,type Capabilities}from'../../src/input/DeviceCapabilities';
 import{readFileSync}from'node:fs';
 import{createHash}from'node:crypto';
-it('preserves every existing art/audio/font source byte throughout5.1',()=>{const baseline=JSON.parse(readFileSync('docs/controls51/ART_BASELINE.json','utf8'));expect(baseline.files.length).toBeGreaterThan(1000);for(const f of baseline.files)expect(createHash('sha256').update(readFileSync(f.path)).digest('hex'),f.path).toBe(f.sha256);});
+it('preserves every baseline media byte except the eight explicitly recorded child-hand corrections',()=>{
+ const baseline=JSON.parse(readFileSync('docs/controls51/ART_BASELINE.json','utf8')),correction=JSON.parse(readFileSync('docs/water52a2/CORRECTIONS.json','utf8'));
+ const replacements=new Map<string,{beforeSHA256:string;afterSHA256:string}>(correction.records.map((r:any)=>[r.path,r]));
+ const names=['child-00','child-fill-low','child-fill-mid','child-fill-high'];
+ expect([...replacements.keys()].sort()).toEqual(names.flatMap(n=>['art-source/water45/'+n+'.png','public/assets/water45/'+n+'.webp']).sort());
+ expect(baseline.files.length).toBeGreaterThan(1000);
+ for(const f of baseline.files){const replacement=replacements.get(f.path);if(replacement)expect(replacement.beforeSHA256,f.path).toBe(f.sha256);expect(createHash('sha256').update(readFileSync(f.path)).digest('hex'),f.path).toBe(replacement?.afterSHA256??f.sha256);}
+});
 describe('shared direction state',()=>{
  it('keeps the surviving finger and neutralizes opposite contacts',()=>{const s=new InputState('TOUCH');s.enable(true);s.pointer(17,-1);expect(s.direction).toBe(-1);s.pointer(89,1);expect(s.direction).toBe(0);s.release(89);expect(s.direction).toBe(-1);s.release(17);expect(s.direction).toBe(0);});
  it('releasing one of two left fingers preserves left',()=>{const s=new InputState('TOUCH');s.enable(true);s.pointer(1,-1);s.pointer(2,-1);s.release(1);expect(s.direction).toBe(-1);s.release(2);expect(s.direction).toBe(0);});

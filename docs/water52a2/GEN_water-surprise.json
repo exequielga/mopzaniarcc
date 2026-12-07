@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: identity-preserve. Production FOUR new full-drawing animation inbetweens, row-major2x2 sheet, transparent RGBA, NO backdrop/glow/labels/grid. Input1 is exact previous key, input2 exact next key, input3 official character identity. Same orange ant Hormigón, fixed head/helmet/body proportions, exactly TWO complete angular antennae, level FRONT-FACING centered white helmet with horizontal brim and red/blue front badge, orange vest with white reflective bands, same eyes/nose/outlines/lighting. Whole body and whole blue upright faucet/redhandle/silver spout/concrete pedestal+basin in EVERY frame, ant LEFT and tap RIGHT. Keep tap geometry/position/scale and ground fixed throughout; no separated parts, body scaling/rotation, copies, pelvic motion, added accessories or cropped antennae. Four DISTINCT complete drawings strictly between input1 and input2, never overshooting the final pose. Preserve native clean details and true transparency. Aim1024x1024 with512squarecells, generous safe margins. Create progressive SURPRISE-TO-DELIGHT after the first real droplet. Frame0 hand just releasing red handle, eyes notice one small descending droplet, mouth begins a small surprised O; frame1 hand lifts a little away, bright widened eyes and gentle amazed O mouth, droplet falls further straight below spout; frame2 surprised expression warms into joyful smile and pointing gesture begins, a new tiny droplet forms at spout while previous falls; frame3 warm broad smile matching input2, raised hand almost its pointing pose, water droplets continue coherent vertical fall. No torso scale changes, hands remain natural whole body. Water must originate exactly at spout and travel toward basin, never float sideways; no full jet yet. All water and full character/faucet are hand-drawn within each whole frame. Keep helmet frontal, do not tilt or rotate head.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-first-drop.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-reaction-end.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "insertAfter": "hero-013",
+  "status": "review pending"
+}

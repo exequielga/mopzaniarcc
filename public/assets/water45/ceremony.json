@@ -119,7 +119,7 @@
       "data": "assets/water45/child-00.json",
       "width": 1536,
       "height": 1024,
-      "sha256": "0dd2310901e2f0ea587347a09f6ad8419f4ca7d5138e9839243f82469e3db141"
+      "sha256": "e004cde0d7960a1ec3f12fac2d3a164f2a1adea55d546c587f1cf4a38685d823"
     },
     {
       "key": "water45-child-01",
@@ -135,7 +135,7 @@
       "data": "assets/water45/child-fill-low.json",
       "width": 1254,
       "height": 1254,
-      "sha256": "1258aae9b4dad204ede834ada58d10c07f4054c8391bc1ee1f742e1a7f011fd5"
+      "sha256": "a52cfe63ba26fe9825762f7f71d4ce79442805663e35f1468a5c00281665b0f8"
     },
     {
       "key": "water45-child-fill-mid",
@@ -143,7 +143,7 @@
       "data": "assets/water45/child-fill-mid.json",
       "width": 1254,
       "height": 1254,
-      "sha256": "df5152601b73051cc7187d7d4f7043b28858e1d44c34188e03c4942464619976"
+      "sha256": "3ffd238d8c5f4d9c6e6abea4a69e2867465059aca093695f9c3d5c4b19324e90"
     },
     {
       "key": "water45-child-fill-high",
@@ -151,7 +151,7 @@
       "data": "assets/water45/child-fill-high.json",
       "width": 1254,
       "height": 1254,
-      "sha256": "437618fa61e53a97742e9b70f879541dc2a9ea1c5ce0fa4eeb4ba5c689a85a6f"
+      "sha256": "0492e6b70becddd7c9f7be0244fb4ecbf06622869685a44699785da7e03a62a7"
     },
     {
       "key": "water45-child-03",
@@ -2338,7 +2338,7 @@
         {
           "id": "child-005",
           "path": "assets/water45/child-00.webp",
-          "sha256": "e7c94d3de3a3008535cc1e32a4744c71fcd75ed130355bb958a6ac8c53ae3659",
+          "sha256": "deda9f73bca98091bd108c462abb39353f200626450b47fec939e9ccb6114341",
           "holdMs": 83.33333333333333,
           "stage": 0,
           "label": "El agua llega a la comunidad",
@@ -2346,16 +2346,16 @@
           "page": "water45-child-00",
           "frame": "pose-5",
           "pivot": [
-            89.5,
-            488.0
+            96.5,
+            512.0
           ],
           "bounds": [
-            30,
-            24,
-            455,
-            492
+            0,
+            0,
+            476,
+            512
           ],
-          "groundContactX": 309.0,
+          "groundContactX": 307.0,
           "drawingScale": 1.0,
           "phase": "child"
         },
@@ -2506,36 +2506,12 @@
         {
           "id": "child-012",
           "path": "assets/water45/child-fill-low.webp",
-          "sha256": "998f709258a4aeb2f726cf024596532dfecb65512f2c9d885b444e20ae16605a",
+          "sha256": "88e8258d2f0c7c3959cb6c61732fbb0e685403f0246e7cfef503c56168423524",
           "holdMs": 220,
           "stage": 0,
           "label": "El agua llega a la comunidad",
           "complete": false,
           "page": "water45-child-fill-low",
-          "frame": "pose-0",
-          "pivot": [
-            217.5,
-            1199.0
-          ],
-          "bounds": [
-            74,
-            55,
-            1118,
-            1208
-          ],
-          "groundContactX": 792.5,
-          "drawingScale": 0.4033018867924528,
-          "phase": "child"
-        },
-        {
-          "id": "child-013",
-          "path": "assets/water45/child-fill-mid.webp",
-          "sha256": "98faa00b8155354f82fbd015681fae5b4c1d5aecc9fcc283e36b9cf9160f14e4",
-          "holdMs": 220,
-          "stage": 0,
-          "label": "El agua llega a la comunidad",
-          "complete": false,
-          "page": "water45-child-fill-mid",
           "frame": "pose-0",
           "pivot": [
             217.5,
@@ -2545,16 +2521,40 @@
             74,
             54,
             1120,
-            1209
+            1208
           ],
-          "groundContactX": 791.5,
+          "groundContactX": 794.0,
+          "drawingScale": 0.4033018867924528,
+          "phase": "child"
+        },
+        {
+          "id": "child-013",
+          "path": "assets/water45/child-fill-mid.webp",
+          "sha256": "f9b1b58262f43cad5b960415b2849df28c489e12cff811fe248a90049f097ad9",
+          "holdMs": 220,
+          "stage": 0,
+          "label": "El agua llega a la comunidad",
+          "complete": false,
+          "page": "water45-child-fill-mid",
+          "frame": "pose-0",
+          "pivot": [
+            217.0,
+            1196.0
+          ],
+          "bounds": [
+            74,
+            52,
+            1122,
+            1210
+          ],
+          "groundContactX": 978.0,
           "drawingScale": 0.4033018867924528,
           "phase": "child"
         },
         {
           "id": "child-014",
           "path": "assets/water45/child-fill-high.webp",
-          "sha256": "33a5a65662fd601739c8d33147d63c633cf5a9a5ca4f14110aa0bc0024b90881",
+          "sha256": "1f12f44b92ed126647e3ccc72893b76746599eb86e3a6774915efe4a7aef2b8b",
           "holdMs": 220,
           "stage": 0,
           "label": "El agua llega a la comunidad",
@@ -2562,17 +2562,17 @@
           "page": "water45-child-fill-high",
           "frame": "pose-0",
           "pivot": [
-            218.0,
-            1200.0
+            217.0,
+            1201.0
           ],
           "bounds": [
             74,
-            53,
-            1120,
-            1209
+            49,
+            1121,
+            1210
           ],
-          "groundContactX": 976.0,
-          "drawingScale": 0.40425531914893614,
+          "groundContactX": 977.0,
+          "drawingScale": 0.4033018867924528,
           "phase": "child"
         },
         {

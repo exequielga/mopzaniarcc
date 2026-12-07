@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "status": "Rejected: inadequate continuity / too close to original key poses; not published",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-06.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/art-source/water45/hero-07.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "prompt": "Use case: identity-preserve. Asset: production 2D animation inbetween sprite sheet for the EXISTING Chilean orange ant mascot HORMIGÓN, not a redesign. Input image1 is the six existing complete key drawings hero-06, image2 is the next six airborne keys hero-07, image3 is the OFFICIAL character identity authority. Generate exactly SIX NEW complete drawings in a strict 3-column x 2-row grid, landscape1536x1024, each cell512x512. TRUE transparent background/alpha, no opaque backdrop, no glow, no shadow backdrop, no text or grid lines. Read row-major. Each output cell is a new INBETWEEN: output0 halfway between image1 cell0 andcell1; output1 halfway between cell1 andcell2; output2 halfway between cell2 andcell3; output3 halfway between cell3 andcell4; output4 halfway between cell4 andcell5; output5 halfway between image1 cell5 and image2 cell0. Keep the existing key drawings untouched; output only the six missing inbetweens, not copies of the keys. Refine natural knee flexion, push-off and arm arcs with very small consecutive changes. Every cell must redraw the WHOLE body from antenna tips to both feet, not translated rigid images or separate limbs. EXACT identity, head/body size and silhouette from refs, warm orange body, small black eyes, simple nose and smiling mouth, orange work vest with WHITE reflective bands. White safety helmet remains FRONT-FACING, CENTERED, LEVEL with horizontal brim and small blue/red FRONT badge, never sideways. Exactly TWO long angular orange antennae with the same roots/length, natural slight secondary motion, never clipped. No basket, no medal. The whole closed blue upright pipe/red cross handle/silver curved faucet/pale concrete pedestal and little catch basin remains at RIGHT in EVERY cell, same physical proportions, same fixed placement as image1, no water. Ant at LEFT, grounded soles baseline453px for grounded frames, stem/body scale identical across cells. Do not change camera, lighting, drawing style, outlines, floor contact or prop geometry. Entire limbs/antennae visible and anatomically continuous. No duplicate frames, no pelvic motion, no extra characters, no anatomical redesign. Produce polished native full drawings suitable for interleaving directly with the existing keys at18 artistic FPS.",
+  "requestedGrid": {
+    "columns": 3,
+    "rows": 2,
+    "cell": [
+      512,
+      512
+    ]
+  },
+  "intendedIntervals": [
+    "hero-030→031",
+    "hero-031→032",
+    "hero-032→033",
+    "hero-033→034",
+    "hero-034→035",
+    "hero-035→036"
+  ]
+}

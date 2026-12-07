@@ -18,8 +18,10 @@ export async function drawTutorialHero(canvas:HTMLCanvasElement):Promise<void>{c
 
 /** Replays existing complete drawings, also used by the orientation prompt. */
 export async function animateTutorialHero(canvas:HTMLCanvasElement):Promise<()=>void>{
- const clip=bridgeManifest.clips.wave??bridgeManifest.clips.idle!,p=await page(clip.page);let disposed=false,raf=0;const began=performance.now();
- const draw=(now:number):void=>{if(disposed||!canvas.isConnected)return;const key=clip.frames[Math.floor((now-began)/1000*clip.fps)%clip.frames.length]!,f=p.frames[key]!.frame,c=canvas.getContext('2d')!;c.clearRect(0,0,384,384);c.drawImage(p.image,f.x,f.y,f.w,f.h,0,0,384,384);raf=requestAnimationFrame(draw);};raf=requestAnimationFrame(draw);return()=>{disposed=true;cancelAnimationFrame(raf);};
+ const clip=bridgeManifest.clips.wave??bridgeManifest.clips.idle!,p=await page(clip.page);let disposed=false,raf=0,began:number|undefined;
+ // RAF timestamps describe the beginning of a render, which can precede this
+ // async setup. Anchor to the first presentation instead of performance.now().
+ const draw=(now:number):void=>{if(disposed||!canvas.isConnected)return;began??=now;const key=clip.frames[Math.floor(Math.max(0,now-began)/1000*clip.fps)%clip.frames.length]!,f=p.frames[key]!.frame,c=canvas.getContext('2d')!;c.clearRect(0,0,384,384);c.drawImage(p.image,f.x,f.y,f.w,f.h,0,0,384,384);raf=requestAnimationFrame(draw);};raf=requestAnimationFrame(draw);return()=>{disposed=true;cancelAnimationFrame(raf);};
 }
 
 /** Real controls and swept mouth collision. No session timer, score, or injected captures. */

@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Production animation EDIT preserving EXACT existing identity and style. Input1 previous key, input2 next key, input3 official Hormigón reference. Draw FOUR NEW whole-entity inbetweens as a2x2 transparent RGBA sheet, no labels/grid/backdrop/glow. Same complete orange ant atLEFT and same fixed CLOSED blue pipe/red crosshandle/silver spout/concretebase/basin atRIGHT in every cell, no water. Exactly2 intact angular antennae; centered frontal level white helmet/horizontalbrim/redbluebadge, same head size and orange reflective vest with white bands. Native whole-body drawings only, no separate limbs, transforms, duplicates or pelvic actions. Preserve body/prop proportions and floor contact; no anatomy or clothing changes. Make four subtle distinct contiguous poses strictly between endpoints, not copies and not overshooting. Every full body/antenna/foot/faucet entirely inside its own cell. Keep stable camera and clean true transparent edges. Natural transition from empty open palms to the water medal of image2. f0 lowers both hands toward waist, forearms come together in front of vest, medal fully OCCLUDED behind hands; f1 a small golden upper rim and blue WATER-DROP motif peek naturally between hands at waist; f2 hands lift and uncover the complete round gold-edged medal with matching blue droplet/green village design, held low before torso; f3 left hand holds the same complete medal at left lower chest, right arm relaxes down, almost matching image2. The medal is revealed by hands, never popping as a floating accessory, and remains present after it is uncovered. Body upright, cheerful smile, head/helmet same size and frontal orientation. No new badge design, no text on medal.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-medal-before.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-medal-after.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "insertAfter": "hero-065",
+  "status": "review pending"
+}

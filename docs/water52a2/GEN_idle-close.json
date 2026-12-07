@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Identity-preserving edit. Input1 is the exact complete Hormigón with medal and closed tap; input2 official identity. FOUR complete full-body drawings in2x2 transparent RGBA sheet, no backdrop/glow/text/grid. A subtle natural BLINK closing phase for joyful results idle: f0 eyelids only just start lowering over the original small BLACK OVAL eyes; f1 eyes narrow slightly; f2 eyes mostly closed; f3 eyes fully closed as two gentle curved black eyelid lines, still smiling warmly. Do NOT add big human eyes, whites, eyelashes, new nose or eyebrows. Maintain same exact face/head/helmet/body proportions, centered LEVEL FRONTAL white helmet/redbluebadge, BOTH angular orange antennae uncut, same vest/whitebands/feet. Both hands keep uninterrupted natural grip on the SAME complete gold water medal at same height and angle before chest, blue drop/village motif unchanged. Medal circumference, hands and fixed closed blue tap atRIGHT/concretebase stay stable. Whole mascot atLEFT from antenna tips to soles drawn in every cell; no separate parts, clones, scaling, pulsing, body translation or pelvic movement. Tiny natural antenna/hand follow-through only as actual new drawings. Every eye stage distinct, no identical open-frame copies. Feet remain planted, native clean alpha and consistent lighting. This will connect to a reopening sequence and then the original heroic open-eyed key.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-idle-open.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "role": "hero",
+  "insertAfter": "hero-082",
+  "status": "review pending"
+}

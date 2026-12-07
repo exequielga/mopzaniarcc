@@ -1,5 +1,9 @@
 # Desarrollo, recursos y publicación
 
+## Corrección anatómica durante5.2-A.2
+
+Se mantienen84/21/12 dibujos y las cuatro misiones. La petición «por qué tiene tres manos» sustituye únicamente cuatro dibujos completos del niño, conservando los otros113 por hash RGBA. Las ocho diferencias de medios respecto de la referencia histórica se limitan a las cuatro fuentes y sus WebP; `docs/water52a2/CORRECTIONS.json` registra SHA anteriores/nuevos y regiones revisadas. Los validadores históricos siguen activos. Regeneración: `scripts/prepare-water45.py --actors-only`; no regenerar las60 escenas para esta corrección. La ampliación artística de A.2 sigue pendiente: ningún intermedio propuesto se sirve desde `public/`, y un ciclo que alteraba proporciones fue rechazado. No se certifica la fase completa por haber corregido este defecto.
+
 ## Instalación y ejecución
 
 Node >=22.12, versión de referencia en `.nvmrc`. Ejecutar `npm ci`, `npm run dev` y abrir http://127.0.0.1:5173/. El iniciador `INICIAR_JUEGO.bat` también comprueba dependencias y abre el juego. `npm run build` genera `dist/`; `npm run preview` lo sirve en http://127.0.0.1:4173/. Las pruebas E2E usan ese puerto con su propio servidor, por lo que preview debe estar detenido al ejecutarlas.
@@ -15,6 +19,14 @@ Las pruebas de vídeo generan dos clips breves de juego/catálogo con12 muestras
 `ResponsiveLayoutManager` mantiene el mundo1920×1080 FIT y separa la interfaz compacta en píxeles CSS. Reserva espacio para flechas de64–88px y vuelve a medir el contenedor antes de refrescar Phaser. El aviso vertical reproduce las poses completas existentes y exige continuar explícitamente al volver a horizontal. Las áreas seguras y `dvh` tienen alternativas; no se bloquea globalmente el zoom. El tutorial utiliza la misma sesión y movimiento. Las direcciones se ocultan durante construcción y resultados.
 
 El contexto Web Audio se reanuda desde gestos válidos; no se crean pistas adicionales. Un motor que no exponga Web Audio estándar ni prefijado usa modo silencioso y un aviso visible, evitando el bloqueo observado en HTML5Audio del WebKit de Windows. Ese caso no acredita audio de Safari físico. `npm run test:e2e` sirve producción bajo `/mopzania/`; los drivers envían teclas/contactos reales y solo leen QA. `scripts/check-controls51*.mjs` verifican desarrollo/preview, plataformas, orientación y victorias sin nuevas grabaciones extensas.
+
+## Reproductor5.2-A.1
+
+`src/bridge42b/CinemaClock.ts` conserva el modelo y reexporta el reloj de `src/animation/PresentationClock.ts`. El crédito temporal compensa únicamente la cuantización normal; las pausas, esperas, barreras interactivas y permanencias narrativas/finales no se recuperan mediante saltos. `POST_RENDER` sigue confirmando los dibujos antes de emitir eventos. La política de deltas mayores de250ms está documentada en `docs/animation52/README.md`.
+
+`BitmapWindow` anticipa dos dibujos por defecto, mantiene el final verificado y limita memoria y decodificaciones en vuelo. Se conserva una textura canvas y todos los WebP/SHA originales. `WholePoseActor` actualiza posición cada tick y textura solo al cambiar el dibujo. Los validadores admiten24FPS sin ampliar cantidades ni modificar arte. El aviso de orientación inicia su reloj con el primer RAF para evitar índices negativos tras una carga asíncrona.
+
+Los scripts `audit-animation52.mjs`, `report-animation52.mjs` y `review-animation52.mjs` miden partidas reales, distinguen simulaciones y revisan clips breves; resultados regenerables en `docs/evidencias/animation52/`. `python scripts/measure_workspace.py animation52` separa las cinco medidas de almacenamiento. Este bloque produce cero dibujos: el piloto artístico pertenece aA.2.
 
 ## Mapa de carga
 

@@ -48,7 +48,13 @@ test('cuatro obras, teclado y táctil: ocho victorias reales, tres botones, meda
 for(const autoMission of ['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'])test(`autoavance ${autoMission}: espera12 segundos, pausa y ninguna medalla prematura`,async({page})=>{
  test.setTimeout(120000);await page.goto('./?qa=1&audit=1&seed=42');await choose(page,autoMission);await collectRound(page);
  const panel=page.locator('.interactive-build');await expect(panel).toBeVisible({timeout:20000});
- const before=await qa(page);await page.keyboard.press('p');await page.waitForTimeout(1300);expect((await qa(page)).world.cinema).toEqual(before.world.cinema);await expect(panel).toBeHidden();await page.keyboard.press('p');
+ const before=await qa(page);await page.keyboard.press('p');const paused=await qa(page);
+ // The key can arrive one render after the observation. Only the new waiting
+ // counter may advance before input is handled; all presentation fields stay
+ // identical. Once paused, the complete diagnostics must freeze without exclusions.
+ expect(paused.world.cinema.timing.interactiveWaitMs).toBeGreaterThanOrEqual(before.world.cinema.timing.interactiveWaitMs);
+ expect(paused.world.cinema).toEqual({...before.world.cinema,timing:{...before.world.cinema.timing,interactiveWaitMs:paused.world.cinema.timing.interactiveWaitMs}});
+ await page.waitForTimeout(1300);expect((await qa(page)).world.cinema).toEqual(paused.world.cinema);await expect(panel).toBeHidden();await page.keyboard.press('p');
  const start=Date.now();await expect(panel).toBeVisible();await expect(panel).toBeHidden({timeout:14000});expect(Date.now()-start).toBeGreaterThan(10500);
  await expect.poll(async()=>(await qa(page)).world.cinema.visualStage).toBeGreaterThan(0);
  const held=await qa(page);expect(held.missionState).toBe('CONSTRUCTION');expect(held.world.readyForVictory).toBe(false);expect((held.world.aircraft??held.world.traffic??held.world.ceremony).active).toBe(false);

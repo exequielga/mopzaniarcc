@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: identity-preserve. Production FOUR new full-drawing animation inbetweens, row-major2x2 sheet, transparent RGBA, NO backdrop/glow/labels/grid. Input1 is exact previous key, input2 exact next key, input3 official character identity. Same orange ant Hormigón, fixed head/helmet/body proportions, exactly TWO complete angular antennae, level FRONT-FACING centered white helmet with horizontal brim and red/blue front badge, orange vest with white reflective bands, same eyes/nose/outlines/lighting. Whole body and whole blue upright faucet/redhandle/silver spout/concrete pedestal+basin in EVERY frame, ant LEFT and tap RIGHT. Keep tap geometry/position/scale and ground fixed throughout; no separated parts, body scaling/rotation, copies, pelvic motion, added accessories or cropped antennae. Four DISTINCT complete drawings strictly between input1 and input2, never overshooting the final pose. Preserve native clean details and true transparency. Aim1024x1024 with512squarecells, generous safe margins. Create progressive LANDING RECOVERY, not a second jump. Start between low landing crouch and upright recovered stance: frame0 knees still deeply flexed but chest starts rising;frame1 knees partly extending, arms relax outward;frame2 knees almost extended, shoulders settle;frame3 just short of final upright stance, arms relax close to sides. Both feet stay planted on the SAME floor baseline. Body/head rise ONLY through redrawn leg extension, same head size. Slight antenna follow-through, happy relieved face. The closed faucet has NO water. End compatible with input2 without a re-crouch.",
+  "references": [
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-land-low.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/docs/evidencias/water52a2/pilot/key-land-recover.png",
+    "C:/Users/exequ/Documents/ChatGPT/mopzaniarcc/referencias/hormigon_frontal.png"
+  ],
+  "insertAfter": "hero-045",
+  "status": "review pending"
+}

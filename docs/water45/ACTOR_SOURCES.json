@@ -2173,13 +2173,13 @@
     },
     {
       "source": "art-source/water45/child-00.png",
-      "sourceSHA256": "2b6e42fe19b1af582b13d98572adc1870c458ebcd12bad0f61ec31f389f13b8a",
+      "sourceSHA256": "23e9bed11e3a41d8347befc149c84c1ffe9eb475f65eda5765c7321edcbfd765",
       "nativeSize": [
         1536,
         1024
       ],
       "published": "assets/water45/child-00.webp",
-      "publishedSHA256": "0dd2310901e2f0ea587347a09f6ad8419f4ca7d5138e9839243f82469e3db141",
+      "publishedSHA256": "e004cde0d7960a1ec3f12fac2d3a164f2a1adea55d546c587f1cf4a38685d823",
       "rgbaPixelExact": true
     },
     {
@@ -2195,35 +2195,35 @@
     },
     {
       "source": "art-source/water45/child-fill-low.png",
-      "sourceSHA256": "ad5e52e4e8740d3cbb46d0a7a45912ad0dcff7c32e4a1c9472d01d2982e3b0e7",
+      "sourceSHA256": "7e143120a50d6fe5c2fd51dcec3b7ac7cf44b2f9f89ebe599fbfcc424687985d",
       "nativeSize": [
         1254,
         1254
       ],
       "published": "assets/water45/child-fill-low.webp",
-      "publishedSHA256": "1258aae9b4dad204ede834ada58d10c07f4054c8391bc1ee1f742e1a7f011fd5",
+      "publishedSHA256": "a52cfe63ba26fe9825762f7f71d4ce79442805663e35f1468a5c00281665b0f8",
       "rgbaPixelExact": true
     },
     {
       "source": "art-source/water45/child-fill-mid.png",
-      "sourceSHA256": "9b0d706cb9dd92c9bcfa57843e4e66b95a3f8c87444f3c13c49ce6fd1e2b33e8",
+      "sourceSHA256": "ce2d42f626dea6e0e9ab82b112147c2271b9641bca0a5777704a6c4e82c67b97",
       "nativeSize": [
         1254,
         1254
       ],
       "published": "assets/water45/child-fill-mid.webp",
-      "publishedSHA256": "df5152601b73051cc7187d7d4f7043b28858e1d44c34188e03c4942464619976",
+      "publishedSHA256": "3ffd238d8c5f4d9c6e6abea4a69e2867465059aca093695f9c3d5c4b19324e90",
       "rgbaPixelExact": true
     },
     {
       "source": "art-source/water45/child-fill-high.png",
-      "sourceSHA256": "91f15cc47945839c62447fbf3127d89e29d37e73c93b63407172fb5d228dea59",
+      "sourceSHA256": "bc165765eb77e3487eb510a09d611399e7673262246328ca330982bc8a2797b3",
       "nativeSize": [
         1254,
         1254
       ],
       "published": "assets/water45/child-fill-high.webp",
-      "publishedSHA256": "437618fa61e53a97742e9b70f879541dc2a9ea1c5ce0fa4eeb4ba5c689a85a6f",
+      "publishedSHA256": "0492e6b70becddd7c9f7be0244fb4ecbf06622869685a44699785da7e03a62a7",
       "rgbaPixelExact": true
     },
     {
@@ -2366,19 +2366,19 @@
         512,
         512
       ],
-      "sourceRGBAHash": "e7c94d3de3a3008535cc1e32a4744c71fcd75ed130355bb958a6ac8c53ae3659",
+      "sourceRGBAHash": "deda9f73bca98091bd108c462abb39353f200626450b47fec939e9ccb6114341",
       "pivot": [
-        89.5,
-        488.0
+        96.5,
+        512.0
       ],
       "bounds": [
-        30,
-        24,
-        455,
-        492
+        0,
+        0,
+        476,
+        512
       ],
-      "stemHeight": 171,
-      "groundContactX": 309.0,
+      "stemHeight": 191,
+      "groundContactX": 307.0,
       "drawingScale": 1.0
     },
     {
@@ -2534,19 +2534,19 @@
         1254,
         1254
       ],
-      "sourceRGBAHash": "998f709258a4aeb2f726cf024596532dfecb65512f2c9d885b444e20ae16605a",
+      "sourceRGBAHash": "88e8258d2f0c7c3959cb6c61732fbb0e685403f0246e7cfef503c56168423524",
       "pivot": [
         217.5,
-        1199.0
+        1200.0
       ],
       "bounds": [
         74,
-        55,
-        1118,
+        54,
+        1120,
         1208
       ],
       "stemHeight": 424,
-      "groundContactX": 792.5,
+      "groundContactX": 794.0,
       "drawingScale": 0.4033018867924528
     },
     {
@@ -2558,19 +2558,19 @@
         1254,
         1254
       ],
-      "sourceRGBAHash": "98faa00b8155354f82fbd015681fae5b4c1d5aecc9fcc283e36b9cf9160f14e4",
+      "sourceRGBAHash": "f9b1b58262f43cad5b960415b2849df28c489e12cff811fe248a90049f097ad9",
       "pivot": [
-        217.5,
-        1200.0
+        217.0,
+        1196.0
       ],
       "bounds": [
         74,
-        54,
-        1120,
-        1209
+        52,
+        1122,
+        1210
       ],
       "stemHeight": 424,
-      "groundContactX": 791.5,
+      "groundContactX": 978.0,
       "drawingScale": 0.4033018867924528
     },
     {
@@ -2582,20 +2582,20 @@
         1254,
         1254
       ],
-      "sourceRGBAHash": "33a5a65662fd601739c8d33147d63c633cf5a9a5ca4f14110aa0bc0024b90881",
+      "sourceRGBAHash": "1f12f44b92ed126647e3ccc72893b76746599eb86e3a6774915efe4a7aef2b8b",
       "pivot": [
-        218.0,
-        1200.0
+        217.0,
+        1201.0
       ],
       "bounds": [
         74,
-        53,
-        1120,
-        1209
+        49,
+        1121,
+        1210
       ],
-      "stemHeight": 423,
-      "groundContactX": 976.0,
-      "drawingScale": 0.40425531914893614
+      "stemHeight": 424,
+      "groundContactX": 977.0,
+      "drawingScale": 0.4033018867924528
     },
     {
       "id": "child-015",
