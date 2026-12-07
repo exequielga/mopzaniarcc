@@ -162,3 +162,58 @@ html.ux-short-landscape .arcade-passport .passport-guardian p{font-size:12px;}
 /* The optional no-audio notice is above the buttons, not over the primary action. */
 #app #ui[data-screen="menu"] .hub-heading:has(.audio-unavailable) .audio-unavailable{top:auto;bottom:7px;}
 html.ux-short-landscape .arcade-passport .passport-header button{min-height:44px;}
+
+/* 05-D.3-r2: cover artwork, not a web-style dashboard. All changes are scoped to the menu or actual medal images. */
+#app #ui[data-screen="menu"] .adventure-hub{inset:440px auto auto 456px;width:645px;gap:13px;align-items:center;}
+#app #ui[data-screen="menu"] .hub-actions{grid-template-columns:1fr;gap:0;justify-items:center;}
+#app #ui[data-screen="menu"] .hub-actions .menu42-button{position:relative;grid-column:auto;grid-row:auto;width:100%;height:auto;min-height:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible;display:grid;place-items:center;filter:drop-shadow(0 6px 3px #09234477);}
+#app #ui[data-screen="menu"] .hub-actions #play{width:520px;grid-column:1;grid-row:1;min-height:0;background:transparent;box-shadow:none;border:0;}
+#app #ui[data-screen="menu"] .hub-actions #how-to,#app #ui[data-screen="menu"] .hub-actions #choose-work{grid-column:1;grid-row:auto;width:455px;min-height:0;background:transparent;box-shadow:none;border:0;}
+#app #ui[data-screen="menu"] .hub-actions .cover-action-art{display:block;position:static;width:100%;height:auto;opacity:1;max-width:100%;pointer-events:none;user-select:none;}
+#app #ui[data-screen="menu"] .hub-actions .cover-action-fallback{display:none;}
+#app #ui[data-screen="menu"] .hub-actions .art-missing{background:linear-gradient(#ffe77b,#ffae1d)!important;border:4px solid #092c54!important;border-radius:30px;min-height:64px!important;color:#0c315b;}
+#app #ui[data-screen="menu"] .hub-actions .art-missing .cover-action-art{display:none;}
+#app #ui[data-screen="menu"] .hub-actions .art-missing .cover-action-fallback{display:block;font:32px/1.1 Lilita,sans-serif;}
+#app #ui[data-screen="menu"] .hub-actions .menu42-button:focus-visible{outline:3px solid #fff7b3;outline-offset:2px;border-radius:40px;}
+#app #ui[data-screen="menu"] .hub-actions .menu42-button:active{transform:translateY(3px) scale(.98);}
+#app #ui[data-screen="menu"] #menu-passport.hub-passport{width:100%;min-height:0;gap:7px;padding:8px 13px 12px;border:4px solid #102e53;border-radius:22px;background:linear-gradient(160deg,#1459a5f5,#082c60f5);color:#fff7d8;box-shadow:0 4px #061b3c,0 0 0 2px #ffce5b,inset 0 2px #91d9ff99;}
+#app #ui[data-screen="menu"] .medal-shelf-heading{justify-content:flex-start;gap:10px;}
+#app #ui[data-screen="menu"] .medal-shelf-heading strong{font:32px/1.05 Lilita,sans-serif;color:#fff2bd;text-shadow:0 2px #051c39;}
+#app #ui[data-screen="menu"] .medal-count{margin-left:auto;font:22px/1 Lilita,sans-serif;background:#ffc83c;color:#12315a;border:2px solid #ffe68c;}
+#app #ui[data-screen="menu"] .medal-open-arrow{font:36px/.85 Lilita,sans-serif;color:#ffdf73;}
+#app #ui[data-screen="menu"] .medal-shelf{gap:5px;}
+#app #ui[data-screen="menu"] .arcade-medal{border-radius:14px;border:1px solid #99c7eb66;background:#062248;box-shadow:none;}
+#app #ui[data-screen="menu"] .arcade-medal.earned{border-color:#f9ca59;background:radial-gradient(circle,#ffe6a34a,transparent 75%),#103963;box-shadow:inset 0 0 8px #ffc64040;}
+#app #ui[data-screen="menu"] .arcade-medal.locked{background:#091f3d;border-color:#8194ac66;}
+.medal-image-clip{position:absolute!important;display:block!important;inset:3%;width:auto!important;height:auto!important;overflow:hidden;pointer-events:none;}
+.medal-image-source{position:absolute!important;display:block;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;pointer-events:none;}
+.medal-image-source[hidden]{display:none!important;}
+.medal-image-error{display:none!important;}
+.medal-image-missing .medal-image-error{position:absolute;inset:0;display:grid!important;place-items:center;color:#fff0a5;font:900 18px Nunito,sans-serif;}
+.arcade-medal.locked .medal-image-clip{filter:grayscale(1);opacity:.55;}
+.arcade-medal.earned .medal-image-clip{filter:drop-shadow(0 1px 1px #0b1c35);}
+.passport-real-art{position:relative;overflow:hidden;}
+/* Keep all established quick controls, but make them visually part of the original navy/gold artwork. */
+#app #ui[data-screen="menu"]>.hub-quick button{background:linear-gradient(#3189db,#0a4d9c 60%,#08346d);color:#fff5d0;border:3px solid #092e5b;border-radius:24px;box-shadow:0 3px #061e40,inset 0 2px #b4e3ffb0;}
+#app #ui[data-screen="menu"]>.hub-quick button[aria-pressed="true"]{background:linear-gradient(#ffe581,#ffb11a);border-color:#123360;color:#102e53;box-shadow:0 3px #09244a,inset 0 2px #fff6c2;}
+#app #ui[data-screen="menu"]>.hub-quick button svg{filter:drop-shadow(0 1px #071d4950);}
+/* Compact cover: actual touch targets >=44 px; use two secondary actions side by side to save height. */
+#app #ui.compact-ui[data-screen="menu"] .adventure-hub,#app.short-landscape #ui.compact-ui[data-screen="menu"] .adventure-hub{left:calc(var(--game-left,0px) + var(--game-width,100%)*.405);top:auto;right:auto;bottom:calc(max(9px,var(--safe-bottom)) + max(0px,(100% - var(--game-height,100%))/2));width:clamp(216px,calc(var(--game-width,100%)*.345),420px);gap:5px;transform:translateX(-50%);}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions,#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 5px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #play,#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #play{grid-column:1/-1;grid-row:1;width:80%;height:clamp(48px,calc(var(--game-height,300px)*.17),76px);min-height:44px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #how-to,#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #how-to{grid-column:1;grid-row:2;width:100%;height:44px;min-height:44px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #choose-work,#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #choose-work{grid-column:2;grid-row:2;width:100%;height:44px;min-height:44px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions .cover-action-art{width:100%;height:100%;object-fit:contain;}
+#app #ui.compact-ui[data-screen="menu"] #menu-passport.hub-passport{padding:5px 6px 6px;gap:3px;border-width:2px;border-radius:10px;box-shadow:0 2px #061b3c,0 0 0 1px #ffce5b;}
+#app #ui.compact-ui[data-screen="menu"] .medal-shelf-heading strong{font-size:clamp(15px,2.2vw,22px);}
+#app #ui.compact-ui[data-screen="menu"] .medal-count{font-size:13px;padding:2px 5px;border-width:1px;}
+#app #ui.compact-ui[data-screen="menu"] .medal-open-arrow{font-size:22px;}
+#app #ui.compact-ui[data-screen="menu"] .medal-shelf{gap:2px;}
+#app #ui.compact-ui[data-screen="menu"] .arcade-medal{border-radius:5px;}
+#app #ui.compact-ui[data-screen="menu"]>.hub-quick button{border-width:2px;border-radius:13px;}
+#app.portrait-menu #ui[data-screen="menu"] .adventure-hub,#app.portrait-menu #ui.compact-ui[data-screen="menu"] .adventure-hub{position:relative;inset:auto;width:100%;transform:none;gap:8px;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions #play{height:72px;width:80%;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions #how-to,#app.portrait-menu #ui[data-screen="menu"] .hub-actions #choose-work{height:48px;}
+#app.portrait-menu #ui[data-screen="menu"] #menu-passport.hub-passport{padding:8px;}
+
+.medal-image-source{object-fit:fill;}

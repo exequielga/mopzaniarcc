@@ -5,19 +5,21 @@ import {glyph,instructions,screen,ui} from '../ui';
 import type {MenuAudio} from './MenuAudio';
 import type {MenuWorld} from './MenuWorld';
 import {gameAudioAvailable} from '../platform/audioCapabilities';
-import {openArcadePassport,menuMedals} from '../passport/ArcadePassport';
+import {openArcadePassport,menuMedals,bindMedalImages} from '../passport/ArcadePassport';
 import type {DifficultyId} from '../gameplay/DifficultySystem';
+import {menuUrl} from './assets';
 
 const icons={play:'<path d="M8 5v14l12-7z" fill="currentColor" stroke="none"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2.5-3 4m0 3h.01"/>',works:'<path d="M3 19h18M5 19V8l7-4 7 4v11M9 19v-6h6v6"/>',sliders:'<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/>'} as const;
 const symbol=(key:keyof typeof icons)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key]}</svg>`;
+const illustrated=(asset:string,label:string)=>`<img class="cover-action-art" src="${new URL(menuUrl(asset),document.baseURI).href}" alt="" width="${asset==='play'?813:asset==='how'?806:805}" height="${asset==='play'?261:asset==='how'?164:163}" draggable="false"><span class="cover-action-fallback" aria-hidden="true">${label}</span>`;
 export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio,play:()=>void,choose:()=>void,playMission:(missionId:string,difficulty:DifficultyId)=>void):void{
  screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
  <section class="adventure-hub" aria-label="Menú de aventuras">
   <header class="hub-heading"><h2>¡A construir Chile!</h2></header>
   <nav class="menu42-actions hub-actions" aria-label="Menú principal">
-   <button id="play" class="menu42-button hub-primary" aria-label="¡JUGAR!">${symbol('play')}<span><strong>¡JUGAR!</strong><small>¡Vamos a construir!</small></span></button>
-   <button id="how-to" class="menu42-button hub-secondary" aria-label="CÓMO JUGAR">${symbol('help')}<span><strong>Cómo jugar</strong></span></button>
-   <button id="choose-work" class="menu42-button hub-secondary" aria-label="ELEGIR OBRA">${symbol('works')}<span><strong>Elegir obra</strong></span></button>
+   <button id="play" class="menu42-button hub-primary" aria-label="¡JUGAR!">${illustrated('play','¡JUGAR!')}</button>
+   <button id="how-to" class="menu42-button hub-secondary" aria-label="CÓMO JUGAR">${illustrated('how','CÓMO JUGAR')}</button>
+   <button id="choose-work" class="menu42-button hub-secondary" aria-label="ELEGIR OBRA">${illustrated('choose','ELEGIR OBRA')}</button>
   </nav>
   <button id="menu-passport" class="hub-passport" aria-haspopup="dialog" aria-label="Mis medallas">${menuMedals()}</button>
  </section>
@@ -25,6 +27,11 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
   <footer class="arcade-menu-credit">Registro de Contratistas y Consultores · MOP</footer>
   <p id="system-status" class="sr-only" role="status"></p>
  `,'menu');
+ for(const img of ui.querySelectorAll<HTMLImageElement>('.cover-action-art')){
+  const missing=()=>img.parentElement?.classList.add('art-missing');
+  img.addEventListener('error',missing,{once:true});if(img.complete&&!img.naturalWidth)missing();
+ }
+ bindMedalImages(ui);
  ui.classList.toggle('reduced-motion',preferences.reducedMotion);
  if(!gameAudioAvailable){const sound=ui.querySelector<HTMLButtonElement>('#sound')!;sound.disabled=true;sound.setAttribute('aria-label','Audio no disponible en este navegador');sound.setAttribute('aria-pressed','false');const note=document.createElement('p');note.className='audio-unavailable';note.setAttribute('role','status');note.textContent='Audio no disponible en este navegador. ¡Puedes seguir jugando!';ui.querySelector('.hub-heading')!.append(note);}
  const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>('#'+id)!.addEventListener('click',action);};

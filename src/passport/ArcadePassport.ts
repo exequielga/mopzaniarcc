@@ -5,13 +5,27 @@ import {progression} from '../progression/ProgressionSystem';
 import type {Recognition} from '../progression/RecognitionSystem';
 
 const esc=(s:string)=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
+/** Use real HTML images, not relative URLs in CSS custom properties. Vite's
+ * relative base must resolve against index.html, never the bundled CSS path. */
+function medalImage(recognition:Recognition):string{
+ const art=medalArtwork(recognition),url=new URL(import.meta.env.BASE_URL+art.path,document.baseURI).href;
+ const columns=recognition.columns,index=recognition.index;
+ const geometry=recognition.image?'width:100%;height:100%;left:0;top:0;object-fit:contain':`width:${columns*100}%;height:200%;left:${-(index%columns)*100}%;top:${-Math.floor(index/columns)*100}%`;
+ return `<span class="medal-image-clip" aria-hidden="true"><img class="medal-image-source" src="${esc(url)}" alt="" draggable="false" style="${geometry}"><span class="medal-image-error">!</span></span>`;
+}
+export function bindMedalImages(root:HTMLElement):void{
+ for(const img of root.querySelectorAll<HTMLImageElement>('.medal-image-source')){
+  if(img.dataset.bound)return;img.dataset.bound='true';
+  const missing=()=>{img.parentElement?.classList.add('medal-image-missing');img.hidden=true;};
+  img.addEventListener('error',missing,{once:true});if(img.complete&&!img.naturalWidth)missing();
+ }
+}
 function token(recognition:Recognition,earned:boolean):string{
- const art=medalArtwork(recognition);
- return `<span class="arcade-medal ${earned?'earned':'locked'}" data-medal="${esc(recognition.id)}" data-earned="${earned}" role="img" aria-label="${esc(recognition.name)}: ${earned?'conseguida':'por conseguir'}" title="${esc(recognition.name)} · ${earned?'¡Conseguida!':'Por conseguir'}"><span class="arcade-medal-art" style="--medal-art:url('${esc(import.meta.env.BASE_URL+art.path)}');--medal-size:${art.size};--medal-position:${art.position}"></span><span class="arcade-medal-state" aria-hidden="true">${earned?'✓':'•'}</span></span>`;
+ return `<span class="arcade-medal ${earned?'earned':'locked'}" data-medal="${esc(recognition.id)}" data-earned="${earned}" role="img" aria-label="${esc(recognition.name)}: ${earned?'conseguida':'por conseguir'}" title="${esc(recognition.name)} · ${earned?'¡Conseguida!':'Por conseguir'}">${medalImage(recognition)}<span class="arcade-medal-state" aria-hidden="true">${earned?'✓':'•'}</span></span>`;
 }
 export function menuMedals():string{
  const p=buildPassport(progression().progress);
- return `<span class="medal-shelf-heading"><strong>¡Mis medallas!</strong><span class="medal-count">${p.collected}/${p.medalTotal}</span></span><span class="medal-shelf" aria-label="Colección de nueve medallas">${p.works.map(w=>token(w.recognition,w.complete)).join('')}${p.extras.map(e=>token(e.recognition,e.unlocked)).join('')}${token(p.guardianMedal,p.guardian)}</span>`;
+ return `<span class="medal-shelf-heading"><strong>Mis medallas</strong><span class="medal-count">${p.collected}/${p.medalTotal}</span><span class="medal-open-arrow" aria-hidden="true">›</span></span><span class="medal-shelf" aria-label="Colección de nueve medallas">${p.works.map(w=>token(w.recognition,w.complete)).join('')}${p.extras.map(e=>token(e.recognition,e.unlocked)).join('')}${token(p.guardianMedal,p.guardian)}</span>`;
 }
 export function workMedal(id:string):string{
  const work=buildPassport(progression().progress).works.find(w=>w.id===id);
@@ -31,6 +45,14 @@ export function openArcadePassport(scene:Phaser.Scene,root:HTMLElement,options:P
  if(!content||!heading||!level||!header||!footer)return;
  dialog.classList.add('arcade-passport');
  const p=buildPassport(progression().progress);
+ const replaceArt=(node:Element|null,recognition:Recognition)=>{
+  if(!(node instanceof HTMLElement))return;
+  node.style.backgroundImage='none';node.innerHTML=medalImage(recognition);node.classList.add('passport-real-art');
+ };
+ for(const w of p.works)replaceArt(dialog.querySelector(`[data-work="${w.id}"] .passport-medal`),w.recognition);
+ for(const e of p.extras)replaceArt(dialog.querySelector(`[data-badge="${e.recognition.id}"] .passport-medal`),e.recognition);
+ replaceArt(dialog.querySelector('.passport-guardian-art .passport-medal'),p.guardianMedal);
+ bindMedalImages(dialog);
  const tabs=document.createElement('nav');tabs.className='arcade-passport-tabs';tabs.setAttribute('aria-label','Colección de medallas');
  tabs.innerHTML=`<button type="button" data-medal-page="works" aria-pressed="true">Obras ${p.count}/${p.total}</button><button type="button" data-medal-page="extras" aria-pressed="false">Otros logros</button><button type="button" data-medal-page="guardian" aria-pressed="false">Gran medalla</button>`;
  tabs.append(level);header.after(tabs);dialog.append(footer);

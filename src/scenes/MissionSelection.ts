@@ -9,7 +9,7 @@ import {buttonSound} from '../settings';
 import {bindControls,brand,button,controls,screen,ui} from '../ui';
 import './mission-selection.css';
 import {passportGlyph} from '../passport/PassportView';
-import {openArcadePassport,workMedal} from '../passport/ArcadePassport';
+import {openArcadePassport,workMedal,bindMedalImages} from '../passport/ArcadePassport';
 const copy={bridge:{title:'Puente',text:'Conecta las dos orillas.'},road:{title:'Carretera',text:'Abre nuevos caminos.'},water:{title:'Agua Potable Rural',text:'Lleva agua a las familias.'},airport:{title:'Aeropuerto',text:'Conecta nuevos destinos.'}};
 const levels:Record<DifficultyId,string>={explorador:'Más tranquilo',constructor:'El desafío clásico',experto:'¡A toda velocidad!'};
 const format=(n:number)=>n.toLocaleString('es-CL');
@@ -27,7 +27,8 @@ export class MissionSelection extends Phaser.Scene {
    <div class="works-level selector-level"><span class="works-level-label">TU DESAFÍO</span><div class="difficulty-picker" role="group" aria-label="Dificultad">${DIFFICULTIES.map(id=>`<button id="difficulty-${id}" aria-pressed="${id===this.difficulty}"><b>${id.toUpperCase()}</b><small>${levels[id]}</small></button>`).join('')}</div></div>
    <div class="mission-cards works-grid" data-count="${missions.length}">${missions.map((m,index)=>{const info=copy[m.environment],done=progress.progress.completed.includes(m.id);const path=m.environment==='bridge'?cinemaManifest.frames.at(-1)?.path:ART.find(a=>a.key===m.thumbnail)?.path;return `<button class="mission-card works-card" id="choose-${m.id}" data-mission="${m.id}" data-environment="${m.environment}"><span class="mission-thumbnail works-art">${path?`<img src="${import.meta.env.BASE_URL}${path}" alt="" draggable="false">`:''}<span class="works-status ${done?'is-complete':''}">${done?'✓ COMPLETADA':`AVENTURA ${index+1}`}</span>${workMedal(m.id)}</span><span class="works-body"><b>${info.title}</b><small>${info.text}</small><span class="works-record">RÉCORD <strong>${format(progress.recordFor(m.id,this.difficulty))}</strong></span><span class="works-play">¡JUGAR! <span aria-hidden="true">▶</span></span></span></button>`;}).join('')}${missions.length?'':'<p class="works-empty">Pronto tendremos nuevas aventuras.</p>'}</div>
   </section>`,'mission-selection');
-  for(const img of ui.querySelectorAll<HTMLImageElement>('.works-art img')){const fallback=()=>{img.hidden=true;};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();}
+  for(const img of ui.querySelectorAll<HTMLImageElement>('.works-art > img')){const fallback=()=>{img.hidden=true;};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();}
+  bindMedalImages(ui);
   const launch=(missionId:string,difficulty:DifficultyId)=>{if(leaving||!missions.some(m=>m.id===missionId))return;leaving=true;buttonSound(this);this.scene.start('MissionLoader',{missionId,difficulty});};
   for(const mission of missions)button(`choose-${mission.id}`,()=>launch(mission.id,this.difficulty));
   button('selection-passport',()=>{if(!leaving){buttonSound(this);openArcadePassport(this,ui,{difficulty:this.difficulty,play:launch});}});

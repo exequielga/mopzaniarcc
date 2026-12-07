@@ -4,7 +4,7 @@ const layout=(page:Page)=>page.evaluate(()=>(window as any).__MOPZANIA_LAYOUT_QA
 async function reachable(page:Page,id:string){const b=page.locator('#'+id);await b.scrollIntoViewIfNeeded();await expect(b).toBeVisible();const r=await b.boundingBox();expect(r).not.toBeNull();expect(r!.height).toBeGreaterThanOrEqual(44);await b.click({trial:true});}
 for(const [width,height] of [[320,568],[390,844],[430,932]])test(`05-D.2: menú y obras vertical ${width}x${height}`,async({browser})=>{
  test.setTimeout(90000);const c=await browser.newContext({viewport:{width,height},hasTouch:true,isMobile:true});const page=await c.newPage();try{
-  await page.goto('./?qa=1');await expect(page.locator('html')).toHaveAttribute('data-mopzania-build','05-D.3-r1');await expect(page.locator('#ux-release')).toHaveCount(0);await expect(page.locator('.adventure-hub')).toBeVisible();await expect(page.locator('.orientation-dialog[open]')).toHaveCount(0);
+  await page.goto('./?qa=1');await expect(page.locator('html')).toHaveAttribute('data-mopzania-build','05-D.3-r2');await expect(page.locator('#ux-release')).toHaveCount(0);await expect(page.locator('.adventure-hub')).toBeVisible();await expect(page.locator('.orientation-dialog[open]')).toHaveCount(0);
   for(const id of ['play','how-to','choose-work','menu-passport','sound','control-settings','motion','fullscreen','settings-open'])await reachable(page,id);
   await page.locator('#settings-open').tap();await expect(page.locator('#hub-settings')).toBeVisible();await page.locator('#hub-settings [data-close]').tap();
   await page.locator('#choose-work').tap();await expect(page.locator('.adventure-selector')).toBeVisible();
