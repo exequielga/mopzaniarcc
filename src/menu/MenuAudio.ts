@@ -1,73 +1,20 @@
 import Phaser from 'phaser';
-import { preferences } from '../settings';
+import {preferences} from '../settings';
 import {menuAudioConfig,type MenuAudioConfig} from './assets';
-
-/** Menu-only owner. It never starts the legacy synthesized music-menu track. */
-export class MenuAudio {
-  readonly config: MenuAudioConfig;
-  private music?: Phaser.Sound.BaseSound;
-  private ambience?: Phaser.Sound.BaseSound;
-  private pending: string | undefined;
-  private cues = new Set<Phaser.Sound.BaseSound>();
-  private last = new Map<string, number>();
-  private active = true;
-  private sync = (): void => {
-    if (!this.active) return;
-    this.scene.sound.mute = !preferences.sound;
-    if (!preferences.sound||!preferences.musicEnabled) this.music?.pause();
-    if (!preferences.sound||!preferences.effectsEnabled) this.ambience?.pause();
-    if (preferences.sound&&!this.scene.sound.locked) {
-      if(preferences.musicEnabled){
-      if (this.music?.isPaused) this.music.resume();
-      else if (!this.music?.isPlaying) this.music?.play();
-      }
-      if(preferences.effectsEnabled){
-      if(this.ambience?.isPaused)this.ambience.resume();else if(!this.ambience?.isPlaying)this.ambience?.play();
-      }
-    }
-  };
-  private unlocked=():void=>{this.sync();if(this.pending){const cue=this.pending;this.pending=undefined;this.effect(cue);}};
-  constructor(private scene: Phaser.Scene) {
-    this.config = menuAudioConfig(scene.cache.json.get('menu42-audio'));
-    if (scene.cache.audio.exists('menu42-music')) this.music = scene.sound.add('menu42-music', { loop: true, volume: preferences.musicVolume * .7 });
-    if(scene.cache.audio.exists('menu42-sfx-nature'))this.ambience=scene.sound.add('menu42-sfx-nature',{loop:true,volume:preferences.effectsVolume*.055});
-    scene.sound.on('unlocked', this.unlocked);
-    scene.events.on('audio-preference', this.sync);
-    // Phaser already unlocks its shared context from body mouse/touch/key
-    // gestures. Reuse that event instead of installing another global listener.
-    this.sync();
-  }
-  activate(): void {
-    if (!preferences.sound || !this.active) return;
-    const manager = this.scene.sound;
-    if (manager instanceof Phaser.Sound.WebAudioSoundManager && manager.context.state === 'suspended') {
-      void manager.context.resume().then(() => { if (this.active) this.sync(); }).catch(() => { /* The next valid user gesture retries. */ });
-    }
-    this.sync();
-  }
-  get musicAvailable():boolean {return !!this.music;}
-  effect(name: string): void {
-    if (!this.active || !preferences.sound || !preferences.effectsEnabled || !this.scene.cache.audio.exists(`menu42-sfx-${name}`)) return;
-    if(this.scene.sound.locked){this.pending=name;return;}
-    const now = performance.now();
-    if (now - (this.last.get(name) ?? -1000) < 120) return;
-    this.last.set(name, now);
-    const cue = this.scene.sound.add(`menu42-sfx-${name}`, { volume: preferences.effectsVolume * (name === 'hover' ? .18 : name==='machine' || name==='dig' ? .09 : .5) });
-    this.cues.add(cue);
-    cue.once('complete', () => { this.cues.delete(cue); cue.destroy(); });
-    cue.play();
-  }
-  diagnostics(): unknown {
-    const manager = this.scene.sound;
-    return { musicKey: this.music?.key ?? null, playing: this.music?.isPlaying ?? false, paused: this.music?.isPaused ?? false, ambiencePlaying:this.ambience?.isPlaying??false,seek:this.music instanceof Phaser.Sound.WebAudioSound?this.music.seek:null,duration:this.music?.duration??null,locked: manager.locked, muted: manager.mute, context: manager instanceof Phaser.Sound.WebAudioSoundManager ? manager.context.state : 'html', ownedCues: this.cues.size, source: this.config.music?.title ?? null };
-  }
-  destroy(): void {
-    this.active = false;
-    this.scene.sound.off('unlocked', this.unlocked);
-    this.scene.events.off('audio-preference', this.sync);
-    this.music?.destroy();
-    this.ambience?.destroy();
-    for (const cue of this.cues) cue.destroy();
-    this.cues.clear();
-  }
+import {gain} from '../audio/AudioPolicy';
+export class MenuAudio{
+ readonly config:MenuAudioConfig;private music:Phaser.Sound.BaseSound|undefined;private ambience:Phaser.Sound.BaseSound|undefined;private pending:string|undefined;private cues=new Map<Phaser.Sound.BaseSound,number>();private last=new Map<string,number>();private active=true;
+ private volume(sound:Phaser.Sound.BaseSound|undefined,value:number):void{if(sound instanceof Phaser.Sound.WebAudioSound||sound instanceof Phaser.Sound.HTML5AudioSound)sound.setVolume(value);}
+ private loop(sound:Phaser.Sound.BaseSound|undefined,wanted:boolean):void{if(!sound)return;if(wanted){if(sound.isPaused)sound.resume();else if(!sound.isPlaying)sound.play();}else if(sound.isPlaying)sound.pause();}
+ private sync=():void=>{if(!this.active)return;this.scene.sound.mute=!preferences.sound;const ready=preferences.sound&&!this.scene.sound.locked&&!document.hidden;
+  this.volume(this.music,gain(preferences.musicVolume,.65));this.volume(this.ambience,gain(preferences.effectsVolume,.09));this.loop(this.music,ready&&preferences.musicEnabled);this.loop(this.ambience,ready&&preferences.effectsEnabled);
+  for(const [cue,weight]of this.cues){this.volume(cue,gain(preferences.effectsVolume,weight));if(!ready||!preferences.effectsEnabled){this.cues.delete(cue);cue.destroy();}}};
+ private unlocked=():void=>{this.sync();if(this.pending){const cue=this.pending;this.pending=undefined;this.effect(cue);}};
+ constructor(private scene:Phaser.Scene){this.config=menuAudioConfig(scene.cache.json.get('menu42-audio'));if(scene.cache.audio.exists('menu42-music'))this.music=scene.sound.add('menu42-music',{loop:true,volume:0});if(scene.cache.audio.exists('menu42-sfx-nature'))this.ambience=scene.sound.add('menu42-sfx-nature',{loop:true,volume:0});scene.sound.on('unlocked',this.unlocked);scene.events.on('audio-preference',this.sync);document.addEventListener('visibilitychange',this.sync);this.sync();}
+ activate():void{if(!preferences.sound||!this.active)return;const manager=this.scene.sound;if(manager instanceof Phaser.Sound.WebAudioSoundManager&&manager.context.state==='suspended')void manager.context.resume().then(()=>{if(this.active)this.sync();}).catch(()=>{});this.sync();}
+ get musicAvailable():boolean{return !!this.music;}
+ effect(name:string):void{const special=name==='machine'?'05f-sfx-engine':name==='dig'?'05f-sfx-dig':'';const key=special&&this.scene.cache.audio.exists(special)?special:`menu42-sfx-${name}`;if(!this.active||!preferences.sound||!preferences.effectsEnabled||document.hidden||!this.scene.cache.audio.exists(key))return;if(this.scene.sound.locked){this.pending=name;return;}const now=performance.now();if(now-(this.last.get(name)??-1000)<120)return;this.last.set(name,now);
+  const weight=name==='hover'?.18:name==='machine'||name==='dig'?.26:.5;const cue=this.scene.sound.add(key,{volume:gain(preferences.effectsVolume,weight)});if(this.cues.size>=6){const first=this.cues.keys().next().value as Phaser.Sound.BaseSound|undefined;if(first){this.cues.delete(first);first.destroy();}}this.cues.set(cue,weight);cue.once('complete',()=>{this.cues.delete(cue);cue.destroy();});if(!cue.play()){this.cues.delete(cue);cue.destroy();}}
+ diagnostics():unknown{const manager=this.scene.sound;return{musicKey:this.music?.key??null,playing:this.music?.isPlaying??false,paused:this.music?.isPaused??false,ambiencePlaying:this.ambience?.isPlaying??false,seek:this.music instanceof Phaser.Sound.WebAudioSound?this.music.seek:null,duration:this.music?.duration??null,locked:manager.locked,muted:manager.mute,context:manager instanceof Phaser.Sound.WebAudioSoundManager?manager.context.state:'html',ownedCues:this.cues.size,source:this.config.music?.title??null};}
+ destroy():void{this.active=false;this.scene.sound.off('unlocked',this.unlocked);this.scene.events.off('audio-preference',this.sync);document.removeEventListener('visibilitychange',this.sync);this.music?.destroy();this.ambience?.destroy();for(const cue of this.cues.keys())cue.destroy();this.cues.clear();}
 }

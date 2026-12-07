@@ -1,0 +1,48 @@
+{
+  "author": "Original synthesized compositions for MOPzania, created for phase 05-F",
+  "thirdPartySamples": false,
+  "tracks": [
+    {
+      "track": "road",
+      "bpm": 126,
+      "durationSeconds": 15.24,
+      "peakDbfs": -4.87,
+      "rmsDbfs": -19.49
+    },
+    {
+      "track": "water",
+      "bpm": 100,
+      "durationSeconds": 19.2,
+      "peakDbfs": -5.34,
+      "rmsDbfs": -19.49
+    },
+    {
+      "track": "airport",
+      "bpm": 118,
+      "durationSeconds": 16.27,
+      "peakDbfs": -6.11,
+      "rmsDbfs": -19.49
+    },
+    {
+      "track": "construction",
+      "bpm": 114,
+      "durationSeconds": 16.84,
+      "peakDbfs": -4.19,
+      "rmsDbfs": -19.49
+    },
+    {
+      "track": "victory",
+      "bpm": 124,
+      "durationSeconds": 15.48,
+      "peakDbfs": -5.85,
+      "rmsDbfs": -19.49
+    },
+    {
+      "track": "results",
+      "bpm": 96,
+      "durationSeconds": 20.0,
+      "peakDbfs": -5.24,
+      "rmsDbfs": -19.49
+    }
+  ]
+}
