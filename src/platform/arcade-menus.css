@@ -1,0 +1,164 @@
+/* 05-D.3: shared toy-like arcade language. Loaded last; never changes the canvas,
+   gameplay geometry, sprites, collision or the short-landscape victory layout. */
+:root{--arc-ink:#17375e;--arc-gold:linear-gradient(180deg,#fff9a9 0%,#ffdc50 43%,#ffad24 100%);--arc-aqua:linear-gradient(180deg,#8ef2ff 0%,#31bddc 44%,#177eaf 100%);--arc-green:linear-gradient(180deg,#d8ff92 0%,#8cdb51 44%,#3f9d58 100%);--arc-purple:linear-gradient(180deg,#e2c6ff 0%,#b091f2 46%,#7458cb 100%);--arc-panel:linear-gradient(145deg,#216fab,#103b77 64%,#152c57);--arc-rim:#ffedb0;--arc-font:Lilita,sans-serif;}
+/* Portada: NO full-height panel, NO backdrop-filter, NO overlay over the excavator.
+   Logical safe composition: x 440–1100 / y 465–960; workers and machine x >=1200. */
+#app #ui[data-screen="menu"] .adventure-hub{position:absolute;inset:465px auto auto 455px;width:650px;height:auto;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:15px;padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible;pointer-events:none;}
+#app #ui[data-screen="menu"] .adventure-hub>*{pointer-events:auto;}
+#app #ui[data-screen="menu"] .hub-heading{display:none;}
+#app #ui[data-screen="menu"] .hub-actions{position:static;inset:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;flex:none;margin:0;}
+#app #ui[data-screen="menu"] .hub-actions .menu42-button{width:100%;height:auto;min-width:0;min-height:94px;padding:12px 13px;display:flex;align-items:center;justify-content:center;gap:11px;border:4px solid #d7faff;border-radius:24px;background:var(--arc-aqua);color:#103a59;box-shadow:0 6px 0 #07547f,0 10px 0 #082c4eaa,inset 0 3px 0 #fff9;line-height:1;animation:none;text-align:center;touch-action:manipulation;}
+#app #ui[data-screen="menu"] .hub-actions #play{grid-column:1/-1;grid-row:auto;min-height:125px;background:var(--arc-gold);border-color:#fff7c3;box-shadow:0 7px #b96116,0 12px #0e355bb0,inset 0 4px #fff9;}
+#app #ui[data-screen="menu"] .hub-actions #choose-work{grid-column:2;grid-row:2;background:var(--arc-green);border-color:#efffc4;box-shadow:0 6px #367544,0 10px #0e355b80,inset 0 3px #fff9;}
+#app #ui[data-screen="menu"] .hub-actions #how-to{grid-column:1;grid-row:2;}
+#app #ui[data-screen="menu"] .hub-actions strong{font:32px/1.02 var(--arc-font);letter-spacing:.1px;white-space:normal;text-shadow:0 1px #fffb;}
+#app #ui[data-screen="menu"] .hub-actions #play strong{font-size:63px;}
+#app #ui[data-screen="menu"] .hub-actions small{font:900 19px/1.1 Nunito,sans-serif;color:#65421c;}
+#app #ui[data-screen="menu"] .hub-actions svg{width:42px;height:42px;flex:none;filter:drop-shadow(0 1px #fff8);}
+#app #ui[data-screen="menu"] .hub-actions #play svg{width:60px;height:60px;}
+/* All nine real medal artworks, including supplementary achievements and guardian. */
+#app #ui[data-screen="menu"] #menu-passport.hub-passport{display:grid;grid-template-columns:minmax(0,1fr);grid-column:auto;grid-row:auto;gap:6px;position:static;inset:auto;width:100%;height:auto;min-height:0;padding:10px 13px 12px;border:3px solid #ffed9c;border-radius:22px;background:linear-gradient(150deg,#fff3b5f5,#ffd76bed);color:#5e341e;box-shadow:0 5px #a66b29,0 8px 14px #0a293a77,inset 0 2px #fff9;cursor:pointer;text-align:left;}
+#app #ui[data-screen="menu"] .medal-shelf-heading{display:flex;align-items:center;justify-content:space-between;gap:6px;line-height:1;}
+#app #ui[data-screen="menu"] .medal-shelf-heading strong{font:30px/1 var(--arc-font);color:#65381b;}
+#app #ui[data-screen="menu"] .medal-count{display:block;border:2px solid #a76525;border-radius:99px;padding:3px 10px;background:#fff8cf;color:#6d451e;font:23px/1 var(--arc-font);}
+#app #ui[data-screen="menu"] .medal-shelf{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;align-items:center;}
+.arcade-medal{position:relative;display:block!important;width:100%;aspect-ratio:1;min-width:0;isolation:isolate;border-radius:50%;background:radial-gradient(circle,#fff4bd,#e7a93f);border:2px solid #fff7c4;box-shadow:0 2px 0 #8b592b;}
+.arcade-medal-art{position:absolute;inset:4%;display:block!important;background-image:var(--medal-art);background-size:var(--medal-size);background-position:var(--medal-position);background-repeat:no-repeat;}
+.arcade-medal.locked{background:#a4b0ac;border-color:#dbe0d6;box-shadow:0 2px #71847d;}
+.arcade-medal.locked .arcade-medal-art{filter:grayscale(1) brightness(.8);opacity:.68;}
+.arcade-medal.earned{background:radial-gradient(circle,#fffde4 10%,#ffd45f 70%,#d18b26);box-shadow:0 2px #a65c18,0 0 9px #ffe06b99;}
+.arcade-medal-state{position:absolute;right:-4%;bottom:-4%;display:grid!important;place-items:center;min-width:30%;height:30%;padding:0 2px;border-radius:50%;border:1px solid #fff6ca;background:#52716b;color:white;font:900 clamp(8px,1em,15px)/1 Nunito,sans-serif;}
+.arcade-medal.earned .arcade-medal-state{background:#207c4e;}
+/* Independent controls in the sky, not over the animated machine. */
+#app #ui[data-screen="menu"]>.hub-quick{position:absolute;top:35px;right:38px;display:grid;grid-template-columns:repeat(6,66px);gap:8px;width:auto;pointer-events:none;}
+#app #ui[data-screen="menu"]>.hub-quick button{width:66px;min-height:68px;height:68px;border:2px solid #b6eaff;border-radius:19px;padding:5px 1px;background:var(--arc-aqua);color:#103a59;box-shadow:0 4px #0e5886,inset 0 2px #fff8;pointer-events:auto;}
+#app #ui[data-screen="menu"]>.hub-quick button[aria-pressed="true"]{background:var(--arc-gold);color:#5e391b;border-color:#fff1b6;box-shadow:0 4px #b86a21;}
+#app #ui[data-screen="menu"]>.hub-quick button span{font:900 11px/1 Nunito,sans-serif;white-space:nowrap;}
+#app #ui[data-screen="menu"]>.hub-quick button svg{width:28px;height:28px;}
+.arcade-menu-credit{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);font:900 13px/1 Nunito,sans-serif;color:#fff9df;text-shadow:0 1px 3px #08264d,0 0 6px #08264d;white-space:nowrap;pointer-events:none!important;}
+#app #ui[data-screen="menu"] .adventure-hub button:active,#app #ui[data-screen="menu"]>.hub-quick button:active{transform:translateY(3px);filter:brightness(.98);}
+#app #ui[data-screen="menu"] button:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+@media(hover:hover) and (pointer:fine){#app #ui[data-screen="menu"] .adventure-hub button:hover{filter:brightness(1.07);transform:translateY(-2px);}}
+/* Screen-pixel menu independent of the logical world. The central river is the button zone;
+   the entire animated excavator stays in the right-hand foreground. */
+#app #ui.compact-ui[data-screen="menu"] .adventure-hub{left:calc(var(--game-left,0px) + var(--game-width,100%)*.405);top:auto;bottom:calc(max(12px,var(--safe-bottom)) + max(0px,(100% - var(--game-height,100%))/2));right:auto;width:clamp(210px,calc(var(--game-width,100%)*.34),420px);transform:translateX(-50%);gap:8px;padding:0;border:0;overflow:visible;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions{gap:7px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions .menu42-button{min-height:44px;border-width:2px;border-radius:12px;padding:5px;gap:5px;box-shadow:0 3px #07547f,0 5px #082c4e66,inset 0 1px #fff9;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #play{min-height:56px;box-shadow:0 4px #b96116,0 6px #0e355b88,inset 0 2px #fff9;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #choose-work{box-shadow:0 3px #367544,0 5px #0e355b66,inset 0 1px #fff9;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions strong{font-size:clamp(13px,2vw,23px);}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #play strong{font-size:clamp(27px,4vw,40px);}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions small{display:none;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions svg{width:20px;height:20px;}
+#app #ui.compact-ui[data-screen="menu"] .hub-actions #play svg{width:28px;height:28px;}
+#app #ui.compact-ui[data-screen="menu"] #menu-passport.hub-passport{padding:5px 6px 7px;border-width:2px;border-radius:11px;gap:4px;box-shadow:0 3px #a66b29,0 5px 9px #0a293a66;}
+#app #ui.compact-ui[data-screen="menu"] .medal-shelf-heading strong{font-size:clamp(15px,2.2vw,24px);}
+#app #ui.compact-ui[data-screen="menu"] .medal-count{font-size:13px;padding:2px 5px;border-width:1px;}
+#app #ui.compact-ui[data-screen="menu"] .medal-shelf{gap:2px;}
+#app #ui.compact-ui[data-screen="menu"] .arcade-medal{border-width:1px;}
+#app #ui.compact-ui[data-screen="menu"] .arcade-medal-state{font-size:8px;}
+#app #ui.compact-ui[data-screen="menu"]>.hub-quick{top:var(--safe-top);right:var(--safe-right);grid-template-columns:repeat(6,44px);gap:4px;}
+#app #ui.compact-ui[data-screen="menu"]>.hub-quick button{width:44px;height:44px;min-height:44px;gap:2px;border-radius:11px;}
+#app #ui.compact-ui[data-screen="menu"]>.hub-quick button svg{width:20px;height:20px;}
+#app #ui.compact-ui[data-screen="menu"]>.hub-quick button span{font-size:8px;}
+#app #ui.compact-ui[data-screen="menu"] .arcade-menu-credit{display:none;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .adventure-hub{left:calc(var(--game-left,0px) + var(--game-width,100%)*.405);top:auto;right:auto;bottom:calc(max(9px,var(--safe-bottom)) + max(0px,(100% - var(--game-height,100%))/2));width:clamp(210px,calc(var(--game-width,100%)*.34),370px);height:auto;display:flex;gap:6px;overflow:visible;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #play{grid-column:1/-1;grid-row:auto;min-height:44px;height:auto;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #how-to{grid-column:1;grid-row:2;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions #choose-work{grid-column:2;grid-row:2;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions .menu42-button{height:auto;min-height:44px;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] .hub-actions small{display:none;}
+#app.short-landscape #ui.compact-ui[data-screen="menu"] #menu-passport{height:auto;min-height:44px;}
+#app #ui[data-screen="menu"] .audio-unavailable{position:absolute;top:100%;left:0;right:0;max-width:none;font:900 11px/1.2 Nunito,sans-serif;padding:4px;margin:0;background:#153d68;border-radius:8px;}
+#app #ui[data-screen="menu"] .hub-heading:has(.audio-unavailable){display:block;position:absolute;inset:auto 0 100%;height:0;pointer-events:none;}
+#app #ui[data-screen="menu"] .hub-heading:has(.audio-unavailable) h2{display:none;}
+/* Vertical navigation uses the existing illustrated hero above a playful light-blue shelf. */
+#app.portrait-menu #ui.compact-ui[data-screen="menu"]{background:linear-gradient(#bfefff,#70c9e5 38%,#2c85b2);padding:8px var(--safe-right) var(--safe-bottom) var(--safe-left);}
+#app.portrait-menu #ui[data-screen="menu"] .adventure-hub{position:relative;inset:auto;width:100%;min-height:0;height:auto;transform:none;padding:0;gap:8px;overflow:visible;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions .menu42-button{min-height:54px;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions #play{min-height:64px;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions strong{font-size:20px;}
+#app.portrait-menu #ui[data-screen="menu"] .hub-actions #play strong{font-size:34px;}
+#app.portrait-menu #ui[data-screen="menu"] .medal-shelf-heading strong{font-size:21px;}
+#app.portrait-menu #ui[data-screen="menu"]>.hub-quick{position:relative;inset:auto;margin:12px 0 5px;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;}
+#app.portrait-menu #ui[data-screen="menu"]>.hub-quick button{width:100%;height:46px;min-height:44px;}
+#app.portrait-menu #ui[data-screen="menu"] .arcade-menu-credit{position:static;transform:none;display:block;text-align:center;color:#123c63;text-shadow:none;font-size:10px;white-space:normal;margin:8px 0 0;}
+/* Shared style in every menu. Size/layout remain governed by the tested responsive rules. */
+#ui[data-screen="mission-selection"] .works-backdrop{background:radial-gradient(ellipse at 40% 0%,#91e8f7 0%,transparent 67%),linear-gradient(155deg,#2e9ed3,#18508b 80%);}
+#ui .adventure-selector .works-heading h1{color:#fff4b6;text-shadow:0 3px #174771,0 0 6px #12436c;}
+#ui .adventure-selector .works-card{background:linear-gradient(#e9faff,#b6e5f1);color:var(--arc-ink);border-color:#fff2b0;box-shadow:0 5px #154c78,inset 0 2px #fff9;}
+#ui .adventure-selector .works-card[data-environment="road"]{border-color:#d7ffb4;}
+#ui .adventure-selector .works-card[data-environment="water"]{border-color:#aaf3ff;}
+#ui .adventure-selector .works-card[data-environment="airport"]{border-color:#e1ceff;}
+#ui .adventure-selector .works-card b{color:#17375e;text-shadow:none;}
+#ui .adventure-selector .works-card .works-record{border-color:#2c658f55;color:#345c7f;}
+#ui .adventure-selector .works-card .works-record strong{color:#17375e;}
+#ui .adventure-selector .works-play{background:var(--arc-gold);border-color:#fff5c6;color:#4c341d;}
+#ui .adventure-selector .works-status{background:#144572ed;color:#fff6db;}
+#ui .adventure-selector .works-status.is-complete{background:#237944;}
+.work-medal-token{position:absolute;right:10px;bottom:10px;width:clamp(35px,18%,100px);z-index:2;pointer-events:none;}
+#ui.compact-ui .work-medal-token{right:5px;bottom:5px;width:clamp(24px,23%,48px);}
+#ui .adventure-selector .difficulty-picker button{background:var(--arc-aqua);border-color:#c8f7ff;color:#153b5d;box-shadow:0 3px #145580;}
+#ui .adventure-selector .difficulty-picker button[aria-pressed="true"]{background:var(--arc-gold);border-color:#fff4b8;color:#51371d;box-shadow:0 3px #a66124;}
+#ui .adventure-selector .selector-back,#ui .adventure-selector .passport-progress{background:var(--arc-purple);border-color:#eadcff;color:#253359;box-shadow:0 3px #6244a1;}
+#ui .adventure-selector .passport-selector-label,#ui .adventure-selector .passport-progress strong{color:#293057;}
+#ui .arcade-pause-panel,#ui .victory-panel,#ui .interactive-build,#ui .mission-banner,.control-dialog,.orientation-dialog,.learning-dialog,.hub-settings,.menu42-credits,.grand-victory-dialog,.passport-dialog{background:var(--arc-panel);border-color:var(--arc-rim);box-shadow:0 5px #092c50,0 12px 30px #071d4377,inset 0 2px #ffffff40;}
+#ui:not(.compact-ui) .arcade-pause-panel{background:var(--arc-panel);border:4px solid #ffedb0;border-radius:36px;height:auto;max-height:1010px;padding:45px 55px;}
+#ui .arcade-pause-actions button:not(.pause-primary),#ui .victory-panel .secondary-arcade,.hub-settings .settings-list button,.control-dialog label,.learning-dialog .tutorial-back,.learning-dialog .tutorial-skip,.grand-victory-dialog .gv-secondary,.arcade-passport .passport-close{background:var(--arc-aqua);border-color:#d0faff;color:#12395a;box-shadow:0 3px #135b84,inset 0 1px #fff8;}
+#ui .arcade-pause-actions button.pause-primary,#ui .victory-panel #retry-round,#ui .interactive-build button,.learning-dialog .tutorial-primary,.control-dialog .compact,.orientation-dialog .compact,.grand-victory-dialog .gv-primary,.passport-launch{background:var(--arc-gold);border-color:#fff7c4;color:#57391c;}
+#ui .victory-panel .victory-medal-row{background:linear-gradient(145deg,#fff5c62b,#ffc95b18);border-color:#ffd97799;}
+#ui .victory-panel .result-numbers>div{background:#174d82;border-color:#8ed8ed;}
+#ui .victory-panel .result-numbers .victory-record{background:#77501e;border-color:#ffde74;}
+.hub-settings .settings-list small{color:#184460;}.hub-settings .settings-list em{color:#17375e;}
+.hub-settings .settings-list button[aria-pressed="true"],.control-dialog label:has(input:checked){background:var(--arc-gold);border-color:#fff7c4;color:#57391c;}
+.learning-dialog .tutorial-requirements article{background:#1d568d;border-color:#8ad5f4;}
+/* Passport: separate visible pages instead of a long list hiding achievements. */
+.arcade-passport[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden;}
+.arcade-passport [hidden]{display:none!important;}
+.arcade-passport .passport-header{position:static;background:linear-gradient(#368bbf,#1c5b96);border-bottom:2px solid #9fe4fa;}
+.arcade-passport-tabs{display:flex;align-items:center;gap:8px;padding:10px 16px;background:#123c72;border-bottom:1px solid #83c5e1;}
+.arcade-passport-tabs button{min-width:0;flex:1;min-height:44px;padding:5px 10px;background:var(--arc-aqua);border:2px solid #c7f6ff;border-radius:12px;color:#12395a;font:20px/1 var(--arc-font);box-shadow:0 3px #0b5684;}
+.arcade-passport-tabs button[aria-pressed="true"]{background:var(--arc-gold);border-color:#fff3b8;color:#57391c;box-shadow:0 3px #a65d22;}
+.arcade-passport-tabs .passport-level{flex:none;min-width:0;}
+.arcade-passport .passport-content{min-height:0;overflow:auto;overscroll-behavior:contain;align-content:start;}
+.arcade-passport .passport-work{background:linear-gradient(#3d94c2,#175786);border:2px solid #a8e7ff;}
+.arcade-passport .passport-work.is-earned{background:linear-gradient(#367fab,#1a5778);border-color:#ffe08c;}
+.arcade-passport .passport-medal-stage{background:radial-gradient(circle,#fff7b733,transparent 70%);}
+.arcade-passport .passport-work.is-earned .passport-medal-stage{background:radial-gradient(circle,#ffe19488,transparent 70%);}
+.arcade-passport>.passport-footer{padding:8px 14px;background:#123c72;}
+html.ux-short-landscape .arcade-passport[open]{position:fixed;inset:0;margin:auto;width:calc(var(--ux-viewport-width,100vw) - 16px);height:calc(var(--ux-viewport-height,100dvh) - 16px);max-width:none;max-height:none;grid-template-rows:44px 48px minmax(0,1fr);border-radius:14px;border-width:2px;}
+html.ux-short-landscape .arcade-passport .passport-header{padding:3px 8px;gap:4px;}
+html.ux-short-landscape .arcade-passport .passport-header h2{font-size:19px;}
+html.ux-short-landscape .arcade-passport .passport-header .passport-kicker,html.ux-short-landscape .arcade-passport .passport-heading p{display:none;}
+html.ux-short-landscape .arcade-passport .passport-header button{min-height:40px;padding:3px 9px;}
+html.ux-short-landscape .arcade-passport-tabs{padding:2px 6px 4px;gap:5px;}
+html.ux-short-landscape .arcade-passport-tabs button{font-size:clamp(12px,2vw,18px);padding:4px;min-height:44px;box-shadow:none;}
+html.ux-short-landscape .arcade-passport-tabs .passport-level{font-size:0;display:block;}
+html.ux-short-landscape .arcade-passport-tabs .passport-level select{min-height:44px;width:105px;font-size:12px;}
+html.ux-short-landscape .arcade-passport .passport-summary,html.ux-short-landscape .arcade-passport .passport-section-head,html.ux-short-landscape .arcade-passport>.passport-footer{display:none;}
+html.ux-short-landscape .arcade-passport .passport-content{display:flex;flex-direction:column;gap:0;padding:6px;overflow:auto;}
+html.ux-short-landscape .arcade-passport .passport-works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;flex:1;min-height:0;}
+html.ux-short-landscape .arcade-passport .passport-work{gap:3px;padding:4px;min-height:0;border-radius:10px;box-shadow:none;}
+html.ux-short-landscape .arcade-passport .passport-status{font-size:8px;letter-spacing:0;padding:2px 4px;}
+html.ux-short-landscape .arcade-passport .passport-medal-stage{height:auto;min-height:0;flex:1;max-height:86px;}
+html.ux-short-landscape .arcade-passport .passport-medal{width:clamp(34px,calc((var(--ux-viewport-height,280px) - 190px)*.65),76px);height:auto;aspect-ratio:1;}
+html.ux-short-landscape .arcade-passport .passport-work h4{font-size:clamp(12px,2vw,18px);line-height:1.02;}
+html.ux-short-landscape .arcade-passport .passport-medal-name,html.ux-short-landscape .arcade-passport .passport-benefit{display:none;}
+html.ux-short-landscape .arcade-passport .passport-records{margin:0;padding:0;border:0;}
+html.ux-short-landscape .arcade-passport .passport-records div{font-size:10px;padding:2px;}
+html.ux-short-landscape .arcade-passport .passport-records div:not(.selected-level){display:none;}
+html.ux-short-landscape .arcade-passport .passport-launch{min-height:44px;font-size:clamp(11px,1.7vw,16px)!important;line-height:1.05;padding:3px;box-shadow:none;}
+html.ux-short-landscape .arcade-passport .passport-extras{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;flex:1;}
+html.ux-short-landscape .arcade-passport .passport-extra{padding:5px;gap:6px;}
+html.ux-short-landscape .arcade-passport .passport-extra h4{font-size:14px;}
+html.ux-short-landscape .arcade-passport .passport-extra p{font-size:10px;margin:2px 0;}
+html.ux-short-landscape .arcade-passport .passport-guardian{flex:1;min-height:0;padding:6px;gap:8px;}
+html.ux-short-landscape .arcade-passport .passport-guardian h3{font-size:20px;}
+html.ux-short-landscape .arcade-passport .passport-guardian p{font-size:12px;}
+@media(orientation:portrait) and (max-width:480px){.arcade-passport-tabs{flex-wrap:wrap;padding:6px;gap:4px;}.arcade-passport-tabs button{font-size:13px;padding:4px;}.arcade-passport-tabs .passport-level{width:100%;display:flex;align-items:center;justify-content:space-between;}.arcade-passport .passport-content{padding:10px;}.arcade-passport>.passport-footer{padding:6px;}.arcade-passport>.passport-footer p{display:none;}}
+#ui.reduced-motion .adventure-hub *,#ui.reduced-motion .hub-quick *{animation:none!important;transition:none!important;}
+@media(prefers-reduced-motion:reduce){.adventure-hub *,.hub-quick *,.arcade-passport *{animation:none!important;transition:none!important;}}
+/* The optional no-audio notice is above the buttons, not over the primary action. */
+#app #ui[data-screen="menu"] .hub-heading:has(.audio-unavailable) .audio-unavailable{top:auto;bottom:7px;}
+html.ux-short-landscape .arcade-passport .passport-header button{min-height:44px;}

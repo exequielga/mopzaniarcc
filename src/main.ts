@@ -19,6 +19,7 @@ import './style.css';
 import './platform/responsive.css';
 import './platform/mobile-ux.css';
 import './platform/landscape-polish.css';
+import './platform/arcade-menus.css';
 
 const host = document.querySelector<HTMLElement>('#app');
 if (!host) throw new Error('Falta el contenedor principal');
