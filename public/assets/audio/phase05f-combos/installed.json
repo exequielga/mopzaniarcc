@@ -1,0 +1,21 @@
+{
+  "release": "05-F-r4-combos",
+  "source": "phase05f-r2/correct.wav",
+  "sourceSha256": "1b7913f1676abac46f2cdeb57f766ae38fca4ecbb95fa7054198d25007cae66b",
+  "files": [
+    {
+      "id": "combo",
+      "sha256": "6b91613a19df98779d824716507fee73e92a9ab13dc3e32de9674cfdca3d14d0",
+      "duration": 0.36151927437641723,
+      "peakDb": -5.192746210115122,
+      "rmsDb": -18.113443701149393
+    },
+    {
+      "id": "super-combo",
+      "sha256": "5c2b6b545e099df60c945c8ee954ee8d15ac46c0e3da1599533b96df0f259ea9",
+      "duration": 0.47183673469387755,
+      "peakDb": -5.192746210115122,
+      "rmsDb": -17.16338953787925
+    }
+  ]
+}

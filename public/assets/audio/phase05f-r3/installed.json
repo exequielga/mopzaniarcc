@@ -1,0 +1,87 @@
+{
+  "release": "05-F-r3",
+  "files": [
+    {
+      "id": "river",
+      "originalSha256": "fe4493ab8e309de8c4b58c82cc1e84e7831add270547da854a2ae927ee774e05",
+      "sha256": "22e6c19a0db277435ec75c8bdba473fda26b01dc22f3175864c7e30ef20504ac",
+      "duration": 19.35,
+      "sourceStart": 3.8187755102040817,
+      "peakDb": -7.5417286014808536,
+      "rmsDb": -25
+    },
+    {
+      "id": "countryside",
+      "originalSha256": "399c31051dfe42f5f5af4bb2334b16aee9263ceaf594158654fa6f06d036d483",
+      "sha256": "651d9147e9ffb9f0eaf976d7eb0789676fc1aabb55b8908f3cb826000dc61d50",
+      "duration": 21.35,
+      "sourceStart": 5.274285714285714,
+      "peakDb": -18.449922937212285,
+      "rmsDb": -38.31886541805242
+    },
+    {
+      "id": "faucet",
+      "originalSha256": "27f96eb4677dda993d66dc7b01f5fde99f76c0828e2484c265c198e71545c40f",
+      "sha256": "2624105d3352b76ef72624224ee1efd5f0e7192c9c958f9e2ab1102deb4e12b7",
+      "duration": 5.35,
+      "sourceStart": 23.33142857142857,
+      "peakDb": -6.726807328668771,
+      "rmsDb": -41.62649225101025
+    },
+    {
+      "id": "excavator",
+      "originalSha256": "e8d74b1f34ef680b3548c65010cadb8de2e14588deb5aeb05344e8ce4d624148",
+      "sha256": "8cec72d009f9a9ff86c7b8c3b52e54d465e555c5d0a5087be6307fe7352b8ff8",
+      "duration": 3.6,
+      "sourceStart": 12.5,
+      "peakDb": -4.731440128741254,
+      "rmsDb": -20.668223185947497
+    },
+    {
+      "id": "diesel-start",
+      "originalSha256": "06b6738453756021b2b4fd0ad9b8cb3108db1fa2fc6cb34fc646e19fbc41d55e",
+      "sha256": "b58faab2390d25762204fd91dfedb46dc98e208a2d103248bc728cc9fe9ebdf6",
+      "duration": 4.2,
+      "sourceStart": 7.25,
+      "peakDb": -4.731440128741254,
+      "rmsDb": -25.177070901107577
+    },
+    {
+      "id": "road-pass",
+      "originalSha256": "46336fb4e99e480b800d1de070b459fd8b10e7cc500db6e67b96e6c118545066",
+      "sha256": "897ffe855542da060f61693bda0588733ce49ea7cbf80ecb349ce7e36ae652e3",
+      "duration": 5.5,
+      "sourceStart": 5.25,
+      "peakDb": -4.731440128741254,
+      "rmsDb": -23.406361925492412
+    },
+    {
+      "id": "airliner",
+      "originalSha256": "8b10511b0f950440fd85f4f7486ac68642f69d4c2376e9bae57731f7d3a6bda1",
+      "sha256": "7e9a911fe533d4ddc24121f23c31214625325a246486274848be025ea528a925",
+      "duration": 9,
+      "sourceStart": 40.25,
+      "peakDb": -5.0887839041695395,
+      "rmsDb": -19
+    },
+    {
+      "id": "crane",
+      "originalSha256": "04f0cf41f8d1f41e5589cfbb53cd82f49a18fa7289c8171dbdbaadf32640ebeb",
+      "sha256": "09ece4b7d9f1ae5ac6f03208d0acc2d52eeed3872b5c4d6abc3fcd02681fdaec",
+      "duration": 3.5,
+      "sourceStart": 26,
+      "peakDb": -4.731440128741254,
+      "rmsDb": -22.537992262772896
+    },
+    {
+      "id": "car-drive",
+      "originalSha256": "26af436299d50ece89864ab192f12ba55ed01ad62e50e4d1c28a82dc966ac044",
+      "sha256": "3dbe37506543d05b5512ec5dcbae338693f4d56653027d79bd1354553ed3ffba",
+      "duration": 4.5,
+      "sourceStart": 39.85224489795918,
+      "peakDb": -8.737955265898862,
+      "rmsDb": -27.364814953031185
+    }
+  ],
+  "omitted": []
+}

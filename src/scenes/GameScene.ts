@@ -23,6 +23,7 @@ import { InputSystem } from '../systems/InputSystem';
 import type { MissionWorld } from '../world/MissionWorld';
 import {createMissionWorld}from'../world/MissionWorldFactory';
 import { ui } from '../ui';
+import {playCaptureStamp} from '../audio/ComboAudioPolicy';
 import { preferences } from '../settings';
 import { MissionSystem } from '../missions/MissionSystem';
 import type { MissionConfig } from '../missions/MissionSystem';
@@ -98,17 +99,17 @@ export class GameScene extends Phaser.Scene {
   private postRoundTarget:number|undefined;
   private readonly onCinemaStage=(stage:number):void=>{
     if(!this.illustrated||stage<=0||this.paused)return;
-    this.audioSystem.play(stage<=2?'dig':stage<=4?'hoist':stage===5?'engine':'install');
+    this.audioSystem.constructionSound(this.mission.environment,stage);
   };
-  private readonly onAircraftOperation=(phase:string):void=>{if(this.mission.environment==='airport')this.audioSystem.play(phase==='lift-off'?'go':phase==='departed'?'inauguration':'engine');else if(this.mission.environment==='road')this.audioSystem.play(phase.endsWith('departing')?'engine':'install');};
+  private readonly onAircraftOperation=(phase:string):void=>{this.audioSystem.operationSound(this.mission.environment,phase);};
   private readonly onWaterCue=(cue:WaterCue):void=>{
     if(this.mission.environment!=='water')return;
-    if(cue==='opening'||cue==='care')this.audioSystem.play('install');
-    if(cue==='first-drops')this.audioSystem.setAmbience('water');
+    if(cue==='opening')this.audioSystem.play('button');
+    if(cue==='first-drops')this.audioSystem.setWorldAmbience('faucet');
     if(cue==='celebration')this.audioSystem.transition('victory');
     if(cue==='recognition')this.audioSystem.play('stamp');
   };
-  private readonly onWaterStopped=():void=>{if(this.mission.environment==='water')this.audioSystem.setAmbience('wind');};
+  private readonly onWaterStopped=():void=>{if(this.mission.environment==='water')this.audioSystem.setWorldAmbience('countryside');};
   constructor(){super('Game');}
   create(data:{missionId?:string;difficulty?:string}={}): void {
     this.cameras.main.setViewport(0,0,1920,1080).setScroll(0,0);
@@ -130,7 +131,7 @@ export class GameScene extends Phaser.Scene {
     this.hud=this.illustrated?new BridgeHUD(this,()=>this.setPaused(!this.paused),this.mission.name,this.missionCopy?.objective):new GameHUD(this,()=>this.setPaused(!this.paused));
     ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${progression().recordFor(this.mission.id,this.difficulty)}`;
     if(!this.illustrated){missionIntro(this.mission);planning(0,this.mission.name);}this.player.request('wave',true);this.powerHUD=this.illustrated?new BridgePowerHUD(this):new PowerUpHUD(this);
-    this.audioSystem=new AudioSystem(this,this.mission.environment==='bridge'?'water':'wind',this.illustrated);this.audioSystem.start();
+    this.audioSystem=new AudioSystem(this,this.mission.environment==='bridge'?'water':'wind',this.illustrated,`game-${this.mission.environment}`);this.audioSystem.start();
     this.events.on('bridge-cinema-stage',this.onCinemaStage);
     this.events.on('cinema-operation',this.onAircraftOperation);
     this.events.on('water-ceremony-cue',this.onWaterCue);
@@ -204,7 +205,7 @@ export class GameScene extends Phaser.Scene {
         if(isRequirement(event.kind)){
           this.learning.collected(event.kind);
           flyRequirement(CATEGORIES.indexOf(event.kind),contactX,basket.y,this.illustrated?bridgeUrl(event.kind):undefined);
-          if(priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind])this.audioSystem.play('stamp');
+          if(playCaptureStamp(priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind],this.config.comboThresholds.includes(this.score.streak)))this.audioSystem.play('stamp');
         }
         this.collectionLog.push({id:event.id,kind:event.kind,points,score:this.score.score});
         this.arcade?.capture(this.clock.elapsed,{
@@ -302,7 +303,7 @@ export class GameScene extends Phaser.Scene {
           this.effects.construct(1180,this.world.view.roadY);this.effects.collect(1180,this.world.view.roadY,final?'¡CONEXIÓN COMPLETA!':'¡EN SU LUGAR!');
         });this.audioSystem.transition('construction');
         if(this.world.view instanceof WholeSceneCinema){this.interactive=new InteractiveConstruction(this.world.view,()=>this.audioSystem.play('install'),this.mission.environment==='water'?waterConstruction:this.mission.environment==='road'?roadConstruction:this.mission.environment==='airport'?airportConstruction:undefined);}
-        else this.audioSystem.play('engine');
+        else this.audioSystem.constructionSound(this.mission.environment,1);
       }break;
       case 'CONSTRUCTION':
         this.build!.update(delta);this.world.construction(this.illustrated?this.phaseElapsed:this.build!.elapsed);this.interactive?.update(delta);phaseBanner(this.illustrated?(this.world.constructionLabel??this.world.view.label??'Preparando la obra'):this.build!.label,this.missionCopy?.construction??(this.illustrated?'¡Mira cómo avanza tu puente!':'¡Mira cómo avanza tu obra!'),this.mission.name);
@@ -327,7 +328,7 @@ export class GameScene extends Phaser.Scene {
     results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked,constructionAvailable:constructionCompleted});
     if(this.player instanceof BridgePlayer)this.player.presentResult(constructionCompleted,progress.newRecord);
     else this.player.request(constructionCompleted?(progress.newRecord?'record-celebration':'trophy'):'encourage',true);
-    this.audioSystem.transition('results');
+    this.audioSystem.transition(constructionCompleted?'victory':'results');
     if(shouldCelebrateGrandVictory(progression().progress,constructionCompleted,progress.unlocked))openGrandVictory(this,ui,progression().progress);
   }
   private snapshot(): unknown {

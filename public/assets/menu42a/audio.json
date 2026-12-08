@@ -1,66 +1,41 @@
 {
   "music": {
-    "path": "assets/menu42a/audio/menu-theme.mp3",
-    "title": "Monkeys Spinning Monkeys",
-    "author": "Kevin MacLeod",
-    "bpm": 144,
+    "id": "menu",
+    "title": "Carefree",
+    "author": "Kevin MacLeod (incompetech.com)",
     "license": "CC BY 4.0",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "File unchanged; reduced playback volume only",
-    "attribution": "Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com). CC BY 4.0."
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+    "filename": "Carefree.mp3",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+    "path": "assets/audio/phase05f-r2/menu.mp3",
+    "attribution": "Carefree — Kevin MacLeod (incompetech.com), CC BY 4.0. Normalización y recodificación MP3.",
+    "changes": "Normalización de sonoridad y recodificación MP3; sin modificar la composición."
   },
   "effects": {
     "hover": {
-      "path": "assets/menu42a/audio/hover.ogg",
-      "sourceFile": "Audio/click_001.ogg",
-      "author": "Kenney",
-      "license": "CC0 1.0"
+      "path": "assets/audio/phase05f-r2/hover.wav"
     },
     "confirm": {
-      "path": "assets/menu42a/audio/confirm.ogg",
-      "sourceFile": "Audio/confirmation_002.ogg",
-      "author": "Kenney",
-      "license": "CC0 1.0"
+      "path": "assets/audio/phase05f-r2/correct.wav"
     },
     "title": {
-      "path": "assets/menu42a/audio/title.ogg",
-      "sourceFile": "Audio/bong_001.ogg",
-      "author": "Kenney",
-      "license": "CC0 1.0"
+      "path": "assets/audio/phase05f-r2/go.wav"
     },
     "start": {
-      "path": "assets/menu42a/audio/start.ogg",
-      "sourceFile": "Audio/confirmation_004.ogg",
-      "author": "Kenney",
-      "license": "CC0 1.0"
+      "path": "assets/audio/phase05f-r2/go.wav"
     },
     "toggle": {
-      "path": "assets/menu42a/audio/toggle.ogg",
-      "sourceFile": "Audio/switch_002.ogg",
-      "author": "Kenney",
-      "license": "CC0 1.0"
+      "path": "assets/audio/phase05f-r2/toggle.wav"
     },
     "nature": {
-      "path": "assets/audio/sfx/water.wav",
-      "author": "MOPzania project",
-      "license": "Original project sound, retained from previous phases",
-      "sourceFile": "public/assets/audio/sfx/water.wav",
-      "production": "Original synthesized effect; not a field recording"
+      "path": "assets/audio/phase05f-r2/water.wav"
     },
     "machine": {
-      "path": "assets/audio/sfx/engine.wav",
-      "author": "MOPzania project",
-      "license": "Original project sound, retained from previous phases",
-      "sourceFile": "public/assets/audio/sfx/engine.wav",
-      "production": "Original synthesized effect; not a field recording"
+      "path": "assets/audio/phase05f-r2/engine.wav"
     },
     "dig": {
-      "path": "assets/audio/sfx/dig.wav",
-      "author": "MOPzania project",
-      "license": "Original project sound, retained from previous phases",
-      "sourceFile": "public/assets/audio/sfx/dig.wav",
-      "production": "Original synthesized effect; not a field recording"
+      "path": "assets/audio/phase05f-r2/dig.wav"
     }
   }
 }

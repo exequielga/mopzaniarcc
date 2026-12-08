@@ -33,6 +33,8 @@ export class Menu extends Phaser.Scene {
     this.audio=new MenuAudio(this);
     const machineCue=():void=>{this.audio?.effect('machine');this.time.delayedCall(900,()=>this.audio?.effect('dig'));};
     this.events.on('menu42-dig',machineCue);
+    const truckCue=():void=>this.audio?.effect('truck-start');
+    this.events.on('menu42-truck-start',truckCue);
     menuInterface(this,this.world,this.audio,()=>{
       const params=new URLSearchParams(window.location.search),id=params.get('qa')==='1'?params.get('mission'):null;
       this.exit('MissionLoader',{missionId:id??MissionSystem.next(MissionSystem.lastPlayed).id});
@@ -43,6 +45,7 @@ export class Menu extends Phaser.Scene {
     this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>{
       delete qa.__MOPZANIA_MENU_QA__;
       this.events.off('menu42-dig',machineCue);
+      this.events.off('menu42-truck-start',truckCue);
       this.audio?.destroy();this.audio=undefined;
       this.world?.destroy();this.world=undefined;
       releaseMenu(this);

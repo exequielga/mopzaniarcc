@@ -29,7 +29,7 @@ export class MissionLoader extends Phaser.Scene{
   const missing=ART.filter(a=>this.mission.assets.includes(a.key)&&!this.textures.exists(a.key));
   const missingMusic=!this.previewMode&&!['bridge','airport','road','water'].includes(this.mission.environment)&&!this.cache.audio.exists(`music-game-${this.mission.environment}`);
   if(missing.length||missingMusic)screen(`<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">${this.mission.name}</h1><p>Preparando el paisaje de tu próxima gran obra…</p></section>`,'loading-mission');
-  this.load.setBaseURL(import.meta.env.BASE_URL);this.load.on('loaderror',(file:Phaser.Loader.File)=>this.failures.push(String(file.url)));
+  this.load.setBaseURL(import.meta.env.BASE_URL);this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});
   if(!this.previewMode&&['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD'].includes(this.mission.id))loadResultMascot(this);
   if(this.mission.id==='MISSION_BRIDGE')loadBridge(this);
   if(this.mission.id==='MISSION_AIRPORT')loadAirport(this,message=>this.failures.push(message));

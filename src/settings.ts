@@ -1,5 +1,6 @@
 import type Phaser from 'phaser';
 import {unit} from './audio/AudioPolicy';
+import {effectsLevel} from './audio/SharedMixer';
 import './audio/audio-accessibility.css';
 const KEY='mopzania.visual.v1';
 export interface Preferences {sound:boolean;reducedMotion:boolean;musicVolume:number;effectsVolume:number;musicEnabled:boolean;effectsEnabled:boolean;highContrast:boolean;visualCues:boolean}
@@ -12,4 +13,4 @@ export const preferences=read();
 function applyAccessibility():void{document.documentElement.classList.toggle('a11y-contrast',preferences.highContrast);document.documentElement.classList.toggle('a11y-reduced',preferences.reducedMotion);document.querySelector('#ui')?.classList.toggle('reduced-motion',preferences.reducedMotion);}
 applyAccessibility();
 export function savePreferences():void{applyAccessibility();try{localStorage.setItem(KEY,JSON.stringify(preferences));}catch{/* Session only. */}}
-export function buttonSound(scene:Phaser.Scene):void{if(preferences.sound&&preferences.effectsEnabled&&!scene.sound.locked&&scene.cache.audio.exists('inicio'))scene.sound.play('inicio',{volume:preferences.effectsVolume*.35});}
+export function buttonSound(scene:Phaser.Scene):void{if(preferences.sound&&preferences.effectsEnabled&&!scene.sound.locked&&scene.cache.audio.exists('pro-sfx-tap'))scene.sound.play('pro-sfx-tap',{volume:effectsLevel(preferences.effectsVolume)});}

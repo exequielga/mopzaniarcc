@@ -1,0 +1,317 @@
+{
+  "release": "05-F-r2",
+  "tracks": [
+    {
+      "id": "menu",
+      "title": "Carefree",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "filename": "Carefree.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3"
+    },
+    {
+      "id": "bridge",
+      "title": "Cheery Monday",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700065",
+      "filename": "Cheery Monday.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cheery%20Monday.mp3"
+    },
+    {
+      "id": "road",
+      "title": "Happy Alley",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482",
+      "filename": "Happy Alley.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Alley.mp3"
+    },
+    {
+      "id": "airport",
+      "title": "Porch Swing Days - faster",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100716",
+      "filename": "Porch Swing Days - faster.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Porch%20Swing%20Days%20-%20faster.mp3"
+    },
+    {
+      "id": "water",
+      "title": "Life of Riley",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400054",
+      "filename": "Life of Riley.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3"
+    },
+    {
+      "id": "construction",
+      "title": "The Builder",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400016",
+      "filename": "The Builder.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Builder.mp3"
+    },
+    {
+      "id": "victory",
+      "title": "Happy Boy Theme",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100647",
+      "filename": "Happy Boy Theme.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Boy%20Theme.mp3"
+    },
+    {
+      "id": "results",
+      "title": "Local Forecast - Slower",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300011",
+      "filename": "Local Forecast - Slower.mp3",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Slower.mp3"
+    }
+  ],
+  "packs": {
+    "interface": {
+      "title": "Interface Sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip"
+    },
+    "impact": {
+      "title": "Impact Sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "url": "https://kenney.nl/media/pages/assets/impact-sounds/87b4ddecda-1677589768/kenney_impact-sounds.zip"
+    },
+    "jingles": {
+      "title": "Music Jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "url": "https://kenney.nl/media/pages/assets/music-jingles/f37e530b9e-1677590399/kenney_music-jingles.zip"
+    }
+  },
+  "effects": [
+    {
+      "id": "tap",
+      "pack": "interface",
+      "filename": "click_001.ogg",
+      "gitBlobSha": "7ca77c7186126ce177640aad0c7ccc4c59bf4446",
+      "mirrorPath": "audio/interface-sounds/click_001.ogg",
+      "localCandidates": [
+        "public/assets/menu42a/audio/hover.ogg"
+      ]
+    },
+    {
+      "id": "hover",
+      "pack": "interface",
+      "filename": "click_003.ogg",
+      "gitBlobSha": "62de5e45638cfd2a568406ff86f25ff98e2738e1",
+      "mirrorPath": "audio/interface-sounds/click_003.ogg"
+    },
+    {
+      "id": "tick",
+      "pack": "interface",
+      "filename": "click_004.ogg",
+      "gitBlobSha": "d569cdaf6c248f012125023c301a758caf88f133",
+      "mirrorPath": "audio/interface-sounds/click_004.ogg"
+    },
+    {
+      "id": "toggle",
+      "pack": "interface",
+      "filename": "switch_002.ogg",
+      "gitBlobSha": "849bf7abb328909c041a80a3aefcc1949af94b42",
+      "mirrorPath": "audio/interface-sounds/switch_002.ogg",
+      "localCandidates": [
+        "public/assets/menu42a/audio/toggle.ogg"
+      ]
+    },
+    {
+      "id": "pause",
+      "pack": "interface",
+      "filename": "switch_001.ogg",
+      "gitBlobSha": "8a0985174584fee1e0292985b3ac009ddc51ae18",
+      "mirrorPath": "audio/interface-sounds/switch_001.ogg"
+    },
+    {
+      "id": "resume",
+      "pack": "interface",
+      "filename": "switch_003.ogg",
+      "gitBlobSha": "f5a24e7754ba6ecc34d41c4541e883d7243dd9c4",
+      "mirrorPath": "audio/interface-sounds/switch_003.ogg"
+    },
+    {
+      "id": "correct",
+      "pack": "interface",
+      "filename": "confirmation_002.ogg",
+      "gitBlobSha": "4e01396f1e0f5e247848bfceb8c6a05a780ef3a3",
+      "mirrorPath": "audio/interface-sounds/confirmation_002.ogg",
+      "localCandidates": [
+        "public/assets/menu42a/audio/confirm.ogg"
+      ]
+    },
+    {
+      "id": "correct-alt",
+      "pack": "interface",
+      "filename": "confirmation_003.ogg",
+      "gitBlobSha": "673b0a04c1abd661f72c2403ee8e86f6af4f89b6",
+      "mirrorPath": "audio/interface-sounds/confirmation_003.ogg",
+      "localCandidates": [
+        "public/assets/bridge42b/audio/correct3.ogg"
+      ]
+    },
+    {
+      "id": "go",
+      "pack": "interface",
+      "filename": "confirmation_004.ogg",
+      "gitBlobSha": "1586187af48e23a69bcb54f52a12ed7a43a4c30d",
+      "mirrorPath": "audio/interface-sounds/confirmation_004.ogg",
+      "localCandidates": [
+        "public/assets/menu42a/audio/start.ogg"
+      ]
+    },
+    {
+      "id": "error",
+      "pack": "interface",
+      "filename": "error_001.ogg",
+      "gitBlobSha": "c146db9a36b6809c5d05e02df34039d52627a72f",
+      "mirrorPath": "audio/interface-sounds/error_001.ogg"
+    },
+    {
+      "id": "review",
+      "pack": "interface",
+      "filename": "confirmation_001.ogg",
+      "gitBlobSha": "78f119c626bd8e9c18a19c0c9175d3e37d3a7a22",
+      "mirrorPath": "audio/interface-sounds/confirmation_001.ogg",
+      "localCandidates": [
+        "public/assets/bridge42b/audio/correct1.ogg"
+      ]
+    },
+    {
+      "id": "shield",
+      "pack": "impact",
+      "filename": "impactMetal_light_001.ogg",
+      "gitBlobSha": "ff73e4a5443245f00f8ec3f211040ee51faf22b0",
+      "mirrorPath": "audio/impact-sounds/impactMetal_light_001.ogg"
+    },
+    {
+      "id": "stamp",
+      "pack": "impact",
+      "filename": "impactWood_medium_001.ogg",
+      "gitBlobSha": "a31492174376bb150ac7cf83add874823d08c032",
+      "mirrorPath": "audio/impact-sounds/impactWood_medium_001.ogg"
+    },
+    {
+      "id": "dig",
+      "title": "Shovel Sound",
+      "author": "themightyglider; original RavenWolfProds",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/shovel-sound",
+      "filename": "shovel.ogg"
+    },
+    {
+      "id": "install",
+      "pack": "impact",
+      "filename": "impactMetal_medium_000.ogg",
+      "gitBlobSha": "2b1bbe397a4159d1474a6438cb5b3e9ad0378f2b",
+      "mirrorPath": "audio/impact-sounds/impactMetal_medium_000.ogg"
+    },
+    {
+      "id": "power",
+      "pack": "jingles",
+      "filename": "jingles_PIZZI00.ogg",
+      "gitBlobSha": "1d45f5fa830ffc9be27b54cac57b70a68b5b0686",
+      "mirrorPath": "audio/music-jingles/jingles_PIZZI00.ogg"
+    },
+    {
+      "id": "combo",
+      "pack": "jingles",
+      "filename": "jingles_PIZZI07.ogg",
+      "gitBlobSha": "e3f2c49c227328f4de9ba18a79953dff742db2cd",
+      "mirrorPath": "audio/music-jingles/jingles_PIZZI07.ogg"
+    },
+    {
+      "id": "super-combo",
+      "pack": "jingles",
+      "filename": "jingles_STEEL07.ogg",
+      "gitBlobSha": "e12d2cfa2f2a90c038d148a652aaf40e61fe2185",
+      "mirrorPath": "audio/music-jingles/jingles_STEEL07.ogg"
+    },
+    {
+      "id": "record",
+      "pack": "jingles",
+      "filename": "jingles_PIZZI09.ogg",
+      "gitBlobSha": "39efb872222627706f9f91775198c6fe3f046dea",
+      "mirrorPath": "audio/music-jingles/jingles_PIZZI09.ogg"
+    },
+    {
+      "id": "inauguration",
+      "pack": "jingles",
+      "filename": "jingles_STEEL00.ogg",
+      "gitBlobSha": "90e67d0f36be94f2e46c49e6767072548fb758af",
+      "mirrorPath": "audio/music-jingles/jingles_STEEL00.ogg"
+    },
+    {
+      "id": "finish",
+      "pack": "interface",
+      "filename": "bong_001.ogg",
+      "gitBlobSha": "562ddb329e06f5913232c866909eecf6ece87f7d",
+      "mirrorPath": "audio/interface-sounds/bong_001.ogg",
+      "localCandidates": [
+        "public/assets/menu42a/audio/title.ogg"
+      ]
+    },
+    {
+      "id": "engine",
+      "title": "Car engine Start Up 02",
+      "author": "looneybits",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/car-engine-start-up-02",
+      "filename": "engine_start_up_01.wav"
+    },
+    {
+      "id": "water",
+      "title": "Waterflow Sound",
+      "author": "TyberiusGames",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/waterflow-sound",
+      "filename": "waterflow.mp3"
+    },
+    {
+      "id": "hoist",
+      "title": "Mechanical Sounds",
+      "author": "BMacZero (Brian MacIntosh)",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/mechanical-sounds",
+      "filename": "rattle1.wav"
+    },
+    {
+      "id": "wind",
+      "title": "Wind Loop",
+      "author": "Jonathan Shaw (InspectorJ); loop edit by AntumDeluge",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://opengameart.org/content/wind-loop",
+      "filename": "wind-01.ogg"
+    }
+  ],
+  "kenneyMirror": {
+    "repository": "Mcamento8/open-game-sfx-index",
+    "commit": "34bbe8b525b5ceff3804915ea745532af11f6055",
+    "attribution": "https://github.com/Mcamento8/open-game-sfx-index/blob/34bbe8b525b5ceff3804915ea745532af11f6055/ATTRIBUTION.md"
+  }
+}

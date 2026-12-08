@@ -11,7 +11,7 @@ test('menú de producción con recursos independientes, sin red externa ni músi
  await page.route('**/*',route=>{const url=new URL(route.request().url());expect(url.hostname).toBe('127.0.0.1');urls.push(url.pathname);return route.continue();});
  await open(page);await page.waitForTimeout(1000);
  expect(urls.some(s=>s.includes('composicion-maestra'))).toBe(false);expect(urls.some(s=>s.endsWith('/music/menu.wav'))).toBe(false);
- for(const asset of ['background.webp','logo.webp','excavator.webp','workers.webp','truck.webp','environment.webp','audio/menu-theme.mp3'])expect(urls.some(s=>s.endsWith(`/menu42a/${asset}`))).toBe(true);
+ for(const asset of ['background.webp','logo.webp','excavator.webp','workers.webp','truck.webp','environment.webp'])expect(urls.some(s=>s.endsWith(`/menu42a/${asset}`))).toBe(true);
  for(const asset of ['hormigon-idle.webp','hormigon-wave.webp','hormigon-invite.webp','hormigon-celebrate.webp','tree-front.webp'])expect(urls.some(s=>s.endsWith(`/menu42a1/${asset}`))).toBe(true);
  for(const asset of ['hormigon-idle.webp','hormigon-wave.webp','hormigon-invite.webp','hormigon-celebrate.webp'])expect(urls.some(s=>s.endsWith(`/menu42a/${asset}`))).toBe(false);
  expect((await state(page)).audio.playing).toBe(false);
@@ -74,7 +74,7 @@ test('entrada táctil real sobre botones y sonido',async({browser})=>{
 });
 
 test('pista ausente permite seguir jugando con efectos; no bloquea el menú',async({page})=>{
- await page.route('**/menu42a/audio/menu-theme.mp3',route=>route.fulfill({status:404,body:'Test: optional music missing'}));
+ await page.route('**/audio/phase05f-r2/menu.mp3',route=>route.fulfill({status:404,body:'Test: optional music missing'}));
  await open(page);await page.locator('#sound').click();expect((await state(page)).audio.musicKey).toBeNull();
  await page.locator('#menu-credits').click();await expect(page.getByRole('dialog')).toContainText('La pista no está disponible');await page.keyboard.press('Escape');await page.locator('#play').click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');
 });

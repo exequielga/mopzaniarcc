@@ -83,7 +83,9 @@ export class MenuWorld {
     if(this.elapsed>this.waveAt){this.react('wave');this.waveAt=this.elapsed+12700;}
     if(this.elapsed>this.celebrationAt){this.react('celebrate');this.celebrationAt=this.elapsed+26700;}
     if(this.elapsed>this.digAt){this.excavator.play(menuAnimation('dig'));this.scene.events.emit('menu42-dig');this.digAt=this.elapsed+10500;}
+    const wasWaiting=this.truckMotion.waiting;
     this.truckMotion=truckAt(this.elapsed);
+    if(wasWaiting&&!this.truckMotion.waiting)this.scene.events.emit('menu42-truck-start');
     this.truck.setPosition(this.truckMotion.point.x,this.truckMotion.point.y).setScale(this.truckMotion.scale).setVisible(!this.truckMotion.waiting);
     if(this.truckMotion.waiting)this.truck.anims.pause();else this.truck.anims.resume();
     this.drawWheelContact();

@@ -1,3 +1,4 @@
+import catalogText from '../audio/licensed-catalog.json?raw';
 import {openSoundSettings} from '../audio/SoundSettings';
 import {openControlSettings,toggleFullscreen} from '../input/ControlSettings';
 import type Phaser from 'phaser';
@@ -58,11 +59,20 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
   const music=audio.config.music;const text=document.createElement('p');text.textContent=music?music.attribution:'Música pendiente de incorporación.';dialog.append(text);
   if(music&&!audio.musicAvailable){const note=document.createElement('p');note.textContent='La pista no está disponible en esta sesión. Puedes seguir jugando con los efectos.';dialog.append(note);}
   for(const [label,url] of music?[['Fuente de la música',music.source],[music.license,music.licenseUrl]]:[]){const p=document.createElement('p');p.className='menu42-credit-source';if(url&&/^https:\/\//.test(url)){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label??url;p.append(a);}dialog.append(p);}
-  for(const line of ['MP3 original sin modificaciones; volumen de reproducción reducido.','Efectos de interfaz: Kenney · CC0 1.0 · kenney.nl','Ambiente y maquinaria: recursos sonoros originales del proyecto.']){const p=document.createElement('p');p.className='menu42-credit-source';p.textContent=line;dialog.append(p);}
-  const original=document.createElement('p');original.className='menu42-credit-source';original.textContent='Música original 05-F: Carretera, Agua Potable Rural, Aeropuerto, Construcción, Victoria y Resultados. Composiciones instrumentales sintetizadas para MOPzania; sin samples de terceros.';dialog.append(original);
-  const gameHeading=document.createElement('h3');gameHeading.textContent='Durante la partida';dialog.append(gameHeading);
-  const gameMusic=document.createElement('p');gameMusic.textContent='«Nano Hoedown» · Kevin MacLeod (incompetech.com) · CC BY 4.0. MP3 sin modificaciones; volumen de reproducción reducido.';dialog.append(gameMusic);
-  for(const [label,url] of [['Fuente de Nano Hoedown','https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500034'],['Licencia CC BY 4.0','https://creativecommons.org/licenses/by/4.0/']]){const p=document.createElement('p');p.className='menu42-credit-source';const a=document.createElement('a');a.href=url!;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label!;p.append(a);dialog.append(p);}
+  const catalog=JSON.parse(catalogText) as {tracks:{id:string;title:string;author:string;source:string;licenseUrl:string}[];packs:Record<string,{title:string;author:string;source:string}>;effects:{pack?:string;title?:string;author?:string;source?:string;license?:string;licenseUrl?:string}[]};
+  const credit=(label:string,url:string)=>{const p=document.createElement('p');p.className='menu42-credit-source';const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';p.append(a);dialog.append(p);};
+  for(const t of catalog.tracks)if(!['menu','victory','results'].includes(t.id))credit(`${t.title} — ${t.author} · CC BY 4.0`,t.source);
+  credit("Can't Stop Winning — Jonathan Shaw · CC BY 3.0 · Victoria y resultados exitosos",'https://opengameart.org/content/cant-stop-winning-rpg-orchestral-essentials-battle-victory-music');
+  credit('Carefree — Kevin MacLeod · menú y ánimo tras un intento incompleto','https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037');
+  credit('Edición de la pista de victoria y atribución',new URL(import.meta.env.BASE_URL+'assets/audio/phase05f-victory/CREDITS.txt',document.baseURI).href);
+  credit('Licencia de música CC BY 4.0','https://creativecommons.org/licenses/by/4.0/');
+  const changes=document.createElement('p');changes.textContent='Música: normalización de sonoridad y recodificación MP3. Efectos: conversión a WAV y ajuste de nivel. No se modifica la composición musical.';dialog.append(changes);
+  for(const p of Object.values(catalog.packs))credit(`${p.title} — ${p.author} · CC0 1.0`,p.source);
+  for(const e of catalog.effects)if(!e.pack&&e.source)credit(`${e.title} — ${e.author} · ${e.license??"CC0 1.0"}`,e.source);
+  credit('Licencia de ambiente de viento CC BY 3.0','https://creativecommons.org/licenses/by/3.0/');
+  credit('Recompensas de combo — adaptación de Interface Sounds de Kenney · CC0',new URL(import.meta.env.BASE_URL+'assets/audio/phase05f-combos/CREDITS.txt',document.baseURI).href);
+  credit('Licencia de efectos CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/');
+  credit('Grabaciones ambientales y vehículos · créditos, licencias y cambios',new URL(import.meta.env.BASE_URL+'assets/audio/phase05f-r3/CREDITS.txt',document.baseURI).href);
   const close=document.createElement('button');close.className='arcade-button compact';close.textContent='¡A JUGAR!';close.addEventListener('click',()=>dialog.close());dialog.append(close);dialog.addEventListener('close',()=>dialog.remove(),{once:true});ui.append(dialog);dialog.showModal();
  });
  const actions=Array.from(ui.querySelectorAll<HTMLButtonElement>('.hub-actions button'));

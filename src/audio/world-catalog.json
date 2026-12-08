@@ -1,0 +1,105 @@
+{
+  "release": "05-F-r3",
+  "sounds": [
+    {
+      "id": "river",
+      "filename": "Rivernoise.ogg",
+      "author": "Secretlondon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rivernoise.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rivernoise.ogg",
+      "seconds": 20,
+      "loop": true
+    },
+    {
+      "id": "countryside",
+      "filename": "Gentle breeze and birds singing.ogg",
+      "author": "ezwa (PDSounds)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gentle_breeze_and_birds_singing.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Gentle_breeze_and_birds_singing.ogg",
+      "seconds": 22,
+      "loop": true
+    },
+    {
+      "id": "faucet",
+      "filename": "Faucet water into sink.ogg",
+      "author": "stephan (PDSounds)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Faucet_water_into_sink.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/19/Faucet_water_into_sink.ogg",
+      "seconds": 6,
+      "loop": true
+    },
+    {
+      "id": "excavator",
+      "filename": "A small orange excavator shoveling gravel.ogg",
+      "author": "T.Voekler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:A_small_orange_excavator_shoveling_gravel.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_small_orange_excavator_shoveling_gravel.ogg",
+      "seconds": 3.6,
+      "loop": false
+    },
+    {
+      "id": "diesel-start",
+      "filename": "WWS FSRTarpan239Dvanstarting.ogg",
+      "author": "Work With Sounds / Museum of Municipal Engineering; Monika Widzicka",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_FSRTarpan239Dvanstarting.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/b/b0/WWS_FSRTarpan239Dvanstarting.ogg",
+      "seconds": 4.2,
+      "loop": false
+    },
+    {
+      "id": "road-pass",
+      "filename": "WWS FSRTarpan239Dvandriving.ogg",
+      "author": "Work With Sounds / Museum of Municipal Engineering; Monika Widzicka",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_FSRTarpan239Dvandriving.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a8/WWS_FSRTarpan239Dvandriving.ogg",
+      "seconds": 5.5,
+      "loop": false
+    },
+    {
+      "id": "airliner",
+      "filename": "Jet airliner overhead.ogg",
+      "author": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Jet_airliner_overhead.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Jet_airliner_overhead.ogg",
+      "seconds": 9,
+      "loop": false
+    },
+    {
+      "id": "crane",
+      "filename": "WWS Coalcrane.ogg",
+      "author": "Work With Sounds / Konrad Gutkowski; Konrad Gutkowski / Julian Blaschke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Coalcrane.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/fd/WWS_Coalcrane.ogg",
+      "seconds": 3.5,
+      "loop": false
+    },
+    {
+      "id": "car-drive",
+      "filename": "Starting a car and driving.ogg",
+      "author": "stephan (PDSounds)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Starting_a_car_and_driving.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Starting_a_car_and_driving.ogg",
+      "seconds": 4.5,
+      "loop": false,
+      "selection": "tail"
+    }
+  ]
+}

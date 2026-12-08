@@ -1,0 +1,317 @@
+{
+  "release": "05-F-r2",
+  "processing": "Music -19 LUFS target / -2 dBTP; effects peak target -5 dBFS, boost <=6 dB, WAV mono",
+  "files": [
+    {
+      "file": "menu.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311",
+      "sha256": "e10c0355d4e133be9775bb3928c06a7780672b12a3ac53eb7456b2f0b17a6c33"
+    },
+    {
+      "file": "bridge.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700065",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "841afe54871ec09fc0655ab4009222027c1679e17f653f82540dca4e98ebec3e",
+      "sha256": "56bc17e3a275dc0b028fb1297e20238e582725f8b6898554640aeaaae8788872"
+    },
+    {
+      "file": "road.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "f598c8ee624f1db9a2cd38886524a40baff4ce730dcf999c0763791268fa8265",
+      "sha256": "9b02252a73591dcb524aabf1d8886d437ce0b7c5e98fdb0654b86924b6c1f367"
+    },
+    {
+      "file": "airport.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100716",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "38e98f0283949dc4713fc0cde8afe447094bd0d9ee873a7d8a2fc4aa9f8b9b81",
+      "sha256": "f533025c15ab596e65568ba018cc9f91b49ea258579589ac7fa732360ac1247a"
+    },
+    {
+      "file": "water.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400054",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "1916f05cd1860949f9241e17966d334c39852b531329e4a05802720bb154c564",
+      "sha256": "2a137efb9b78663130f82867c30da9d3a304d6ed24c1475326cc64d6035850a2"
+    },
+    {
+      "file": "construction.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400016",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "e77d43a14ddf81c675d7171833ee3196a8bf8f7717039af6d48cc4f849b60577",
+      "sha256": "90131461358dcb0eaee37cc36331808ac92dc2b3213975061cf63d1c0a3bbdf7"
+    },
+    {
+      "file": "victory.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100647",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "33070b10de98ec3a1a9d4917b603a81ffc7aeed576cad9586e325cc74a5b05ec",
+      "sha256": "1287e2622321fb3d0622a557514507f5cc8867aa46daddafae37644418889e26"
+    },
+    {
+      "file": "results.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300011",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "originalSha256": "8214ce19de17d6edfe4b83a156feb321d814278deb582fdd5209dcb47f56d440",
+      "sha256": "e4e6ad00a3a95c11f964244b4fb43f7a7430ebb51d9d30167cb7ea1f4830ddb3"
+    },
+    {
+      "file": "tap.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "click_001.ogg",
+      "originalSha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "sha256": "4c2e66ed819200b6f64023752dad3bb8b81bfe4c01ff82f08c6dc7083a9a7763"
+    },
+    {
+      "file": "hover.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "click_003.ogg",
+      "originalSha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+      "sha256": "dc223602dbca95add3f43edefe8d668155e14fcc9124265235ed016c0e269dfe"
+    },
+    {
+      "file": "tick.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "click_004.ogg",
+      "originalSha256": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e",
+      "sha256": "ff0dfc7998e685f5dd8d42dc58561a78edff77a3ae3628813e1c8703c855a066"
+    },
+    {
+      "file": "toggle.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "switch_002.ogg",
+      "originalSha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180",
+      "sha256": "eb9bf8c436ba26ea749d4e5acf39f57269e4f003e57df53bf91f637fa407b0fc"
+    },
+    {
+      "file": "pause.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "switch_001.ogg",
+      "originalSha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "sha256": "4b2effeee71a9a29025bf6af8725d33d2a6d99559d25faa2f947cfb3b481537c"
+    },
+    {
+      "file": "resume.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "switch_003.ogg",
+      "originalSha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e",
+      "sha256": "e8233e5c0a4484076d7b808792ebd43b75ae49b323aa433bd1f903aeef82ff68"
+    },
+    {
+      "file": "correct.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "confirmation_002.ogg",
+      "originalSha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c",
+      "sha256": "1b7913f1676abac46f2cdeb57f766ae38fca4ecbb95fa7054198d25007cae66b"
+    },
+    {
+      "file": "correct-alt.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "confirmation_003.ogg",
+      "originalSha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022",
+      "sha256": "4ad66e27024be50096960a3a648af457ca833ceb0b78d77e2782f39a7de93df7"
+    },
+    {
+      "file": "go.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "confirmation_004.ogg",
+      "originalSha256": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661",
+      "sha256": "4dd46c33005ff93bfc516f5af47e92234543ae31ab81041315f8993be5536964"
+    },
+    {
+      "file": "error.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "error_001.ogg",
+      "originalSha256": "46e67425d16339772e8d328fb36a49426c9467418686e11beeb71ff84b0f6433",
+      "sha256": "074d7d50cbaba57826633330c205c1abe63c4c64c595823457103a89f4ea1946"
+    },
+    {
+      "file": "review.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "confirmation_001.ogg",
+      "originalSha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+      "sha256": "584be1ce2fa2b0ff578dcb05c547d0ed408d0eb5fc257d5e72153e8f1875b134"
+    },
+    {
+      "file": "shield.wav",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "impactMetal_light_001.ogg",
+      "originalSha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08",
+      "sha256": "965d5bdb3d34cbe03a5d62fd355d42fbfdeec4e1adad4756b92570e426654111"
+    },
+    {
+      "file": "stamp.wav",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "impactWood_medium_001.ogg",
+      "originalSha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73",
+      "sha256": "954802e9b512006531dcf2e2f54b635db789f050033376078241c9fcd968b6b5"
+    },
+    {
+      "file": "dig.wav",
+      "source": "https://opengameart.org/content/shovel-sound",
+      "author": "themightyglider; original RavenWolfProds",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "shovel.ogg",
+      "originalSha256": "1ad178afa5d959ecd4454c3d8388abb23451a1f43a028f476aa37aa3a944d195",
+      "sha256": "ac78dcc3da9805b2ae3a4abf8869b5dffe6958bd95c8974d3f04fdd7aa5f7ac0"
+    },
+    {
+      "file": "install.wav",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "impactMetal_medium_000.ogg",
+      "originalSha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003",
+      "sha256": "8347f1a4d60da7db38c7cf1a462a16d354724000e08145a08ab584b914290e56"
+    },
+    {
+      "file": "power.wav",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "jingles_PIZZI00.ogg",
+      "originalSha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475",
+      "sha256": "3a80186d6c218e419a96575b66acd30293f87eac5d66e70caa07f1a14cf2d5ad"
+    },
+    {
+      "file": "combo.wav",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "jingles_PIZZI07.ogg",
+      "originalSha256": "91870588924e0e498c6eb8d4f4ccf8595c9e7dc51fb553797b551062e642ce7c",
+      "sha256": "5ac4e693787372103d8843d6d319dae8dec12ae8d7cc072698e26031af5f11a4"
+    },
+    {
+      "file": "super-combo.wav",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "jingles_STEEL07.ogg",
+      "originalSha256": "206b5cb18870c1faa393047cb857eda28441b9682380c9eb5910119ea04c2ece",
+      "sha256": "d35a713e671fb9512dec725b34ceb97e0876e819b0624f8faea4a45fd5b5b509"
+    },
+    {
+      "file": "record.wav",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "jingles_PIZZI09.ogg",
+      "originalSha256": "582b561bcfc53c90ef3fef8549829d3be8e01dcd9a0312363d8ed9ca83ed2565",
+      "sha256": "a1492ef70eeb59a8147f527561b451464e4891c10d8a571543ceeedf3dcab95e"
+    },
+    {
+      "file": "inauguration.wav",
+      "source": "https://kenney.nl/assets/music-jingles",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "jingles_STEEL00.ogg",
+      "originalSha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d",
+      "sha256": "c0aea96b110092189e484115b0e9d66a6dde981cfd4f1abed5bbec647622febb"
+    },
+    {
+      "file": "finish.wav",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "author": "Kenney",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "bong_001.ogg",
+      "originalSha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+      "sha256": "f33968ad0d0763c1837b05f2ce1f89e5cb9fdde9b89cd002b683b3d34f63fb65"
+    },
+    {
+      "file": "engine.wav",
+      "source": "https://opengameart.org/content/car-engine-start-up-02",
+      "author": "looneybits",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "engine_start_up_01.wav",
+      "originalSha256": "026311134479a4bb21f7f9a4a64c2b47791373c6e3613d36045387eee0fa0b23",
+      "sha256": "8ec5fe959da205f0d716e75d527a50f7fea9838f50e34ff925bb351e5f415724"
+    },
+    {
+      "file": "water.wav",
+      "source": "https://opengameart.org/content/waterflow-sound",
+      "author": "TyberiusGames",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "waterflow.mp3",
+      "originalSha256": "5a053719d5b06a8e5005dbe81b66e020f10312635a823d66883702568c971e92",
+      "sha256": "e408e8d1c0766f02f3dbe353c2de77ed864a0d1c4fb83d4336f2c5f1fa47d659"
+    },
+    {
+      "file": "hoist.wav",
+      "source": "https://opengameart.org/content/mechanical-sounds",
+      "author": "BMacZero (Brian MacIntosh)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalFile": "rattle1.wav",
+      "originalSha256": "65ae71cd800986e4e4c0c1a180221c0f240f6ffd9e306f8634c0335a5e3f039a",
+      "sha256": "6e7f89f66bd4fdcde1eff6df0747ae2fc3d3f3af7f17e28bbb7b413407d1a818"
+    }
+  ],
+  "omitted": [
+    {
+      "id": "wind",
+      "filename": "wind-01.ogg",
+      "source": "https://opengameart.org/content/wind-loop"
+    }
+  ]
+}

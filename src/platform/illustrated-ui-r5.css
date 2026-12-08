@@ -1,0 +1,213 @@
+/* 05-F-r5 — shared cover-art language. No changes to geometry of the approved main menu. */
+:root{--cover-navy:#10335e;--cover-blue-top:#58b8f5;--cover-blue-base:#1266b5;--cover-blue-bottom:#094983;--cover-gold-top:#fff3a5;--cover-gold-base:#ffcf42;--cover-gold-bottom:#f49b19;--cover-cream:#fff8d5;}
+#app #ui[data-screen="mission-selection"] .illustrated-selector-backdrop{background-image:linear-gradient(180deg,#0b4d791a 0%,#d7f6ff0a 43%,#0b345a45 100%),var(--selector-art);background-size:cover;background-position:center;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .selector-heading{text-align:center;min-width:0;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-heading h1{color:#ffde58;-webkit-text-stroke:1.2px #163963;paint-order:stroke fill;text-shadow:0 4px #173963,0 7px #173963,0 0 12px #fff3b18c;}
+#app #ui[data-screen="mission-selection"] .works-kicker,#app #ui[data-screen="mission-selection"] .works-level-label{color:#123b63;text-shadow:0 1px 0 #fff9e2,0 0 5px #fff;}
+/* A playful, chunky outline, using the same navy/gold accents as the painted cover buttons. */
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card{background:linear-gradient(180deg,#fff8d6,#ffedb7);color:var(--cover-navy);border:5px solid var(--cover-navy);border-radius:27px;box-shadow:0 6px 0 #0b2a4f,inset 0 0 0 3px #fff8d0;position:relative;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card[data-environment="bridge"]{--work-accent:#66c5ed;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card[data-environment="road"]{--work-accent:#87d375;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card[data-environment="water"]{--work-accent:#58d9da;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card[data-environment="airport"]{--work-accent:#a8c6ff;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{border-bottom:4px solid var(--cover-navy);background:var(--work-accent,#86c8ef);}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art>img{object-fit:cover;object-position:center;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{background:linear-gradient(180deg,var(--work-accent,#86c8ef) 0 6px,transparent 6px);padding-top:22px;color:var(--cover-navy);}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card b{color:var(--cover-navy);text-shadow:0 1px #fff;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card small{color:#315373;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-record{color:#204c75;border-color:#204c7540;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-status{border:2px solid var(--cover-navy);border-radius:999px;background:#ffde65;color:#163963;box-shadow:0 2px #0a2d51;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-status.is-complete{background:#8ae59c;color:#103d39;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card:hover,#app #ui[data-screen="mission-selection"] .adventure-selector .works-card:focus-visible{border-color:#10335e;box-shadow:0 6px #0b2a4f,0 0 0 4px #ffdf59;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{display:grid;place-items:center;position:relative;height:76px;min-height:76px;width:100%;padding:0;gap:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:hidden;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-play-art{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-play-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play.art-missing{border:3px solid var(--cover-navy);border-radius:20px;background:linear-gradient(var(--cover-gold-top),var(--cover-gold-base) 45%,var(--cover-gold-bottom));box-shadow:0 3px #0a2d51;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .art-missing .works-play-art{display:none;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .art-missing .works-play-label{position:static;clip-path:none;width:auto;height:auto;overflow:visible;color:var(--cover-navy);font:inherit;}
+/* Shared button frame; text remains real accessible text, not screenshots of labels. */
+html:not(.a11y-contrast) :is(#app #ui[data-screen="mission-selection"] .selector-back,#app #ui[data-screen="mission-selection"] .difficulty-picker button,#app #ui[data-screen="mission-selection"] .works-progress,#app #ui[data-screen="mission-selection"] .utility-controls button,#ui .arcade-pause-actions button:not(.pause-primary),#ui .victory-panel .secondary-arcade,.hub-settings .settings-list button,.control-dialog .compact,.learning-dialog .tutorial-back,.learning-dialog .tutorial-skip,.arcade-passport .passport-close,.grand-victory-dialog .gv-secondary,.sound-settings-dialog [data-toggle],.sound-settings-dialog #sound-settings-close,.orientation-dialog button){border-color:var(--cover-navy);background:linear-gradient(var(--cover-blue-top),var(--cover-blue-base) 48%,var(--cover-blue-bottom));color:var(--cover-cream);box-shadow:0 3px #0a2d51,inset 0 2px #d0efff9c;}
+html:not(.a11y-contrast) :is(#app #ui[data-screen="mission-selection"] .difficulty-picker button[aria-pressed="true"],#app #ui[data-screen="mission-selection"] .utility-controls button[aria-pressed="true"],#ui .arcade-pause-actions .pause-primary,#ui .victory-panel #retry-round,.learning-dialog .tutorial-primary,.hub-settings .settings-list button[aria-pressed="true"],.grand-victory-dialog .gv-primary,.arcade-passport .passport-launch,.sound-settings-dialog #sound-settings-done,.sound-settings-dialog [aria-pressed="true"],#ui .interactive-build button){border-color:var(--cover-navy);background:linear-gradient(var(--cover-gold-top),var(--cover-gold-base) 48%,var(--cover-gold-bottom));color:var(--cover-navy);box-shadow:0 3px #0a2d51,inset 0 2px #fff6c5;}
+html:not(.a11y-contrast) :is(#app #ui[data-screen="mission-selection"] .difficulty-picker button,.hub-settings .settings-list button) :is(b,small,em){color:inherit;text-shadow:none;}
+html:not(.a11y-contrast) :is(#app #ui[data-screen="mission-selection"] .works-progress) strong{color:#ffdf65;}
+html:not(.a11y-contrast) :is(#ui .arcade-pause-panel,#ui .victory-panel,.hub-settings,.control-dialog,.learning-dialog,.arcade-passport,.grand-victory-dialog,.sound-settings-dialog,.orientation-dialog,#ui .interactive-build){border-color:#ffdb65;box-shadow:0 5px #092d54,0 0 0 2px #10335e,inset 0 2px #ffffff35;}
+/* Keep the current mobile layout; only compress decorative elements. */
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{border-width:3px;border-radius:15px;box-shadow:0 3px #0b2a4f;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{border-bottom-width:2px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{background-size:100% 3px;background-repeat:no-repeat;padding-top:6px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-heading h1{-webkit-text-stroke:.5px #173963;text-shadow:0 2px #173963,0 3px #173963;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-status{border-width:1px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{height:50px;min-height:44px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{box-shadow:none;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{height:44px;min-height:44px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{padding-top:4px;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .illustrated-selector-backdrop{background-position:42% center;}
+/* High contrast preference remains authoritative. */
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card{background:#fff;color:#000;border-color:#000;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{background:#fff;color:#000;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card :is(b,small,.works-record,.works-record strong){color:#000;text-shadow:none;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{background:#ffdf00;border:2px solid #000;border-radius:9px;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-play-art{display:none;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-play-label{position:static;clip-path:none;width:auto;height:auto;color:#000;}
+@media(prefers-reduced-motion:reduce){#app #ui[data-screen="mission-selection"] .adventure-selector .works-card{transition:none;transform:none;}}
+
+/* r5.1 — selector composition. Only this screen is affected. The complete
+   813 × 261 cover button is placed inside a bounded, non-shrinking slot.
+   Absolute positioning removes the intrinsic image size from grid sizing;
+   object-fit:contain scales both axes uniformly, never crops the drawing. */
+#app #ui[data-screen="mission-selection"] .illustrated-selector-backdrop{
+ background-image:linear-gradient(180deg,#16385c00 0%,#16385c12 38%,#0a294c8c 100%),var(--selector-art);
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector{
+ inset:145px 70px 40px;gap:18px;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-heading{
+ display:grid;grid-template-columns:260px minmax(0,1fr) 260px;align-items:center;gap:20px;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .selector-back{justify-self:start;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .selector-level{
+ justify-content:center;align-items:center;gap:16px;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-level-label{
+ color:#fff3c6;background:#12375be8;border:2px solid #ffe3a0;border-radius:99px;padding:8px 16px;text-shadow:none;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-progress{color:#fff8d5;min-width:0;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .passport-selector-label{color:#fff8d5;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-grid{
+ gap:22px;flex:1 1 0;min-height:0;align-items:stretch;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card{
+ display:flex;flex-direction:column;min-height:0;min-width:0;gap:0;
+ background:linear-gradient(165deg,#226b9e,#113761 54%,#0c264a);
+ border:5px solid #12375b;border-radius:26px;
+ box-shadow:0 6px #092744,inset 0 0 0 2px #8ce0ff75;color:#fff8d5;
+ overflow:hidden;isolation:isolate;cursor:pointer;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{
+ display:block;flex:1 1 0;min-height:0;width:100%;position:relative;
+ border-bottom:4px solid #12375b;background:#174674;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art>img{
+ object-fit:cover;object-position:50% 43%;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{
+ box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);
+ grid-template-rows:auto auto auto auto;align-content:start;flex:0 0 auto;
+ width:100%;min-width:0;padding:16px 18px 17px;gap:9px;
+ background:linear-gradient(180deg,var(--work-accent,#86c8ef) 0 4px,transparent 4px),linear-gradient(160deg,#286fa0,#153c68 60%,#0d2b50);
+ color:#fff8d5;text-align:center;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b{
+ display:block;min-width:0;min-height:0;color:#fff3b0;
+ font:36px/1.08 Lilita,sans-serif;text-shadow:0 2px #091f39;overflow-wrap:normal;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>small{
+ color:#e3f3ff;font:800 21px/1.2 Nunito,sans-serif;min-height:0;align-self:start;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-record{
+ align-items:center;min-width:0;margin:4px 0 0;padding:6px 12px;
+ border:1px solid #82c7ee66;border-radius:12px;background:#0a274c80;
+ color:#d5eeff;font:900 16px/1.15 Nunito,sans-serif;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-record strong{color:#ffe58a;font:27px/1.1 Lilita,sans-serif;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{
+ box-sizing:border-box;position:relative;display:block;flex:none;grid-row:auto;
+ width:100%;height:auto;aspect-ratio:813 / 261;min-height:0;max-height:106px;
+ min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;
+ box-shadow:none;line-height:0;overflow:visible;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-play-art{
+ box-sizing:border-box;position:absolute;inset:0;display:block;
+ width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;
+ object-fit:contain;object-position:center;transform:none;margin:0;padding:0;
+ pointer-events:none;user-select:none;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play.art-missing{
+ display:grid;place-items:center;line-height:1.1;min-height:48px;
+ border:3px solid #102e55;border-radius:18px;background:linear-gradient(#fff3a5,#ffcf42 45%,#f49b19);box-shadow:0 3px #092744;
+}
+#app #ui[data-screen="mission-selection"] .adventure-selector .art-missing .works-play-art{display:none;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .art-missing .works-play-label{color:#102e55;font:30px/1 Lilita,sans-serif;}
+#app #ui[data-screen="mission-selection"] .adventure-selector .works-card:focus-visible{outline:3px solid #fff6c5;outline-offset:2px;}
+@media(hover:hover) and (pointer:fine){
+ #app #ui[data-screen="mission-selection"] .adventure-selector .works-card:hover{transform:translateY(-3px);filter:brightness(1.05);}
+}
+/* Compact UI uses CSS pixels, not world pixels. Slot height is explicit and
+   the image scales inside it. The card, not its decorative image, is the CTA. */
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector{
+ inset:calc(var(--safe-top) + 52px) var(--safe-right) calc(var(--safe-bottom) + 3px) var(--safe-left);gap:8px;
+}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-heading{
+ grid-template-columns:auto minmax(0,1fr) auto;gap:8px;
+}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .selector-level{gap:6px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-level-label{padding:4px 7px;font-size:10px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-grid{gap:8px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{border-width:3px;border-radius:14px;box-shadow:0 3px #092744;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{border-bottom-width:2px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{padding:7px 6px;gap:5px;background-size:auto;background-repeat:no-repeat;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b{font:clamp(14px,2.1vw,22px)/1.1 Lilita,sans-serif;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>small{font:800 12px/1.2 Nunito,sans-serif;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-record{padding:3px 5px;margin:0;border-radius:7px;font-size:10px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-record strong{font-size:15px;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{height:50px;min-height:44px;max-height:50px;aspect-ratio:auto;}
+#app #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .art-missing .works-play-label{font-size:17px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector{
+ inset:calc(var(--safe-top) + 46px) var(--safe-right) var(--safe-bottom) var(--safe-left);gap:5px;
+ grid-template-rows:auto 44px minmax(0,1fr);
+}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-grid{gap:6px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{box-shadow:none;transform:none;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{padding:4px;gap:3px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b{font:clamp(11px,2vw,19px)/1.05 Lilita,sans-serif;min-height:2.1em;display:grid;place-content:center;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-record{padding:2px 4px;font-size:9px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-record strong{font-size:12px;}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{height:44px;min-height:44px;max-height:44px;}
+/* Portrait: scroll the list, not the button contents. */
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector{
+ inset:calc(var(--safe-top) + 52px) 0 0;gap:10px;overflow:auto;
+ padding:8px var(--safe-right) calc(var(--safe-bottom) + 12px) var(--safe-left);
+}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-heading{grid-template-columns:auto minmax(0,1fr);}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-grid{flex:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{min-height:218px;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{flex:none;aspect-ratio:16/10;min-height:0;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{flex:1;align-content:stretch;grid-template-rows:auto minmax(26px,1fr) auto auto;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b{font-size:18px;}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>small{display:block;}
+/* Preserve accessibility: no colored artwork-only action in high contrast. */
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{background:#fff;color:#000;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b,
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>small,
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-record strong{color:#000;text-shadow:none;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-record{background:#fff;border:1px solid #000;color:#000;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .illustrated-work-play{display:grid;place-items:center;background:#ffdf00;border:2px solid #000;border-radius:9px;line-height:1;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-play-art{display:none;}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .adventure-selector .works-play-label{position:static;clip-path:none;width:auto;height:auto;overflow:visible;color:#000;font:clamp(17px,2vw,30px)/1 Lilita,sans-serif;}
+@media(prefers-reduced-motion:reduce){#app #ui[data-screen="mission-selection"] .adventure-selector .works-card:hover{transform:none;}}
+#app #ui.reduced-motion[data-screen="mission-selection"] .adventure-selector .works-card:hover{transform:none;}
+/* Very short landscape: preserve the artwork AND action in two horizontally
+   composed cards per row. Only the card list scrolls; the header stays put. */
+@media(orientation:landscape) and (max-height:340px){
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:112px;
+  grid-auto-flow:row;align-content:start;overflow-y:auto;overflow-x:hidden;
+  padding:0 2px 4px;overscroll-behavior:contain;scrollbar-gutter:stable;pointer-events:auto;touch-action:pan-y;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card{
+  display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:112px;min-height:112px;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-art{
+  height:100%;min-height:0;grid-row:1;grid-column:1;border-bottom:0;border-right:2px solid #12375b;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body{
+  grid-column:2;grid-row:1;display:grid;grid-template-rows:minmax(0,1fr) auto 44px;
+  padding:4px 5px;gap:2px;align-content:stretch;min-height:0;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>b{
+  min-height:0;font-size:clamp(12px,2vw,17px);line-height:1.04;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-card .works-body>small{display:none;}
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-record{padding:1px 4px;}
+ #app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .adventure-selector .works-status{font-size:8px;padding:3px 5px;max-width:calc(100% - 6px);white-space:normal;}
+}

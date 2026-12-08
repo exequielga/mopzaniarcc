@@ -9,11 +9,20 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
+    "audio:install": "node scripts/install-05f-r2.mjs",
+    "audio:verify": "node scripts/install-05f-r2.mjs --verify",
+    "prebuild": "npm run audio:verify && npm run audio:verify:world && npm run audio:verify:combos && npm run audio:verify:victory",
     "build": "npm run typecheck && vite build && node scripts/trim-dist.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "test:e2e": "playwright test",
     "test": "vitest run",
-    "test:unit": "vitest run"
+    "test:unit": "vitest run",
+    "audio:install:world": "node scripts/install-05f-r3.mjs",
+    "audio:verify:world": "node scripts/install-05f-r3.mjs --verify",
+    "audio:install:combos": "node scripts/install-05f-combos.mjs",
+    "audio:verify:combos": "node scripts/install-05f-combos.mjs --verify",
+    "audio:install:victory": "node scripts/install-05f-victory-r5.mjs",
+    "audio:verify:victory": "node scripts/install-05f-victory-r5.mjs --verify"
   },
   "dependencies": {
     "phaser": "3.90.0"

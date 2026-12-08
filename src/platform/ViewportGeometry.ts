@@ -2,7 +2,7 @@
  * During live play only, a panoramic phone can crop unoccupied sky. A ceiling
  * prevents an ultra-wide window from concealing too much of the composition. */
 export const WORLD_WIDTH=1920, WORLD_HEIGHT=1080, MAX_SKY_CROP=340;
-export const UX_RELEASE='05-E-r1';
+export const UX_RELEASE='05-F-r5';
 export interface ViewportGeometry {scale:number;left:number;top:number;width:number;height:number;visibleWidth:number;visibleHeight:number;cropTop:number;spawnY:number}
 export function viewportGeometry(width:number,height:number,liveMobile:boolean,hudBottom=66):ViewportGeometry {
  const w=Math.max(1,width),h=Math.max(1,height);
