@@ -1,6 +1,3008 @@
 {
   "version": 1,
   "scale": 0.83,
+  "frameSize": [
+    569,
+    315
+  ],
+  "pages": [
+    {
+      "key": "airport43-aircraft-0",
+      "image": "assets/airport43/cinematic-aircraft-0.webp",
+      "data": "assets/airport43/cinematic-aircraft-0.json",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "key": "airport43-aircraft-1",
+      "image": "assets/airport43/cinematic-aircraft-1.webp",
+      "data": "assets/airport43/cinematic-aircraft-1.json",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "key": "airport43-aircraft-2",
+      "image": "assets/airport43/cinematic-aircraft-2.webp",
+      "data": "assets/airport43/cinematic-aircraft-2.json",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "key": "airport43-aircraft-3",
+      "image": "assets/airport43/cinematic-aircraft-3.webp",
+      "data": "assets/airport43/cinematic-aircraft-3.json",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "poses": [
+    {
+      "id": "aircraft-cine-000",
+      "frame": "aircraft-cine-000",
+      "phase": "parked",
+      "label": "¡Preparados para nuestro primer vuelo!",
+      "route": "park",
+      "from": 0.0,
+      "to": 0.0,
+      "holdMs": 600,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "be3bc8dd7afe10177118fae53461a8f63a8f2bbc3796876da03eeea15d2add58",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-001",
+      "frame": "aircraft-cine-001",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.0,
+      "to": 0.0325,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "e7a183879688bf03c98ecc76750ff65824971f013b24d228cd8e238a55e31c9a",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-002",
+      "frame": "aircraft-cine-002",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.0325,
+      "to": 0.065,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "8b2fbec6300e0c7b993e9561da005a61f621a83888a18ebe92fa21ae2a270a86",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-003",
+      "frame": "aircraft-cine-003",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.065,
+      "to": 0.0975,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "061e35c5126aab00a4c314230767305503e8b58a4bf8320ce2d859104b5f7ff3",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-004",
+      "frame": "aircraft-cine-004",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.0975,
+      "to": 0.13,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "2115496b1276f1f61731f09cc46205ca7c00e8ee4f96e104e4b7943b404cc98a",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-005",
+      "frame": "aircraft-cine-005",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.13,
+      "to": 0.1625,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "8710240bc129e26a6085dcb3dc9717bf28cda5b2caf574e34d204dce0269d73e",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-006",
+      "frame": "aircraft-cine-006",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.1625,
+      "to": 0.195,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "c57fc13293acfb51b38a4f1ce45053c198047fa44ca5989539f98eb0919ec6d5",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-007",
+      "frame": "aircraft-cine-007",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.195,
+      "to": 0.22750000000000004,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "2bbc9f6c3ee128ef8d2da53bced686a8c50191b8527af35702692811e05eb81c",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-008",
+      "frame": "aircraft-cine-008",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.22750000000000004,
+      "to": 0.26,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "c8393712e861097e59d4a1366a4cc760fe86096ac3c4ffacff4c41f4a7ac993b",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-009",
+      "frame": "aircraft-cine-009",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.26,
+      "to": 0.2925,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "371a48da42220b15fc08e65512c3491d59bcb21e05522dee89eefa5d2b9f71b5",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-010",
+      "frame": "aircraft-cine-010",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.2925,
+      "to": 0.325,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "ad44a0f30ef7b87ce17c5ea21cc2c026aad43ab6c131672cabe035bb2a06e1e2",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-011",
+      "frame": "aircraft-cine-011",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.325,
+      "to": 0.3575,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "6470b3a30a94e0c1a85483b0960fc9dfc23a92dc2900e6b708604f95a8cb0824",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-012",
+      "frame": "aircraft-cine-012",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.3575,
+      "to": 0.39,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "31b4c1df6cf3aa5dd36f0adb00877e8a4e00eae5cfa57ebd51829afa186197fb",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-013",
+      "frame": "aircraft-cine-013",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.39,
+      "to": 0.4225,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "49a72fcb9abdb652253e34ac2f343118042ebee8d06018d269dd5ec0bab5708a",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-014",
+      "frame": "aircraft-cine-014",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.4225,
+      "to": 0.45500000000000007,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "b0b793464e79d8a784ceb31ede5ebb319971afc8d48be91c77f1da37eb391f9b",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-015",
+      "frame": "aircraft-cine-015",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.45500000000000007,
+      "to": 0.48750000000000004,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "0d831b3e9db83e3cebb6d6b8dcbf436e93866a32374e49d5c32f89ce8242daf6",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-016",
+      "frame": "aircraft-cine-016",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.48750000000000004,
+      "to": 0.52,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "c643bd5a1c9313a76fa0392af36e3a0e25bb062a99f88a50467ea772c3eb2029",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-017",
+      "frame": "aircraft-cine-017",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.52,
+      "to": 0.5525000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "2494a6d60947de89155fbc944f7271bf2fa5ebff33019816ca722ca64a956482",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-018",
+      "frame": "aircraft-cine-018",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.5525000000000001,
+      "to": 0.585,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "8ac93bda3b9d2150c11be5630bd6dc4f825337c431bca1af7212e02295987682",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-019",
+      "frame": "aircraft-cine-019",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.585,
+      "to": 0.6174999999999999,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "88ecf5587b541baf7b8f4d5377b74efecad19b54c35bf7d92210aeda27da4655",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-020",
+      "frame": "aircraft-cine-020",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.6174999999999999,
+      "to": 0.65,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        65.4075,
+        308.3454
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        315
+      ],
+      "pixelSHA256": "382b3ee4de7327e90fbfb1877481947e12def7e79b2073c6d76bcce204af5e96",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-021",
+      "frame": "aircraft-cine-021",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.65,
+      "to": 0.6825,
+      "holdMs": 83,
+      "mainGear": [
+        218.0,
+        256.0
+      ],
+      "noseGear": [
+        63.7852,
+        308.0536
+      ],
+      "onGround": "all",
+      "pivot": [
+        218.0,
+        256.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        314
+      ],
+      "pixelSHA256": "f7ee832da17cd31f1633cec42c57257a060e5cfa30fb828c7e082af779a00246",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-022",
+      "frame": "aircraft-cine-022",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.6825,
+      "to": 0.715,
+      "holdMs": 83,
+      "mainGear": [
+        221.0,
+        255.0
+      ],
+      "noseGear": [
+        58.0716,
+        305.4027
+      ],
+      "onGround": "all",
+      "pivot": [
+        221.0,
+        255.0
+      ],
+      "bounds": [
+        0,
+        0,
+        428,
+        312
+      ],
+      "pixelSHA256": "3d2a425fc9e81276ceac3a498b7a536c7ffd8afafe464e36c613d691ece9f29a",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-023",
+      "frame": "aircraft-cine-023",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.715,
+      "to": 0.7475,
+      "holdMs": 83,
+      "mainGear": [
+        238.0,
+        253.0
+      ],
+      "noseGear": [
+        60.7908,
+        300.3615
+      ],
+      "onGround": "all",
+      "pivot": [
+        238.0,
+        253.0
+      ],
+      "bounds": [
+        0,
+        0,
+        441,
+        307
+      ],
+      "pixelSHA256": "351402031c3cd16cd3000f8653abd36c78bed196509a7423fa70fb831aa130e0",
+      "page": "airport43-aircraft-0"
+    },
+    {
+      "id": "aircraft-cine-024",
+      "frame": "aircraft-cine-024",
+      "phase": "taxi",
+      "label": "Rodamos por la plataforma",
+      "route": "taxi",
+      "from": 0.7475,
+      "to": 0.78,
+      "holdMs": 83,
+      "mainGear": [
+        258.0,
+        251.0
+      ],
+      "noseGear": [
+        63.4278,
+        293.9883
+      ],
+      "onGround": "all",
+      "pivot": [
+        258.0,
+        251.0
+      ],
+      "bounds": [
+        0,
+        0,
+        461,
+        301
+      ],
+      "pixelSHA256": "c6ac5377af1c09b53da04b57794e0e3c778d9a2c9ce26ebcb84004542b3bb6e3",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-025",
+      "frame": "aircraft-cine-025",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.78,
+      "to": 0.8075,
+      "holdMs": 83,
+      "mainGear": [
+        281.0,
+        248.0
+      ],
+      "noseGear": [
+        68.4702,
+        285.4235
+      ],
+      "onGround": "all",
+      "pivot": [
+        281.0,
+        248.0
+      ],
+      "bounds": [
+        0,
+        0,
+        494,
+        292
+      ],
+      "pixelSHA256": "6daafd8e90e8ddbcbf49642c9905ae6885642a862a5a413315152039e04e6b8e",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-026",
+      "frame": "aircraft-cine-026",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.8075,
+      "to": 0.835,
+      "holdMs": 83,
+      "mainGear": [
+        298.0,
+        245.0
+      ],
+      "noseGear": [
+        71.44,
+        276.9913
+      ],
+      "onGround": "all",
+      "pivot": [
+        298.0,
+        245.0
+      ],
+      "bounds": [
+        0,
+        0,
+        518,
+        284
+      ],
+      "pixelSHA256": "841fe44ce98bb574a525aeb67417ed0ef82739329b4fc2b270ddcd957601f94a",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-027",
+      "frame": "aircraft-cine-027",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.835,
+      "to": 0.8625,
+      "holdMs": 83,
+      "mainGear": [
+        313.0,
+        241.0
+      ],
+      "noseGear": [
+        74.5408,
+        267.1678
+      ],
+      "onGround": "all",
+      "pivot": [
+        313.0,
+        241.0
+      ],
+      "bounds": [
+        0,
+        0,
+        538,
+        274
+      ],
+      "pixelSHA256": "a7a7c23176978add8e9e3b0b15cc88495ff1d30a343f6f883f0c73827d8a5ac6",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-028",
+      "frame": "aircraft-cine-028",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.8625,
+      "to": 0.89,
+      "holdMs": 83,
+      "mainGear": [
+        326.0,
+        237.0
+      ],
+      "noseGear": [
+        78.3452,
+        257.2767
+      ],
+      "onGround": "all",
+      "pivot": [
+        326.0,
+        237.0
+      ],
+      "bounds": [
+        0,
+        0,
+        554,
+        264
+      ],
+      "pixelSHA256": "bfa29055326f5d25b261f02ffcd8b440d9c0cf717b4dc407cca7d7306c42ba4c",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-029",
+      "frame": "aircraft-cine-029",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.89,
+      "to": 0.9175,
+      "holdMs": 83,
+      "mainGear": [
+        335.0,
+        233.0
+      ],
+      "noseGear": [
+        80.9727,
+        247.6786
+      ],
+      "onGround": "all",
+      "pivot": [
+        335.0,
+        233.0
+      ],
+      "bounds": [
+        0,
+        0,
+        563,
+        255
+      ],
+      "pixelSHA256": "922424c7abace39fe88fa2eca7a1e0ef2871b5eeac37ea1036fd46aa897ceb58",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-030",
+      "frame": "aircraft-cine-030",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.9175,
+      "to": 0.9450000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        341.0,
+        229.0
+      ],
+      "noseGear": [
+        83.1252,
+        238.7421
+      ],
+      "onGround": "all",
+      "pivot": [
+        341.0,
+        229.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        246
+      ],
+      "pixelSHA256": "4f64af7621fa10aece44a14e4bf3b382e4271d301fc971bec28aa2cbe2de6463",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-031",
+      "frame": "aircraft-cine-031",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.9450000000000001,
+      "to": 0.9725,
+      "holdMs": 83,
+      "mainGear": [
+        344.0,
+        227.0
+      ],
+      "noseGear": [
+        84.1994,
+        232.8214
+      ],
+      "onGround": "all",
+      "pivot": [
+        344.0,
+        227.0
+      ],
+      "bounds": [
+        0,
+        0,
+        569,
+        242
+      ],
+      "pixelSHA256": "4d8903b942fcad3e2661f160c6f5f314670ff1b8d0adfd07eed51ba6b0073705",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-032",
+      "frame": "aircraft-cine-032",
+      "phase": "aligned",
+      "label": "¡Nos alineamos con la pista!",
+      "route": "taxi",
+      "from": 0.9725,
+      "to": 1.0,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        225.0
+      ],
+      "noseGear": [
+        84.4661,
+        228.2456
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        225.0
+      ],
+      "bounds": [
+        0,
+        0,
+        569,
+        239
+      ],
+      "pixelSHA256": "d219a42f7c1c8fbe7e6b83150402e5930ba4ed0c8ead181017f1e9a93c65b689",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-033",
+      "frame": "aircraft-cine-033",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.0,
+      "to": 0.03900000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "d48ecdf95ba671888ffeff5ffb773b58f619c02920dca95c1243da27c45ae67c",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-034",
+      "frame": "aircraft-cine-034",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.03900000000000001,
+      "to": 0.07800000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "3bec46c075a28bdebbb6c307bb7a62a9adfc1d663df7bdb172e88594c04c0b84",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-035",
+      "frame": "aircraft-cine-035",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.07800000000000001,
+      "to": 0.11699999999999999,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "c7271d9108f3b7f7c4757e32a985062d58fe8d4d3ce7e5f290dfa379ac882448",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-036",
+      "frame": "aircraft-cine-036",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.11699999999999999,
+      "to": 0.15600000000000003,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "6b6ae14f91f984ea8e3b61c86afc87c8c447f92d65deae2db51094ae226ddc8b",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-037",
+      "frame": "aircraft-cine-037",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.15600000000000003,
+      "to": 0.195,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "fe5bca237449a0443e84a8be183f70528e31c9bd70cec131112c98a0cc2c41cd",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-038",
+      "frame": "aircraft-cine-038",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.195,
+      "to": 0.23399999999999999,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "61ea5ea765f758e26903f4efa6957901e1534aa7ec058eb0bdb5df73b11bdd54",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-039",
+      "frame": "aircraft-cine-039",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.23399999999999999,
+      "to": 0.27299999999999996,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "b19a7598be8c8481ebf36022ec190433daf9822e79e8bd5ed1a22bd60e212c45",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-040",
+      "frame": "aircraft-cine-040",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.27299999999999996,
+      "to": 0.31200000000000006,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "1708a411af03b9c70022d1a5d503ae0f108ed6752c19333472bc84084b725b04",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-041",
+      "frame": "aircraft-cine-041",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.31200000000000006,
+      "to": 0.35100000000000003,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "d98c917320f4ab8179846d018e02e6e4c050ab62a3af3ebb39a94318c8a74f32",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-042",
+      "frame": "aircraft-cine-042",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.35100000000000003,
+      "to": 0.39,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "226c09e440d00fb9a981453960b81f116d960d8a8400e96f6f9b3db1a6642c05",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-043",
+      "frame": "aircraft-cine-043",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.39,
+      "to": 0.42900000000000005,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "1a1928baa8d906c047a848698f4292fb336948a06fd654cf2aa7d7b6c0c37603",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-044",
+      "frame": "aircraft-cine-044",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.42900000000000005,
+      "to": 0.46799999999999997,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "a4d8c529f0428b9e2f66554debd4edfb97ed98a9b32e2942cef0450aa04e3e2f",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-045",
+      "frame": "aircraft-cine-045",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.46799999999999997,
+      "to": 0.507,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "358ddbca193501f396b2ac11c4581e6a2df6a5995003408b248b478e27e99a53",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-046",
+      "frame": "aircraft-cine-046",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.507,
+      "to": 0.5459999999999999,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "b22e60ee6966a3c9f8872ee581fe0e19cffb3bcf6c8bda44a34b4402f886d947",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-047",
+      "frame": "aircraft-cine-047",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.5459999999999999,
+      "to": 0.585,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "1e73ed857fcbfb3fb0583b32c6bfd68636f3ffa37aa0c4c5253e0ae49722679b",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-048",
+      "frame": "aircraft-cine-048",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.585,
+      "to": 0.6240000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "0b140ab5b0677002723e30b5bfb323d876b4df4dfb757d1d641ad49134b541a4",
+      "page": "airport43-aircraft-1"
+    },
+    {
+      "id": "aircraft-cine-049",
+      "frame": "aircraft-cine-049",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.6240000000000001,
+      "to": 0.663,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "2c36fd4ae8ab68cd7bb087debf86ee53b2306c33600bbe528f612ee003005302",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-050",
+      "frame": "aircraft-cine-050",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.663,
+      "to": 0.7020000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "a594a8e9b46623779f6a6681178a2673537f19a6ed7f0bbd20c641ecf1d7229e",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-051",
+      "frame": "aircraft-cine-051",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.7020000000000001,
+      "to": 0.741,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "d1acc7915592d8e148da265a7ea624bb6eeb7909f818ce7626301dfc115f8bad",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-052",
+      "frame": "aircraft-cine-052",
+      "phase": "accelerating",
+      "label": "¡Motores listos! ¡A despegar!",
+      "route": "runway",
+      "from": 0.741,
+      "to": 0.78,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "all",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "e33cc2dca1360d43473ca4051fe9970686aa3f23a52f1c8b5f8ddd2a827f16ce",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-053",
+      "frame": "aircraft-cine-053",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.78,
+      "to": 0.8075,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        224.0
+      ],
+      "noseGear": [
+        84.3049,
+        226.3214
+      ],
+      "onGround": "main",
+      "pivot": [
+        345.0,
+        224.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        238
+      ],
+      "pixelSHA256": "08fd5f4371394ba0fa1cdbccc27eeea621f89481a5ff2ed8e39566b90ee08d9a",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-054",
+      "frame": "aircraft-cine-054",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.8075,
+      "to": 0.835,
+      "holdMs": 83,
+      "mainGear": [
+        345.0,
+        223.0
+      ],
+      "noseGear": [
+        84.3102,
+        223.7027
+      ],
+      "onGround": "main",
+      "pivot": [
+        345.0,
+        223.0
+      ],
+      "bounds": [
+        0,
+        0,
+        569,
+        236
+      ],
+      "pixelSHA256": "01cf47734a49e89a72093b796b5c4357aec278e26776105692d4bea20835912d",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-055",
+      "frame": "aircraft-cine-055",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.835,
+      "to": 0.8625,
+      "holdMs": 83,
+      "mainGear": [
+        343.0,
+        220.0
+      ],
+      "noseGear": [
+        82.3753,
+        216.4339
+      ],
+      "onGround": "main",
+      "pivot": [
+        343.0,
+        220.0
+      ],
+      "bounds": [
+        0,
+        0,
+        569,
+        231
+      ],
+      "pixelSHA256": "b20ce7372f950d14f7bffcef1ca4f8792ea01e1f8093e29fee84887f0cf8cb65",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-056",
+      "frame": "aircraft-cine-056",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.8625,
+      "to": 0.89,
+      "holdMs": 83,
+      "mainGear": [
+        341.0,
+        215.0
+      ],
+      "noseGear": [
+        80.5934,
+        205.3971
+      ],
+      "onGround": "main",
+      "pivot": [
+        341.0,
+        215.0
+      ],
+      "bounds": [
+        0,
+        0,
+        569,
+        223
+      ],
+      "pixelSHA256": "f2e080584a2a24fda968273a5deb8c46c5d4457e4b7269d134bbb366174de7d2",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-057",
+      "frame": "aircraft-cine-057",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.89,
+      "to": 0.9175,
+      "holdMs": 83,
+      "mainGear": [
+        338.0,
+        211.0
+      ],
+      "noseGear": [
+        78.0253,
+        194.4787
+      ],
+      "onGround": "main",
+      "pivot": [
+        338.0,
+        211.0
+      ],
+      "bounds": [
+        0,
+        0,
+        568,
+        218
+      ],
+      "pixelSHA256": "2f3cfdcce0483fd63f9b3a6c1e3533c4a206a333c0c0d1f5d2436a51e52791b1",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-058",
+      "frame": "aircraft-cine-058",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.9175,
+      "to": 0.9450000000000001,
+      "holdMs": 83,
+      "mainGear": [
+        335.0,
+        206.0
+      ],
+      "noseGear": [
+        75.6509,
+        182.5673
+      ],
+      "onGround": "main",
+      "pivot": [
+        335.0,
+        206.0
+      ],
+      "bounds": [
+        0,
+        0,
+        567,
+        213
+      ],
+      "pixelSHA256": "f2cdb50e3b3354b915bc8822e73f867f865b7eed2ae64a6b8cd777396088f295",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-059",
+      "frame": "aircraft-cine-059",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.9450000000000001,
+      "to": 0.9725,
+      "holdMs": 83,
+      "mainGear": [
+        332.0,
+        202.0
+      ],
+      "noseGear": [
+        73.3545,
+        172.5481
+      ],
+      "onGround": "main",
+      "pivot": [
+        332.0,
+        202.0
+      ],
+      "bounds": [
+        0,
+        0,
+        566,
+        209
+      ],
+      "pixelSHA256": "293ba0c4a6c88192dc65f8691b5db859be75d0e09ecf768318187c0de9e1c47a",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-060",
+      "frame": "aircraft-cine-060",
+      "phase": "rotate",
+      "label": "¡Levantamos la nariz!",
+      "route": "runway",
+      "from": 0.9725,
+      "to": 1.0,
+      "holdMs": 83,
+      "mainGear": [
+        330.0,
+        199.0
+      ],
+      "noseGear": [
+        71.9408,
+        165.2981
+      ],
+      "onGround": "main",
+      "pivot": [
+        330.0,
+        199.0
+      ],
+      "bounds": [
+        0,
+        0,
+        565,
+        206
+      ],
+      "pixelSHA256": "baeed6a5a6829c51d1f5a3180b7c9091d07f14ca1d648127ae6c4657e3a232e8",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-061",
+      "frame": "aircraft-cine-061",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.0,
+      "to": 0.02375,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        329.0,
+        198.0
+      ],
+      "bounds": [
+        0,
+        0,
+        565,
+        205
+      ],
+      "pixelSHA256": "3a1fdd0f89addce38765f36997e1da466552da889f60d0a5a732a307415117b1",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-062",
+      "frame": "aircraft-cine-062",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.02375,
+      "to": 0.0475,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        329.0,
+        197.0
+      ],
+      "bounds": [
+        0,
+        0,
+        564,
+        204
+      ],
+      "pixelSHA256": "90cbe53171775091da2b9daa8c428f216ee29f11038a04c45d8b635dd4e4ee46",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-063",
+      "frame": "aircraft-cine-063",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.0475,
+      "to": 0.07125000000000001,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        328.0,
+        196.0
+      ],
+      "bounds": [
+        0,
+        0,
+        562,
+        201
+      ],
+      "pixelSHA256": "deccfb5123c1e9a3643f0a21606c69605fae46335b9d0e3f5ffe630fc3d3b1d2",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-064",
+      "frame": "aircraft-cine-064",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.07125000000000001,
+      "to": 0.095,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        326.0,
+        195.0
+      ],
+      "bounds": [
+        0,
+        0,
+        558,
+        197
+      ],
+      "pixelSHA256": "81d6cc6ddd8e7a96b4c2c3ad69bfb38466b16168638d392a63643c6ad9058558",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-065",
+      "frame": "aircraft-cine-065",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.095,
+      "to": 0.11875,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        323.0,
+        192.0
+      ],
+      "bounds": [
+        0,
+        0,
+        552,
+        191
+      ],
+      "pixelSHA256": "db0aa58885d05fa068c80886c86c199081f5a3584f84a649525989d7254fc1fe",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-066",
+      "frame": "aircraft-cine-066",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.11875,
+      "to": 0.14250000000000002,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        319.0,
+        190.0
+      ],
+      "bounds": [
+        0,
+        0,
+        545,
+        189
+      ],
+      "pixelSHA256": "6a1b91e6a89269abaea3b6cfadddfc90998260d9fb4d32fbc5ba62297d030548",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-067",
+      "frame": "aircraft-cine-067",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.14250000000000002,
+      "to": 0.16625,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        315.0,
+        186.0
+      ],
+      "bounds": [
+        0,
+        0,
+        538,
+        185
+      ],
+      "pixelSHA256": "f593d0bac8924353412435db151b2e0238de21e93bb6f021c618cd6a66dd2d92",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-068",
+      "frame": "aircraft-cine-068",
+      "phase": "lift-off",
+      "label": "¡Estamos despegando!",
+      "route": "air",
+      "from": 0.16625,
+      "to": 0.19,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        310.0,
+        183.0
+      ],
+      "bounds": [
+        0,
+        0,
+        531,
+        182
+      ],
+      "pixelSHA256": "900825d9a3c746d1d6e698a34efba23bb7db4cfe09ab3bd1d015aa1e9d13047f",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-069",
+      "frame": "aircraft-cine-069",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.19,
+      "to": 0.2076470588235294,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        304.0,
+        179.0
+      ],
+      "bounds": [
+        0,
+        0,
+        521,
+        178
+      ],
+      "pixelSHA256": "6d4d7bac36bd2f54536fb5ee97f69d493dea4117ffd3739c135c7bba03884378",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-070",
+      "frame": "aircraft-cine-070",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.2076470588235294,
+      "to": 0.22529411764705884,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        299.0,
+        175.0
+      ],
+      "bounds": [
+        0,
+        0,
+        514,
+        174
+      ],
+      "pixelSHA256": "9713f5295cfa95ce3790e821fbb358c9c0fb859fb2ba9ece65732516be41046e",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-071",
+      "frame": "aircraft-cine-071",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.22529411764705884,
+      "to": 0.24294117647058824,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        294.0,
+        172.0
+      ],
+      "bounds": [
+        0,
+        0,
+        506,
+        171
+      ],
+      "pixelSHA256": "f4a5bbd746611659c22f87b70a2301837237c0a31afe6cb4fb275a9c9b6e2882",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-072",
+      "frame": "aircraft-cine-072",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.24294117647058824,
+      "to": 0.2605882352941177,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        288.0,
+        168.0
+      ],
+      "bounds": [
+        0,
+        0,
+        496,
+        166
+      ],
+      "pixelSHA256": "fdc02b843628d4df924e2f01cec73f0ab0e6a6a12f9945eb68c72a308a516735",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-073",
+      "frame": "aircraft-cine-073",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.2605882352941177,
+      "to": 0.2782352941176471,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        282.0,
+        164.0
+      ],
+      "bounds": [
+        0,
+        0,
+        487,
+        162
+      ],
+      "pixelSHA256": "fec0baa5ca1dee2eae60250a3a97cfe43fc382e08e459a908b03aecf805a6ad1",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-074",
+      "frame": "aircraft-cine-074",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.2782352941176471,
+      "to": 0.2958823529411765,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        276.0,
+        161.0
+      ],
+      "bounds": [
+        0,
+        0,
+        477,
+        159
+      ],
+      "pixelSHA256": "319b0e3e4d5471a81b385d5af2435109c36a241ef5b6c0bf2b4ce7cab0e5160e",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-075",
+      "frame": "aircraft-cine-075",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.2958823529411765,
+      "to": 0.3135294117647059,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        269.0,
+        156.0
+      ],
+      "bounds": [
+        0,
+        0,
+        466,
+        154
+      ],
+      "pixelSHA256": "88f1e86c487f771bd8ef3281fbef2dce2a7acc734dd7a45fa555470257dddaf7",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-076",
+      "frame": "aircraft-cine-076",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.3135294117647059,
+      "to": 0.3311764705882353,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        262.0,
+        152.0
+      ],
+      "bounds": [
+        0,
+        0,
+        455,
+        150
+      ],
+      "pixelSHA256": "aeb4342dcb4de496e6c4fd8c600a1b109f2bd8434e36c0c0e0a642356e928115",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-077",
+      "frame": "aircraft-cine-077",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.3311764705882353,
+      "to": 0.34882352941176475,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        255.0,
+        148.0
+      ],
+      "bounds": [
+        0,
+        0,
+        445,
+        146
+      ],
+      "pixelSHA256": "f1753be77663d3f648f01f3b1d7e902520604ff773100ccd4874caca4c6608dd",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-078",
+      "frame": "aircraft-cine-078",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.34882352941176475,
+      "to": 0.36647058823529416,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        247.0,
+        144.0
+      ],
+      "bounds": [
+        0,
+        0,
+        435,
+        142
+      ],
+      "pixelSHA256": "303e0aeb9fe366cb6e9bf2b13e8f08e7d3b6e3ead611bda0ebb9291e0ccfc4f9",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-079",
+      "frame": "aircraft-cine-079",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.36647058823529416,
+      "to": 0.38411764705882356,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        239.0,
+        140.0
+      ],
+      "bounds": [
+        0,
+        0,
+        424,
+        138
+      ],
+      "pixelSHA256": "c8d048e4639e46426480739f3f3332a4f7ed864faec961335c7b09d1ffd6c6c1",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-080",
+      "frame": "aircraft-cine-080",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.38411764705882356,
+      "to": 0.401764705882353,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        231.0,
+        135.0
+      ],
+      "bounds": [
+        0,
+        0,
+        413,
+        133
+      ],
+      "pixelSHA256": "0c324ead2f62fc0aef0ccb22938d2bddb3b728a61c8cdbd3f175751367295551",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-081",
+      "frame": "aircraft-cine-081",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.401764705882353,
+      "to": 0.4194117647058824,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        223.0,
+        131.0
+      ],
+      "bounds": [
+        0,
+        0,
+        401,
+        129
+      ],
+      "pixelSHA256": "88df79ee47748ffbe2116c8da481ac5ca7f855a94ce80e83230c3a643f3b2289",
+      "page": "airport43-aircraft-2"
+    },
+    {
+      "id": "aircraft-cine-082",
+      "frame": "aircraft-cine-082",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.4194117647058824,
+      "to": 0.43705882352941183,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        214.0,
+        127.0
+      ],
+      "bounds": [
+        0,
+        0,
+        388,
+        126
+      ],
+      "pixelSHA256": "ff0992b684e1e900979885067f10a7863124a988623436a43fc9dca4205399ef",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-083",
+      "frame": "aircraft-cine-083",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.43705882352941183,
+      "to": 0.45470588235294124,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        206.0,
+        122.0
+      ],
+      "bounds": [
+        0,
+        0,
+        377,
+        121
+      ],
+      "pixelSHA256": "e6d39309c42aec09b81525c2ac93e88e7d4e245f3fd6434d025789038a949c6b",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-084",
+      "frame": "aircraft-cine-084",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.45470588235294124,
+      "to": 0.47235294117647064,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        197.0,
+        118.0
+      ],
+      "bounds": [
+        0,
+        0,
+        363,
+        117
+      ],
+      "pixelSHA256": "766516cfcd9ca3166c3f5fb7ab9f9ec29f3af3fe3681baf442c84663648e1816",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-085",
+      "frame": "aircraft-cine-085",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.47235294117647064,
+      "to": 0.49000000000000005,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        189.0,
+        115.0
+      ],
+      "bounds": [
+        0,
+        0,
+        351,
+        114
+      ],
+      "pixelSHA256": "d71beca513b75f2cb711a0fd00b285c0ff2363ecf58c24c206dcb157f9f4a5b8",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-086",
+      "frame": "aircraft-cine-086",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.49000000000000005,
+      "to": 0.5076470588235295,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        180.0,
+        112.0
+      ],
+      "bounds": [
+        0,
+        0,
+        338,
+        111
+      ],
+      "pixelSHA256": "0251656a9ff665563f306f44b2486560fdcca4e35f9ebd3bf778cc233717cb29",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-087",
+      "frame": "aircraft-cine-087",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5076470588235295,
+      "to": 0.5252941176470589,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        171.0,
+        109.0
+      ],
+      "bounds": [
+        0,
+        0,
+        324,
+        108
+      ],
+      "pixelSHA256": "2abdf7507a5ae2ee1973a3467cf816fc51d2f2bead44bece553d5cf6dfe3cd16",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-088",
+      "frame": "aircraft-cine-088",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5252941176470589,
+      "to": 0.5429411764705883,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        163.0,
+        106.0
+      ],
+      "bounds": [
+        0,
+        0,
+        311,
+        105
+      ],
+      "pixelSHA256": "a511bfff8a9519d62306b124da2a4589b0b452a5793c990546b22d750a97ae00",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-089",
+      "frame": "aircraft-cine-089",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5429411764705883,
+      "to": 0.5605882352941177,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        155.0,
+        103.0
+      ],
+      "bounds": [
+        0,
+        0,
+        298,
+        103
+      ],
+      "pixelSHA256": "7c5e2f22339416cedc6404300e357df82aa5834847b45582696eb1578396a260",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-090",
+      "frame": "aircraft-cine-090",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5605882352941177,
+      "to": 0.5782352941176472,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        147.0,
+        100.0
+      ],
+      "bounds": [
+        0,
+        0,
+        285,
+        100
+      ],
+      "pixelSHA256": "be5a38468c9661f9eab22c605a56a1d5b31747cec24b97d89fa8ae35d6728c6b",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-091",
+      "frame": "aircraft-cine-091",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5782352941176472,
+      "to": 0.5958823529411765,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        139.0,
+        97.0
+      ],
+      "bounds": [
+        0,
+        0,
+        273,
+        97
+      ],
+      "pixelSHA256": "a356a915c03ad1aafc787abf7dd5330472ee582276cd9ed3faff61e01dceae1f",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-092",
+      "frame": "aircraft-cine-092",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.5958823529411765,
+      "to": 0.613529411764706,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        131.0,
+        94.0
+      ],
+      "bounds": [
+        0,
+        0,
+        260,
+        94
+      ],
+      "pixelSHA256": "f2bb16eebd195a5b462da10bb7f36e956ec6a22050b8ff01cb4cc85b82833a24",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-093",
+      "frame": "aircraft-cine-093",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.613529411764706,
+      "to": 0.6311764705882354,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        124.0,
+        91.0
+      ],
+      "bounds": [
+        0,
+        0,
+        248,
+        91
+      ],
+      "pixelSHA256": "da1f8112ba35a1b3bc949438a663f0882fb9bf122fbf03ec989320956e78a324",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-094",
+      "frame": "aircraft-cine-094",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.6311764705882354,
+      "to": 0.6488235294117648,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        117.0,
+        88.0
+      ],
+      "bounds": [
+        0,
+        0,
+        236,
+        88
+      ],
+      "pixelSHA256": "cc9f6e86aece82a243cccd8d6cc853137a96db359d072e72aa990f06b04f4c99",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-095",
+      "frame": "aircraft-cine-095",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.6488235294117648,
+      "to": 0.6664705882352941,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        110.0,
+        85.0
+      ],
+      "bounds": [
+        0,
+        0,
+        224,
+        85
+      ],
+      "pixelSHA256": "f5f7ab2e9764fb92f19148f86276a73c521c5f24a7c5fd87d1282a9d4daa3bf1",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-096",
+      "frame": "aircraft-cine-096",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.6664705882352941,
+      "to": 0.6841176470588236,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        104.0,
+        83.0
+      ],
+      "bounds": [
+        0,
+        0,
+        214,
+        83
+      ],
+      "pixelSHA256": "3f8bf8ea318b310bf00c5a4af712e2f2ffc62f4acfbbde2a1952da5ba0764fc1",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-097",
+      "frame": "aircraft-cine-097",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.6841176470588236,
+      "to": 0.7017647058823531,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        98.0,
+        80.0
+      ],
+      "bounds": [
+        0,
+        0,
+        203,
+        80
+      ],
+      "pixelSHA256": "d6c6486ad762361ca5e7ca22d7391c5d1f38ec753de015a535d9d0801187ac6b",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-098",
+      "frame": "aircraft-cine-098",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.7017647058823531,
+      "to": 0.7194117647058824,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        92.0,
+        77.0
+      ],
+      "bounds": [
+        0,
+        0,
+        193,
+        77
+      ],
+      "pixelSHA256": "d4a698c43238ef7d71dd4cd33bc3eb7355cea321759a93774f33125945ff4ef7",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-099",
+      "frame": "aircraft-cine-099",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.7194117647058824,
+      "to": 0.7370588235294118,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        87.0,
+        75.0
+      ],
+      "bounds": [
+        0,
+        0,
+        184,
+        75
+      ],
+      "pixelSHA256": "55c746cd4b02a9d24621d26dcabc8ef896792592a0271f57f3bffeadbdbd8f12",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-100",
+      "frame": "aircraft-cine-100",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.7370588235294118,
+      "to": 0.7547058823529413,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        82.0,
+        73.0
+      ],
+      "bounds": [
+        0,
+        0,
+        176,
+        73
+      ],
+      "pixelSHA256": "a6d8a3e07d57fae5965efff772894dfbdbcc369b08a13b31cecc041fddcf401c",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-101",
+      "frame": "aircraft-cine-101",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.7547058823529413,
+      "to": 0.7723529411764707,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        78.0,
+        71.0
+      ],
+      "bounds": [
+        0,
+        0,
+        168,
+        71
+      ],
+      "pixelSHA256": "9b801dd8444e66b610bc2c493995ed530d1b6925f51c476fa7aa5a1feccbd1c7",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-102",
+      "frame": "aircraft-cine-102",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.7723529411764707,
+      "to": 0.79,
+      "holdMs": 83,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        74.0,
+        69.0
+      ],
+      "bounds": [
+        0,
+        0,
+        161,
+        70
+      ],
+      "pixelSHA256": "0acd67a598a5c3e314264790ac1e30924d05987cee7154227ab1f38e65d4921e",
+      "page": "airport43-aircraft-3"
+    },
+    {
+      "id": "aircraft-cine-103",
+      "frame": "aircraft-cine-103",
+      "phase": "climb",
+      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
+      "route": "air",
+      "from": 0.79,
+      "to": 1.0,
+      "holdMs": 850,
+      "mainGear": null,
+      "noseGear": null,
+      "onGround": "none",
+      "pivot": [
+        70.0,
+        67.0
+      ],
+      "bounds": [
+        0,
+        0,
+        154,
+        68
+      ],
+      "pixelSHA256": "8c054898b879cc0ae871ec9f946dfc29bdcf23d2696e065247d7971a0d6ddffd",
+      "page": "airport43-aircraft-3"
+    }
+  ],
   "routes": {
     "park": [
       [
@@ -62,63 +3064,63 @@
         696.6631
       ],
       [
-        447.8469,
-        619.7662
+        455,
+        658
       ],
       [
-        401.9139,
-        516.4718
+        394,
+        589
       ],
       [
-        344.4976,
-        413.1775
+        340,
+        500
       ],
       [
-        298.5646,
-        315.6217
+        291,
+        410
       ],
       [
-        252.6316,
-        241.0202
+        248,
+        335
       ],
       [
-        206.6986,
-        183.6344
+        206,
+        274
       ],
       [
-        172.2488,
-        137.7258
+        165,
+        227
       ],
       [
-        137.799,
-        109.0329
+        125,
+        193
       ],
       [
-        114.8325,
-        91.8172
+        70,
+        168
       ],
       [
-        -137.799,
-        74.6015
+        -135,
+        152
       ]
     ]
   },
   "pavedAreas": [
     [
       [
-        0.0,
+        0,
         692.0723
       ],
       [
-        1920.0,
+        1920,
         585.3348
       ],
       [
-        1920.0,
+        1920,
         650.7545
       ],
       [
-        0.0,
+        0,
         763.2306
       ]
     ],
@@ -186,7 +3188,7 @@
         632.3911
       ],
       [
-        1200.0,
+        1200,
         619.7662
       ],
       [
@@ -194,562 +3196,5 @@
         602.5505
       ]
     ]
-  ],
-  "frameSize": [
-    640,
-    640
-  ],
-  "pages": [
-    {
-      "key": "airport43-aircraft-0",
-      "image": "assets/airport43/aircraft-0.webp",
-      "data": "assets/airport43/aircraft-0.json",
-      "width": 2560,
-      "height": 3200
-    }
-  ],
-  "poses": [
-    {
-      "phase": "parked",
-      "label": "¡Preparados para nuestro primer vuelo!",
-      "route": "park",
-      "from": 0,
-      "to": 0,
-      "holdMs": 900,
-      "mainGear": [
-        394,
-        438
-      ],
-      "noseGear": [
-        109,
-        437
-      ],
-      "onGround": "all",
-      "pivot": [
-        394,
-        438
-      ],
-      "id": "aircraft-00",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-00",
-      "bounds": [
-        29,
-        203,
-        615,
-        439
-      ],
-      "pixelSHA256": "e4d07c1bac0239d3068e8a0cabc1b7aab59290419f6f7aa7eb9c9f2e09ee50e8"
-    },
-    {
-      "phase": "taxi",
-      "label": "Rodamos por la plataforma",
-      "route": "taxi",
-      "from": 0,
-      "to": 0.25,
-      "holdMs": 900,
-      "mainGear": [
-        376,
-        448
-      ],
-      "noseGear": [
-        86,
-        436
-      ],
-      "onGround": "all",
-      "pivot": [
-        376,
-        448
-      ],
-      "id": "aircraft-01",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-01",
-      "bounds": [
-        20,
-        211,
-        617,
-        448
-      ],
-      "pixelSHA256": "42b39a2ebe61c8bb3884a0cae0723e4f694c08b7f3467a7732d0d16e718f0c16"
-    },
-    {
-      "phase": "taxi",
-      "label": "Seguimos la calle de rodaje",
-      "route": "taxi",
-      "from": 0.25,
-      "to": 0.45,
-      "holdMs": 800,
-      "mainGear": [
-        377,
-        464
-      ],
-      "noseGear": [
-        99,
-        478
-      ],
-      "onGround": "all",
-      "pivot": [
-        377,
-        464
-      ],
-      "id": "aircraft-02",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-02",
-      "bounds": [
-        27,
-        186,
-        611,
-        479
-      ],
-      "pixelSHA256": "37c75134b42f66cb37c1ac556f803d9f743443c7804fba66da3c95f12185d3d9"
-    },
-    {
-      "phase": "aligned",
-      "label": "¡Nos alineamos con la pista!",
-      "route": "taxi",
-      "from": 0.45,
-      "to": 1,
-      "holdMs": 1200,
-      "mainGear": [
-        395,
-        459
-      ],
-      "noseGear": [
-        118,
-        508
-      ],
-      "onGround": "all",
-      "pivot": [
-        395,
-        459
-      ],
-      "id": "aircraft-03",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-03",
-      "bounds": [
-        34,
-        152,
-        614,
-        509
-      ],
-      "pixelSHA256": "276ca6d69bbf9ac704626fe3a79a8445ed575eb7403895f425cc7a0402a8243f"
-    },
-    {
-      "phase": "accelerating",
-      "label": "¡Motores listos! ¡A despegar!",
-      "route": "runway",
-      "from": 0,
-      "to": 0.8,
-      "holdMs": 1800,
-      "mainGear": [
-        398,
-        457
-      ],
-      "noseGear": [
-        99,
-        456
-      ],
-      "onGround": "all",
-      "pivot": [
-        398,
-        457
-      ],
-      "id": "aircraft-04",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-04",
-      "bounds": [
-        25,
-        221,
-        617,
-        458
-      ],
-      "pixelSHA256": "d9a6fdc41a1df7670f98d3a467ed0e38932ab2b7d87191d5e4b379effffa54aa"
-    },
-    {
-      "phase": "rotate",
-      "label": "¡Levantamos la nariz!",
-      "route": "runway",
-      "from": 0.8,
-      "to": 0.9,
-      "holdMs": 350,
-      "mainGear": [
-        388,
-        457
-      ],
-      "noseGear": [
-        93,
-        443
-      ],
-      "onGround": "main",
-      "pivot": [
-        388,
-        457
-      ],
-      "id": "aircraft-05",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-05",
-      "bounds": [
-        24,
-        205,
-        617,
-        458
-      ],
-      "pixelSHA256": "5a31c7ef0ebba12da3c3d6a9d7a0ac7c046ca693fd9ba2ce01b813e5d9c38ea4"
-    },
-    {
-      "phase": "rotate",
-      "label": "¡El avión toma impulso!",
-      "route": "runway",
-      "from": 0.9,
-      "to": 1,
-      "holdMs": 350,
-      "mainGear": [
-        393,
-        457
-      ],
-      "noseGear": [
-        102,
-        427
-      ],
-      "onGround": "main",
-      "pivot": [
-        393,
-        457
-      ],
-      "id": "aircraft-06",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-06",
-      "bounds": [
-        30,
-        177,
-        617,
-        458
-      ],
-      "pixelSHA256": "464c086dee0ab525e257004bee5c0af053c0f5fb67084e7119f7e668fbc12ef8"
-    },
-    {
-      "phase": "lift-off",
-      "label": "¡Estamos despegando!",
-      "route": "air",
-      "from": 0,
-      "to": 0.04,
-      "holdMs": 300,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        366,
-        444
-      ],
-      "id": "aircraft-07",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-07",
-      "bounds": [
-        22,
-        189,
-        616,
-        444
-      ],
-      "pixelSHA256": "565f55790020e7a8d303d56b72e92ebebfa494894acdcea279c2b9a2d681a1f2"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.04,
-      "to": 0.1090909090909091,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        378,
-        455
-      ],
-      "id": "aircraft-08",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-08",
-      "bounds": [
-        26,
-        201,
-        626,
-        455
-      ],
-      "pixelSHA256": "0f98e5faa84fe0e79094a3121385e2eb8f5f90c6ae36f094e6e11a2b4775ed73"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.1090909090909091,
-      "to": 0.1781818181818182,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        392.19,
-        472
-      ],
-      "id": "aircraft-09",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-09",
-      "bounds": [
-        39,
-        211,
-        618,
-        472
-      ],
-      "pixelSHA256": "b360a1f3086774bd35fce46291242ba5da0fdc1bd3676519bb3800b432a665b4"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.1781818181818182,
-      "to": 0.2472727272727273,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        384.48,
-        453
-      ],
-      "id": "aircraft-10",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-10",
-      "bounds": [
-        38,
-        214,
-        606,
-        453
-      ],
-      "pixelSHA256": "0fa389c924b26695f3241e9170898f33046c2a272a8d4f64e7405976f1eaaf6b"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.2472727272727273,
-      "to": 0.31636363636363635,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        370.49,
-        436
-      ],
-      "id": "aircraft-11",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-11",
-      "bounds": [
-        60,
-        188,
-        569,
-        436
-      ],
-      "pixelSHA256": "081c4b4459cd520e7029caf54e23836c89510738067ef2e384e16f99f690022b"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.31636363636363635,
-      "to": 0.38545454545454544,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        393.44,
-        454
-      ],
-      "id": "aircraft-12",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-12",
-      "bounds": [
-        86,
-        207,
-        590,
-        454
-      ],
-      "pixelSHA256": "4bd78363393a14a2795f6d2d8bed0255c8193601666d825c8f174bd5f08b2ee4"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.38545454545454544,
-      "to": 0.4545454545454546,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        363.21,
-        454
-      ],
-      "id": "aircraft-13",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-13",
-      "bounds": [
-        82,
-        248,
-        543,
-        454
-      ],
-      "pixelSHA256": "71d914ecf95d2cc51b35a8d8a6782d63f8b8613f7c096e30b387c8e950ba1272"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.4545454545454546,
-      "to": 0.5236363636363637,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        362.85,
-        423
-      ],
-      "id": "aircraft-14",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-14",
-      "bounds": [
-        128,
-        253,
-        513,
-        423
-      ],
-      "pixelSHA256": "1ab1ea72bc23bf70f4cf9e9ee6fe363fd8c279e0b843d2b0eeca3305485c6936"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.5236363636363637,
-      "to": 0.5927272727272728,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        362.85,
-        401
-      ],
-      "id": "aircraft-15",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-15",
-      "bounds": [
-        128,
-        225,
-        513,
-        401
-      ],
-      "pixelSHA256": "2e0e10f90bb77362dfd4b3a70bbfe38dfaf936db6bb7f40a9508a522892339a3"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.5927272727272728,
-      "to": 0.6618181818181819,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        342.43,
-        399
-      ],
-      "id": "aircraft-16",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-16",
-      "bounds": [
-        182,
-        283,
-        445,
-        399
-      ],
-      "pixelSHA256": "40a6e52680364673af8f77842c56fdc45eb3f66d1e2075ec6981b8cae16da30d"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.6618181818181819,
-      "to": 0.730909090909091,
-      "holdMs": 280,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        333.43,
-        386
-      ],
-      "id": "aircraft-17",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-17",
-      "bounds": [
-        173,
-        257,
-        436,
-        386
-      ],
-      "pixelSHA256": "3886d63bc11858b4ce4c21fa4b88d08089569867779f74bdce541ca141fda14a"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.730909090909091,
-      "to": 0.7999999999999999,
-      "holdMs": 420,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        339.02,
-        353
-      ],
-      "id": "aircraft-18",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-18",
-      "bounds": [
-        228,
-        273,
-        410,
-        353
-      ],
-      "pixelSHA256": "556264f07613e64586af77ce0c61dd6c3b6a2e237712a567d74241c7d5455559"
-    },
-    {
-      "phase": "climb",
-      "label": "¡Buen viaje! ¡Ahora estamos más conectados!",
-      "route": "air",
-      "from": 0.8,
-      "to": 1,
-      "holdMs": 420,
-      "mainGear": null,
-      "noseGear": null,
-      "onGround": "none",
-      "pivot": [
-        327.1,
-        340
-      ],
-      "id": "aircraft-19",
-      "page": "airport43-aircraft-0",
-      "frame": "aircraft-19",
-      "bounds": [
-        260,
-        290,
-        370,
-        340
-      ],
-      "pixelSHA256": "8fdebb6d0e88ce2436d23645491613b53b659817d150cf78575c2b17b298499c"
-    }
   ]
 }

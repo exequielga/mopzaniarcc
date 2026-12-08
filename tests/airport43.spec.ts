@@ -19,7 +19,7 @@ async function win(page:Page){
  while(Date.now()<deadline){const s=await qa(page);if(s.world.aircraft?.visible)operations.add(s.world.aircraft.phase);const action=await advanceConstruction(page);if(action)actions.push(action);if(s.missionState==='RESULTS')break;await page.waitForTimeout(50);}
  const s=await qa(page);expect(s.missionState).toBe('RESULTS');expect(s.result.complete).toBe(true);expect(actions).toHaveLength(3);expect(s.world.cinema.complete).toBe(true);expect(s.world.cinema.displayedFrames).toHaveLength(s.missionId==='MISSION_WATER'?60:45);
  if(s.missionId==='MISSION_AIRPORT'){
-  expect(s.world.aircraft.complete).toBe(true);expect(s.world.aircraft.drawnFrames).toHaveLength(20);expect(s.world.aircraft.visible).toBe(false);expect(s.world.readyForVictory).toBe(true);
+  expect(s.world.aircraft.complete).toBe(true);expect(s.world.aircraft.drawnFrames).toHaveLength(104);expect(s.world.aircraft.visible).toBe(false);expect(s.world.readyForVictory).toBe(true);
   expect([...operations]).toEqual(['parked','taxi','aligned','accelerating','rotate','lift-off','climb']);
   await expect(page.locator('.result-award')).toHaveAttribute('style',/airport43\/medal.webp/);await expect(page.locator('#victory-heading')).toHaveText('¡MISIÓN COMPLETADA!');
  }

@@ -7,7 +7,8 @@ import {sampleWorkerC,crewManifest} from './Crew';
 import {RESULT_CREW,resultIdleFrame} from '../artistic/ResultArtModel';
 import {STAGING_TARGETS,stagingPose} from './CrewStaging';
 import {WholeSceneCinema} from './WholeSceneCinema';
-import {ambientPose,contactDepth,worksiteOverview} from '../artistic/WorksitePolishModel';
+import {contactDepth,worksiteOverview} from '../artistic/WorksitePolishModel';
+import {LivingWorld} from '../world/living/LivingWorld';
 
 export interface IllustratedWorksiteConfig {readonly environment:'bridge'|'airport'|'road'|'water';readonly backgroundKey:string;readonly standaloneMachinery?:boolean;readonly initialMachines?:{readonly excavator:readonly[number,number,number];readonly truck:readonly[number,number,number];readonly hideAtStage:number}}
 
@@ -26,8 +27,7 @@ export class CinemaBridgeWorld implements MissionWorld {
  private readonly walkerShadow:Phaser.GameObjects.Image;
  private readonly machineShadow:Phaser.GameObjects.Image;
  private readonly truckShadow:Phaser.GameObjects.Image;
- private readonly ambient:Phaser.GameObjects.Sprite[]=[];
- private readonly ambientOrigins:{x:number;y:number}[]=[];
+ private readonly living:LivingWorld;
  private motionReduced=preferences.reducedMotion;
  private stagingAt=0;private stagingStarts:{a:number;b:number;c:number}|undefined;
  private excavationRestAt:number|undefined;
@@ -43,7 +43,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   },(frame,index)=>{
    // The original paintings already contain the construction activity. Do not
    // leave independent insects, water sprites or machinery on top of them.
-   if(index===0){this.cinemaStarted=true;for(const sprite of this.ambient)sprite.setVisible(false);}
+   if(index===0){this.cinemaStarted=true;this.living.suspend();}
    if(frame.stage>=(config.initialMachines?.hideAtStage??0)){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);this.truckShadow.setVisible(false);}
   });
   const entity=(x:number,y:number,page:string,frame:string,width:number,depth:number,baseline?:number):Phaser.GameObjects.Sprite=>{
@@ -64,15 +64,8 @@ export class CinemaBridgeWorld implements MissionWorld {
   this.machineShadow=shadow(e[0]+e[2]*75/345,e[1]+2,e[2]*235/345,9).setName('worksite-excavator-shadow');
   this.truckShadow=shadow(t[0],t[1]+1,t[2]*.72,7,.38).setName('worksite-truck-shadow');
   if(config.standaloneMachinery===false){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);this.truckShadow.setVisible(false);}
-  if(config.environment==='bridge')for(const [x,y,w]of [[130,791,75],[430,710,88],[744,645,64],[970,594,48]] as const)this.ambient.push(entity(x,y,'bridge42-environment','environment-04',w,3).play('bridge42-river').setAlpha(.28));
-  else if(config.environment==='airport'){
-   // Use the original environmental atlas, not a new painted sky. Keep these
-   // subtle clouds high above aircraft routes; they disappear with the film.
-   this.ambient.push(entity(1450,195,'bridge42-environment','environment-08',190,2).setAlpha(.25));
-   this.ambient.push(entity(1700,295,'bridge42-environment','environment-09',140,2).setAlpha(.18));
-  }else{const c=bridgeManifest.clips.butterfly!;for(const [x,y,w]of [[180,800,40],[620,750,30]] as const)this.ambient.push(entity(x,y,c.page,c.frames[0]!,w,3).play('bridge42-butterfly'));}
-  for(const sprite of this.ambient)this.ambientOrigins.push({x:sprite.x,y:sprite.y});
-  if(preferences.reducedMotion)for(const actor of [this.man,this.woman,...this.ambient])actor.anims.pause();
+  this.living=new LivingWorld(scene,config.environment,config.backgroundKey,preferences.reducedMotion);
+  if(preferences.reducedMotion)for(const actor of [this.man,this.woman])actor.anims.pause();
   this.alignCrew();
   scene.events.once(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);
  }
@@ -84,11 +77,12 @@ export class CinemaBridgeWorld implements MissionWorld {
  private syncMotion():void{
   if(this.motionReduced===preferences.reducedMotion)return;
   this.motionReduced=preferences.reducedMotion;
-  for(const actor of [this.man,this.woman,...this.ambient]){
+  for(const actor of [this.man,this.woman]){
    if(this.motionReduced)actor.anims.pause();else if(actor.visible)actor.anims.resume();
   }
  }
  prepareConstruction():void{
+  this.living.suspend();
   if(this.stagingStarts||preferences.reducedMotion)return;
   this.stagingAt=this.elapsed;this.stagingStarts={a:this.man.x,b:this.woman.x,c:this.walker.x};this.man.anims.stop();this.woman.anims.stop();
   const phase=this.elapsed%6800;this.excavationRestAt=phase<4800?this.elapsed+4800-phase:this.elapsed;
@@ -102,7 +96,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   const layout=worksiteOverview(480,335,960,540);
   this.view.presentOverview(layout.x,layout.y,layout.width,layout.height,caption);
   this.overview=true;this.overviewAt=this.elapsed;this.background.setVisible(false);
-  for(const sprite of this.ambient)sprite.setVisible(false);
+  this.living.suspend();
   this.truckShadow.setVisible(false);this.machineShadow.setVisible(false);
   for(const [role,actor,shade,clip] of [['a',this.man,this.manShadow,'worker-man'],['b',this.woman,this.womanShadow,'worker-woman']] as const){
    const p=RESULT_CREW[role],c=bridgeManifest.clips[clip]!;actor.anims.stop();actor.setPosition(...p).setTexture(c.page,c.frames[0]!);shade.setPosition(...p);
@@ -131,10 +125,8 @@ export class CinemaBridgeWorld implements MissionWorld {
  update(delta:number):void{
   this.elapsed+=delta;this.syncMotion();
   if(this.overview){this.settleOverviewCrew();this.alignCrew();this.scene.registry.set('ambient-time',this.elapsed);return;}
+  this.living.update(delta,this.shadow.x,preferences.reducedMotion);
   if(!preferences.reducedMotion){
-   if(!this.cinemaStarted)for(const [i,sprite]of this.ambient.entries()){
-    const origin=this.ambientOrigins[i]!;const p=ambientPose(this.config.environment,i,origin,this.elapsed);sprite.setPosition(p.x,p.y);sprite.setAlpha(p.alpha);
-   }
    if(!this.cinemaStarted&&this.config.standaloneMachinery!==false){const phase=this.elapsed%6800,index=this.excavationRestAt!==undefined&&this.elapsed>=this.excavationRestAt?0:phase<4800?Math.min(11,Math.floor(phase/400)):0;this.excavator.setFrame(`excavator-${String(index).padStart(2,'0')}`);}
    if(this.stagingStarts)this.stageCrew();
    else{this.workerCState=sampleWorkerC(this.elapsed);const c=this.workerCState;this.walker.setTexture(c.page,c.frame).setPosition(c.x,c.y);this.walkerShadow.setPosition(c.x,c.y);}
@@ -142,12 +134,12 @@ export class CinemaBridgeWorld implements MissionWorld {
   this.alignCrew();this.scene.registry.set('ambient-time',this.elapsed);
  }
  construction(time:number):void{this.view.construct(time);}
- setPaused(value:boolean):void{this.view.setPaused(value);}
+ setPaused(value:boolean):void{this.view.setPaused(value);this.living.setPaused(value);}
  diagnostics():{environment:string;layers:number;components:number;cinema:Record<string,unknown>;worksite:Record<string,unknown>}{
-  const polish={crewGrounded:true,ambientVisible:this.ambient.filter(sprite=>sprite.visible).length,truckShadowVisible:this.truckShadow.visible,excavatorShadowVisible:this.machineShadow.visible};
+  const polish={crewGrounded:true,ambientVisible:this.living.visibleCount,livingWorld:this.living.diagnostics(),truckShadowVisible:this.truckShadow.visible,excavatorShadowVisible:this.machineShadow.visible};
   if(this.config.environment!=='bridge')return{environment:this.config.environment,layers:8,components:0,cinema:{...this.view.diagnostics() as Record<string,unknown>,status:'ready',trafficEnabled:false},worksite:{machineryMode:'embedded-whole-scenes',standaloneMachinesVisible:this.excavator.visible||this.truck.visible,workerC:{...this.workerCState},polish}};
   return{environment:'bridge',layers:8,components:0,cinema:{...this.view.diagnostics() as Record<string,unknown>,status:'ready',trafficEnabled:false},worksite:{truckParked:true,truckX:this.truck.x,truckY:this.truck.y,workerC:{...this.workerCState},machineGroundY:this.excavator.y,polish}};
  }
- destroy():void{if(this.destroyed)return;this.destroyed=true;this.scene.events.off(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);this.view.destroy();this.truckShadow.destroy();}
+ destroy():void{if(this.destroyed)return;this.destroyed=true;this.scene.events.off(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);this.living.destroy();this.view.destroy();this.truckShadow.destroy();}
 }
 export {CinemaBridgeWorld as IllustratedWorksite};

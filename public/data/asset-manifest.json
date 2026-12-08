@@ -5379,18 +5379,75 @@
     },
     {
       "id": "airport43-aircraft-0",
-      "path": "assets/airport43/aircraft-0.webp",
-      "bytes": 2260640,
+      "path": "assets/airport43/cinematic-aircraft-0.webp",
+      "bytes": 305890,
       "dimensions": {
-        "width": 2560,
-        "height": 3200
+        "width": 2048,
+        "height": 2048
       },
       "format": "WebP lossless pixel-exact RGBA",
-      "frames": 20,
-      "source": "docs/airport43/FLIGHT_SOURCES.json",
+      "frames": 24,
+      "source": "docs/airport43/FLIGHT_05E2B.md",
       "pivot": "Per whole pose in assets/airport43/flight.json",
-      "use": "20 whole aircraft poses; no structural pieces",
-      "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
+      "use": "Vistas completas de aeronave 05-E.2-b",
+      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-1",
+      "path": "assets/airport43/cinematic-aircraft-1.webp",
+      "bytes": 565180,
+      "dimensions": {
+        "width": 2048,
+        "height": 2048
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 25,
+      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 05-E.2-b",
+      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-2",
+      "path": "assets/airport43/cinematic-aircraft-2.webp",
+      "bytes": 1015014,
+      "dimensions": {
+        "width": 2048,
+        "height": 2048
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 33,
+      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 05-E.2-b",
+      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
+      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-3",
+      "path": "assets/airport43/cinematic-aircraft-3.webp",
+      "bytes": 393610,
+      "dimensions": {
+        "width": 2048,
+        "height": 2048
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 22,
+      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 05-E.2-b",
+      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
       "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "category": "animation",
@@ -10327,7 +10384,7 @@
     "construction": "assets/airport43/manifest.json",
     "flight": "assets/airport43/flight.json",
     "sources": "docs/airport43/FRAME_SOURCES.json",
-    "calibration": "docs/airport43/FLIGHT_CALIBRATION.json",
+    "calibration": "public/assets/airport43/flight.json",
     "nativeSceneSize": [
       1672,
       941
@@ -10336,7 +10393,8 @@
       1920,
       1080
     ],
-    "personalApprovalPending": true
+    "personalApprovalPending": true,
+    "flightProvenance": "docs/airport43/FLIGHT_05E2B.md"
   },
   "road44": {
     "construction": "assets/road44/manifest.json",

@@ -1,0 +1,29 @@
+/* 05-G — polish on the existing Arcade04 component, not a parallel HUD. */
+#ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]) {
+  --juice-combo-edge:#a9e4ff;
+  --juice-combo-highlight:#e2f6ff;
+  border-color:var(--juice-combo-edge);
+  box-shadow:0 4px 0 #09203c,inset 0 1px 0 #ffffff35;
+  transition:border-color .16s,background-color .16s;
+}
+#ui.arcade04-active.bridge42-playing .hud-combo[data-juice-tier="1"]{--juice-combo-edge:#9ce4ed;--juice-combo-highlight:#e1faff}
+#ui.arcade04-active.bridge42-playing .hud-combo[data-juice-tier="2"]{--juice-combo-edge:#ffd16a;--juice-combo-highlight:#fff1b0;background:linear-gradient(145deg,#295c83,#192e52)}
+#ui.arcade04-active.bridge42-playing .hud-combo[data-juice-tier="3"]{--juice-combo-edge:#ffbc69;--juice-combo-highlight:#fff0ae;background:linear-gradient(145deg,#5c4271,#293455)}
+#ui.arcade04-active.bridge42-playing .hud-combo[data-juice-tier="4"]{--juice-combo-edge:#ffe17d;--juice-combo-highlight:#fff6cd;background:linear-gradient(145deg,#75522a,#27334e);box-shadow:0 4px 0 #09203c,inset 0 1px 0 #fff5c85c,0 0 10px #ffdc7255}
+#ui.arcade04-active.bridge42-playing .hud-combo[data-juice-tier] b{color:var(--juice-combo-highlight)}
+#ui.arcade04-active .hud-combo[data-juice-tier="3"] .arcade-combo-detail,#ui.arcade04-active .hud-combo[data-juice-tier="4"] .arcade-combo-detail{color:#fff1b0}
+#ui.arcade04-active .hud-clock[data-juice-final="critical"] b{color:#ffe2a4;text-shadow:0 3px #16324c,0 0 10px #eea04b66}
+#ui.arcade04-active .hud-clock[data-juice-final="critical"]::after{background:linear-gradient(to right,#ffb966 0 var(--arcade-final-left,100%),#17344b var(--arcade-final-left,100%) 100%)}
+#ui.arcade04-active #power-up[data-juice-power]{--juice-power-color:#8ce7ff;box-shadow:0 3px 0 var(--juice-power-color),inset 0 1px 0 #ffffff36}
+#ui.arcade04-active #power-up[data-juice-power="power-slow"]{--juice-power-color:#c6a6ff}
+#ui.arcade04-active #power-up[data-juice-power="power-double"]{--juice-power-color:#ffd16a}
+#ui.arcade04-active #power-up[data-juice-power="power-shield"]{--juice-power-color:#82e8b2}
+#ui.arcade04-active #power-up[data-juice-power]:not([hidden])::after{background:linear-gradient(to right,var(--juice-power-color) 0 var(--arcade-power-left,0%),#0a233e var(--arcade-power-left,0%) 100%)}
+#ui.arcade04-active #power-up[data-juice-warning="true"] small{color:#fff0b1;text-decoration:underline;text-underline-offset:2px}
+#ui.arcade04-active #power-up[data-juice-warning="true"]{outline:1px solid #ffe6a4;outline-offset:-2px}
+/* Keep the existing responsive geometry and high-contrast/reduced-motion preferences. */
+#ui.compact-ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]){box-shadow:0 2px #09203c,inset 0 1px 0 #ffffff35}
+#ui.reduced-motion.arcade04-active .hud-combo,#ui.reduced-motion.arcade04-active #power-up{transition:none!important;animation:none!important}
+.a11y-contrast #ui.arcade04-active .hud-combo:not([hidden]),.a11y-contrast #ui.arcade04-active #power-up:not([hidden]){border:2px solid #fff19b;background:#10233b;color:#fff}
+.a11y-contrast #ui.arcade04-active .hud-combo b,.a11y-contrast #ui.arcade04-active .hud-combo small{color:#fff19b}
+@media(prefers-reduced-motion:reduce){#ui.arcade04-active .hud-combo,#ui.arcade04-active #power-up{transition:none!important;animation:none!important}}

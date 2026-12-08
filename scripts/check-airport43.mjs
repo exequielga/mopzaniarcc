@@ -79,7 +79,7 @@ try{
  }
  assert.equal(final.missionState,'RESULTS');assert.equal(final.result.complete,true);assert.equal(final.elapsed,60000);assert.equal(final.constructionCount,1);assert.equal(final.world.cinema.complete,true);assert.equal(final.world.cinema.displayedFrames.length,final.world.cinema.expectedFrames);assert.equal(actions.length,3);assert.deepEqual(errors,[]);
  if(mission==='MISSION_AIRPORT'){
-  assert.equal(final.world.readyForVictory,true);assert.equal(final.world.aircraft.complete,true);assert.equal(final.world.aircraft.drawnFrames.length,20);assert.equal(final.world.aircraft.visible,false);
+  assert.equal(final.world.readyForVictory,true);assert.equal(final.world.aircraft.complete,true);assert.equal(final.world.aircraft.drawnFrames.length,104);assert.equal(final.world.aircraft.visible,false);
   assert.equal(final.world.aircraft.phase,'departed');assert.equal(final.world.aircraft.rotation,0);assert.equal(final.world.aircraft.scaleX,.83);assert(flightPaused);
   const medal=await page.locator('.result-award').getAttribute('style');assert(medal.includes('airport43/medal.webp'));assert.equal(final.world.resultsPresented,true);
  }

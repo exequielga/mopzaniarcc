@@ -1,29 +1,61 @@
 import Phaser from 'phaser';
 import { preferences } from '../settings';
+import type {PowerKind} from '../gameplay/PowerUpSystem';
+import {JuiceRenderer} from '../arcade/JuiceRenderer';
+import {VISUAL_LIMITS,visualDelta,type CaptureCue} from '../arcade/JuiceModel';
 
+interface LabelSlot {text:Phaser.GameObjects.Text;age:number;duration:number;startY:number;priority:number;gameplay:boolean;reduced:boolean}
 export class EffectsSystem {
   private readonly stars: Phaser.GameObjects.Particles.ParticleEmitter;
   private readonly dust: Phaser.GameObjects.Particles.ParticleEmitter;
-  private readonly labels: Phaser.GameObjects.Text[];
+  private readonly labels: LabelSlot[];
   private readonly confetti:Phaser.GameObjects.Particles.ParticleEmitter;
-  constructor(private readonly scene: Phaser.Scene,bridge=false){
+  private readonly juice:JuiceRenderer;
+  private paused=false;private disposed=false;
+  constructor(private readonly scene: Phaser.Scene,private readonly bridge=false){
     this.confetti=scene.add.particles(0,0,'effects',{frame:'confetti',emitting:false,lifespan:2300,speed:{min:120,max:310},angle:{min:205,max:335},gravityY:160,rotate:{start:0,end:150},scale:{start:.07,end:.035},alpha:{start:.9,end:0},maxParticles:60}).setDepth(30);
     this.stars=scene.add.particles(0,0,'collectibles',{frame:'estrella',emitting:false,lifespan:440,speed:{min:65,max:210},gravityY:100,scale:{start:.065,end:.005},alpha:{start:1,end:0},maxParticles:70}).setDepth(35);
     this.dust=scene.add.particles(0,0,'effects',{frame:'dust-1',emitting:false,lifespan:420,speed:{min:12,max:45},angle:{min:220,max:320},scale:{start:.13,end:.25},alpha:{start:.65,end:0},maxParticles:28}).setDepth(21);
     if(bridge){this.stars.setTexture('bridge42-objects','objects-14').setParticleScale(.1,.02);this.dust.setTexture('bridge42-objects','objects-15').setParticleScale(.12,.2);}
-    this.labels=Array.from({length:12},()=>scene.add.text(0,0,'',{fontFamily:'Lilita',fontSize:'32px',color:'#ffd52e',stroke:'#073b82',strokeThickness:7}).setOrigin(.5).setActive(false).setVisible(false).setDepth(40));
+    this.labels=Array.from({length:VISUAL_LIMITS.labels},()=>({text:scene.add.text(0,0,'',{fontFamily:'Lilita',fontSize:'32px',color:'#ffd52e',stroke:'#073b82',strokeThickness:7}).setOrigin(.5).setActive(false).setVisible(false).setDepth(40),age:0,duration:0,startY:0,priority:0,gameplay:false,reduced:false}));
+    this.juice=new JuiceRenderer(scene);
     scene.events.on('hormigon-footstep',this.footstep,this);
   }
-  private footstep(x: number,y: number): void {if(!preferences.reducedMotion)this.dust.explode(2,x,y);}
-  collect(x: number,y: number,label: string,bad=false,emphasis=false): void {
-    if(!preferences.reducedMotion){if(bad)this.dust.explode(3,x,y);else this.stars.explode(emphasis?12:8,x,y);}
-    const text=this.labels.find(value=>!value.active);if(!text)return;
-    text.setText(label).setPosition(x,y-40).setAlpha(1).setColor(bad?'#ffdbb7':emphasis?'#fff4a8':'#ffd52e').setVisible(true).setActive(true);
-    text.x=Phaser.Math.Clamp(x,24+text.width/2,1896-text.width/2);
-    this.scene.tweens.add({targets:text,y:y-105,alpha:0,duration:preferences.reducedMotion?300:650,onComplete:()=>text.setActive(false).setVisible(false)});
+  private footstep(x:number,y:number):void{if(!this.paused&&!preferences.reducedMotion)this.dust.explode(this.juice.economical?1:2,x,y);}
+  private hide(slot:LabelSlot):void{slot.text.setActive(false).setVisible(false);}
+  private label(x:number,y:number,label:string,color:string,priority:number,gameplay:boolean,emphasis=false):void{
+    if(this.disposed||this.paused||!Number.isFinite(x)||!Number.isFinite(y))return;
+    let slot=this.labels.find(s=>!s.text.active);
+    if(!slot){slot=this.labels.reduce((best,s)=>s.priority<best.priority||(s.priority===best.priority&&s.age>best.age)?s:best);if(slot.priority>priority)return;}
+    const text=slot.text;const reduced=preferences.reducedMotion;
+    text.setFontSize(emphasis?36:32).setText(label).setColor(color).setAlpha(1);
+    const half=Math.min(936,text.width/2),safeX=Phaser.Math.Clamp(x,24+half,1896-half);
+    let safeY=Phaser.Math.Clamp(y-45,200,1010);
+    // Give simultaneous captions three lanes; do not move the actual player or basket.
+    for(let i=0;i<3;i++){if(!this.labels.some(s=>s!==slot&&s.text.active&&Math.abs(s.text.x-safeX)<(s.text.width+text.width)/2+10&&Math.abs(s.text.y-safeY)<38))break;safeY=Math.max(200,safeY-42);}
+    Object.assign(slot,{age:0,duration:reduced?520:650,startY:safeY,priority,gameplay,reduced});
+    text.setPosition(safeX,safeY).setVisible(true).setActive(true);
   }
-  pause(paused: boolean): void {this.stars.timeScale=paused?0:1;this.dust.timeScale=paused?0:1;}
+  /** Existing construction/ceremony API. No change in mission or victory logic. */
+  collect(x:number,y:number,label:string,bad=false,emphasis=false):void{
+    if(!preferences.reducedMotion&&!this.paused){if(bad)this.dust.explode(3,x,y);else this.stars.explode(emphasis?12:8,x,y);}
+    this.label(x,y,label,bad?'#ffdbb7':emphasis?'#fff4a8':'#ffd52e',emphasis?3:2,false,emphasis);
+  }
+  /** Game capture only: one semantic effect, no duplicate audio or score logic. */
+  capture(x:number,y:number,label:string,cue:CaptureCue):void{
+    const style=this.juice.capture(x,y,cue),color=style.tone==='warning'?'#ffdbb7':style.tone==='power'||style.tone==='shield'?'#d5f7ff':style.tone==='requirement'?'#fff5cb':'#fff4a8';
+    this.label(x,y,label,color,style.priority,true,style.tone==='combo'||style.tone==='star'||style.tone==='shield');
+  }
+  setPower(kind:PowerKind|undefined,x:number,remaining:number):void{if(this.bridge)this.juice.setPower(kind,x,1020,remaining);}
+  update(delta:number):void{
+    if(this.disposed||this.paused)return;
+    this.juice.update(delta);const dt=visualDelta(delta);
+    for(const s of this.labels){if(!s.text.active)continue;s.age+=dt;if(s.age>=s.duration){this.hide(s);continue;}const p=s.age/s.duration;if(!s.reduced&&!preferences.reducedMotion){s.text.y=s.startY-58*(1-(1-p)*(1-p));s.text.setAlpha(p<.48?1:1-(p-.48)/.52);}else{s.text.y=s.startY;s.text.setAlpha(1);}}
+  }
+  diagnostics(){return{...this.juice.diagnostics(),activeLabels:this.labels.filter(s=>s.text.active).length,gameplayLabels:this.labels.filter(s=>s.gameplay&&s.text.active).length};}
+  clearGameplay():void{this.juice.clear();for(const s of this.labels)if(s.gameplay)this.hide(s);}
+  pause(paused:boolean):void{this.paused=paused;this.juice.pause(paused);this.stars.timeScale=paused?0:1;this.dust.timeScale=paused?0:1;this.confetti.timeScale=paused?0:1;}
   construct(x:number,y:number):void{if(!preferences.reducedMotion)this.dust.explode(9,x,y);}
   inaugurate():void{if(!preferences.reducedMotion){this.confetti.explode(30,840,730);this.confetti.explode(30,1510,730);}}
-  destroy(): void {this.scene.events.off('hormigon-footstep',this.footstep,this);this.stars.destroy();this.dust.destroy();this.confetti.destroy();this.labels.forEach(text=>text.destroy());}
+  destroy():void{if(this.disposed)return;this.disposed=true;this.scene.events.off('hormigon-footstep',this.footstep,this);this.juice.destroy();this.stars.destroy();this.dust.destroy();this.confetti.destroy();this.labels.forEach(s=>s.text.destroy());}
 }
