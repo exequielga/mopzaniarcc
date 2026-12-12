@@ -2,7 +2,7 @@ import type Phaser from 'phaser';
 import {buildPassport,medalArtwork} from './PassportModel';
 import {openPassport,type PassportOptions} from './PassportView';
 import {progression} from '../progression/ProgressionSystem';
-import type {Recognition} from '../progression/RecognitionSystem';
+import {RECOGNITIONS,type Recognition} from '../progression/RecognitionSystem';
 
 const esc=(s:string)=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Use real HTML images, not relative URLs in CSS custom properties. Vite's
@@ -27,9 +27,9 @@ export function menuMedals():string{
  const p=buildPassport(progression().progress);
  return `<span class="medal-shelf-heading"><strong>Mis medallas</strong><span class="medal-count">${p.collected}/${p.medalTotal}</span><span class="medal-open-arrow" aria-hidden="true">›</span></span><span class="medal-shelf" aria-label="Colección de nueve medallas">${p.works.map(w=>token(w.recognition,w.complete)).join('')}${p.extras.map(e=>token(e.recognition,e.unlocked)).join('')}${token(p.guardianMedal,p.guardian)}</span>`;
 }
-export function workMedal(id:string):string{
- const work=buildPassport(progression().progress).works.find(w=>w.id===id);
- return work?`<span class="work-medal-token">${token(work.recognition,work.complete)}</span>`:'';
+export function workMedal(id:string,earned?:boolean):string{
+ const recognition=RECOGNITIONS.find(r=>r.id===id.replace('MISSION_','').toLowerCase());
+ return recognition?`<span class="work-medal-token">${token(recognition,earned??progression().progress.completed.includes(id))}</span>`:'';
 }
 /** Existing modal retains its own events, progression, focus management and launch callbacks.
  * Pages change only presentation; no progress is created or written. */

@@ -12,8 +12,9 @@ export const isPower=(kind:ItemKind):kind is PowerKind=>(POWER_NAMES as readonly
 export class PowerUpSystem {
  active:PowerKind|undefined;private started=0;private expires=0;private now=0;
  readonly used:PowerKind[]=[];protectedHits=0;private readonly collisions=new Set<number>();
- constructor(readonly replacement:'replace'|'ignore'='replace',readonly magnetRadius=220){}
+ constructor(readonly replacement:'replace'|'ignore'='replace',readonly magnetRadius=220,private readonly allowed:readonly PowerKind[]=POWER_NAMES){}
  activate(kind:PowerKind,elapsed:number,collisionId:number):boolean{
+  if(!this.allowed.includes(kind))return false;
   this.update(elapsed);if(this.collisions.has(collisionId))return false;this.collisions.add(collisionId);
   if(this.active&&this.replacement==='ignore')return false;
   this.active=kind;this.started=this.now;this.expires=this.now+POWERS[kind].duration;this.used.push(kind);return true;

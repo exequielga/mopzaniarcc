@@ -5,21 +5,25 @@ import{TouchController,directionButtons}from'./TouchController';
 const KEY='mopzania.controls.v1';
 export const deviceCapabilities=new DeviceCapabilities();
 let selection:ControlSelection='auto';try{const value=localStorage.getItem(KEY);if(value==='keyboard'||value==='touch')selection=value;}catch{/* Anonymous session remains usable. */}
+let temporarySelection:ControlSelection|undefined;
+const effectiveSelection=()=>temporarySelection??selection;
+export function temporaryControls(value:ControlSelection):void{temporarySelection=value;active?.state.select(resolveControlMode(value,deviceCapabilities.snapshot()));changed();}
+export function restoreControls():void{temporarySelection=undefined;active?.state.select(resolveControlMode(selection,deviceCapabilities.snapshot()));changed();}
 let active:InputSession|undefined,initialized=false;const observers=new Set<()=>void>();
 let trustedGesture:()=>void=()=>{};
 export function bindInputGesture(callback:()=>void):void{trustedGesture=callback;}
-export function controlSelection():ControlSelection{return selection;}
-export function controlMode(){return active?.state.mode??resolveControlMode(selection,deviceCapabilities.snapshot());}
+export function controlSelection():ControlSelection{return effectiveSelection();}
+export function controlMode(){return active?.state.mode??resolveControlMode(effectiveSelection(),deviceCapabilities.snapshot());}
 export function controlHint():string{return controlMode()==='TOUCH'?'¡Mantén presionadas las flechas para mover a Hormigón!':'¡Usa las flechas del teclado para mover a Hormigón!';}
 export function onControlsChanged(callback:()=>void):()=>void{observers.add(callback);return()=>observers.delete(callback);}
 function changed():void{active?.sync();document.documentElement.dataset.controls=controlMode().toLowerCase();for(const callback of observers)callback();}
-export function selectControls(value:ControlSelection):void{selection=value;try{localStorage.setItem(KEY,value);}catch{/* Session-only selection. */}active?.state.select(resolveControlMode(value,deviceCapabilities.snapshot()));changed();}
+export function selectControls(value:ControlSelection):void{if(temporarySelection!==undefined)temporarySelection=value;else{selection=value;try{localStorage.setItem(KEY,value);}catch{/* Session-only selection. */}}active?.state.select(resolveControlMode(value,deviceCapabilities.snapshot()));changed();}
 export function activeInput():InputSession|undefined{return active;}
 export class InputSession {
  readonly state:InputState;paused=false;private readonly touch:TouchController;private disposed=false;
  constructor(readonly kind:'game'|'practice',readonly action:(action:PlayerAction)=>void,parent:HTMLElement){
   if(active)throw new Error('Ya existe una sesión de entrada activa');
-  this.state=new InputState(resolveControlMode(selection,deviceCapabilities.snapshot()));active=this;
+  this.state=new InputState(resolveControlMode(effectiveSelection(),deviceCapabilities.snapshot()));active=this;
   const root=document.createElement('div');root.className='direction-controls';root.setAttribute('role','group');root.setAttribute('aria-label','Dirección de Hormigón');root.innerHTML=directionButtons();parent.append(root);this.touch=new TouchController(root,this.state);changed();
  }
  enable(value:boolean):void{this.state.enable(value);changed();}
@@ -41,7 +45,7 @@ export function initializeInput():()=>void{
   if(['Escape','KeyP'].includes(event.code)&&session?.kind==='game'&&!dialog){event.preventDefault();session.action(session.paused?'RESUME':'PAUSE');return;}
   if(['Enter','Space'].includes(event.code)&&!interactive(event.target)){
    const container=dialog??document.querySelector('.arcade-pause-panel')??document.querySelector('#ui');
-   const button=container?.querySelector<HTMLButtonElement>('#resume,.interactive-build button,#retry-round,#tutorial-next,#play');
+   const button=container?.querySelector<HTMLButtonElement>('#resume,.interactive-build button,#arcade-start,#arcade-retry,#retry-round,#tutorial-next,#play');
    if(button&&!button.disabled&&button.getClientRects().length){event.preventDefault();session?.action('CONFIRM');button.click();}
   }else if(event.code==='Escape'&&!session&&!dialog){const back=document.querySelector<HTMLButtonElement>('#selection-home,#home');if(back){event.preventDefault();back.click();}}
  },options);

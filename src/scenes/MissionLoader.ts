@@ -12,13 +12,22 @@ import{loadRoad,releaseRoad}from'../road44/assets';
 import{loadWater,releaseWater}from'../water45/assets';
 import{releaseCinemaCache}from'../bridge42b/WholeSceneCinema';
 import{openTutorial,tutorialSeen}from'../education/Tutorial';
+import type{GameLaunch,ArcadeLaunch}from'../mopzania/ArcadeSession';
+import{resolveArcade}from'../mopzania/Exhibition';
+import{exhibitionSettings}from'../mopzania/Exhibition';
+import{bindAttractWake}from'../mopzania/AttractCinema';
 export class MissionLoader extends Phaser.Scene{
  private mission!:MissionConfig;private difficulty:DifficultyId='constructor';private failures:string[]=[];private previewMode=false;
+ private mode:ArcadeLaunch|undefined;
+ private attract=false;private attractIndex=0;
  constructor(){super('MissionLoader');}
- init(data:{missionId?:string;difficulty?:string;preview?:boolean}):void{
+ init(data:GameLaunch&{preview?:boolean;attract?:boolean;attractIndex?:number}):void{
   const params=new URLSearchParams(window.location.search);this.difficulty=difficultyId(data.difficulty);this.failures=[];
-  const id=data.missionId??MissionSystem.next(MissionSystem.lastPlayed).id;
-  this.previewMode=data.preview===true&&params.has('dev');
+  this.mode=data.mode;
+  let id=data.missionId??MissionSystem.next(MissionSystem.lastPlayed).id;
+  try{const run=resolveArcade(this,data.mode);if(run)id=run.missionId;}catch{this.failures=['La sesión del desafío ya no está disponible'];}
+  this.attract=data.attract===true&&exhibitionSettings().enabled;this.attractIndex=Number.isInteger(data.attractIndex)?Math.max(0,Math.min(3,data.attractIndex!)):0;
+  this.previewMode=this.attract||data.preview===true&&params.has('dev');if(this.attract)bindAttractWake(this);
   try{this.mission=params.get('qa')==='1'||this.previewMode?MissionSystem.preview(id):MissionSystem.get(id);}catch{this.failures=['Configuración de misión inválida'];}
  }
  preload():void{
@@ -45,7 +54,7 @@ export class MissionLoader extends Phaser.Scene{
   for(const asset of ART)if(asset.path.includes('/fase4/')&&!['secondary','powerups','recognitions4'].includes(asset.key)&&!this.mission.assets.includes(asset.key)&&this.textures.exists(asset.key))this.textures.remove(asset.key);
   for(const environment of ['bridge','road','water','airport'])if(environment!==this.mission.environment)this.cache.audio.remove(`music-game-${environment}`);
   addAtlasFrames(this);
-  const start=():void=>{if(!this.previewMode)MissionSystem.lastPlayed=this.mission.id;this.scene.start(this.previewMode?'Showcase':'Game',{missionId:this.mission.id,difficulty:this.difficulty});};
-  if(!this.previewMode&&!tutorialSeen())openTutorial(ui,this,{gate:true,play:start,cancel:()=>this.scene.start('Menu')});else start();
+  const start=():void=>{if(!this.previewMode&&!this.mode)MissionSystem.lastPlayed=this.mission.id;this.scene.start(this.previewMode?'Showcase':'Game',{missionId:this.mission.id,difficulty:this.difficulty,...(this.mode?{mode:this.mode}:{}),...(this.attract?{attract:true,attractIndex:this.attractIndex}:{})});};
+  if(!this.previewMode&&!this.mode&&!tutorialSeen())openTutorial(ui,this,{gate:true,play:start,cancel:()=>this.scene.start('Menu')});else start();
  }
 }

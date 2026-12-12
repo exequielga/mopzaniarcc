@@ -6,19 +6,23 @@ import{createMissionWorld}from'../world/MissionWorldFactory';
 import type{MissionWorld}from'../world/MissionWorld';
 import{MissionSystem}from'../missions/MissionSystem';
 import{HormigonAnimationController}from'../animation/HormigonAnimationController';
+import{presentAttractCinema,loadAttractCinema}from'../mopzania/AttractCinema';
 
 export class Showcase extends Phaser.Scene {
   private world?: MissionWorld;
   private paused = false;
   private player:HormigonAnimationController|undefined;
   private review=false;private reviewStarted=false;private filmElapsed=0;
+  private attract=false;private attractIndex=0;private attractHold=0;
   constructor() { super('Showcase'); }
-  create(data:{missionId?:string}={}): void {
+  create(data:{missionId?:string;attract?:boolean;attractIndex?:number}={}): void {
     this.paused = false;
     this.review=false;this.reviewStarted=false;this.filmElapsed=0;
+    this.attract=data.attract===true;this.attractIndex=data.attractIndex??0;this.attractHold=0;
     const mission=data.missionId?MissionSystem.preview(data.missionId):MissionSystem.get('MISSION_BRIDGE');
     this.world=createMissionWorld(this,mission);this.world.view.setStage(0);
     this.player=new HormigonAnimationController(this,960);this.player.sprite.setName('mission-hormigon');this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.player?.destroy());
+    if(this.attract){this.player.sprite.x=430;this.review=true;this.world.prepareConstruction?.();presentAttractCinema(this,this.attractIndex,mission.environment);if(new URLSearchParams(location.search).get('qa')==='1'){Object.assign(window,{__MOPZANIA_ATTRACT_QA__:()=>({missionId:mission.id,world:this.world?.diagnostics(),index:this.attractIndex})});this.events.once('shutdown',()=>{delete (window as any).__MOPZANIA_ATTRACT_QA__;});}return;}
     screen(`${hud()}${controls()}<div class="preview-mission-label"><span>ESCENA VISUAL DE REFERENCIA</span><h1 tabindex="-1">¡Cada gran obra empieza con un equipo!</h1><p>La zona central queda libre para los objetos de la próxima fase.</p></div><div class="mission-bottom"><button id="home" class="secondary-arcade">${glyph('home')} VOLVER AL INICIO</button><span>FASE 4 · INSPECCIÓN <small>Temporizador, puntos y contadores de muestra. Sin partida activa.</small></span></div>`, 'showcase');
     button('home', () => this.scene.start('Menu'));
     const label=ui.querySelector('.preview-mission-label')!;label.innerHTML=`<span>INSPECCIÓN INTERNA · ${mission.name}</span><h1 tabindex="-1">Componentes, perspectiva y ambiente</h1><label>Etapa <select id="preview-stage">${mission.timeline.map(step=>`<option value="${step.stage}">${step.stage} · ${step.label}</option>`).join('')}</select></label>`;
@@ -44,5 +48,6 @@ export class Showcase extends Phaser.Scene {
   update(_time: number, delta: number): void { if (!this.paused){
     if(this.review){this.filmElapsed+=delta;this.world?.construction(this.filmElapsed);if(this.world?.view.complete&&!this.reviewStarted&&this.player){this.reviewStarted=true;this.world.startInauguration?.(this.player.sprite);}}
     this.world?.update(delta);this.player?.update(delta,0);
+    if(this.attract&&this.world?.readyForVictory){this.attractHold+=delta;if(this.attractHold>=3000){this.attract=false;loadAttractCinema(this,(this.attractIndex+1)%4);}}
   } }
 }

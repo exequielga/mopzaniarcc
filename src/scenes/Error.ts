@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { button, screen, ui } from '../ui';
+import {currentArcade} from '../mopzania/Exhibition';
 
 export class ErrorScene extends Phaser.Scene {
   constructor() { super('Error'); }
@@ -13,5 +14,7 @@ export class ErrorScene extends Phaser.Scene {
       list?.append(li);
     }
     button('retry', () => window.location.reload());
+    const run=currentArcade(this);if(run&&!run.terminal){run.end('load-error');const back=document.createElement('button');back.id='arcade-error-home';back.className='secondary-arcade';back.textContent='VOLVER AL DESAFÍO';back.addEventListener('click',()=>this.scene.start('Mopzania'));ui.querySelector('.error-panel')!.append(back);}
+    if(this.registry.get('exhibition-demo-active')){const back=document.createElement('button');back.className='secondary-arcade';back.textContent='VOLVER AL DESAFÍO';back.addEventListener('click',()=>this.scene.start('Mopzania'));ui.querySelector('.error-panel')!.append(back);this.time.delayedCall(5000,()=>this.scene.start('Mopzania'));}
   }
 }

@@ -6,9 +6,9 @@ import { preferences } from '../settings';
 import { buildGrandVictory, CHAPTER_MS, HERO_ATLAS, HERO_ATLAS_DATA, nextGrandChapter } from './GrandVictoryModel';
 import './grand-victory.css';
 
-interface Options { readonly onClose?: () => void; }
+interface Options { readonly onClose?: () => void;readonly arcade?:{score:number;combo:number;position:number|null;order:readonly string[]}; }
 interface AtlasCell { frame: { x: number; y: number; w: number; h: number }; }
-const asset = (path: string) => import.meta.env.BASE_URL + path;
+const asset = (path: string) => new URL(import.meta.env.BASE_URL + path,document.baseURI).href;
 const esc = (value: string) => value.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 const medal = (item: Recognition, extra = '') => {
   const art = medalArtwork(item);
@@ -21,6 +21,7 @@ export function openGrandVictory(scene: Phaser.Scene, root: HTMLElement, progres
   const model = buildGrandVictory(progress);
   if (!model || document.querySelector('dialog[open]')) return false;
   const data = model;
+  if(options.arcade){data.works.sort((a,b)=>options.arcade!.order.indexOf(a.id)-options.arcade!.order.indexOf(b.id));data.record=options.arcade.score;data.bestCombo=options.arcade.combo;}
   const previousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   const reduced = preferences.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const dialog = document.createElement('dialog');
@@ -32,6 +33,7 @@ export function openGrandVictory(scene: Phaser.Scene, root: HTMLElement, progres
     <p class="gv-status" role="status" aria-live="polite"></p>
     <footer class="gv-footer"><button id="grand-victory-prev" class="gv-secondary">← ANTERIOR</button><div class="gv-play-controls"><button id="grand-victory-pause" class="gv-secondary" aria-pressed="${reduced}">${reduced?'REPRODUCIR':'PAUSAR'}</button><button id="grand-victory-skip" class="gv-secondary">VER GRAN MEDALLA</button></div><button id="grand-victory-next" class="gv-primary" autofocus>CONTINUAR →</button></footer>`;
   const stage = dialog.querySelector<HTMLElement>('.gv-stage')!;
+  if(options.arcade){dialog.classList.add('gv-mopzania');dialog.querySelector('#gv-title')!.textContent='¡ERES UN MAESTRO DE LAS OBRAS DE CHILE!';}
   const status = dialog.querySelector<HTMLElement>('.gv-status')!;
   const prev = dialog.querySelector<HTMLButtonElement>('#grand-victory-prev')!;
   const next = dialog.querySelector<HTMLButtonElement>('#grand-victory-next')!;
@@ -86,6 +88,7 @@ export function openGrandVictory(scene: Phaser.Scene, root: HTMLElement, progres
       stage.innerHTML=`<section class="gv-finale"><div class="gv-gallery" aria-label="Las cuatro obras completadas">${data.works.map(work=>`<figure><img src="${esc(asset(work.scene))}" alt="" draggable="false"><figcaption>${medal(work.recognition)}<span>${esc(work.title)}</span></figcaption></figure>`).join('')}</div><div class="gv-grand-award"><div class="gv-award-art"><canvas class="gv-hero" width="512" height="512" aria-label="Hormigón celebrando"></canvas>${medal(data.guardian,'gv-guardian-medal')}</div><div class="gv-award-copy"><span class="gv-kicker">4 DE 4 OBRAS · RECONOCIMIENTO CONSEGUIDO</span><h3>${esc(data.guardian.name)}</h3><p>¡Gracias por ayudar a Hormigón a construir un Chile mejor!</p><div class="gv-stats"><span><b>${data.record.toLocaleString('es-CL')}</b> mejor récord</span><span><b>${data.bestCombo.toLocaleString('es-CL')}</b> mejor racha</span></div><small>Reconocimiento del videojuego educativo.</small></div></div></section>`;
       for(const img of stage.querySelectorAll<HTMLImageElement>('img')){const fail=()=>{img.hidden=true;};img.addEventListener('error',fail,{once:true});if(img.complete&&!img.naturalWidth)fail();}
       status.textContent='¡Completaste las cuatro obras! Guardián de las Obras de Chile.';
+      if(options.arcade){stage.querySelector('.gv-award-copy h3')!.textContent='Maestro de las Obras de Chile';stage.querySelector('.gv-stats')!.innerHTML=`<span><b>${options.arcade.score.toLocaleString('es-CL')}</b> puntos del desafío</span><span><b>${options.arcade.combo}</b> mejor combo</span><span><b>${options.arcade.position??'—'}</b> posición local</span>`;status.textContent='¡Eres un Maestro de las Obras de Chile! Cuatro obras completadas en este desafío.';}
       if(heroImage)paintHero();else void loadHero();
     }
   }

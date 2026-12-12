@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 06-A — Modo MOPzania y exhibición
+
+- Desafío continuo Puente → Carretera → Agua → Aeropuerto, con tres vidas nuevas por etapa, dificultad progresiva, cierre anticipado por requisitos y puntaje acumulado.
+- Construcciones e inauguraciones canónicas, Game Over, gran victoria de la sesión y ranking local independiente del pasaporte tradicional.
+- Acceso de menú, HUD, ajustes de organizador, atracción con cinemáticas reales y retorno por inactividad elegible.
+- Capturas reales, pruebas y configuración en [06-A-MOPZANIA-ARCADE-EXHIBITION.md](06-A-MOPZANIA-ARCADE-EXHIBITION.md).
+
 ## 05-I.8 — Perspectiva y profundidad cinematográfica
 
 - El camión tolva canónico cruza el puente; barandas y grúa usan oclusiones ajustadas a la pintura, conservando a los tres profesionales.

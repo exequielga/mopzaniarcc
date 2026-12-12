@@ -15,13 +15,15 @@ test('Arcade04: HUD follows a real round and cleans up when it ends',async({brow
   const qa=()=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());const controls=new PlayerControls(page);
   let sawCombo=false,sawFinal=false;const deadline=Date.now()+75000;
   while(Date.now()<deadline){const state=await qa();if(state.state==='finished')break;
-   if(state.streak>=2){const text=await page.locator('.arcade-combo-detail').textContent();if(text?.includes('aciertos seguidos'))sawCombo=true;}
+   // The feedback node is removed at round end. Read the current DOM without
+   // waiting for a transient node to reappear after the snapshot was taken.
+   if(state.streak>=2){const text=await page.locator('.arcade-combo-detail').evaluateAll(nodes=>nodes[0]?.textContent??'');if(text.includes('aciertos seguidos'))sawCombo=true;}
    if(state.remaining<=10000&&state.remaining>0&&await page.locator('.hud-clock.arcade-final').count())sawFinal=true;
    await controls.collect(state);await page.waitForTimeout(65);
   }
   await controls.release();expect(sawCombo).toBe(true);expect(sawFinal).toBe(true);
   await expect(page.locator('.arcade-callout')).toHaveCount(0);await expect(page.locator('#ui.arcade04-active')).toHaveCount(0);
-  const finish=Date.now()+55000;while(Date.now()<finish){if((await qa()).missionState==='RESULTS')break;await advanceConstruction(page);await page.waitForTimeout(80);}
-  await expect(page.locator('#victory-heading')).toBeVisible();expect(errors).toEqual([]);
+  const finish=Date.now()+55000,actions:string[]=[];while(Date.now()<finish){if((await qa()).missionState==='RESULTS')break;const action=await advanceConstruction(page);if(action)actions.push(action);await page.waitForTimeout(80);}
+  expect(actions).toHaveLength(3);await expect(page.locator('#victory-heading')).toBeVisible();expect(errors).toEqual([]);
  }finally{await context.close();}
 });

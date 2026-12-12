@@ -10,16 +10,19 @@ import {gameAudioAvailable} from '../platform/audioCapabilities';
 import {openArcadePassport,menuMedals,bindMedalImages} from '../passport/ArcadePassport';
 import type {DifficultyId} from '../gameplay/DifficultySystem';
 import {menuUrl} from './assets';
+import {openOrganizerSettings} from '../mopzania/OrganizerSettings';
+import {helmetGlyph} from '../mopzania/ArcadeHUD';
 
 const icons={play:'<path d="M8 5v14l12-7z" fill="currentColor" stroke="none"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2.5-3 4m0 3h.01"/>',works:'<path d="M3 19h18M5 19V8l7-4 7 4v11M9 19v-6h6v6"/>',sliders:'<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/>'} as const;
 const symbol=(key:keyof typeof icons)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key]}</svg>`;
 const illustrated=(asset:string,label:string)=>`<img class="cover-action-art" src="${new URL(menuUrl(asset),document.baseURI).href}" alt="" width="${asset==='play'?813:asset==='how'?806:805}" height="${asset==='play'?261:asset==='how'?164:163}" draggable="false"><span class="cover-action-fallback" aria-hidden="true">${label}</span>`;
-export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio,play:()=>void,choose:()=>void,playMission:(missionId:string,difficulty:DifficultyId)=>void):void{
+export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio,play:()=>void,choose:()=>void,playMission:(missionId:string,difficulty:DifficultyId)=>void,arcade:()=>void):void{
  screen(`<section class="menu42-title menu-title"><h1 tabindex="-1" class="sr-only">HORMIGÓN · REGISTRO EN ACCIÓN</h1></section>
  <section class="adventure-hub" aria-label="Menú de aventuras">
   <header class="hub-heading"><h2>¡A construir Chile!</h2></header>
   <nav class="menu42-actions hub-actions" aria-label="Menú principal">
    <button id="play" class="menu42-button hub-primary" aria-label="¡JUGAR!">${illustrated('play','¡JUGAR!')}</button>
+   <button id="mopzania-mode" class="menu42-button mopzania-menu-button" aria-label="¡MODO MOPZANIA!"><span class="mopzania-menu-token">${helmetGlyph}</span><span><strong>¡MODO MOPZANIA!</strong><small>¡Supera las cuatro obras y consigue el récord!</small></span></button>
    <button id="how-to" class="menu42-button hub-secondary" aria-label="CÓMO JUGAR">${illustrated('how','CÓMO JUGAR')}</button>
    <button id="choose-work" class="menu42-button hub-secondary" aria-label="ELEGIR OBRA">${illustrated('choose','ELEGIR OBRA')}</button>
   </nav>
@@ -38,6 +41,7 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
  if(!gameAudioAvailable){const sound=ui.querySelector<HTMLButtonElement>('#sound')!;sound.disabled=true;sound.setAttribute('aria-label','Audio no disponible en este navegador');sound.setAttribute('aria-pressed','false');const note=document.createElement('p');note.className='audio-unavailable';note.setAttribute('role','status');note.textContent='Audio no disponible en este navegador. ¡Puedes seguir jugando!';ui.querySelector('.hub-heading')!.append(note);}
  const bind=(id:string,action:()=>void):void=>{ui.querySelector<HTMLButtonElement>('#'+id)!.addEventListener('click',action);};
  bind('play',play);bind('choose-work',choose);
+ bind('mopzania-mode',arcade);
  bind('menu-passport',()=>{audio.effect('confirm');world.react('wave');openArcadePassport(scene,ui,{play:playMission});});
  bind('how-to',()=>{audio.effect('confirm');world.react('wave');instructions(scene,play);});
  bind('sound',()=>{preferences.sound=!preferences.sound;savePreferences();scene.sound.mute=!preferences.sound;scene.events.emit('audio-preference');audio.activate();audio.effect('toggle');const b=ui.querySelector<HTMLButtonElement>('#sound')!;b.setAttribute('aria-pressed',String(preferences.sound));b.setAttribute('aria-label',`${preferences.sound?'Desactivar':'Activar'} sonido`);ui.querySelector('#system-status')!.textContent=preferences.sound?'Sonido activado':'Sonido desactivado';});
@@ -50,6 +54,7 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
   dialog.innerHTML=`<header><h2 id="hub-settings-title">Ajustes</h2><button type="button" data-close aria-label="Cerrar ajustes">✕</button></header><div class="settings-list"><button data-action="sound">${glyph('sound')}<span><b>Sonido</b><small>Música y efectos</small></span><em></em></button><button data-action="motion">${glyph('motion')}<span><b>Movimiento reducido</b><small>Menos animaciones</small></span><em></em></button><button data-action="control-settings">${glyph('settings')}<span><b>Modo de control</b><small>Automático, táctil o teclado</small></span><em>›</em></button><button data-action="fullscreen">${glyph('fullscreen')}<span><b>Pantalla completa</b><small>Si el navegador lo permite</small></span><em>›</em></button><button data-action="audio-accessibility">${glyph('sound')}<span><b>Audio y accesibilidad</b><small>Volumen, contraste y avisos</small></span><em>›</em></button><button data-action="menu-credits">${symbol('help')}<span><b>Créditos</b><small>Música y licencias</small></span><em>›</em></button></div>`;
   const sync=()=>{const sound=dialog.querySelector<HTMLButtonElement>('[data-action="sound"]')!,motion=dialog.querySelector<HTMLButtonElement>('[data-action="motion"]')!;sound.disabled=!gameAudioAvailable;for(const[b,value]of [[sound,preferences.sound&&gameAudioAvailable],[motion,preferences.reducedMotion]] as const){b.setAttribute('aria-pressed',String(value));b.querySelector('em')!.textContent=value?'Sí':'No';}};
   dialog.querySelector('[data-close]')!.addEventListener('click',()=>dialog.close());
+  const organizer=document.createElement('button');organizer.type='button';organizer.id='exhibition-open';organizer.className='secondary-arcade';organizer.textContent='MODO EXHIBICIÓN · ORGANIZADOR';organizer.addEventListener('click',()=>{dialog.close();openOrganizerSettings(scene);});dialog.append(organizer);
   dialog.addEventListener('click',event=>{const target=(event.target as HTMLElement).closest<HTMLButtonElement>('[data-action]');const id=target?.dataset.action;if(!id||target?.disabled)return;if(id==='audio-accessibility'){dialog.close();openSoundSettings(scene,{changed:()=>audio.activate(),motion:()=>ui.querySelector<HTMLButtonElement>('#motion')?.click(),closed:()=>{const b=ui.querySelector<HTMLButtonElement>('#sound');b?.setAttribute('aria-pressed',String(preferences.sound&&gameAudioAvailable));b?.setAttribute('aria-label',`${preferences.sound?'Desactivar':'Activar'} sonido`);audio.activate();}});return;}if(id!=='sound'&&id!=='motion')dialog.close();ui.querySelector<HTMLButtonElement>('#'+id)?.click();sync();});
   dialog.addEventListener('close',()=>{dialog.remove();},{once:true});ui.append(dialog);sync();dialog.showModal();
  });

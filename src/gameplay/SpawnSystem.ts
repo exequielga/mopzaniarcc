@@ -2,6 +2,7 @@ import { CATEGORIES } from './types';
 import type { GameplayConfig, ItemKind, SpawnEvent } from './types';
 import{isRequirement}from'./types';
 import{POWER_NAMES}from'./PowerUpSystem';
+import type{PowerKind}from'./PowerUpSystem';
 import type{RoundEvent}from'./RoundEventSystem';
 
 export const LANES = Array.from({ length: 7 }, (_, i) => 240 + i * 240);
@@ -42,13 +43,14 @@ export class SpawnSystem {
   readonly plan: SpawnEvent[];
   private next = 0;
   private extraId=10000;
-  constructor(config: GameplayConfig, seed=config.seed,options:{powerUps?:boolean;plan?:SpawnEvent[]}={}) {
+  constructor(config: GameplayConfig, seed=config.seed,options:{powerUps?:boolean;plan?:SpawnEvent[];allowedPowers?:readonly PowerKind[];powerWindows?:readonly number[]}={}) {
     this.plan=options.plan??createSpawnPlan(config,seed);
     if(options.powerUps){
-      const rng=random(seed^0x4a831d),windows=(seed&1)?[22000,35000,47000]:[22000,35000];
+      const rng=random(seed^0x4a831d),windows=options.powerWindows??((seed&1)?[22000,35000,47000]:[22000,35000]),allowed=options.allowedPowers??POWER_NAMES;
       for(const [i,time]of windows.entries()){
         const candidates=this.plan.filter(e=>e.arrivalAt>time-2400&&e.arrivalAt<Math.min(48000,time+2400)&&!isRequirement(e.kind)&&e.kind!=='estrella'&&!e.kind.startsWith('power-'));
-        const chosen=candidates.sort((a,b)=>Math.abs(a.arrivalAt-time)-Math.abs(b.arrivalAt-time))[0],kind=POWER_NAMES[(Math.floor(rng()*4)+i)%4]!;
+        if(!allowed.length)continue;
+        const chosen=candidates.sort((a,b)=>Math.abs(a.arrivalAt-time)-Math.abs(b.arrivalAt-time))[0],kind=allowed[(Math.floor(rng()*allowed.length)+i)%allowed.length]!;
         if(chosen)chosen.kind=kind;
         else{const anchor=[...this.plan].sort((a,b)=>Math.abs(a.arrivalAt-time)-Math.abs(b.arrivalAt-time))[0]!;this.plan.push({...anchor,id:this.extraId++,kind,arrivalAt:anchor.arrivalAt+120});}
       }
