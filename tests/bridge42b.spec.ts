@@ -19,7 +19,7 @@ test('Bridge UI stays in top tenth, resize keeps controls and pause freezes whol
 test('reduced motion keeps ambient actors still while the playable round continues',async({page})=>{
  await page.goto('./?qa=1&audit=1&seed=42');await page.locator('#motion').click();await page.locator('#play').click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');
  const read=()=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());
- const actors=(s:any)=>s.worldState.objects.filter((o:any)=>o.type==='Sprite'&&/^(workers-|worker-walk-|environment-)/.test(String(o.frame)));
+ const actors=(s:any)=>s.worldState.objects.filter((o:any)=>['Sprite','Image'].includes(o.type)&&/^(workers-|crew-c-|environment-|excavator-|truck-)/.test(String(o.frame)));
  const a=await read();expect(actors(a).length).toBeGreaterThan(5);await page.waitForTimeout(800);const b=await read();expect(actors(b)).toEqual(actors(a));expect(b.elapsed).toBeGreaterThan(a.elapsed);expect(b.player.scaleX).toBe(HERO_GEOMETRY.scale);
 });
 test('all new art/audio files load locally; real catch retains movement and physical opening',async({page,request})=>{

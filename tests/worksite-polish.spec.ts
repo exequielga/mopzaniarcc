@@ -26,9 +26,12 @@ for(const [index,mission] of missions.entries())test(`05-E: obra real, progreso 
   const end=Date.now()+75000;
   while(Date.now()<end){
    state=await qa();expect(state.result.score).toBe(finalScore);
-   const meter=page.locator('.worksite-milestone-track:visible');
-   if(await meter.count()){
-    const current=Number(await meter.getAttribute('aria-valuenow'));expect(current).toBeGreaterThanOrEqual(previous);previous=current;seenMeter=true;
+   // The banner becomes hidden when a construction button appears. Read its
+   // visible value atomically: waiting on a newly hidden locator can consume
+   // the12s auto-advance window and prevent an actual player click.
+   const values=await page.locator('.worksite-milestone-track:visible').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('aria-valuenow')));
+   if(values.length){
+    expect(values).toHaveLength(1);const current=Number(values[0]);expect(current).toBeGreaterThanOrEqual(previous);previous=current;seenMeter=true;
    }
    if(await advanceConstruction(page))steps++;
    if(state.missionState==='RESULTS')break;

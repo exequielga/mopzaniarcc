@@ -1,5 +1,20 @@
 # Registro de cambios
 
+## 05-I.8 — Perspectiva y profundidad cinematográfica
+
+- El camión tolva canónico cruza el puente; barandas y grúa usan oclusiones ajustadas a la pintura, conservando a los tres profesionales.
+- Minibús y familiar registran cada pose por altura proyectada, con perspectiva continua, sombras sobre pavimento y paradas separadas.
+- Las 104 vistas de la aeronave siguen la pista hacia la derecha, con escala, contactos y sombra calibrados; el vuelo evita el árbol cercano.
+- Diagnóstico opcional de rutas, contactos y máscaras; Agua conserva su implementación. Sin imágenes nuevas ni cambios de recursos servidos.
+- Código, pruebas, vídeos reales y calibraciones en [05-I.8-CINEMATIC-VISUAL-INTEGRATION.md](05-I.8-CINEMATIC-VISUAL-INTEGRATION.md).
+
+## 05-I — Finales cinematográficos
+
+- Núcleo de ceremonia compartido para Puente, Carretera y Aeropuerto, con apertura dibujada, operación comprobada, beneficio, salto, aplauso, comunidad y reconocimiento único.
+- Reutilización de atlas canónicos; cruce peatonal calibrado y resultados vivos. Agua conserva su ceremonia completa.
+- Fundido musical breve, pausa y ciclo de vida compartidos; construcción y progresión conservan su autoridad original.
+- Pruebas de ceremonias, capturas reales, inventario y comparación en [05-I-CINEMATIC-MISSION-ENDINGS.md](05-I-CINEMATIC-MISSION-ENDINGS.md).
+
 ## 0.2.0 — reconstrucción visual y motor arcade
 
 - Se conservan el repositorio, las referencias originales, configuración histórica y recursos de origen.

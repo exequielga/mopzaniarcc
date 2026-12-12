@@ -12,17 +12,17 @@ const slowBitmap=()=>{
 };
 
 test('5.2: el aviso vertical anima desde el primer RAF aunque su marca preceda a la carga',async({browser})=>{
- const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true});
+ const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:390,height:844},hasTouch:true});
  try{
   await context.addInitScript(()=>{const raf=requestAnimationFrame.bind(window);window.requestAnimationFrame=cb=>raf(t=>cb(t-1000));});
   const page=await context.newPage(),errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1');await page.locator('.orientation-dialog[open]').waitFor();
+  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1');await page.locator('#play').click();await page.locator('.orientation-dialog[open]').waitFor();
   const canvas=page.locator('.orientation-dialog canvas');
   await expect.poll(()=>canvas.evaluate((c:HTMLCanvasElement)=>c.getContext('2d')!.getImageData(0,0,c.width,c.height).data.some(v=>v!==0))).toBe(true);
   const first=await canvas.evaluate((c:HTMLCanvasElement)=>c.toDataURL());
   await expect.poll(()=>canvas.evaluate((c:HTMLCanvasElement)=>c.toDataURL())).not.toBe(first);
   await page.waitForTimeout(650);expect(errors).toEqual([]);
-  await page.setViewportSize({width:844,height:390});await page.locator('#play').waitFor();expect(errors).toEqual([]);
+  await page.setViewportSize({width:844,height:390});await page.locator('#orientation-resume').click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');expect(errors).toEqual([]);
  }finally{await context.close();}
 });
 test('5.2: decodificación lenta, giro y pausa preservan las60 escenas y117 dibujos antes de medalla',async({browser})=>{

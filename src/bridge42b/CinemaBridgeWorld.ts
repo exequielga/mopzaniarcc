@@ -34,6 +34,7 @@ export class CinemaBridgeWorld implements MissionWorld {
  private readonly arrived=new Set<'a'|'b'>();
  private workerCState=sampleWorkerC(0);private lastOperation:string|undefined;
  private readonly background:Phaser.GameObjects.Image;private overview=false;private overviewAt=0;
+ private overviewCrew:Readonly<Record<'a'|'b'|'c',readonly[number,number]>>=RESULT_CREW;
  constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly config:IllustratedWorksiteConfig={environment:'bridge',backgroundKey:'bridge42-background'}){
   registerBridge(scene);
   this.background=scene.add.image(960,540,config.backgroundKey).setDisplaySize(1920,1080).setDepth(0).setName((config.environment==='water'?'water45':config.environment==='road'?'road44':config.environment==='bridge'?'bridge42':'airport43')+'-landscape');
@@ -87,19 +88,24 @@ export class CinemaBridgeWorld implements MissionWorld {
   this.stagingAt=this.elapsed;this.stagingStarts={a:this.man.x,b:this.woman.x,c:this.walker.x};this.man.anims.stop();this.woman.anims.stop();
   const phase=this.elapsed%6800;this.excavationRestAt=phase<4800?this.elapsed+4800-phase:this.elapsed;
  }
+ protected setCeremonyCrew(celebrating:boolean):void{
+  // Existing complete conversation/recognition poses, naturally offset clips.
+  if(celebrating&&!preferences.reducedMotion){this.man.play('bridge42-worker-man',true);this.woman.play('bridge42-worker-woman',true);}
+ }
  /** Bridge now shares the established full-work results composition. */
  presentResults(hero:Phaser.GameObjects.Sprite):void{
   if(this.config.environment!=='bridge'||this.overview||!this.view.complete)return;
   this.presentResultsOverview(hero,'¡Dos orillas conectadas!');
  }
- presentResultsOverview(hero:Phaser.GameObjects.Sprite,caption:string):{scale:number;offset:readonly[number,number]}{
+ presentResultsOverview(hero:Phaser.GameObjects.Sprite,caption:string,crew:Readonly<Record<'a'|'b'|'c',readonly[number,number]>>=RESULT_CREW):{scale:number;offset:readonly[number,number]}{
+  this.overviewCrew=crew;
   const layout=worksiteOverview(480,335,960,540);
   this.view.presentOverview(layout.x,layout.y,layout.width,layout.height,caption);
   this.overview=true;this.overviewAt=this.elapsed;this.background.setVisible(false);
   this.living.suspend();
   this.truckShadow.setVisible(false);this.machineShadow.setVisible(false);
   for(const [role,actor,shade,clip] of [['a',this.man,this.manShadow,'worker-man'],['b',this.woman,this.womanShadow,'worker-woman']] as const){
-   const p=RESULT_CREW[role],c=bridgeManifest.clips[clip]!;actor.anims.stop();actor.setPosition(...p).setTexture(c.page,c.frames[0]!);shade.setPosition(...p);
+   const p=this.overviewCrew[role],c=bridgeManifest.clips[clip]!;actor.anims.stop();actor.setPosition(...p).setTexture(c.page,c.frames[0]!);shade.setPosition(...p);
    if(!preferences.reducedMotion)actor.play('bridge42-'+clip);
   }
   this.settleOverviewCrew();this.alignCrew();
@@ -108,7 +114,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   return {scale:layout.scale,offset:layout.offset};
  }
  private settleOverviewCrew():void{
-  const p=RESULT_CREW.c,c=crewManifest.clips.idle!;
+  const p=this.overviewCrew.c,c=crewManifest.clips.idle!;
   const frame=c.frames[resultIdleFrame(this.elapsed-this.overviewAt,c.fps,c.frames.length,preferences.reducedMotion)]!;
   this.walker.setPosition(...p);if(this.walker.texture.key!==c.page||this.walker.frame.name!==frame)this.walker.setTexture(c.page,frame);
   this.walkerShadow.setPosition(...p);this.workerCState={x:p[0],y:p[1],page:c.page,frame,clip:'idle'};

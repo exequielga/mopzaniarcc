@@ -15,5 +15,5 @@ export function flightShadow(anchor:FlightPoint,bounds:readonly[number,number,nu
  const altitude=onGround==='none'?Math.max(0,runwayY(anchor[0],runway)-anchor[1]):0;
  const t=Math.min(1,altitude/230);const x=center+altitude*.09;
  const y=onGround==='none'?runwayY(x,runway):anchor[1]+(center-anchor[0])*.055;
- return{x,y,width:Math.max(12,w*.72+altitude*.38),height:Math.max(8,w*.07+altitude*.12),alpha:.33*(1-t)*(1-t)};
+ return{x,y,width:Math.max(12,w*.55+altitude*.08),height:Math.max(4,Math.min(14,w*.025+altitude*.01)),alpha:.26*(1-t)*(1-t)};
 }

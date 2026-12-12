@@ -14,5 +14,6 @@ describe('Pasaporte02: excepción de integridad acotada',()=>{
   expect(matchesPreservedMenuContent('src/scenes/Menu.ts',unknown,[passport])).toBe(false);
   expect(matchesPreservedMenuContent('public/assets/menu42a/background.webp',historical,[passport])).toBe(false);
   expect(matchesPreservedMenuContent('src/scenes/Menu.ts',null,[passport])).toBe(false);
+  expect(matchesPreservedMenuContent('public/assets/menu42a/audio.json','4323c9a5e2e5874d5280648345dc31cdbfa4a408f3fa40c9b7366a9553a7e8ad',['0'.repeat(64)])).toBe(false);
  });
 });

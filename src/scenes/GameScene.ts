@@ -54,6 +54,7 @@ import {airportConstruction,airportCopy} from '../airport43/presentation';
 import {roadConstruction,roadCopy} from '../road44/presentation';
 import {waterConstruction,waterCopy} from '../water45/presentation';
 import type {WaterCue} from '../water45/CeremonyDirector';
+import type {CeremonyPhase} from '../ceremony/MissionCeremonyModel';
 
 export class GameScene extends Phaser.Scene {
   private config!: GameplayConfig;
@@ -112,6 +113,11 @@ export class GameScene extends Phaser.Scene {
     if(cue==='recognition')this.audioSystem.play('stamp');
   };
   private readonly onWaterStopped=():void=>{if(this.mission.environment==='water')this.audioSystem.setWorldAmbience('countryside');};
+  private readonly onCeremonyCue=({phase}:{phase:CeremonyPhase}):void=>{
+    if(phase==='opening')this.audioSystem.play('button');
+    if(phase==='celebration'){this.audioSystem.transition('victory',180);this.audioSystem.play('inauguration');}
+    if(phase==='recognition')this.audioSystem.play('stamp');
+  };
   constructor(){super('Game');}
   create(data:{missionId?:string;difficulty?:string}={}): void {
     this.cameras.main.setViewport(0,0,1920,1080).setScroll(0,0);
@@ -139,6 +145,7 @@ export class GameScene extends Phaser.Scene {
     this.events.on('cinema-operation',this.onAircraftOperation);
     this.events.on('water-ceremony-cue',this.onWaterCue);
     this.events.on('water-flow-stopped',this.onWaterStopped);
+    this.events.on('mission-ceremony-cue',this.onCeremonyCue);
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
     this.arcade=this.illustrated?new ArcadeFeedback(ui,progression().recordFor(this.mission.id,this.difficulty)):undefined;
@@ -313,13 +320,13 @@ export class GameScene extends Phaser.Scene {
         else this.audioSystem.constructionSound(this.mission.environment,1);
       }break;
       case 'CONSTRUCTION':
-        this.build!.update(delta);this.world.construction(this.illustrated?this.phaseElapsed:this.build!.elapsed);this.interactive?.update(delta);phaseBanner(this.illustrated?(this.world.constructionLabel??this.world.view.label??'Preparando la obra'):this.build!.label,this.missionCopy?.construction??(this.illustrated?'¡Mira cómo avanza tu puente!':'¡Mira cómo avanza tu obra!'),this.mission.name);
-        if(this.interactive?.done)this.world.startInauguration?.(this.player.sprite);
+        this.build!.update(delta);this.world.construction(this.illustrated?this.phaseElapsed:this.build!.elapsed);this.interactive?.update(delta);phaseBanner(this.illustrated?(this.world.constructionLabel??this.world.view.label??'Preparando la obra'):this.build!.label,this.world.inaugurationMessage??this.missionCopy?.construction??(this.illustrated?'¡Mira cómo avanza tu puente!':'¡Mira cómo avanza tu obra!'),this.mission.name);
+        if(this.interactive?.done&&this.world.view.complete===true)this.world.startInauguration?.(this.player.sprite);
         if(!this.illustrated){
           if(this.build!.elapsed>1000&&this.build!.elapsed<this.mission.timeline.at(-1)!.at)this.player.request('watch-construction',true);
           if(this.build!.elapsed>=this.mission.timeline.at(-1)!.at)this.player.request('clap',true);
         }
-        if(this.build!.done&&(!this.illustrated||this.world.view.complete===true)&&this.world.readyForVictory!==false&&(!this.interactive||this.interactive.done)){this.interactive?.destroy();this.interactive=undefined;this.enter('VICTORY',this.missionCopy?.victory[0]??(this.illustrated?'¡LO LOGRASTE!':`¡${this.mission.name}!`),this.missionCopy?.victory[1]??(this.illustrated?'¡Un nuevo puente para Chile!':'¡Lo logramos gracias al trabajo en equipo!'),'mission-complete');if(this.mission.environment!=='water')this.audioSystem.transition('victory');this.audioSystem.play('inauguration');this.effects.inaugurate();this.effects.collect(1180,600,'¡LO LOGRAMOS!');}break;
+        if(this.build!.done&&(!this.illustrated||this.world.view.complete===true)&&this.world.readyForVictory!==false&&(!this.interactive||this.interactive.done)){this.interactive?.destroy();this.interactive=undefined;this.enter('VICTORY',this.missionCopy?.victory[0]??(this.illustrated?'¡LO LOGRASTE!':`¡${this.mission.name}!`),this.missionCopy?.victory[1]??(this.illustrated?'¡Dos orillas, una comunidad conectada!':'¡Lo logramos gracias al trabajo en equipo!'),'mission-complete');if(this.mission.environment!=='water'&&!this.world.startInauguration)this.audioSystem.transition('victory');if(this.mission.environment==='water'||!this.world.startInauguration)this.audioSystem.play('inauguration');if(!this.illustrated){this.effects.inaugurate();this.effects.collect(1180,600,'¡LO LOGRAMOS!');}}break;
       case 'CONSTRUCTION_UNAVAILABLE':if(this.phaseElapsed>=2400)this.showResults();break;
       case 'VICTORY':this.world.construction(this.mission.constructionDuration+this.phaseElapsed);if(this.phaseElapsed>=this.mission.celebrationDuration)this.showResults();break;
       case 'INCOMPLETE_RESULT':if(this.phaseElapsed>=1100)this.showResults();break;
@@ -350,6 +357,7 @@ export class GameScene extends Phaser.Scene {
     this.events.off('cinema-operation',this.onAircraftOperation);
     this.events.off('water-ceremony-cue',this.onWaterCue);
     this.events.off('water-flow-stopped',this.onWaterStopped);
+    this.events.off('mission-ceremony-cue',this.onCeremonyCue);
     this.flow.cancel();this.build?.cancel();this.tweens.killAll();ui.querySelectorAll('.requirement-flight').forEach(node=>{node.getAnimations().forEach(animation=>animation.cancel());node.remove();});
     this.learning.clear();this.pauseSystem.destroy();this.inputSystem.destroy();this.audioSystem.destroy();this.effects.destroy();this.player.destroy();this.powerHUD.destroy();this.powers.clear();this.roundEvents.clear();
     delete (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__;

@@ -17,5 +17,12 @@ export function preservedContentHashes(path:string):readonly string[]{
 export function matchesPreservedMenuContent(path:string,expected:unknown,actual:readonly string[]=preservedContentHashes(path)):boolean{
  if(typeof expected!=='string')return false;
  if(actual.includes(expected))return true;
- return path==='src/scenes/Menu.ts'&&expected==='16db724d938a0ce64b6e1aaa820e681c92b1ca40bfc66e28774771b83a6f3dcf'&&actual.includes('cf3bf85657396bed80c1174e85bc9e588195fb7d16cc42a92169f6b7ba11e6df');
+ // Exact accepted 05-F content from commit 8f6664a, predating 05-I. Keep
+ // archived snapshots intact; never accept an arbitrary current-file digest.
+ const accepted:Record<string,{historical:string;hashes:readonly string[]}>= {
+  'src/scenes/Menu.ts':{historical:'16db724d938a0ce64b6e1aaa820e681c92b1ca40bfc66e28774771b83a6f3dcf',hashes:['cf3bf85657396bed80c1174e85bc9e588195fb7d16cc42a92169f6b7ba11e6df','4b8203d793c289f364884bcccbbb7e69865d05468f0c5ab5f8ecc7d73ce3dfda']},
+  'public/assets/menu42a/audio.json':{historical:'4323c9a5e2e5874d5280648345dc31cdbfa4a408f3fa40c9b7366a9553a7e8ad',hashes:['d15ba8cf7c4d2ebacf838093e6198e25437b0c88a657c42eb73db22236be38dd']},
+  'src/menu/MenuWorld.ts':{historical:'ae9768b94d01c6838dcd0259817af331ed7166f4757d63401ddad27ad195fbda',hashes:['cd76504994397a3aa41ac0c911eb537cdba8134b678590977f6523dcd6b5d83e']},
+ };
+ const release=accepted[path];return release?.historical===expected&&release.hashes.some(hash=>actual.includes(hash));
 }

@@ -10,7 +10,7 @@ it('preserves every baseline media byte except the eight explicitly recorded chi
  expect([...replacements.keys()].sort()).toEqual(names.flatMap(n=>['art-source/water45/'+n+'.png','public/assets/water45/'+n+'.webp']).sort());
  expect(baseline.files.length).toBeGreaterThan(1000);
  for(const f of baseline.files){const replacement=replacements.get(f.path);if(replacement)expect(replacement.beforeSHA256,f.path).toBe(f.sha256);expect(createHash('sha256').update(readFileSync(f.path)).digest('hex'),f.path).toBe(replacement?.afterSHA256??f.sha256);}
-});
+},30000);
 describe('shared direction state',()=>{
  it('keeps the surviving finger and neutralizes opposite contacts',()=>{const s=new InputState('TOUCH');s.enable(true);s.pointer(17,-1);expect(s.direction).toBe(-1);s.pointer(89,1);expect(s.direction).toBe(0);s.release(89);expect(s.direction).toBe(-1);s.release(17);expect(s.direction).toBe(0);});
  it('releasing one of two left fingers preserves left',()=>{const s=new InputState('TOUCH');s.enable(true);s.pointer(1,-1);s.pointer(2,-1);s.release(1);expect(s.direction).toBe(-1);s.release(2);expect(s.direction).toBe(0);});

@@ -35,9 +35,9 @@ async function cachedOriginal(e,fetchOriginal){
 
 function ff(args){const r=spawnSync(ffmpeg,args,{encoding:'utf8',maxBuffer:8*1024*1024,windowsHide:true});if(r.error||r.status!==0)throw Error(`FFmpeg: ${r.error?.message??r.stderr?.slice(-1200)??r.status}`);return r.stderr;}
 const sha=b=>createHash('sha256').update(b).digest('hex');
-function exact(s,old,next,label){const count=s.split(old).length-1;if(count===1)return s.replace(old,next);if(count===0&&s.includes(next))return s;throw Error(`No coincide el código base: ${label}. No se aplica una sustitución ambigua.`);}
+function exact(s,old,next,label){if(s.split(next).length===2)return s;const count=s.split(old).length-1;if(count===1)return s.replace(old,next);throw Error(`No coincide el código base: ${label}. No se aplica una sustitución ambigua.`);}
 const edits=[
- ['src/scenes/Preload.ts',"import {NEW_MUSIC,NEW_EFFECTS} from '../audio/AudioPolicy';\nimport {gameAudioAvailable}","import {NEW_MUSIC,NEW_EFFECTS} from '../audio/AudioPolicy';\nimport {unavailableEffects} from '../audio/InstalledEffects';\nimport {gameAudioAvailable}"],
+ ['src/scenes/Preload.ts',"import {NEW_MUSIC,NEW_EFFECTS} from '../audio/AudioPolicy';","import {NEW_MUSIC,NEW_EFFECTS} from '../audio/AudioPolicy';\nimport {unavailableEffects} from '../audio/InstalledEffects';"],
  ['src/scenes/Preload.ts',"for(const name of NEW_EFFECTS)this.load.audio","for(const name of NEW_EFFECTS)if(!unavailableEffects.has(name))this.load.audio"],
  ['src/scenes/GameScene.ts',"new AudioSystem(this,this.mission.environment==='bridge'?'water':'wind',this.illustrated)","new AudioSystem(this,this.mission.environment==='bridge'?'water':'wind',this.illustrated,`game-${this.mission.environment}`)"],
  ['src/scenes/MissionLoader.ts',"this.load.on('loaderror',(file:Phaser.Loader.File)=>this.failures.push(String(file.url)))","this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));})"],
@@ -48,7 +48,7 @@ const edits=[
  ['tests/menu42a.spec.ts',"'**/menu42a/audio/menu-theme.mp3'","'**/audio/phase05f-r2/menu.mp3'"],
  ['tests/bridge42b.spec.ts',"s.key==='bridge42-music'&&s.playing","s.key==='pro-bridge'&&s.playing"]
 ];
-async function prepareEdits(){const map=new Map();for(const [path,old,next] of edits){const file=join(root,path);if(!map.has(file)){const original=await readFile(file,'utf8');map.set(file,{file,original,updated:original});}const e=map.get(file);e.updated=exact(e.updated,old,next,path);}return [...map.values()];}
+async function prepareEdits(){const map=new Map();for(const [path,old,next] of edits){const file=join(root,path);if(!map.has(file)){const original=await readFile(file,'utf8');map.set(file,{file,original,updated:original.replace(/\r\n/g,'\n')});}const e=map.get(file);e.updated=exact(e.updated,old,next,path);}return [...map.values()].map(e=>({...e,updated:e.original.includes('\r\n')?e.updated.replace(/\n/g,'\r\n'):e.updated}));}
 // Download only named original files, or use a local folder of originals supplied by the operator.
 async function localFile(name){if(!local)return;try{return await readFile(join(local,basename(name)));}catch(e){if(e.code!=='ENOENT')throw e;}}
 async function download(url,limit=40*1024*1024,timeout=90000){

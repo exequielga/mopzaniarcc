@@ -11,6 +11,7 @@ export interface MissionWorld {
  prepareConstruction?():void;
  readonly readyForVictory?:boolean;
  readonly constructionLabel?:string;
+ readonly inaugurationMessage?:string|undefined;
  setPaused?(value:boolean):void;
  startInauguration?(hero:Phaser.GameObjects.Sprite):void;
  presentResults?(hero:Phaser.GameObjects.Sprite):void;

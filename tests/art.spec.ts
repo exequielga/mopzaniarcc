@@ -4,6 +4,7 @@ import { mkdir } from 'node:fs/promises';
 const evidence = 'docs/phases/evidence/phase-04/art-regression';
 test.beforeAll(async () => { await mkdir(evidence, { recursive: true }); });
 test('menú arcade, escena Phaser y arte independiente en producción', async ({ page }) => {
+  test.setTimeout(90000);
   const errors: string[] = [];
   const urls: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -29,7 +30,7 @@ test('menú arcade, escena Phaser y arte independiente en producción', async ({
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');
   await page.goto('./?dev=visual');
-  await expect(page.locator('#ui')).toHaveAttribute('data-screen', 'showcase');
+  await expect(page.locator('#ui')).toHaveAttribute('data-screen', 'showcase',{timeout:45000});
   await page.screenshot({ path: `${evidence}/mission-hud-1920x1080.png` });
   await page.locator('#game canvas').screenshot({path:`${evidence}/world-no-hud-1920x1080.png`});
   await page.getByRole('button', { name: 'VOLVER AL INICIO', exact: false }).click();

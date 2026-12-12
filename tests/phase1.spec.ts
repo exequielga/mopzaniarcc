@@ -7,13 +7,13 @@ for(const viewport of [{width:360,height:640},{width:844,height:390},{width:1280
     await expect.poll(async()=>{
       const canvas=await page.locator('#game canvas').boundingBox(),overlay=await page.locator('#ui').boundingBox();
       const {width,height}=viewport;
-      return !!canvas&&!!overlay&&Math.abs(canvas.width/canvas.height-16/9)<.01&&(width<1200||height<650?Math.abs(overlay.width-width)<1&&Math.abs(overlay.height-height)<1:Math.abs(canvas.x-overlay.x)<1&&Math.abs(canvas.y-overlay.y)<1&&Math.abs(canvas.width-overlay.width)<1);
+      return !!canvas&&!!overlay&&Math.abs(canvas.width/canvas.height-16/9)<.01&&(height>width?Math.abs(overlay.width-width)<1&&Math.abs(overlay.y-(canvas.y+canvas.height))<1&&Math.abs(overlay.y+overlay.height-height)<1:width<1200||height<650?Math.abs(overlay.width-width)<1&&Math.abs(overlay.height-height)<1:Math.abs(canvas.x-overlay.x)<1&&Math.abs(canvas.y-overlay.y)<1&&Math.abs(canvas.width-overlay.width)<1);
     }).toBe(true);
     await page.getByRole('button',{name:'CÓMO JUGAR',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await page.keyboard.press('Escape');
     await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');
   });
 }
-for(const missing of ['assets/environments/common/sky.webp','assets/characters/hormigon/atlas/hormigon-0.webp','assets/audio/music/mopzania-loop.wav','data/gameplay.json','data/animations.json']){
+for(const missing of ['assets/environments/common/sky.webp','assets/characters/hormigon/atlas/hormigon-0.webp','data/object-catalog.json','data/gameplay.json','data/animations.json']){
   test(`error y recuperación: ${missing}`,async({page})=>{
     const pattern=`**/mopzania/${missing}`;await page.route(pattern,route=>route.fulfill({status:404,body:'Fixture missing'}));
     await page.goto('./');await expect(page.locator('#ui')).toHaveAttribute('data-screen','error');await expect(page.locator('#failures')).toContainText(missing);

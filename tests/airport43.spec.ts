@@ -38,6 +38,7 @@ test('cuatro obras, teclado y táctil: ocho victorias reales, tres botones, meda
  expect(requests.some(p=>p.includes('/water45/manifest.json')||p.includes('/water45/ceremony.json')||p.includes('/water45/scene-'))).toBe(false);
  for(const id of ['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER','MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER']){
   await page.locator('#control-settings').click();await page.locator('input[value="'+(rounds.length<4?'keyboard':'touch')+'"]').check();await page.locator('#control-done').click();await choose(page,id);rounds.push({...await win(page),inputMode:(await qa(page)).input.mode});
+  console.log(JSON.stringify({round:rounds.length,mission:id,inputMode:rounds.at(-1).inputMode,score:rounds.at(-1).score,actions:rounds.at(-1).actions.length}));
   await expect(page.locator('.victory-guardian')).toHaveCount(rounds.length===4?1:0);
   if(rounds.length===4)await expect(page.locator('.victory-guardian')).toContainText('Guardián de las Obras de Chile');
   if(id==='MISSION_BRIDGE')await expect(page.locator('.award-name')).toHaveText('Constructor de Puentes');

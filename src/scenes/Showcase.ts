@@ -11,9 +11,11 @@ export class Showcase extends Phaser.Scene {
   private world?: MissionWorld;
   private paused = false;
   private player:HormigonAnimationController|undefined;
+  private review=false;private reviewStarted=false;private filmElapsed=0;
   constructor() { super('Showcase'); }
   create(data:{missionId?:string}={}): void {
     this.paused = false;
+    this.review=false;this.reviewStarted=false;this.filmElapsed=0;
     const mission=data.missionId?MissionSystem.preview(data.missionId):MissionSystem.get('MISSION_BRIDGE');
     this.world=createMissionWorld(this,mission);this.world.view.setStage(0);
     this.player=new HormigonAnimationController(this,960);this.player.sprite.setName('mission-hormigon');this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.player?.destroy());
@@ -21,14 +23,26 @@ export class Showcase extends Phaser.Scene {
     button('home', () => this.scene.start('Menu'));
     const label=ui.querySelector('.preview-mission-label')!;label.innerHTML=`<span>INSPECCIÓN INTERNA · ${mission.name}</span><h1 tabindex="-1">Componentes, perspectiva y ambiente</h1><label>Etapa <select id="preview-stage">${mission.timeline.map(step=>`<option value="${step.stage}">${step.stage} · ${step.label}</option>`).join('')}</select></label>`;
     ui.querySelector<HTMLSelectElement>('#preview-stage')!.addEventListener('change',event=>this.world?.view.setStage(Number((event.target as HTMLSelectElement).value)));
+    if(new URLSearchParams(location.search).has('calibration')&&this.world.startInauguration){
+      const play=document.createElement('button');play.id='calibration-play';play.textContent='Reproducir construcción e inauguración';label.append(play);
+      play.addEventListener('click',()=>{if(this.review)return;this.review=true;this.world?.prepareConstruction?.();play.disabled=true;});
+      const repeat=document.createElement('button');repeat.id='calibration-repeat';repeat.textContent='Repetir inspección';label.append(repeat);repeat.addEventListener('click',()=>this.scene.restart(data));
+      Object.assign(window,{__MOPZANIA_CALIBRATION_QA__:()=>({review:this.review,world:this.world?.diagnostics(),fps:this.game.loop.actualFps})});
+      this.events.once('shutdown',()=>{delete (window as unknown as {__MOPZANIA_CALIBRATION_QA__?:unknown}).__MOPZANIA_CALIBRATION_QA__;});
+    }
     if(this.world.view.availability==='pending'){label.querySelector('h1')!.textContent='Cinemática del puente pendiente';ui.querySelector('#preview-stage')!.innerHTML='<option value="0">0 · Terreno sin construir</option>';}
     button('pause-preview', () => {
       this.paused = !this.paused;
+      this.world?.setPaused?.(this.paused);
+      if(this.paused)this.sys.pause();else this.sys.resume();
       ui.querySelector('#pause-preview')?.setAttribute('aria-pressed', String(this.paused));
       ui.querySelector('#pause-preview')?.setAttribute('aria-label', this.paused ? 'Reanudar vista previa' : 'Pausar vista previa');
     });
     bindControls(this);
     this.sound.mute = !preferences.sound;
   }
-  update(_time: number, delta: number): void { if (!this.paused){this.world?.update(delta);this.player?.update(delta,0);} }
+  update(_time: number, delta: number): void { if (!this.paused){
+    if(this.review){this.filmElapsed+=delta;this.world?.construction(this.filmElapsed);if(this.world?.view.complete&&!this.reviewStarted&&this.player){this.reviewStarted=true;this.world.startInauguration?.(this.player.sprite);}}
+    this.world?.update(delta);this.player?.update(delta,0);
+  } }
 }

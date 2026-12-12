@@ -9,7 +9,7 @@ for(const [width,height] of [[667,280],[844,300],[932,390],[1311,519]])test(`05-
  test.setTimeout(90000);const context=await browser.newContext({viewport:{width,height},hasTouch:true,isMobile:true});const page=await context.newPage();
  try{
   await page.addInitScript(value=>{localStorage.setItem('mopzania.progress.qa.v2',JSON.stringify(value));localStorage.setItem('mopzania.tutorial.v2','seen');},progress);
-  await page.goto('./?qa=1');await expect(page.locator('#play')).toBeVisible();await expect(page.locator('html')).toHaveAttribute('data-mopzania-build','05-D.3-r2');
+  await page.goto('./?qa=1');await expect(page.locator('#play')).toBeVisible();await expect(page.locator('html')).toHaveAttribute('data-mopzania-build','05-F-r5');
   await expect.poll(()=>page.locator('.cover-action-art').evaluateAll(nodes=>nodes.length===3&&nodes.every(node=>node instanceof HTMLImageElement&&node.complete&&node.naturalWidth>0))).toBe(true);
   await expect.poll(()=>page.locator('#menu-passport .medal-image-source').evaluateAll(nodes=>nodes.length===9&&nodes.every(node=>node instanceof HTMLImageElement&&node.complete&&node.naturalWidth>0))).toBe(true);
   await expect(page.locator('#menu-passport [data-medal]')).toHaveCount(9);await expect(page.locator('#menu-passport [data-earned="true"]')).toHaveCount(4);await expect(page.locator('.medal-count')).toHaveText('4/9');

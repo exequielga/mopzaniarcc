@@ -3,6 +3,7 @@ import type {ConstructionView} from '../world/MissionWorld';
 import type {InstalledPart} from '../world/BridgeView';
 import {CinemaClock,validateCinemaManifest,type CinemaFrame,type CinemaManifest} from './CinemaClock';
 import {BitmapWindow,type BitmapWindowOptions} from '../animation/BitmapWindow';
+import {withinSurface} from '../animation/VehicleGeometry';
 
 export const cinemaCacheKey=(f:CinemaFrame):string=>(f.path.startsWith('assets/water45/')?'water':f.path.startsWith('assets/road44/')?'road':f.path.startsWith('assets/airport43/')?'airport':'bridge')+'-cinema-'+f.sha256.slice(0,20);
 export function releaseCinemaCache(scene:Phaser.Scene):void{for(const key of scene.cache.binary.getKeys())if(/^(bridge|airport|road|water)-cinema-/.test(key))scene.cache.binary.remove(key);}
@@ -26,7 +27,7 @@ export class WholeSceneCinema implements ConstructionView {
  private readonly image:Phaser.GameObjects.Image;
  private resultsBackdrop:Phaser.GameObjects.Image|undefined;
  private resultsFrame:Phaser.GameObjects.Graphics|undefined;private resultsCaption:Phaser.GameObjects.Text|undefined;
- private readonly foreground:{image:Phaser.GameObjects.Image;shape:Phaser.GameObjects.Graphics;mask:Phaser.Display.Masks.GeometryMask}[]=[];
+ private readonly foreground:{image:Phaser.GameObjects.Image;shape?:Phaser.GameObjects.Graphics;mask?:Phaser.Display.Masks.GeometryMask;textureKey?:string;debug?:Phaser.GameObjects.Image;pixels?:number}[]=[];
  private readonly surfaceKey:string;
  private readonly buffers=new Map<number,ArrayBuffer>();
  private readonly window:BitmapWindow<ImageBitmap>;
@@ -86,14 +87,30 @@ export class WholeSceneCinema implements ConstructionView {
  get visualStage():number{return this.clock.frame?.stage??0;}
  get operation():CinemaFrame['operation']{return this.clock.frame?.operation;}
  /** Reframe the real final scene once for a results overview, never as animation. */
- addFinalForeground(name:string,polygons:readonly(readonly(readonly[number,number])[])[],depth:number):void{
+ addFinalForeground(name:string,polygons:readonly(readonly(readonly[number,number])[])[],depth:number,selection?:'metal'|'painted'):void{
   if(!this.complete)throw new Error('La oclusiÃ³n final requiere la obra completa');
+  if(selection){
+   const points=polygons.flat(),sx=this.manifestData.width/1920,sy=this.manifestData.height/1080;
+   const x=Math.max(0,Math.floor(Math.min(...points.map(p=>p[0]))*sx)),y=Math.max(0,Math.floor(Math.min(...points.map(p=>p[1]))*sy));
+   const w=Math.min(this.manifestData.width-x,Math.ceil(Math.max(...points.map(p=>p[0]))*sx)-x+1),h=Math.min(this.manifestData.height-y,Math.ceil(Math.max(...points.map(p=>p[1]))*sy)-y+1);
+   const pixels=this.surface.context.getImageData(x,y,w,h);let selected=0;
+   for(let i=0;i<w*h;i++){
+    const j=i*4,r=pixels.data[j]!,g=pixels.data[j+1]!,b=pixels.data[j+2]!,max=Math.max(r,g,b),min=Math.min(r,g,b);
+    const material=selection==='painted'||max>105&&max-min<max*.42;
+    if(material&&withinSurface([(x+i%w+.5)/sx,(y+Math.floor(i/w)+.5)/sy],polygons))selected++;else pixels.data[j+3]=0;
+   }
+   const key=this.surfaceKey+'-foreground-'+name,texture=this.scene.textures.createCanvas(key,w,h);if(!texture)throw new Error('No se pudo crear el plano de oclusión');
+   texture.context.putImageData(pixels,0,0);texture.refresh();
+   const image=this.scene.add.image(x/sx,y/sy,key).setOrigin(0,0).setDisplaySize(w/sx,h/sy).setDepth(depth).setName(name);
+   const debug=new URLSearchParams(location.search).get('calibration')==='1'?this.scene.add.image(x/sx,y/sy,key).setOrigin(0,0).setDisplaySize(w/sx,h/sy).setTint(0xff44ee).setAlpha(.38).setDepth(35):undefined;
+   this.foreground.push({image,textureKey:key,pixels:selected,...(debug?{debug}:{})});return;
+  }
   const shape=this.scene.make.graphics({x:0,y:0},false).fillStyle(0xffffff);
   for(const polygon of polygons)shape.fillPoints(polygon.map(p=>new Phaser.Math.Vector2(p[0],p[1])),true);
   const mask=shape.createGeometryMask(),image=this.scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(depth).setMask(mask).setName(name);
   this.foreground.push({image,shape,mask});
  }
- private clearForeground():void{for(const item of this.foreground){item.image.clearMask();item.image.destroy();item.mask.destroy();item.shape.destroy();}this.foreground.length=0;}
+ private clearForeground():void{for(const item of this.foreground){item.image.clearMask();item.image.destroy();item.debug?.destroy();item.mask?.destroy();item.shape?.destroy();if(item.textureKey)this.scene.textures.remove(item.textureKey);}this.foreground.length=0;}
  presentOverview(x:number,y:number,width:number,height:number,caption:string):{scale:number;offset:readonly[number,number]}{
   if(!this.complete)throw new Error('La vista final requiere todos los fotogramas dibujados');
   // Reuse the same final canvas as the full-size ground behind the overview;

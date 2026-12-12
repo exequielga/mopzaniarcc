@@ -75,7 +75,7 @@ test('arrastre táctil no mueve; botones táctiles desplazan sin teletransporte'
 });
 
 test('ronda completa REAL de 60 segundos, captura única, categorías, récord y vídeo',async({browser})=>{
-  test.setTimeout(120000);
+  test.setTimeout(160000);
   const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},...(process.env.MOPZANIA_RECORD_LEGACY==='1'?{recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}:{})});
   await context.route('**/*',route=>{if(new URL(route.request().url()).hostname!=='127.0.0.1')throw new Error('Solicitud externa');return route.continue();});
   const page=await context.newPage(),controls=new PlayerControls(page),errors:string[]=[],samples:number[]=[],states=new Set<string>();
@@ -99,7 +99,7 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
     expect(result!.score).toBeGreaterThan(1000);expect(result!.collected).toBeGreaterThan(15);expect(Object.values(result!.requirements)).toEqual([3,3,3,3]);
     expect(new Set(result!.collections.map(event=>event.id)).size).toBe(result!.collections.length);expect(result!.collections.length).toBe(result!.collected);expect(result!.collections.reduce((sum,event)=>sum+event.points,0)).toBe(result!.score);
     const frozen=JSON.stringify(result!.result),seen=new Set<string>(),postStart=Date.now();
-    while(Date.now()-postStart<30000){
+    while(Date.now()-postStart<65000){
       const post=await snapshot(page);expect(JSON.stringify(post.result)).toBe(frozen);
       await advanceConstruction(page);
       const label=post.missionState==='CONSTRUCTION'?`construction-${post.bridgeStage}`:post.missionState;

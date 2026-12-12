@@ -14,7 +14,7 @@ describe('05-H.2 Living Worlds',()=>{
  it('moves across time on a pixel grid with bounded visibility',()=>{
   for(const t of [0,300,5000,15000,60000]){
    const b=birdPose(t,1,'water'),p=planePose(t),w=windPose(t,2),d=dustPose(t,1),r=ripplePose(t,0);
-   expect(b.x%2).toBe(0);expect(b.wing).toBeGreaterThanOrEqual(0);expect(b.wing).toBeLessThan(4);
+   expect(Math.abs(b.x%2)).toBe(0);expect(b.wing).toBeGreaterThanOrEqual(0);expect(b.wing).toBeLessThan(4);
    for(const value of [p.alpha,w.alpha,d.alpha,r.alpha]){expect(value).toBeGreaterThanOrEqual(0);expect(value).toBeLessThanOrEqual(1);}
   }
   expect(birdPose(0,0,'bridge')).not.toEqual(birdPose(5000,0,'bridge'));

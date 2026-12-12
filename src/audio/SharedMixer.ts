@@ -9,8 +9,15 @@ export interface MixerSound {
  readonly isPlaying:boolean;readonly isPaused:boolean;
  play(config:{volume:number}):boolean;pause():unknown;resume():unknown;
  setVolume?(value:number):unknown;
+ readonly volumeNode?:{readonly gain:{value:number}};
 }
-export function applyLevel(sound:MixerSound|undefined,level:number):void{sound?.setVolume?.(level);}
+export function applyLevel(sound:MixerSound|undefined,level:number):void{
+ sound?.setVolume?.(level);
+ // Phaser schedules the gain at time zero. Chrome does not recompute a
+ // disconnected (paused) graph, so also update the AudioParam's intrinsic
+ // value. Configuration, paused diagnostics and the next source agree.
+ if(sound?.volumeNode)sound.volumeNode.gain.value=level;
+}
 /** Phaser play can restore the original config; set the volume in the actual
  * play call as well as on the live instance. No volume-zero startup. */
 export function playAtLevel(sound:MixerSound,level:number):boolean{
