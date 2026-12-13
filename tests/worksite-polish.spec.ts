@@ -38,7 +38,7 @@ for(const [index,mission] of missions.entries())test(`05-E: obra real, progreso 
    await page.waitForTimeout(80);
   }
   expect(state.missionState).toBe('RESULTS');expect(steps).toBe(3);expect(seenMeter).toBe(true);
-  expect(state.world.worksite.polish.truckShadowVisible).toBe(false);expect(state.world.worksite.polish.ambientVisible).toBe(0);
+  expect(state.world.worksite.polish.truckShadowVisible).toBe(false);expect(state.world.worksite.polish.ambientVisible).toBeGreaterThan(0);expect(state.world.worksite.polish.livingWorld.profile).toBe('results');expect(state.livingWorldH2.layout.scale).toBeLessThan(1);
   expect(state.history).toContain('VICTORY');expect(state.constructionCount).toBe(1);
   for(const size of [{width:1280,height:720},{width:844,height:390},{width:667,height:280}]){
    await page.setViewportSize(size);await page.waitForTimeout(150);

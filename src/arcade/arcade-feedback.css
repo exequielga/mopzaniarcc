@@ -1,41 +1,46 @@
-/* Scoped to active play. The existing illustration, controls and world are untouched. */
-#ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]) {
- position:absolute;left:35px;top:106px;min-width:180px;max-width:330px;padding:8px 18px;
- border:2px solid #ffd86c;border-radius:18px;background:linear-gradient(145deg,#1b5b91f5,#102b55f5);
- box-shadow:0 5px 0 #09203c;line-height:1.08;display:grid;gap:3px;animation:none!important;
-}
-#ui.arcade04-active .hud-combo[hidden]{display:none!important}
-#ui.arcade04-active.bridge42-playing .hud-combo b{font:32px/1.05 Lilita,sans-serif;color:#ffdf65;white-space:nowrap}
-#ui.arcade04-active .arcade-combo-detail{font:900 17px/1.2 Nunito,sans-serif;color:#e0f5ff}
-#ui.arcade04-active .arcade-callout{position:absolute;right:35px;top:110px;width:clamp(245px,28%,420px);box-sizing:border-box;padding:12px 18px;background:linear-gradient(145deg,#17588bf5,#0b2852f7);border:2px solid #a9e4ff;border-radius:19px;box-shadow:0 5px 0 #08203b;display:grid;gap:5px;text-align:center;pointer-events:none;color:#fff8e9;z-index:5;overflow-wrap:anywhere}
-#ui .arcade-callout[hidden]{display:none!important}
-#ui.arcade04-active .arcade-callout strong{font:29px/1.08 Lilita,sans-serif;color:#ffdf65}
-#ui.arcade04-active .arcade-callout small{font:900 18px/1.2 Nunito,sans-serif;color:#e0f5ff}
-#ui.arcade04-active .arcade-callout[data-tone="success"]{border-color:#a6eda4;background:linear-gradient(145deg,#14675f,#10364b)}
-#ui.arcade04-active .arcade-callout[data-tone="power"]{border-color:#b3dfff;background:linear-gradient(145deg,#285c91,#22306b)}
-#ui.arcade04-active .arcade-callout[data-tone="combo"],#ui.arcade04-active .arcade-callout[data-tone="record"]{border-color:#ffda62}
-#ui.arcade04-active .arcade-callout[data-tone="final"]{border-color:#ffb96b}
-#ui.arcade04-active .hud-score b{transition:color .14s,text-shadow .14s}
-#ui.arcade04-active .hud-score[data-arcade-tone="success"] b,#ui.arcade04-active .hud-score[data-arcade-tone="combo"] b{color:#fff5b1;text-shadow:0 3px #103754,0 0 16px #ffce58}
-#ui.arcade04-active .hud-score[data-arcade-tone="power"] b{color:#b9ecff;text-shadow:0 3px #103754}
-#ui.arcade04-active .hud-score[data-arcade-tone="warning"] b{color:#ffd3af;text-shadow:0 3px #103754}
-#ui.arcade04-active .hud-clock.arcade-final::after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:5px;border-radius:5px;background:linear-gradient(to right,#ffda65 0 var(--arcade-final-left,100%),#17344b var(--arcade-final-left,100%) 100%);box-shadow:0 1px 0 #123754;pointer-events:none}
-#ui.arcade04-active #power-up:not([hidden]){position:absolute;overflow:hidden;padding-bottom:11px}
-#ui.arcade04-active #power-up:not([hidden])::after{content:'';position:absolute;bottom:3px;height:4px;left:12px;right:12px;border-radius:4px;background:linear-gradient(to right,#ffe070 0 var(--arcade-power-left,0%),#0a233e var(--arcade-power-left,0%) 100%);pointer-events:none}
-#ui.compact-ui.arcade04-active.bridge42-playing .hud-combo:not([hidden]){left:max(10px,env(safe-area-inset-left,0px));top:82px;min-width:0;max-width:26%;padding:4px 8px;gap:1px;border-radius:11px;border-width:1px;box-shadow:0 2px #09203c}
-#ui.compact-ui.arcade04-active.bridge42-playing .hud-combo b{font-size:clamp(13px,2vw,19px)}
-#ui.compact-ui.arcade04-active .arcade-combo-detail{font-size:10px;line-height:1.15}
-#ui.compact-ui.arcade04-active .arcade-callout{right:max(10px,env(safe-area-inset-right,0px));top:82px;width:27%;min-width:0;padding:5px 6px;gap:2px;border-width:1px;border-radius:11px;box-shadow:0 2px #09203c}
-#ui.compact-ui.arcade04-active .arcade-callout strong{font-size:clamp(12px,2vw,18px)}
-#ui.compact-ui.arcade04-active .arcade-callout small{font-size:10px;line-height:1.15}
-#ui.compact-ui.arcade04-active.bridge42-playing #power-up:not([hidden]){width:auto;max-width:37%;box-sizing:border-box;padding:4px 8px 9px;gap:5px}
-#ui.compact-ui.arcade04-active #power-up:not([hidden])::after{height:3px;bottom:2px}
-#ui.compact-ui.arcade04-active .hud-clock.arcade-final::after{height:3px;bottom:-3px}
-#ui.reduced-motion.arcade04-active .hud-score b{transition:none}
-@media(prefers-reduced-motion:reduce){#ui.arcade04-active .hud-score b{transition:none}}
-
-/* Brief interface transitions only; no transformation of character drawings. */
-#ui.arcade04-ready:not(.reduced-motion) #countdown{animation:arcade04-enter .22s ease-out both}
-#ui.arcade04-active:not(.reduced-motion) .arcade-callout:not([hidden]){animation:arcade04-enter .18s ease-out both}
-@keyframes arcade04-enter{from{opacity:0}to{opacity:1}}
-@media(prefers-reduced-motion:reduce){#ui.arcade04-ready #countdown,#ui.arcade04-active .arcade-callout:not([hidden]){animation:none!important}}
+/* 06-B: one semantic event presenter, with a fixed, bounded DOM footprint. */
+#ui.arcade04-active .hud-combo:not([hidden]){position:absolute;left:40px;top:125px;max-width:420px;display:grid;gap:3px;padding:8px 16px;color:#fff2bd;line-height:1.05;pointer-events:none;background:none;border:0;box-shadow:none;animation:none!important;filter:drop-shadow(0 4px 2px #062a50);}
+#ui.arcade04-active .hud-combo b{font:40px/1.05 Lilita,sans-serif;color:#ffe481;-webkit-text-stroke:2px #143c68;paint-order:stroke fill;}
+#ui.arcade04-active .hud-combo[data-juice-tier="2"] b{color:#ffdc67;font-size:44px;}
+#ui.arcade04-active .hud-combo[data-juice-tier="3"] b{color:#ffc26a;font-size:48px;}
+#ui.arcade04-active .hud-combo[data-juice-tier="4"] b{color:#fff0a0;font-size:52px;text-shadow:0 4px #5a3984,0 0 18px #ffd76e55;}
+#ui.arcade04-active .arcade-combo-detail{font:900 18px Nunito,sans-serif;color:#fff7dc;text-shadow:0 2px #123556;}
+#ui .hud-combo[hidden],#ui .arcade-callout[hidden],#ui .arcade06b-multiplier[hidden]{display:none!important;}
+#ui.arcade06b-ready .arcade-callout{--event-gold:#ffdc65;position:absolute;right:50px;top:160px;width:440px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;box-sizing:border-box;padding:24px 16px 20px;text-align:center;pointer-events:none;z-index:18;isolation:isolate;color:#fff4d1;transform-origin:center;filter:drop-shadow(0 4px 1px #07264c);}
+#ui.arcade06b-ready .arcade-callout::before{content:'';position:absolute;inset:6% -3%;z-index:-1;background:linear-gradient(145deg,#ffeaa9,#ffb92d 55%,#e88022);clip-path:polygon(0 25%,12% 20%,7% 0,34% 10%,46% 0,57% 10%,89% 1%,85% 20%,100% 28%,92% 53%,99% 79%,80% 82%,84% 100%,56% 92%,40% 100%,28% 91%,3% 100%,8% 74%,0 66%,7% 48%);}
+#ui.arcade06b-ready .arcade-callout::after{content:'';position:absolute;inset:16% 2%;background:linear-gradient(125deg,#165f96,#123361 75%);z-index:-1;clip-path:polygon(0 20%,12% 11%,85% 0,100% 22%,92% 75%,74% 90%,12% 100%,2% 74%);}
+#ui.arcade06b-ready .arcade-callout strong{font:45px/.96 Lilita,sans-serif;color:var(--event-gold);-webkit-text-stroke:2px #07315b;paint-order:stroke fill;text-shadow:0 4px #06264c;letter-spacing:.5px;}
+#ui.arcade06b-ready .arcade-callout small{width:100%;font:900 19px/1.2 Nunito,sans-serif;color:#f4fcff;text-shadow:0 2px #06264c;}
+#ui.arcade06b-ready .arcade06b-multiplier{font:65px/.9 Lilita,sans-serif;color:#fff1a4;-webkit-text-stroke:2px #10335f;paint-order:stroke fill;text-shadow:0 5px #9a4b1d;}
+.arcade06b-rays{position:absolute;z-index:-2;inset:-35%;background:repeating-conic-gradient(from 6deg,#ffda6377 0deg 3deg,transparent 3deg 24deg);mask-image:radial-gradient(ellipse,#000 5%,transparent 64%);pointer-events:none;}
+#ui.arcade06b-ready .arcade-callout[data-tier="3"],#ui.arcade06b-ready .arcade-callout[data-tier="4"]{width:510px;}
+#ui.arcade06b-ready .arcade-callout[data-tier="4"] strong{font-size:51px;color:#fff0ad;}
+#ui.arcade06b-ready .arcade-callout[data-event="requirement-rush"],#ui.arcade06b-ready .arcade-callout[data-event="star-rain"],#ui.arcade06b-ready .arcade-callout[data-event="team-complete"],#ui.arcade06b-ready .arcade-callout[data-event="last-life"],#ui.arcade06b-ready .arcade-callout[data-event="game-over"]{left:50%;right:auto;top:185px;translate:-50% 0;width:760px;}
+#ui.arcade06b-ready .arcade-callout[data-event="requirement-rush"]::after{background:repeating-linear-gradient(165deg,#0e477b 0 25px,#17669c 25px 28px);}
+#ui.arcade06b-ready .arcade-callout[data-event="star-rain"]::before{background:linear-gradient(120deg,#fff0b3,#ffd14e,#f6ae28);}
+#ui.arcade06b-ready .arcade-callout[data-event="star-rain"]::after{background:linear-gradient(145deg,#745325,#293962);}
+#ui.arcade06b-ready .arcade-callout[data-event="last-life"],#ui.arcade06b-ready .arcade-callout[data-event="game-over"]{--event-gold:#fff0bb;}
+#ui.arcade06b-ready .arcade-callout[data-tone="warning"]::after{background:linear-gradient(145deg,#ad3b3b,#592d51);}
+#ui.arcade06b-ready .arcade-callout[data-event="team-complete"]::after{background:linear-gradient(145deg,#15717e,#173a6c);}
+#ui.arcade06b-ready .arcade-callout[data-event="team-complete"] strong{font-size:63px;}
+#ui.arcade04-active .requirement-hud>div.requirement-completed06b{animation:requirement06b .65s ease-out both;}
+#ui.arcade04-active .hud-clock.arcade-final{animation:clock06b 1.2s ease-in-out infinite;}
+#ui.arcade04-active .hud-clock[data-juice-final="critical"]{animation-duration:.9s;}
+#ui.arcade04-active .hud-clock.arcade-final::after{content:'';position:absolute;left:0;right:0;bottom:-5px;height:4px;background:linear-gradient(to right,#ffd46b 0 var(--arcade-final-left,100%),#15365e var(--arcade-final-left,100%) 100%);}
+#ui.arcade04-active .hud-score[data-arcade-tone="warning"] b{color:#ffc2a8;}
+#ui.arcade04-active .hud-score[data-arcade-tone="combo"] b{color:#fff2a8;text-shadow:0 3px #12365e,0 0 14px #ffda6477;}
+#ui.arcade04-active #power-up:not([hidden]){position:absolute;overflow:hidden;padding-bottom:11px;}
+#ui.arcade04-active #power-up:not([hidden])::after{content:'';position:absolute;bottom:3px;height:4px;left:12px;right:12px;background:linear-gradient(to right,#ffe070 0 var(--arcade-power-left,0%),#0a233e var(--arcade-power-left,0%) 100%);}
+#ui.compact-ui.arcade04-active .hud-combo:not([hidden]){left:12px;top:88px;max-width:32%;padding:3px;}
+#ui.compact-ui.arcade04-active .hud-combo b{font-size:clamp(15px,2.6vw,25px);-webkit-text-stroke:1px #143c68;}
+#ui.compact-ui.arcade04-active .arcade-combo-detail{font-size:10px;}
+#ui.compact-ui.arcade06b-ready .arcade-callout{right:12px;top:96px;width:260px;padding:14px 11px;gap:3px 7px;}
+#ui.compact-ui.arcade06b-ready .arcade-callout strong{font-size:25px!important;-webkit-text-stroke:1px #07315b;}
+#ui.compact-ui.arcade06b-ready .arcade06b-multiplier{font-size:35px;-webkit-text-stroke:1px #10335f;}
+#ui.compact-ui.arcade06b-ready .arcade-callout small{font-size:11px;}
+#ui.compact-ui.arcade06b-ready .arcade-callout[data-event="requirement-rush"],#ui.compact-ui.arcade06b-ready .arcade-callout[data-event="star-rain"],#ui.compact-ui.arcade06b-ready .arcade-callout[data-event="team-complete"],#ui.compact-ui.arcade06b-ready .arcade-callout[data-event="last-life"],#ui.compact-ui.arcade06b-ready .arcade-callout[data-event="game-over"]{left:50%;right:auto;top:100px;width:min(430px,78%);}
+@keyframes requirement06b{0%{filter:brightness(1)}30%{filter:brightness(1.8) drop-shadow(0 0 8px #ffe68c);translate:0 -3px}100%{filter:brightness(1);translate:0 0}}
+@keyframes clock06b{0%,100%{filter:brightness(1)}50%{filter:brightness(1.16) drop-shadow(0 0 5px #ffd56d66)}}
+#ui.reduced-motion .arcade-callout,#ui.reduced-motion .arcade06b-rays,#ui.reduced-motion .requirement-completed06b,#ui.reduced-motion .hud-clock{animation:none!important;transition:none!important;}
+#ui.reduced-motion .arcade06b-rays{display:none;}
+@media(prefers-reduced-motion:reduce){.arcade06b-rays{display:none;}#ui .requirement-completed06b,#ui .hud-clock{animation:none!important;}}

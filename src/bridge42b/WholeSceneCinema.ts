@@ -86,6 +86,7 @@ export class WholeSceneCinema implements ConstructionView {
  get label():string{return this.clock.frame?.label??'Terreno original';}
  get visualStage():number{return this.clock.frame?.stage??0;}
  get operation():CinemaFrame['operation']{return this.clock.frame?.operation;}
+ get artwork():Phaser.GameObjects.Image{return this.image;}
  /** Reframe the real final scene once for a results overview, never as animation. */
  addFinalForeground(name:string,polygons:readonly(readonly(readonly[number,number])[])[],depth:number,selection?:'metal'|'painted'):void{
   if(!this.complete)throw new Error('La oclusiÃ³n final requiere la obra completa');

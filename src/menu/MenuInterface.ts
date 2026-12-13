@@ -60,7 +60,7 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
  });
  bind('menu-credits',()=>{
   audio.effect('confirm');const dialog=document.createElement('dialog');dialog.className='game-dialog menu42-credits';
-  const heading=document.createElement('h2');heading.textContent='La música de nuestra aventura';dialog.append(heading);
+  const heading=document.createElement('h2');heading.textContent='Arte y música de nuestra aventura';dialog.append(heading);
   const music=audio.config.music;const text=document.createElement('p');text.textContent=music?music.attribution:'Música pendiente de incorporación.';dialog.append(text);
   if(music&&!audio.musicAvailable){const note=document.createElement('p');note.textContent='La pista no está disponible en esta sesión. Puedes seguir jugando con los efectos.';dialog.append(note);}
   for(const [label,url] of music?[['Fuente de la música',music.source],[music.license,music.licenseUrl]]:[]){const p=document.createElement('p');p.className='menu42-credit-source';if(url&&/^https:\/\//.test(url)){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label??url;p.append(a);}dialog.append(p);}
@@ -75,6 +75,7 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
   for(const p of Object.values(catalog.packs))credit(`${p.title} — ${p.author} · CC0 1.0`,p.source);
   for(const e of catalog.effects)if(!e.pack&&e.source)credit(`${e.title} — ${e.author} · ${e.license??"CC0 1.0"}`,e.source);
   credit('Licencia de ambiente de viento CC BY 3.0','https://creativecommons.org/licenses/by/3.0/');
+  credit('Avión A320 ilustrado — IDG-A32X y adaptación MOPzania · GPL versión 2',new URL(import.meta.env.BASE_URL+'assets/airport43/CREDITS-aircraft06b.txt',document.baseURI).href);
   credit('Recompensas de combo — adaptación de Interface Sounds de Kenney · CC0',new URL(import.meta.env.BASE_URL+'assets/audio/phase05f-combos/CREDITS.txt',document.baseURI).href);
   credit('Licencia de efectos CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/');
   credit('Grabaciones ambientales y vehículos · créditos, licencias y cambios',new URL(import.meta.env.BASE_URL+'assets/audio/phase05f-r3/CREDITS.txt',document.baseURI).href);

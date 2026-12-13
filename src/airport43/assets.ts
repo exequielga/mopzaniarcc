@@ -4,7 +4,7 @@ import {loadCinema} from '../bridge42b/WholeSceneCinema';
 import {validateCinemaManifest,type CinemaManifest} from '../bridge42b/CinemaClock';
 import {validateAircraftManifest} from './FlightModel';
 
-export const AIRPORT_MEDIA={background:'assets/airport43/terrain.webp',thumbnail:'assets/airport43/master.webp',medal:'assets/airport43/medal.webp',manifest:'assets/airport43/manifest.json'} as const;
+export const AIRPORT_MEDIA={background:'assets/airport43/terrain.webp',thumbnail:'assets/airport43/scene-8d89f83e95fd92a6.webp',medal:'assets/airport43/medal.webp',manifest:'assets/airport43/manifest.json'} as const;
 export const AIRPORT_CINEMA_KEY='airport43-cinema';
 export const AIRPORT_FLIGHT_KEY='airport43-flight';
 export function airportCinema(scene:Phaser.Scene):CinemaManifest{return validateCinemaManifest(scene.cache.json.get(AIRPORT_CINEMA_KEY));}

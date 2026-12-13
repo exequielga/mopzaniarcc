@@ -1,0 +1,259 @@
+{
+  "repository": "https://github.com/FGDATA/IDG-A32X",
+  "commit": "3764d88a8863f2833706fe3abdc89a8b8307581d",
+  "license": "GPL-2.0; see original LICENSE and source notices",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 18046,
+      "sha256": "db296f2f7f35bca3a174efb0eb392b3b17bd94b341851429a3dff411b1c2fc73",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "bytes": 517,
+      "sha256": "cd8d7099befa4a5cb337b2527f8b570bd946f9978c672dcb121143651f636956",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/README.md"
+    },
+    {
+      "path": "THANKS.md",
+      "bytes": 167,
+      "sha256": "255737e7108f8af5bacd7950d88c4da310b9cad7d04d28a29b91c3f3ab1a1518",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/THANKS.md"
+    },
+    {
+      "path": "Models/A320-200-CFM.xml",
+      "bytes": 9864,
+      "sha256": "e29181788dc24280f8bbfa99c5ef71f5f3c14a9ec8c9c61c86bc7d8ab6ce3419",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/A320-200-CFM.xml"
+    },
+    {
+      "path": "Models/Fuselages/A320/fuselage.xml",
+      "bytes": 12334,
+      "sha256": "66d3e38a1ca5eb6a7e85d046e845241f8be1c2786c0e3034d72afa37a179a13b",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/fuselage.xml"
+    },
+    {
+      "path": "Models/Fuselages/A320/hstab.xml",
+      "bytes": 1388,
+      "sha256": "9309698191bd7a7fe3605f563e9933cf761e38e8957321b7b3e60c550169c5f4",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/hstab.xml"
+    },
+    {
+      "path": "Models/Fuselages/A320/vstab.xml",
+      "bytes": 1380,
+      "sha256": "aa5176d11899efea55d444ec06a6c2b2b5935df013da074831e057f43994df4d",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/vstab.xml"
+    },
+    {
+      "path": "Models/Fuselages/A320/res/fuselage.ac",
+      "bytes": 1174710,
+      "sha256": "267b7275bafea741fdb73b0fe382abaf900309f66656926c47b3af9387d4e711",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/res/fuselage.ac"
+    },
+    {
+      "path": "Models/Fuselages/A320/res/hstab.ac",
+      "bytes": 103216,
+      "sha256": "7fd86e1dcdcbca640f7f42989752d47df635b32d1e7c2e60cf492880d6c48953",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/res/hstab.ac"
+    },
+    {
+      "path": "Models/Fuselages/A320/res/vstab.ac",
+      "bytes": 71338,
+      "sha256": "0815fd6b3ee195bc7972474ecf6683f0e6e973f980de5efec9f7ac912727f03f",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/res/vstab.ac"
+    },
+    {
+      "path": "Models/Fuselages/A320/res/A320.png",
+      "bytes": 479399,
+      "sha256": "c117eaf35e69bb5aa6b2df373d0ac7140ecd3c8b5709d6669280a33527716aa3",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Fuselages/A320/res/A320.png"
+    },
+    {
+      "path": "Models/Wings/a320.wings.cfm.xml",
+      "bytes": 20857,
+      "sha256": "fe323252a29eece1cc21122f87464dd3a8768f3a181727050635ad2fc23b0e1f",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/a320.wings.cfm.xml"
+    },
+    {
+      "path": "Models/Wings/res/a320.wings.ac",
+      "bytes": 539369,
+      "sha256": "b9cfd378f36ac410e4b06089f2d3707d305432b74c48793a80efee2a78ebc7a6",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/res/a320.wings.ac"
+    },
+    {
+      "path": "Models/Wings/res/wings_texture.png",
+      "bytes": 1193214,
+      "sha256": "450980fa67705e6d88946d77d479ca51d319f77a70452c39707a20f2b08e972b",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/res/wings_texture.png"
+    },
+    {
+      "path": "Models/Wings/res/wings_white.png",
+      "bytes": 615578,
+      "sha256": "cc239cd919f136ee33b135155eced7c82156508720e772685639b5d87c4e337b",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/res/wings_white.png"
+    },
+    {
+      "path": "Models/Wings/a320.sharklets.ac",
+      "bytes": 57434,
+      "sha256": "4038f8cf4760e37734d572c4945271da3b07e6bd275f61f286e3ec42ddb670f7",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/a320.sharklets.ac"
+    },
+    {
+      "path": "Models/Wings/a320.sharklets.xml",
+      "bytes": 257,
+      "sha256": "872ad2f51b623f2bb0062457721a8a09e6c4d42226bf6713ffacf0996aab35a7",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/a320.sharklets.xml"
+    },
+    {
+      "path": "Models/Wings/res/sharklet.png",
+      "bytes": 10613,
+      "sha256": "d4c992aaebdce1363f35962641d7cc86bdbdc14a345adf74c9c050be5370b2a6",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Wings/res/sharklet.png"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.engine.cfm.left.xml",
+      "bytes": 1825,
+      "sha256": "d8e0cb53bd983fe9bbc26e1c9d7363bafaacd75b33708321aa5bff3b6db3e056",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.engine.cfm.left.xml"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.engine.cfm.right.xml",
+      "bytes": 1826,
+      "sha256": "d46d9c1acc84224767aa3ff63dd25b4675aac91ea56a49fa4567ae9eb78c1302",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.engine.cfm.right.xml"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.cfm.xml",
+      "bytes": 238,
+      "sha256": "68112e74b23a9d577f8284542fff0f1449303667fc0c0a64437dc0ba2f7b24c8",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.cfm.xml"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.nacelle.cfm.xml",
+      "bytes": 1023,
+      "sha256": "eca268bc365b527c253df32508c4e553310a6dbb41f86126b3f5dc204480691d",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.nacelle.cfm.xml"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.pylon.cfm.left.xml",
+      "bytes": 302,
+      "sha256": "91b52e42c9b42c6fd4f54cfd3d2e4abfa9168ba072ce65393f7261ce6c49e0b9",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.pylon.cfm.left.xml"
+    },
+    {
+      "path": "Models/Engines/XMLs/a320.pylon.cfm.right.xml",
+      "bytes": 303,
+      "sha256": "2ee6f4a73dbd233d4092eb4f23baa67dbb706f9b6b0a614684ba31d085ae046d",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/XMLs/a320.pylon.cfm.right.xml"
+    },
+    {
+      "path": "Models/Engines/Models/a320.nacelle.cfm.ac",
+      "bytes": 131947,
+      "sha256": "0db3f6df1bcc2c6ca182be958369697abb3f98b9f8508cde10d8327abe2e9263",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/a320.nacelle.cfm.ac"
+    },
+    {
+      "path": "Models/Engines/Models/a320.pylon.cfm.left.ac",
+      "bytes": 16132,
+      "sha256": "8383c816bbce9ff2208fe9486f3fa1797d64c231284aa10899f4bee49453f742",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/a320.pylon.cfm.left.ac"
+    },
+    {
+      "path": "Models/Engines/Models/a320.pylon.cfm.right.ac",
+      "bytes": 16130,
+      "sha256": "34b05a61148b50f0e596415fb2d1d0ad049dc1276c969b18fc0c6ae7b339d2e4",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/a320.pylon.cfm.right.ac"
+    },
+    {
+      "path": "Models/Engines/Models/cfm56.ac",
+      "bytes": 73497,
+      "sha256": "d2f92a7eeb6e03c0467f525aa35336d67463fea7bad269422458ef7d9491a47e",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/cfm56.ac"
+    },
+    {
+      "path": "Models/Engines/Models/eng-tex.png",
+      "bytes": 418557,
+      "sha256": "c9a771f1023ec133a5425ce85462645fbbb695524f9fc9ce2f7a228424cc5cda",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/eng-tex.png"
+    },
+    {
+      "path": "Models/Engines/Models/chrome.png",
+      "bytes": 4454,
+      "sha256": "2a48a87fd6edbdec3ab7419681f13b59d25a0bd1828ba12d78fe8b0fc69a4dad",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/Engines/Models/chrome.png"
+    },
+    {
+      "path": "Models/LandingGears/a320.mlg.left.xml",
+      "bytes": 6114,
+      "sha256": "13d4018cf25cfc4e6a86556758fbff1ba96feca6c8e298e729496baece4d57ad",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/a320.mlg.left.xml"
+    },
+    {
+      "path": "Models/LandingGears/a320.mlg.right.xml",
+      "bytes": 6124,
+      "sha256": "0dfc03a6e444ef33d3f2b8fad20c4d4e5536b8d8a458fb710cb8dd2eaddc873c",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/a320.mlg.right.xml"
+    },
+    {
+      "path": "Models/LandingGears/a320.nlg.xml",
+      "bytes": 6536,
+      "sha256": "68c2e452a315468b3f4f066550a6c723bcbcfc6bda69f28ee1bd43f89236af5e",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/a320.nlg.xml"
+    },
+    {
+      "path": "Models/LandingGears/a320.mlg.tires.xml",
+      "bytes": 739,
+      "sha256": "f07a774473416eb6313ae34185cd8a7af983d8026ab72f23d1118ad2f61d9116",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/a320.mlg.tires.xml"
+    },
+    {
+      "path": "Models/LandingGears/a320.nlg.tires.xml",
+      "bytes": 685,
+      "sha256": "7669e8ab54bffcc524dc66c7c3bd37d9a96d81335ac2a7e5ec3b7a62d637ddf3",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/a320.nlg.tires.xml"
+    },
+    {
+      "path": "Models/LandingGears/res/a320.mlg.left.ac",
+      "bytes": 177305,
+      "sha256": "7f7b21a1d86117fde45a5b2b181402550998fe97da253c86f12c954159c79bb4",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/a320.mlg.left.ac"
+    },
+    {
+      "path": "Models/LandingGears/res/a320.mlg.right.ac",
+      "bytes": 177180,
+      "sha256": "c6b3b1142d012169fdf8a7a78a6113b7770138498d3f57d29afa5acb008f91a7",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/a320.mlg.right.ac"
+    },
+    {
+      "path": "Models/LandingGears/res/a320.nlg.ac",
+      "bytes": 251383,
+      "sha256": "db031033e86182c196bdf1d6b6269bd8339f3bd37702605d033ece849bb2945f",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/a320.nlg.ac"
+    },
+    {
+      "path": "Models/LandingGears/res/a320.mlg.tires.ac",
+      "bytes": 162792,
+      "sha256": "241646381889be88de2721e3ebab291ceed6b77bbdc356f947062bb6c080a0f8",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/a320.mlg.tires.ac"
+    },
+    {
+      "path": "Models/LandingGears/res/a320.nlg.tires.ac",
+      "bytes": 161571,
+      "sha256": "31121291b967eba5608c5621592788e4d267015048542c288084412457cbc4a3",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/a320.nlg.tires.ac"
+    },
+    {
+      "path": "Models/LandingGears/res/mainwheel.png",
+      "bytes": 25323,
+      "sha256": "b00dfb48488d38488c791c39237432ac3ba1f23ca3db1402fd740d0f8e70d98b",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/mainwheel.png"
+    },
+    {
+      "path": "Models/LandingGears/res/NWA.png",
+      "bytes": 763038,
+      "sha256": "6acd8eb6769ecedc29c91f07b42cd1cc7309c79fa29a43638738c5a313ae196f",
+      "url": "https://raw.githubusercontent.com/FGDATA/IDG-A32X/3764d88a8863f2833706fe3abdc89a8b8307581d/Models/LandingGears/res/NWA.png"
+    }
+  ]
+}

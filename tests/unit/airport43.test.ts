@@ -42,7 +42,8 @@ describe('aeropuerto: película física y vuelo completo',()=>{
    expect(Math.hypot(end[0]-start[0],end[1]-start[1])).toBeLessThan(.01);
   }
   const last=m.poses.at(-1)!,anchor=new FlightCurve(m.routes[last.route]).at(1);
-  expect(anchor[0]+(last.bounds[2]-last.pivot[0])*m.scale).toBeLessThan(0);
+  if(m.facing==='right')expect(anchor[0]+(last.bounds[0]-last.pivot[0])*m.scale).toBeGreaterThan(1920);
+  else expect(anchor[0]+(last.bounds[2]-last.pivot[0])*m.scale).toBeLessThan(0);
  });
  it('muestra las 104 poses dentro del encuadre antes de permitir la salida final',()=>{
   const m=validateAircraftManifest(read('flight.json'));

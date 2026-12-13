@@ -88,7 +88,7 @@ try{
  if(mission==='MISSION_BRIDGE'){assert.equal(final.world.crossing.vehicle,'dump-truck');assert.equal(final.world.crossing.drawnFrames.length,64);assert.equal(final.world.crossing.complete,true);assert.equal(final.world.crossing.visible,false);assert(final.world.crossing.bounds[2]<0);}
  if(mission==='MISSION_AIRPORT'){
   assert.equal(final.world.readyForVictory,true);assert.equal(final.world.aircraft.complete,true);assert.equal(final.world.aircraft.drawnFrames.length,104);assert.equal(final.world.aircraft.visible,false);
-  assert.equal(final.world.aircraft.phase,'departed');assert.equal(final.world.aircraft.rotation,0);assert.equal(final.world.aircraft.calibration,'05-I.8');assert(Math.abs(final.world.aircraft.scaleX-1)<1e-8);assert.equal(final.world.aircraft.flipX,true);assert(flightPaused);
+  assert.equal(final.world.aircraft.phase,'departed');assert.equal(final.world.aircraft.rotation,0);assert.equal(final.world.aircraft.calibration,'06-B');assert(Math.abs(final.world.aircraft.scaleX-.51)<1e-8);assert.equal(final.world.aircraft.flipX,false);assert(flightPaused);
   const medal=await page.locator('.result-award').getAttribute('style');assert(medal.includes('airport43/medal.webp'));assert.equal(final.world.resultsPresented,true);
  }
  if(mission!=='MISSION_WATER'&&final.world.ceremony){

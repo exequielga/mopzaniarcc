@@ -137,14 +137,20 @@
       "subframes": [],
       "category": "environment-and-ui",
       "depth": null,
-      "transparency": true,
+      "transparency": false,
       "status": "Candidato integrado; pendiente de revisión artística e institucional",
       "dependencies": [],
-      "installationPoints": []
+      "installationPoints": [],
+      "sourceSHA256": "4b906188656854c8166f6bbec9c95c3175c74a951ef212fd7106453bfe67acc2",
+      "sha256": "57b3b5b14de0e8a54b639ee9a434e315a661d3d946962f01b572fee0b181d83e",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
     },
     {
       "id": "airport43-thumbnail",
-      "path": "assets/airport43/master.webp",
+      "path": "assets/airport43/scene-8d89f83e95fd92a6.webp",
       "dimensions": {
         "width": 1920,
         "height": 1080
@@ -157,17 +163,23 @@
       },
       "use": "Aeropuerto regional terminado",
       "origin": "Generado con ImageGen integrado, a partir de especificaciones originales del proyecto",
-      "source": "art-source/airport43/master.png",
+      "source": "art-source/airport43/inauguration-03.png",
       "license": "Arte generado para el proyecto; revisar derechos de personaje y autorización institucional antes de publicar",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "bytes": 2874726,
+      "bytes": 2820664,
       "subframes": [],
       "category": "environment-and-ui",
       "depth": null,
-      "transparency": true,
+      "transparency": false,
       "status": "Candidato integrado; pendiente de revisión artística e institucional",
       "dependencies": [],
-      "installationPoints": []
+      "installationPoints": [],
+      "sourceSHA256": "ac75e49cb7820ff3c2e1dcf8393bea7fa6d7d9ea7bb4451f64a192e55cff3daa",
+      "sha256": "7eb516c0dcb1589add3962ed545522b1ce689e27102ff3f7f3de66302bccedac",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
     },
     {
       "id": "powerups",
@@ -5350,105 +5362,153 @@
       "transparency": false
     },
     {
-      "id": "airport43-scene-inauguration-03",
-      "path": "assets/airport43/scene-8d89f83e95fd92a6.webp",
-      "sha256": "7eb516c0dcb1589add3962ed545522b1ce689e27102ff3f7f3de66302bccedac",
-      "bytes": 2820664,
-      "dimensions": {
-        "width": 1920,
-        "height": 1080
-      },
-      "format": "WebP lossless pixel-exact",
-      "frames": 1,
-      "source": "art-source/airport43/inauguration-03.png",
-      "sourceSHA256": "ac75e49cb7820ff3c2e1dcf8393bea7fa6d7d9ea7bb4451f64a192e55cff3daa",
-      "nativeDimensions": [
-        1672,
-        941
-      ],
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "use": "¡Nuestro primer vuelo!",
-      "origin": "Integrated ImageGen; canonical sources and prompts in art-source/airport43 and docs/airport43",
-      "license": "Arte generado para el proyecto; conservar derechos del personaje oficial y revisión institucional",
-      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
-      "category": "environment",
-      "transparency": false
-    },
-    {
       "id": "airport43-aircraft-0",
-      "path": "assets/airport43/cinematic-aircraft-0.webp",
-      "bytes": 305890,
+      "path": "assets/airport43/passenger-a320-00.webp",
+      "bytes": 1269000,
       "dimensions": {
         "width": 2048,
-        "height": 2048
+        "height": 2041
       },
       "format": "WebP lossless pixel-exact RGBA",
-      "frames": 24,
-      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "frames": 14,
+      "source": "art-source/aircraft06b/a320-production.blend",
       "pivot": "Per whole pose in assets/airport43/flight.json",
-      "use": "Vistas completas de aeronave 05-E.2-b",
-      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
-      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "category": "animation",
       "transparency": true
     },
     {
       "id": "airport43-aircraft-1",
-      "path": "assets/airport43/cinematic-aircraft-1.webp",
-      "bytes": 565180,
+      "path": "assets/airport43/passenger-a320-01.webp",
+      "bytes": 1217812,
       "dimensions": {
         "width": 2048,
-        "height": 2048
+        "height": 1960
       },
       "format": "WebP lossless pixel-exact RGBA",
-      "frames": 25,
-      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "frames": 14,
+      "source": "art-source/aircraft06b/a320-production.blend",
       "pivot": "Per whole pose in assets/airport43/flight.json",
-      "use": "Vistas completas de aeronave 05-E.2-b",
-      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
-      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "category": "animation",
       "transparency": true
     },
     {
       "id": "airport43-aircraft-2",
-      "path": "assets/airport43/cinematic-aircraft-2.webp",
-      "bytes": 1015014,
+      "path": "assets/airport43/passenger-a320-02.webp",
+      "bytes": 795102,
       "dimensions": {
         "width": 2048,
-        "height": 2048
+        "height": 1934
       },
       "format": "WebP lossless pixel-exact RGBA",
-      "frames": 33,
-      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "frames": 14,
+      "source": "art-source/aircraft06b/a320-production.blend",
       "pivot": "Per whole pose in assets/airport43/flight.json",
-      "use": "Vistas completas de aeronave 05-E.2-b",
-      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
-      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "category": "animation",
       "transparency": true
     },
     {
       "id": "airport43-aircraft-3",
-      "path": "assets/airport43/cinematic-aircraft-3.webp",
-      "bytes": 393610,
+      "path": "assets/airport43/passenger-a320-03.webp",
+      "bytes": 942096,
       "dimensions": {
         "width": 2048,
-        "height": 2048
+        "height": 1922
       },
       "format": "WebP lossless pixel-exact RGBA",
-      "frames": 22,
-      "source": "docs/airport43/FLIGHT_05E2B.md",
+      "frames": 14,
+      "source": "art-source/aircraft06b/a320-production.blend",
       "pivot": "Per whole pose in assets/airport43/flight.json",
-      "use": "Vistas completas de aeronave 05-E.2-b",
-      "origin": "Modelo 3D original, proyección y rasterización procedural para 05-E.2-b",
-      "license": "Arte generado para el proyecto; revisión artística e institucional pendiente",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-4",
+      "path": "assets/airport43/passenger-a320-04.webp",
+      "bytes": 1537642,
+      "dimensions": {
+        "width": 2048,
+        "height": 2000
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 16,
+      "source": "art-source/aircraft06b/a320-production.blend",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-5",
+      "path": "assets/airport43/passenger-a320-05.webp",
+      "bytes": 1715588,
+      "dimensions": {
+        "width": 2048,
+        "height": 1998
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 16,
+      "source": "art-source/aircraft06b/a320-production.blend",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-6",
+      "path": "assets/airport43/passenger-a320-06.webp",
+      "bytes": 1511942,
+      "dimensions": {
+        "width": 2048,
+        "height": 1854
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 14,
+      "source": "art-source/aircraft06b/a320-production.blend",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
+      "approval": "Candidato integrado; pendiente de revisión artística e institucional",
+      "category": "animation",
+      "transparency": true
+    },
+    {
+      "id": "airport43-aircraft-7",
+      "path": "assets/airport43/passenger-a320-07.webp",
+      "bytes": 206820,
+      "dimensions": {
+        "width": 2048,
+        "height": 276
+      },
+      "format": "WebP lossless pixel-exact RGBA",
+      "frames": 2,
+      "source": "art-source/aircraft06b/a320-production.blend",
+      "pivot": "Per whole pose in assets/airport43/flight.json",
+      "use": "Vistas completas de aeronave 06-B",
+      "origin": "IDG-A32X exterior; Blender illustrated materials, ink contours and complete calibrated poses",
+      "license": "GPL-2.0; assets/airport43/CREDITS-aircraft06b.txt; corresponding source in source/aircraft06b/",
       "approval": "Candidato integrado; pendiente de revisión artística e institucional",
       "category": "animation",
       "transparency": true
@@ -10385,6 +10445,9 @@
     "flight": "assets/airport43/flight.json",
     "sources": "docs/airport43/FRAME_SOURCES.json",
     "calibration": "public/assets/airport43/flight.json",
+    "flightProvenance": "art-source/aircraft06b/CALIBRATION.json",
+    "flightLicense": "assets/airport43/CREDITS-aircraft06b.txt",
+    "flightCorrespondingSource": "source/aircraft06b/",
     "nativeSceneSize": [
       1672,
       941
@@ -10393,8 +10456,7 @@
       1920,
       1080
     ],
-    "personalApprovalPending": true,
-    "flightProvenance": "docs/airport43/FLIGHT_05E2B.md"
+    "personalApprovalPending": true
   },
   "road44": {
     "construction": "assets/road44/manifest.json",

@@ -9,7 +9,7 @@ for(const site of ['BRIDGE','ROAD','AIRPORT'])test(`05-I.8 inspection ${site}: c
  await expect.poll(async()=>(await read()).world.readyForVictory,{timeout:45000}).toBe(true);const w=(await read()).world;
  if(site==='BRIDGE'){expect(w.crossing.vehicle).toBe('dump-truck');expect(w.crossing.drawnFrames).toHaveLength(64);expect(w.crossing.visible).toBe(false);expect(w.worksite.workerC.clip).not.toBe('walk-left');}
  if(site==='ROAD'){expect(w.traffic.vehicles.map((v:any)=>v.drawnFrames.length)).toEqual([12,12]);for(const v of w.traffic.vehicles){expect(v.scaleX).toBe(v.scaleY);expect(v.rotation).toBe(0);expect(v.visible).toBe(true);}}
- if(site==='AIRPORT'){expect(w.aircraft.drawnFrames).toHaveLength(104);expect(w.aircraft.flipX).toBe(true);expect(w.aircraft.rotation).toBe(0);expect(w.aircraft.visible).toBe(false);expect(w.aircraft.visibleBounds[0]).toBeGreaterThan(1920);}
+ if(site==='AIRPORT'){expect(w.aircraft.drawnFrames).toHaveLength(104);expect(w.aircraft.calibration).toBe('06-B');expect(w.aircraft.flipX).toBe(false);expect(w.aircraft.rotation).toBe(0);expect(w.aircraft.visible).toBe(false);expect(w.aircraft.visibleBounds[0]).toBeGreaterThan(1920);}
  expect(await page.evaluate(()=>localStorage.getItem('mopzania.progress.v2'))).toBe(progress);expect(await page.locator('.mission-results').count()).toBe(0);
  await page.locator('#home').click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');expect(await page.evaluate(()=>'__MOPZANIA_CALIBRATION_QA__' in window)).toBe(false);expect(errors).toEqual([]);
 });

@@ -3,17 +3,18 @@ import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {PlayerControls} from '../scripts/player-controls.mjs';
-const exec=promisify(execFile),root='docs/evidencias/06a';
+const exec=promisify(execFile),root='docs/evidencias/06b/e2e';
 const observe=(page:Page)=>page.evaluate(()=>({game:(window as any).__MOPZANIA_QA__?.(),run:(window as any).__MOPZANIA_RUN_QA__?.(),lobby:(window as any).__MOPZANIA_LOBBY_QA__?.(),screen:document.querySelector<HTMLElement>('#ui')!.dataset.screen}));
 async function launch(page:Page){await page.goto('./?qa=1&audit=1&seed=42');await page.locator('#mopzania-mode').click();await page.locator('#arcade-start').click();await expect.poll(async()=>(await observe(page)).run?.state,{timeout:45000}).toBe('collecting');}
 test.beforeAll(()=>mkdir(root,{recursive:true}));
 for(const touch of [false,true])test(`06-A four real stages,12 buttons, independent progress and grand victory · ${touch?'touch':'keyboard'}`,async()=>{
  test.setTimeout(480000);const out=`${root}/${touch?'touch':'keyboard'}`;
- const result=await exec(process.execPath,['scripts/check-arcade06a.mjs','--base=http://127.0.0.1:4173/mopzania/','--out='+out,'--record',...(touch?['--touch']:['--exhibition','--reduced'])],{timeout:450000,maxBuffer:1000000,windowsHide:true});console.log(result.stdout);
+ const result=await exec(process.execPath,['scripts/check-arcade06a.mjs','--base=http://127.0.0.1:4173/mopzania/','--out='+out,'--record',...(touch?['--touch','--transition-checks']:['--exhibition','--reduced'])],{timeout:450000,maxBuffer:1000000,windowsHide:true});console.log(result.stdout);
  const r=JSON.parse(await readFile(out+'/validation.json','utf8'));expect(r.passed).toBe(true);expect(r.actions.map((a:string[])=>a.length)).toEqual([3,3,3,3]);expect(r.final.completed.map((s:any)=>s.missionId)).toEqual(['MISSION_BRIDGE','MISSION_ROAD','MISSION_WATER','MISSION_AIRPORT']);expect(r.final.grandPresented).toBe(true);expect(r.errors).toEqual([]);
  expect(r.stages[0].world.crossing.drawnFrames).toHaveLength(64);expect(r.stages[1].world.traffic.vehicles.map((v:any)=>v.drawnFrames.length)).toEqual([12,12]);expect(r.stages[2].world.ceremony.actors.map((a:any)=>a.drawnFrames.length)).toEqual([84,21,12]);expect(r.stages[3].world.aircraft.drawnFrames).toHaveLength(104);
  for(const s of r.stages){expect(s.run.stageActiveMs).toBeLessThan(45000);expect(s.run.stageScore).toBe(s.score);}
  expect(r.grandPresentation).toEqual(touch?{chapters:[0,1,2,3,4],heroFrames:Array.from({length:12},(_,i)=>i)}:{chapters:[4],heroFrames:[11]});
+ if(touch){expect(r.transitionReviews).toHaveLength(4);for(const check of r.transitionReviews){expect(check.pause&&check.focus&&check.orientation).toBe(true);expect(check.camera.width).toBe(1920);expect(check.resultsPresented).toBe(false);}}
 });
 test('06-A three actual bad catches stop captures immediately and persist one ranking result',async({page})=>{
  test.setTimeout(110000);await launch(page);const controls=new PlayerControls(page),lives=new Set<number>();let last:any;

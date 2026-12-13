@@ -56,10 +56,6 @@
 .arcade-works .work-medal-token{position:relative;inset:auto;display:block;flex:none;width:38px;height:38px;margin-left:auto;}
 .arcade-works .work-medal-token>.arcade-medal{width:100%;height:100%;}
 .gv-mopzania .gv-footer{position:sticky;bottom:0;background:#0e2c57;padding:8px 0 2px;z-index:3;}
-.arcade-stage-transition{position:absolute;left:50%;top:27%;transform:translateX(-50%);width:1000px;box-sizing:border-box;padding:28px;border:4px solid #ffe5a1;border-radius:30px;background:linear-gradient(145deg,#155f9fee,#0b2a5aef);box-shadow:0 8px #061b3c;text-align:center;color:#f5fcff;}
-.arcade-stage-transition>span{font:25px Nunito,sans-serif;color:#9de6ff;}
-.arcade-stage-transition h2{font:64px/1.05 Lilita,sans-serif;color:#ffdc74;margin:15px 0;}
-.arcade-stage-transition strong{font:48px Lilita,sans-serif;}.arcade-stage-transition p{font:30px Lilita,sans-serif;}.arcade-stage-transition small{font:22px Nunito,sans-serif;}
 #ui.mopzania-playing .bridge-hud{height:155px;align-items:flex-start;padding-top:8px;box-sizing:border-box;}
 .mopzania-strip{position:absolute;inset:100px 0 auto;display:flex;justify-content:space-between;align-items:center;border-top:2px solid #a4e6ff99;background:linear-gradient(90deg,#103f75ef,#09254de6);border-radius:13px;padding:6px 16px;box-sizing:border-box;}
 .arcade-stage-label{display:flex;align-items:center;gap:24px;}.arcade-stage-label strong{font:25px Lilita,sans-serif;color:#ffdf7e;}.arcade-stage-label span{font:21px Lilita,sans-serif;}
@@ -98,7 +94,6 @@
 #ui.compact-ui .arcade-ranking h2{font-size:17px;}#ui.compact-ui .arcade-ranking p,#ui.compact-ui .arcade-ranking small{font-size:9px;}#ui.compact-ui .arcade-ranking td{font-size:11px;padding:3px;}#ui.compact-ui .arcade-ranking th{font-size:9px;}
 #ui.compact-ui .mopzania-lobby>footer{font-size:10px;}#ui.compact-ui .mopzania-lobby>footer button{font-size:11px;min-height:32px;}
 #ui.compact-ui .arcade-result{padding:10px;}#ui.compact-ui .arcade-result h1{font-size:34px;}#ui.compact-ui .arcade-result>p{font-size:18px;}#ui.compact-ui .arcade-final-score{font-size:60px;margin:10px 0;}#ui.compact-ui .arcade-result-stats{gap:7px;}#ui.compact-ui .arcade-result-stats>span{font-size:11px;padding:7px;}#ui.compact-ui .arcade-result-stats b{font-size:18px;}#ui.compact-ui #arcade-alias-form{font-size:12px;flex-wrap:wrap;}#ui.compact-ui #arcade-alias{font-size:15px;width:110px;padding:7px;}
-#ui.compact-ui .arcade-stage-transition{width:min(90%,650px);top:18%;padding:14px;border-width:2px;border-radius:18px;}#ui.compact-ui .arcade-stage-transition h2{font-size:32px;margin:7px 0;}#ui.compact-ui .arcade-stage-transition strong{font-size:27px;}#ui.compact-ui .arcade-stage-transition p{font-size:19px;margin:8px 0;}#ui.compact-ui .arcade-stage-transition small,#ui.compact-ui .arcade-stage-transition>span{font-size:13px;}
 #app.live-mobile #ui.compact-ui.mopzania-playing .bridge-hud{height:83px;grid-template-rows:44px 29px;padding-top:3px;gap:2px 7px;}
 #app #ui.compact-ui.mopzania-playing .mopzania-strip{position:static;grid-column:1/-1;grid-row:2;height:29px;padding:2px 6px;border-top-width:1px;background:#0c3062;}
 #ui.compact-ui .arcade-stage-label{gap:8px;}#ui.compact-ui .arcade-stage-label strong{font-size:12px;}#ui.compact-ui .arcade-stage-label span{font-size:11px;}#ui.compact-ui .arcade-lives{gap:3px;}#ui.compact-ui .arcade-lives svg{width:23px;height:21px;}#ui.compact-ui .arcade-lives b{font-size:11px;}#ui.compact-ui .arcade-stage-score{gap:5px;}#ui.compact-ui .arcade-stage-score span{font-size:8px;}#ui.compact-ui .arcade-stage-score b{font-size:16px;}#ui.compact-ui.mopzania-playing .hud-score small{font-size:8px;}#ui.compact-ui.mopzania-playing .arcade-life-warning{top:110px;font-size:16px;padding:6px 12px;border-width:2px;}

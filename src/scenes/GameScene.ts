@@ -21,7 +21,7 @@ import { ArcadeFeedback } from '../arcade/ArcadeFeedback';
 import { capturePointsLabel } from '../arcade/ArcadeFeedbackModel';
 import { InputSystem } from '../systems/InputSystem';
 import type { MissionWorld } from '../world/MissionWorld';
-import { LivingWorldH2 } from '../artistic/LivingWorldH2';
+import type { LivingWorldH2 } from '../artistic/LivingWorldH2';
 import {createMissionWorld}from'../world/MissionWorldFactory';
 import { ui } from '../ui';
 import {playCaptureStamp} from '../audio/ComboAudioPolicy';
@@ -55,10 +55,12 @@ import {roadConstruction,roadCopy} from '../road44/presentation';
 import {waterConstruction,waterCopy} from '../water45/presentation';
 import type {WaterCue} from '../water45/CeremonyDirector';
 import type {CeremonyPhase} from '../ceremony/MissionCeremonyModel';
-import {arcadeConfig,arcadeSpawnPlan,ARCADE_POWERS,ARCADE_STAGES} from '../mopzania/ArcadeConfig';
+import {arcadeConfig,arcadeSpawnPlan,ARCADE_POWERS} from '../mopzania/ArcadeConfig';
 import type {ArcadeSession,GameLaunch} from '../mopzania/ArcadeSession';
 import {resolveArcade,ExhibitionIdle,exhibitionSettings,arcadeLeaderboard} from '../mopzania/Exhibition';
 import {ArcadeHUD} from '../mopzania/ArcadeHUD';
+import {ArcadeStagePresentation} from '../mopzania/ArcadeStagePresentation';
+import {EVENT_PRESENTATIONS} from '../arcade/ArcadeEventPresentation';
 
 export class GameScene extends Phaser.Scene {
   private config!: GameplayConfig;
@@ -105,6 +107,7 @@ export class GameScene extends Phaser.Scene {
   private lastBasket!: Basket;
   private postRoundTarget:number|undefined;
   private run:ArcadeSession|undefined;
+  private stagePresentation:ArcadeStagePresentation|undefined;
   private exhibition=exhibitionSettings();private idle:ExhibitionIdle|undefined;private arcadeLeaving=false;
   private readonly onCinemaStage=(stage:number):void=>{
     if(!this.illustrated||stage<=0||this.paused)return;
@@ -145,7 +148,7 @@ export class GameScene extends Phaser.Scene {
     this.world=createMissionWorld(this,this.mission);this.world.view.setStage(0);
     this.player=this.illustrated?new BridgePlayer(this,960):new HormigonAnimationController(this,960);
     this.lastBasket=this.player.basket;
-    this.livingWorldH2=this.illustrated?new LivingWorldH2(this,this.mission.environment):undefined;
+    this.livingWorldH2=this.world.livingAccents;
     const record=this.run?(arcadeLeaderboard(this).list()[0]?.score??0):progression().recordFor(this.mission.id,this.difficulty);
     this.hud=this.run?new ArcadeHUD(this,()=>this.setPaused(!this.paused),this.run,record):this.illustrated?new BridgeHUD(this,()=>this.setPaused(!this.paused),this.mission.name,this.missionCopy?.objective):new GameHUD(this,()=>this.setPaused(!this.paused));
     ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${record}`;
@@ -158,7 +161,7 @@ export class GameScene extends Phaser.Scene {
     this.events.on('mission-ceremony-cue',this.onCeremonyCue);
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
-    this.arcade=this.illustrated?new ArcadeFeedback(ui,record):undefined;
+    this.arcade=new ArcadeFeedback(ui,record);
     this.learning=new CollectionLearning(this,ui);
     if(this.illustrated)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
     this.pool=Array.from({length:28},()=>new FallingItem(this,this.illustrated));
@@ -167,7 +170,7 @@ export class GameScene extends Phaser.Scene {
     this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.cleanup());
     if(new URLSearchParams(window.location.search).get('qa')==='1'){
       if(this.run)Object.assign(window,{__MOPZANIA_RUN_QA__:()=>this.run?.snapshot()});
-      (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__=()=>({...this.snapshot() as object,player:this.player.diagnostics(),requirementsCompletedAt:this.requirementsCompletedAt,contacts:this.receipts?.contacts??[],...(params.get('audit')==='1'?{worldState:worldSnapshot(this),audio:this.audioSystem.diagnostics()}:{}),timing:{intro:this.intro,countdown:this.countdown,lastNow:this.lastNow,now:performance.now(),phaseElapsed:this.phaseElapsed}});
+      (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__=()=>({...this.snapshot() as object,camera:{x:this.cameras.main.x,y:this.cameras.main.y,width:this.cameras.main.width,height:this.cameras.main.height,scrollX:this.cameras.main.scrollX,scrollY:this.cameras.main.scrollY},arcadePresentation:this.stagePresentation?.diagnostics(),feedback:this.arcade?.diagnostics(),player:this.player.diagnostics(),requirementsCompletedAt:this.requirementsCompletedAt,contacts:this.receipts?.contacts??[],...(params.get('audit')==='1'?{worldState:worldSnapshot(this),audio:this.audioSystem.diagnostics()}:{}),timing:{intro:this.intro,countdown:this.countdown,lastNow:this.lastNow,now:performance.now(),phaseElapsed:this.phaseElapsed}});
     }
     this.hud.update(this.score,this.clock.remaining,this.config);
   }
@@ -181,9 +184,9 @@ export class GameScene extends Phaser.Scene {
     }
     this.effects.update(wallDelta);
     this.world.update(wallDelta);
-    this.livingWorldH2?.update(wallDelta,this.player.sprite.x,this.world.shadow.y);
     this.world.shadow.x=this.player.sprite.x;
     if(this.ended){
+      this.arcade?.updateAfterCollection(wallDelta);
       let velocity=0;
       if(this.postRoundTarget!==undefined){
         const target=this.postRoundTarget;this.movement.update(wallDelta,0,target);this.player.sprite.x=this.movement.x;velocity=this.movement.velocity;
@@ -210,7 +213,7 @@ export class GameScene extends Phaser.Scene {
     this.player.update(delta,this.movement.velocity);
     this.world.shadow.x=this.player.sprite.x;
     const roundEvent=this.roundEvents.update(this.clock.elapsed,this.score.requirements,this.config.targets);
-    if(roundEvent){this.spawn.event(roundEvent,this.fallClock);this.audioSystem.play(roundEvent.id==='star-rain'?'star-rain':'go');}
+    if(roundEvent){this.spawn.event(roundEvent,this.fallClock);if(this.arcade?.event(this.clock.elapsed,roundEvent,roundEvent.missing.map(k=>objectDefinition(k).childName))){const cue=EVENT_PRESENTATIONS[roundEvent.id];if('sound' in cue)this.audioSystem.play(cue.sound);}}
     for(const event of this.spawn.due(this.fallClock)){
       if(event.arrivalAt>this.fallClock+this.powers.projectedFall(this.clock.remaining)-100)continue;
       const item=this.pool.find(value=>!value.active);
@@ -239,12 +242,14 @@ export class GameScene extends Phaser.Scene {
         this.collectionLog.push({id:event.id,kind:event.kind,points,score:this.score.score});
         if(this.run){
           this.run.observe(this.score.score,this.score.maxCombo,this.clock.elapsed);this.run.capture(event.id,objectDefinition(event.kind).category);
+          if(bad&&!protectedHit)this.arcade?.life(this.clock.elapsed,this.run.lives);
           if(this.run.state==='lost'){this.player.request('hit',true);this.audioSystem.play(objectDefinition(event.kind).sound);this.hud.update(this.score,this.clock.remaining,this.config);this.finish('lives');return;}
         }
         this.arcade?.capture(this.clock.elapsed,{
           points,streak:this.score.streak,multiplier:this.score.multiplier,
           requirement:isRequirement(event.kind),categoryCompleted:isRequirement(event.kind)&&priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind],
           allComplete:this.score.complete,protectedHit,bad,bonus:isRequirement(event.kind)&&priorRequirement>=this.config.targets[event.kind],
+          ...(isRequirement(event.kind)?{categoryIndex:CATEGORIES.indexOf(event.kind)}:{}),
           combo:isRequirement(event.kind)&&this.config.comboThresholds.includes(this.score.streak),
           ...(isPower(event.kind)?{powerLabel:objectDefinition(event.kind).collectMessage}:{})
         });
@@ -263,12 +268,12 @@ export class GameScene extends Phaser.Scene {
     }
     const second=Math.ceil(this.clock.remaining/1000);
     this.lastBasket=basket;
-    if(second!==this.lastSecond){this.lastSecond=second;if(second<=10&&second>0)this.audioSystem.play('tick');this.audioSystem.tension(second<=10);}
+    if(second!==this.lastSecond){this.lastSecond=second;if(second<=10&&second>0)this.audioSystem.play('tick',1+(10-second)*.025);this.audioSystem.tension(second<=10);}
     this.hud.update(this.score,this.clock.remaining,this.config);
     if(!this.illustrated)planning(CATEGORIES.reduce((sum,key)=>sum+this.score.requirements[key]/this.config.targets[key],0)/4,this.mission.name);
     this.powerHUD.update(this.powers,this.roundEvents,basket,this.player.sprite.x);
     this.effects.setPower(this.powers.active,this.player.sprite.x,this.powers.remaining);
-    this.arcade?.update({now:this.clock.elapsed,remaining:this.clock.remaining,score:this.score.score,streak:this.score.streak,multiplier:this.score.multiplier,power:this.powers.active,powerRemaining:this.powers.remaining});
+    this.arcade?.update({now:this.clock.elapsed,remaining:this.clock.remaining,score:this.run?.total??this.score.score,streak:this.score.streak,multiplier:this.score.multiplier,power:this.powers.active,powerRemaining:this.powers.remaining});
     if(this.run){
       this.run.observe(this.score.score,this.score.maxCombo,this.clock.elapsed);
       // Consolidation follows the complete collision batch. A third bad capture
@@ -284,6 +289,7 @@ export class GameScene extends Phaser.Scene {
       // Keep the result DOM and all awarded progress while orientation/focus
       // suspends the complete scene. Resuming never rebuilds the celebration.
       this.inputSystem.clear();this.inputSystem.setPaused(value);
+      this.stagePresentation?.setPaused(value);ui.querySelector('#pause-preview')?.setAttribute('aria-label',value?'Reanudar partida':'Pausar partida');ui.querySelector('#pause-preview')?.setAttribute('aria-pressed',String(value));
       this.world.setPaused?.(value);this.pauseSystem.set(value);
       if(!value)this.lastNow=performance.now();
       return;
@@ -301,15 +307,14 @@ export class GameScene extends Phaser.Scene {
   private finish(loss?:'lives'|'timeout'): void {
     if(this.ended)return;this.ended=true;
     if(this.run)this.clock.pause(this.lastNow);
-    this.livingWorldH2?.finish();
     const result=freezeResult(this.score,this.mission,this.clock.elapsed,this.seed,{powerUpsUsed:this.powers.used,protectedHits:this.powers.protectedHits,events:this.roundEvents.history});
     this.flow.finish(loss?Object.freeze({...result,complete:false}):result);this.phaseElapsed=0;
-    this.arcade?.destroy();this.arcade=undefined;
+    this.arcade?.finish(this.clock.elapsed,loss);
     this.powers.clear();this.roundEvents.clear();this.powerHUD.clear();this.effects.clearGameplay();this.movement.velocity=0;
     this.inputSystem.capture(false);
     this.inputSystem.clear();this.pool.forEach(item=>item.release());this.audioSystem.finishRound();this.audioSystem.play('finish');
     this.learning.clear();
-    phaseBanner(loss?(loss==='lives'?'¡Te quedaste sin vidas!':'¡Se acabó el tiempo!'):this.run?'¡EQUIPO COMPLETO!':'¡Tiempo!',loss?'¡Lo hiciste muy bien! Tu próximo desafío te espera.':'¡Veamos todo lo que conseguiste!',this.mission.name);
+    if(!loss&&!this.run)phaseBanner('¡Tiempo!','¡Veamos todo lo que conseguiste!',this.mission.name);else ui.querySelector('#mission-banner')?.remove();
     const home=document.createElement('button');home.id='post-home';home.className='secondary-arcade post-home';home.textContent=this.run?'SALIR DEL DESAFÍO':'SALIR DE LA MISIÓN';home.addEventListener('click',()=>this.leaveRun());ui.append(home);
     if(loss){this.postRoundTarget=undefined;this.player.request(loss==='lives'?'hit':'encourage',true);return;}
     if(this.illustrated){
@@ -328,7 +333,7 @@ export class GameScene extends Phaser.Scene {
     this.phaseElapsed+=delta;
     if(this.run?.state==='lost'){if(this.phaseElapsed>=1100&&!this.arcadeLeaving){this.arcadeLeaving=true;this.scene.start('Mopzania',{result:true});}return;}
     switch(this.flow.state){
-      case 'ROUND_FINISHED':if(this.phaseElapsed>=900&&this.postRoundTarget===undefined){if(this.flow.result!.complete){this.enter('REQUIREMENT_VALIDATION',this.missionCopy?.review[0]??'¡Revisemos tu gran equipo!',this.missionCopy?.review[1]??'Profesionales, experiencia, recursos y documentos.','review-documents');this.audioSystem.play('review');}else this.enter('INCOMPLETE_RESULT','¡Vamos por los requisitos que faltan!','Cada intento te acerca a la próxima gran obra.','encourage');}break;
+      case 'ROUND_FINISHED':if(this.phaseElapsed>=(this.run?EVENT_PRESENTATIONS['team-complete'].duration:900)&&this.postRoundTarget===undefined){if(this.flow.result!.complete){this.enter('REQUIREMENT_VALIDATION',this.missionCopy?.review[0]??'¡Revisemos tu gran equipo!',this.missionCopy?.review[1]??'Profesionales, experiencia, recursos y documentos.','review-documents');this.audioSystem.play('review');}else this.enter('INCOMPLETE_RESULT','¡Vamos por los requisitos que faltan!','Cada intento te acerca a la próxima gran obra.','encourage');}break;
       case 'REQUIREMENT_VALIDATION':
         if(this.phaseElapsed>=1000&&!this.stampStarted){this.stampStarted=true;this.player.request('approval-stamp',true);}
         if(this.phaseElapsed>=1500&&!this.stampContact){this.stampContact=true;this.audioSystem.play('stamp');emitMission(this,{type:'stamp-contact',x:430,y:880});this.effects.collect(430,880,'¡TODO LISTO!');}
@@ -361,21 +366,20 @@ export class GameScene extends Phaser.Scene {
       case 'CONSTRUCTION_UNAVAILABLE':if(this.phaseElapsed>=2400)this.showResults();break;
       case 'VICTORY':this.world.construction(this.mission.constructionDuration+this.phaseElapsed);if(this.phaseElapsed>=this.mission.celebrationDuration)this.showResults();break;
       case 'INCOMPLETE_RESULT':if(this.phaseElapsed>=1100)this.showResults();break;
-      case 'RESULTS':if(this.flow.result!.complete)this.world.construction(this.mission.constructionDuration+this.mission.celebrationDuration+this.phaseElapsed);if(this.run&&this.phaseElapsed>=3000)this.nextArcadeStage();break;
+      case 'RESULTS':if(this.flow.result!.complete)this.world.construction(this.mission.constructionDuration+this.mission.celebrationDuration+this.phaseElapsed);if(this.run&&this.stagePresentation?.update(delta))this.nextArcadeStage();break;
     }
   }
   private showResults():void{
     if(!this.flow.advance('RESULTS'))return;this.phaseElapsed=0;
     ui.classList.remove('bridge42-cinema');
     const constructionCompleted=this.flow.history.includes('VICTORY')&&this.world.view.availability!=='pending';
-    if(constructionCompleted)this.world.presentResults?.(this.player.sprite);
     if(this.run){
       if(!constructionCompleted||!this.run.completeStage(this.mission.id)){this.run.end('load-error');this.scene.start('Mopzania');return;}
+      this.world.presentArcadeTransition?.(this.player.sprite);
       ui.querySelector('#post-home')?.remove();ui.querySelector('#mission-banner')?.remove();ui.querySelector('#countdown')?.remove();
-      const next=ARCADE_STAGES[this.run.stage+1];
-      ui.querySelector('#game-overlay')!.innerHTML=`<section class="arcade-stage-transition" role="status"><span>ETAPA ${this.run.stage+1} / 4</span><h2>¡${ARCADE_STAGES[this.run.stage]!.title.toUpperCase()} COMPLETADO!</h2><strong>${this.run.total.toLocaleString('es-CL')} PUNTOS</strong><p>${next?'SIGUIENTE DESAFÍO: '+next.title.toUpperCase():'¡LAS CUATRO OBRAS ESTÁN LISTAS!'}</p><small>${next?'Tres vidas nuevas. Conservas tus puntos.':'¡Tu gran celebración te espera!'}</small></section>`;
-      if(this.player instanceof BridgePlayer)this.player.presentResult(true,false);this.audioSystem.transition('victory');return;
+      this.stagePresentation=new ArcadeStagePresentation(ui,this.run,()=>this.leaveRun());this.effects.inaugurate();this.audioSystem.play('stamp');this.audioSystem.transition('victory');return;
     }
+    if(constructionCompleted)this.world.presentResults?.(this.player.sprite);
     const progress=progression().record(this.flow.result!,this.difficulty,constructionCompleted);if(progress.newRecord)this.audioSystem.play('record');
     results(this.flow.result!,()=>this.scene.restart({missionId:this.mission.id,difficulty:this.difficulty}),()=>this.scene.start('Menu'),{mission:this.mission,difficulty:this.difficulty,other:()=>this.scene.start('MissionSelection'),newRecord:progress.newRecord,unlocked:progress.unlocked,constructionAvailable:constructionCompleted});
     if(this.player instanceof BridgePlayer)this.player.presentResult(constructionCompleted,progress.newRecord);
@@ -393,9 +397,10 @@ export class GameScene extends Phaser.Scene {
     return {juice:this.effects.diagnostics(),input:this.inputSystem.diagnostics(),shadow:{x:this.world.shadow.x,y:this.world.shadow.y},missionId:this.mission.id,difficulty:this.difficulty,fallElapsed:this.fallClock,power:this.powers.active?{id:this.powers.active,remaining:this.powers.remaining}:null,powerUpsUsed:[...this.powers.used],protectedHits:this.powers.protectedHits,roundEvents:[...this.roundEvents.history],world:this.world.diagnostics(),livingWorldH2:this.livingWorldH2?.diagnostics(),textureCount:this.textures.getTextureKeys().length,estimatedTextureBytes:this.textures.getTextureKeys().reduce((sum,key)=>sum+this.textures.get(key).source.reduce((total,source)=>total+source.width*source.height*4,0),0),sceneObjects:this.children.length,activeObjects:this.pool.filter(item=>item.active).length,state:this.paused?'paused':this.ended?'finished':this.countdown>0?'countdown':'playing',missionState:this.flow.state,history:[...this.flow.history],result:this.flow.result,constructionCount:this.flow.constructionCount,constructionElapsed:this.build?.elapsed??0,components:this.world.view.manifest(),seed:this.seed,elapsed:this.clock.elapsed,remaining:this.clock.remaining,x:this.movement.x,velocity:this.movement.velocity,score:this.score.score,maxCombo:this.score.maxCombo,streak:this.score.streak,multiplier:this.score.multiplier,requirements:{...this.score.requirements},complete:this.score.complete,animation:this.player.machine.state,frame:String(this.player.sprite.frame.name),basket:this.player.basket,collected:this.collected.size,collections:this.collectionLog.map(event=>({...event})),items:this.pool.filter(item=>item.active).map(item=>({id:item.event!.id,kind:item.event!.kind,x:item.x,y:item.physicalY,arrivalAt:this.clock.elapsed+this.powers.arrivalDelay(item.event!.arrivalAt-this.fallClock)})),poolSize:this.pool.length,listeners:this.input.listenerCount('pointermove'),bridgeStage:this.world.view.stage,fps:this.game.loop.actualFps};
   }
   private cleanup(): void {
+    this.stagePresentation?.destroy();this.stagePresentation=undefined;
     this.idle?.destroy();this.idle=undefined;ui.classList.remove('mopzania-playing');
     delete (window as unknown as {__MOPZANIA_RUN_QA__?:()=>unknown}).__MOPZANIA_RUN_QA__;
-    this.livingWorldH2?.destroy();this.livingWorldH2=undefined;
+    this.livingWorldH2=undefined; // LivingWorld owns the shared lifecycle in every scene.
     this.arcade?.destroy();this.arcade=undefined;
     this.interactive?.destroy();this.interactive=undefined;
     this.receipts?.destroy();this.receipts=undefined;ui.classList.remove('bridge42-playing','bridge42-cinema');

@@ -1,0 +1,170 @@
+{
+  "phase": "06-B",
+  "method": "Exact manifest paths plus runtime source, interpolated keys, loaders, all tests, authoring scripts and historical-reference review. Old atlas keys are shared by the replacement; only flight.json chooses the canonical pages. No active consumer uses retired images.",
+  "replacement": "art-source/aircraft06b/a320-production.blend",
+  "runtime": "public/assets/airport43/flight.json",
+  "sourceCommit": "3764d88a8863f2833706fe3abdc89a8b8307581d",
+  "checkedFiles": 280,
+  "removedBytes": 11092216,
+  "files": [
+    {
+      "path": "art-source/airport43/aircraft-reference.png",
+      "bytes": 155777,
+      "sha256": "1d554c9af03e4f93c3bc5f7d89ceb3711101213fd37b2dc5a19e2a32c93250c1"
+    },
+    {
+      "path": "art-source/airport43/aircraft-ground.png",
+      "bytes": 741186,
+      "sha256": "837beee264801e169e5e24acd65bd256321add68c269c03f106156ef798e1a08"
+    },
+    {
+      "path": "art-source/airport43/aircraft-rotate.png",
+      "bytes": 914193,
+      "sha256": "d2f469273bb9797d0480a04bc2ece6a0980227f966f13daf85a6346a3a7a7afd"
+    },
+    {
+      "path": "art-source/airport43/aircraft-climb.png",
+      "bytes": 804004,
+      "sha256": "ee8e35931821374f008a3aec18ceba47195a0b0ad3e9deb200f301265e91ef1e"
+    },
+    {
+      "path": "art-source/airport43/aircraft-away.png",
+      "bytes": 593416,
+      "sha256": "9b5e6b6410506e0a9fe8618f055892a6959571ae830872c228617acc9c042777"
+    },
+    {
+      "path": "art-source/airport43/aircraft-far.png",
+      "bytes": 396221,
+      "sha256": "4c5afa1350cacede0eb9354197cae461ff572b3e590fc1f8b9d713b4a4dc2932"
+    },
+    {
+      "path": "public/assets/airport43/aircraft-0.json",
+      "bytes": 7397,
+      "sha256": "c8c780daa0b83efa264870c1a60e7d65c0374d592e882f1ce7d0fc795cee9640"
+    },
+    {
+      "path": "public/assets/airport43/aircraft-0.webp",
+      "bytes": 2260640,
+      "sha256": "7f7f62a5ec00d3ace97549b8be24044cc09aa41ae80e48383520326982a6c728"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-0.json",
+      "bytes": 4314,
+      "sha256": "1ed3d9f0227b52473404499f32b3ad7732af0a18f4a385ef4ca891170d62c1ef"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-0.webp",
+      "bytes": 305890,
+      "sha256": "f70f4219dbda466747f80258a65987d2415e0ecd2a84ec73cfe0b4e9d6e4e6f4"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-1.json",
+      "bytes": 4492,
+      "sha256": "98fae44e3082179652b63a8b7b06c7bfd648684e79cc621db7f582bfeb1a3d25"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-1.webp",
+      "bytes": 565180,
+      "sha256": "554b3470ccb7ef7855fefe43dd35734a5c1c6d17a7bde508cc37a6491756c99b"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-2.json",
+      "bytes": 5907,
+      "sha256": "04f5f826a366d0bc509b38426d35de715ecb0ee0bec6632e5a844ae84d041656"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-2.webp",
+      "bytes": 1015014,
+      "sha256": "331fda3b7d92534279335add59c63b8e3b5888552d8b630a3362ae82376cf060"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-3.json",
+      "bytes": 3923,
+      "sha256": "c81d28784113de986ee804cbf77b5b6ffbbe29cc11c5eee6eb8b86fbbe470eb8"
+    },
+    {
+      "path": "public/assets/airport43/cinematic-aircraft-3.webp",
+      "bytes": 393610,
+      "sha256": "e667c4d4f1ac05de30fb8380999ede79268605866d07fc596b93fcd9d6e1198d"
+    },
+    {
+      "path": "docs/airport43/GEN_aircraft-ground.json",
+      "bytes": 1317,
+      "sha256": "679eb558ef93f8fb84294713652dc9b81edd6b11c96dc5bc7a535cd78f859689"
+    },
+    {
+      "path": "docs/airport43/GEN_aircraft-rotate.json",
+      "bytes": 2189,
+      "sha256": "796349582cbdb945dd100aca9ab956fc5865c54e78fe1e1a456d1139d38d8f04"
+    },
+    {
+      "path": "docs/airport43/GEN_aircraft-climb.json",
+      "bytes": 2106,
+      "sha256": "1efea471a1224895ca418baaf094facb1ca5a5e092a71fac6b33964eac1aa90e"
+    },
+    {
+      "path": "docs/airport43/GEN_aircraft-away.json",
+      "bytes": 2164,
+      "sha256": "a56985ab5af6e77e14cabea5141ad1127a74cbbbfff7df5b784a862ff8c6ec1a"
+    },
+    {
+      "path": "docs/airport43/GEN_aircraft-far.json",
+      "bytes": 2218,
+      "sha256": "d316459b7fae575194604cb5d5cd965a64d5f00f2b959d8f74fe82328f8c0aa1"
+    },
+    {
+      "path": "docs/airport43/FLIGHT_CALIBRATION.json",
+      "bytes": 10904,
+      "sha256": "2d392c7908db8b32a8abb32a8bb9b4cbf0997558ba110bcaac65e65b91208456"
+    },
+    {
+      "path": "docs/airport43/FLIGHT_SOURCES.json",
+      "bytes": 8932,
+      "sha256": "05a25b0ce0976538c986b598fb7b11072b03126179334e88f2ed49b410bed608"
+    },
+    {
+      "path": "docs/airport43/FLIGHT_PLAN.json",
+      "bytes": 8228,
+      "sha256": "df250d8bf302f7a04427e6afe21e7b89b38c1282f63760da153412238636b22d"
+    },
+    {
+      "path": "scripts/prepare-airport-flight.py",
+      "bytes": 3576,
+      "sha256": "893a835422101bfb207c106601bbff0f9ca26a6004186c4604a01d2e07b1b291"
+    },
+    {
+      "path": "scripts/calibrate-airport-flight.py",
+      "bytes": 3711,
+      "sha256": "92f7a3d96b6901dad7404d87f4d22fcbd428b36690ac02ef949dd6a0f388904f"
+    },
+    {
+      "path": "scripts/review-airport-poses.py",
+      "bytes": 981,
+      "sha256": "01a1c67f79ddf69cc6b9bde4a12d78bc82132d1ce526229c516420452fb7caa5"
+    },
+    {
+      "path": "public/assets/airport43/master.webp",
+      "bytes": 2874726,
+      "sha256": "6c651095006618a054bbdba1e38a99856ead94f8fd231e94ad8c8538fd4f7401"
+    }
+  ],
+  "retainedHistoricalRecords": [
+    {
+      "path": "docs/airport43/FLIGHT_05E2B.md",
+      "reason": "Small historical link target; marks the old design as superseded, contains no payload or runnable regeneration."
+    },
+    {
+      "path": "docs/controls51/ART_BASELINE.json",
+      "reason": "Historical pre-change hashes; never loaded by the game."
+    },
+    {
+      "path": "docs/water45/AUDIT.json",
+      "reason": "Historical audit, not an active resource manifest."
+    },
+    {
+      "path": "art-source/airport43/master.png",
+      "reason": "Architecture reference and indirect input of existing construction prompts/geometryReference. Its embedded old aircraft is not published; every thumbnail uses the existing plane-free final film frame."
+    }
+  ],
+  "canonicalManifests": "Existing three manifest locations are retained for repository consumers; build-manifest.mjs derives all three in the same run. No new independent manifest authority."
+}

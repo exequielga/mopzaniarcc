@@ -28,6 +28,8 @@ export class CinemaBridgeWorld implements MissionWorld {
  private readonly machineShadow:Phaser.GameObjects.Image;
  private readonly truckShadow:Phaser.GameObjects.Image;
  private readonly living:LivingWorld;
+ private arcadeTransition=false;
+ get livingAccents(){return this.living.accents;}
  private motionReduced=preferences.reducedMotion;
  private stagingAt=0;private stagingStarts:{a:number;b:number;c:number}|undefined;
  private excavationRestAt:number|undefined;
@@ -44,7 +46,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   },(frame,index)=>{
    // The original paintings already contain the construction activity. Do not
    // leave independent insects, water sprites or machinery on top of them.
-   if(index===0){this.cinemaStarted=true;this.living.suspend();}
+   if(index===0)this.cinemaStarted=true;
    if(frame.stage>=(config.initialMachines?.hideAtStage??0)){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);this.truckShadow.setVisible(false);}
   });
   const entity=(x:number,y:number,page:string,frame:string,width:number,depth:number,baseline?:number):Phaser.GameObjects.Sprite=>{
@@ -65,7 +67,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   this.machineShadow=shadow(e[0]+e[2]*75/345,e[1]+2,e[2]*235/345,9).setName('worksite-excavator-shadow');
   this.truckShadow=shadow(t[0],t[1]+1,t[2]*.72,7,.38).setName('worksite-truck-shadow');
   if(config.standaloneMachinery===false){this.excavator.setVisible(false);this.truck.setVisible(false);this.machineShadow.setVisible(false);this.truckShadow.setVisible(false);}
-  this.living=new LivingWorld(scene,config.environment,config.backgroundKey,preferences.reducedMotion);
+  this.living=new LivingWorld(scene,config.environment,config.backgroundKey,preferences.reducedMotion,this.background);
   if(preferences.reducedMotion)for(const actor of [this.man,this.woman])actor.anims.pause();
   this.alignCrew();
   scene.events.once(Phaser.Scenes.Events.SHUTDOWN,this.destroy,this);
@@ -83,7 +85,6 @@ export class CinemaBridgeWorld implements MissionWorld {
   }
  }
  prepareConstruction():void{
-  this.living.suspend();
   if(this.stagingStarts||preferences.reducedMotion)return;
   this.stagingAt=this.elapsed;this.stagingStarts={a:this.man.x,b:this.woman.x,c:this.walker.x};this.man.anims.stop();this.woman.anims.stop();
   const phase=this.elapsed%6800;this.excavationRestAt=phase<4800?this.elapsed+4800-phase:this.elapsed;
@@ -97,12 +98,18 @@ export class CinemaBridgeWorld implements MissionWorld {
   if(this.config.environment!=='bridge'||this.overview||!this.view.complete)return;
   this.presentResultsOverview(hero,'¡Dos orillas conectadas!');
  }
+ /** Preserve the final full-stage composition and all inaugural actor anchors. */
+ presentArcadeTransition(_hero:Phaser.GameObjects.Sprite):void{
+  if(this.overview||!this.view.complete)throw new Error('La transición arcade requiere el encuadre completo de la obra terminada');
+  this.arcadeTransition=true;
+  this.living.setPresentation(this.view.artwork,'arcade-transition');
+  this.scene.events.emit('ambient-profile','arcade-transition');
+ }
  presentResultsOverview(hero:Phaser.GameObjects.Sprite,caption:string,crew:Readonly<Record<'a'|'b'|'c',readonly[number,number]>>=RESULT_CREW):{scale:number;offset:readonly[number,number]}{
   this.overviewCrew=crew;
   const layout=worksiteOverview(480,335,960,540);
   this.view.presentOverview(layout.x,layout.y,layout.width,layout.height,caption);
   this.overview=true;this.overviewAt=this.elapsed;this.background.setVisible(false);
-  this.living.suspend();
   this.truckShadow.setVisible(false);this.machineShadow.setVisible(false);
   for(const [role,actor,shade,clip] of [['a',this.man,this.manShadow,'worker-man'],['b',this.woman,this.womanShadow,'worker-woman']] as const){
    const p=this.overviewCrew[role],c=bridgeManifest.clips[clip]!;actor.anims.stop();actor.setPosition(...p).setTexture(c.page,c.frames[0]!);shade.setPosition(...p);
@@ -110,6 +117,7 @@ export class CinemaBridgeWorld implements MissionWorld {
   }
   this.settleOverviewCrew();this.alignCrew();
   this.scene.cameras.main.setViewport(0,0,960,1080).setScroll(0,0);hero.setScrollFactor(0);this.shadow.setScrollFactor(0);
+  this.living.setPresentation(this.view.artwork,'results');
   // Vehicle anchors are in 1920x1080 world coordinates, not native image pixels.
   return {scale:layout.scale,offset:layout.offset};
  }
@@ -130,8 +138,10 @@ export class CinemaBridgeWorld implements MissionWorld {
  }
  update(delta:number):void{
   this.elapsed+=delta;this.syncMotion();
+  const source=this.view.artwork.visible?this.view.artwork:this.background;
+  const profile=this.overview?'results':this.arcadeTransition?'arcade-transition':this.view.complete?((this as MissionWorld).readyForVictory?'celebration':'ceremony'):this.cinemaStarted?'construction':this.stagingStarts?'validation':'collection';
+  this.living.setPresentation(source,profile);this.living.update(delta,this.shadow.x,preferences.reducedMotion);
   if(this.overview){this.settleOverviewCrew();this.alignCrew();this.scene.registry.set('ambient-time',this.elapsed);return;}
-  this.living.update(delta,this.shadow.x,preferences.reducedMotion);
   if(!preferences.reducedMotion){
    if(!this.cinemaStarted&&this.config.standaloneMachinery!==false){const phase=this.elapsed%6800,index=this.excavationRestAt!==undefined&&this.elapsed>=this.excavationRestAt?0:phase<4800?Math.min(11,Math.floor(phase/400)):0;this.excavator.setFrame(`excavator-${String(index).padStart(2,'0')}`);}
    if(this.stagingStarts)this.stageCrew();

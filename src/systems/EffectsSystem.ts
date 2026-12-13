@@ -28,12 +28,12 @@ export class EffectsSystem {
     let slot=this.labels.find(s=>!s.text.active);
     if(!slot){slot=this.labels.reduce((best,s)=>s.priority<best.priority||(s.priority===best.priority&&s.age>best.age)?s:best);if(slot.priority>priority)return;}
     const text=slot.text;const reduced=preferences.reducedMotion;
-    text.setFontSize(emphasis?36:32).setText(label).setColor(color).setAlpha(1);
+    text.setFontSize(emphasis?48:gameplay?36:32).setText(label).setColor(color).setAlpha(1).setScale(preferences.reducedMotion?1:.82);text.setStroke('#092b55',emphasis?9:7).setShadow(0,4,'#071d3e',2,true,true);
     const half=Math.min(936,text.width/2),safeX=Phaser.Math.Clamp(x,24+half,1896-half);
     let safeY=Phaser.Math.Clamp(y-45,200,1010);
     // Give simultaneous captions three lanes; do not move the actual player or basket.
     for(let i=0;i<3;i++){if(!this.labels.some(s=>s!==slot&&s.text.active&&Math.abs(s.text.x-safeX)<(s.text.width+text.width)/2+10&&Math.abs(s.text.y-safeY)<38))break;safeY=Math.max(200,safeY-42);}
-    Object.assign(slot,{age:0,duration:reduced?520:650,startY:safeY,priority,gameplay,reduced});
+    Object.assign(slot,{age:0,duration:reduced?650:820,startY:safeY,priority,gameplay,reduced});
     text.setPosition(safeX,safeY).setVisible(true).setActive(true);
   }
   /** Existing construction/ceremony API. No change in mission or victory logic. */
@@ -43,14 +43,14 @@ export class EffectsSystem {
   }
   /** Game capture only: one semantic effect, no duplicate audio or score logic. */
   capture(x:number,y:number,label:string,cue:CaptureCue):void{
-    const style=this.juice.capture(x,y,cue),color=style.tone==='warning'?'#ffdbb7':style.tone==='power'||style.tone==='shield'?'#d5f7ff':style.tone==='requirement'?'#fff5cb':'#fff4a8';
+    const style=this.juice.capture(x,y,cue),color=style.tone==='warning'?'#ffbd9d':style.tone==='power'||style.tone==='shield'?'#bcefff':style.tone==='requirement'?'#fff5cb':'#ffe788';
     this.label(x,y,label,color,style.priority,true,style.tone==='combo'||style.tone==='star'||style.tone==='shield');
   }
   setPower(kind:PowerKind|undefined,x:number,remaining:number):void{if(this.bridge)this.juice.setPower(kind,x,1020,remaining);}
   update(delta:number):void{
     if(this.disposed||this.paused)return;
     this.juice.update(delta);const dt=visualDelta(delta);
-    for(const s of this.labels){if(!s.text.active)continue;s.age+=dt;if(s.age>=s.duration){this.hide(s);continue;}const p=s.age/s.duration;if(!s.reduced&&!preferences.reducedMotion){s.text.y=s.startY-58*(1-(1-p)*(1-p));s.text.setAlpha(p<.48?1:1-(p-.48)/.52);}else{s.text.y=s.startY;s.text.setAlpha(1);}}
+    for(const s of this.labels){if(!s.text.active)continue;s.age+=dt;if(s.age>=s.duration){this.hide(s);continue;}const p=s.age/s.duration;if(!s.reduced&&!preferences.reducedMotion){s.text.y=s.startY-88*(1-(1-p)*(1-p));s.text.setScale(p<.17?.82+p/.17*.25:1.07-Math.min(1,(p-.17)/.2)*.07).setAlpha(p<.5?1:1-(p-.5)/.5);}else{s.text.y=s.startY;s.text.setScale(1).setAlpha(1);}}
   }
   diagnostics(){return{...this.juice.diagnostics(),activeLabels:this.labels.filter(s=>s.text.active).length,gameplayLabels:this.labels.filter(s=>s.gameplay&&s.text.active).length};}
   clearGameplay():void{this.juice.clear();for(const s of this.labels)if(s.gameplay)this.hide(s);}

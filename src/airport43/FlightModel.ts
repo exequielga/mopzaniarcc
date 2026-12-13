@@ -12,6 +12,7 @@ export interface AircraftPose {
 }
 export interface AircraftManifest {
  readonly version:1;readonly scale:number;readonly frameSize:FlightPoint;
+ readonly calibration?:'06-B';readonly facing?:'right';
  readonly pages:readonly{key:string;image:string;data:string;width:number;height:number}[];
  readonly poses:readonly AircraftPose[];
  readonly routes:Readonly<Record<FlightRoute,readonly FlightPoint[]>>;
@@ -24,6 +25,7 @@ export function validateAircraftManifest(raw:unknown):AircraftManifest{
  const m=raw as AircraftManifest|null;
  if(!m||m.version!==1||!Number.isFinite(m.scale)||m.scale<=0||m.scale>3||!finitePoint(m.frameSize)||!Array.isArray(m.pages)||!m.pages.length||!Array.isArray(m.poses)||m.poses.length!==104||!m.routes||!Array.isArray(m.pavedAreas)||!m.pavedAreas.length)throw new Error('Manifiesto de aeronave incompleto');
  const pages=new Set<string>(),ids=new Set<string>(),pixels=new Set<string>(),phases=new Set<string>();
+ if(m.calibration!==undefined&&(m.calibration!=='06-B'||m.facing!=='right'))throw new Error('Calibración de aeronave desconocida');
  for(const p of m.pages){if(!/^airport43-aircraft-\d+$/.test(p.key)||pages.has(p.key)||!/^assets\/airport43\/[a-z0-9_-]+\.webp$/.test(p.image)||!/^assets\/airport43\/[a-z0-9_-]+\.json$/.test(p.data)||!Number.isInteger(p.width)||!Number.isInteger(p.height)||p.width<1||p.height<1||p.width>4096||p.height>4096)throw new Error('Atlas de aeronave invÃ¡lido');pages.add(p.key);}
  let prior=-1,total=0;
  for(const p of m.poses){

@@ -1,0 +1,3235 @@
+{
+  "method": "Whole exterior AC3D geometry; Blender Eevee, calibrated orthographic projection. Illustrated light ramps and navy ink silhouettes; no PBR metallic finish, runtime 3D or flat sprite rotations.",
+  "style": "MOPzania illustrated blue/white, painted shadows and ink contours",
+  "renderSize": [
+    1024,
+    640
+  ],
+  "samples": 64,
+  "sourceDimensions": [
+    37.566471099853516,
+    35.216346740722656,
+    12.383441925048828
+  ],
+  "authoredDimensionsMetres": [
+    37.57000071532294,
+    35.800001816898686,
+    11.760000699139162
+  ],
+  "uniformMetreScale": 1.0000939565353382,
+  "wingSpanCorrection": 1.01647780210746,
+  "groundRig": "Loaded struts and actual wheel tangencies aligned to official total height; no 2D scaling deformation.",
+  "referenceDimensions": {
+    "length": 37.57,
+    "span": 35.8,
+    "height": 11.76
+  },
+  "renders": [
+    {
+      "index": 0,
+      "phase": "parked",
+      "pitch": 0,
+      "yaw": -12,
+      "gearRetraction": 0,
+      "mainGear": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "noseGear": [
+        836.4030151367188,
+        432.78194427490234
+      ]
+    },
+    {
+      "index": 1,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -12.0,
+      "gearRetraction": 0,
+      "mainGear": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "noseGear": [
+        836.4030151367188,
+        432.78194427490234
+      ]
+    },
+    {
+      "index": 2,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -11.478260869565219,
+      "gearRetraction": 0,
+      "mainGear": [
+        538.699951171875,
+        455.1069641113281
+      ],
+      "noseGear": [
+        836.304443359375,
+        432.10731506347656
+      ]
+    },
+    {
+      "index": 3,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -10.956521739130435,
+      "gearRetraction": 0,
+      "mainGear": [
+        539.5037841796875,
+        455.0505828857422
+      ],
+      "noseGear": [
+        836.1790161132812,
+        431.43293380737305
+      ]
+    },
+    {
+      "index": 4,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -10.434782608695652,
+      "gearRetraction": 0,
+      "mainGear": [
+        540.3052978515625,
+        454.9925422668457
+      ],
+      "noseGear": [
+        836.0266723632812,
+        430.7588195800781
+      ]
+    },
+    {
+      "index": 5,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -9.91304347826087,
+      "gearRetraction": 0,
+      "mainGear": [
+        541.1044921875,
+        454.9328422546387
+      ],
+      "noseGear": [
+        835.8474731445312,
+        430.08506774902344
+      ]
+    },
+    {
+      "index": 6,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -9.391304347826088,
+      "gearRetraction": 0,
+      "mainGear": [
+        541.9012451171875,
+        454.8714828491211
+      ],
+      "noseGear": [
+        835.6414184570312,
+        429.4116973876953
+      ]
+    },
+    {
+      "index": 7,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -8.869565217391305,
+      "gearRetraction": 0,
+      "mainGear": [
+        542.695556640625,
+        454.80846405029297
+      ],
+      "noseGear": [
+        835.4085083007812,
+        428.7388038635254
+      ]
+    },
+    {
+      "index": 8,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -8.347826086956522,
+      "gearRetraction": 0,
+      "mainGear": [
+        543.4873046875,
+        454.7438049316406
+      ],
+      "noseGear": [
+        835.1488037109375,
+        428.0664253234863
+      ]
+    },
+    {
+      "index": 9,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -7.826086956521739,
+      "gearRetraction": 0,
+      "mainGear": [
+        544.2764282226562,
+        454.67748641967773
+      ],
+      "noseGear": [
+        834.8623046875,
+        427.3945999145508
+      ]
+    },
+    {
+      "index": 10,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -7.304347826086957,
+      "gearRetraction": 0,
+      "mainGear": [
+        545.0629272460938,
+        454.60954666137695
+      ],
+      "noseGear": [
+        834.5490112304688,
+        426.72340393066406
+      ]
+    },
+    {
+      "index": 11,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -6.782608695652175,
+      "gearRetraction": 0,
+      "mainGear": [
+        545.8466186523438,
+        454.53996658325195
+      ],
+      "noseGear": [
+        834.208984375,
+        426.0528755187988
+      ]
+    },
+    {
+      "index": 12,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -6.260869565217391,
+      "gearRetraction": 0,
+      "mainGear": [
+        546.6275024414062,
+        454.46874618530273
+      ],
+      "noseGear": [
+        833.84228515625,
+        425.3831100463867
+      ]
+    },
+    {
+      "index": 13,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -5.739130434782609,
+      "gearRetraction": 0,
+      "mainGear": [
+        547.4055786132812,
+        454.3959045410156
+      ],
+      "noseGear": [
+        833.4488525390625,
+        424.71410751342773
+      ]
+    },
+    {
+      "index": 14,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -5.217391304347826,
+      "gearRetraction": 0,
+      "mainGear": [
+        548.1806640625,
+        454.32146072387695
+      ],
+      "noseGear": [
+        833.0287475585938,
+        424.0459632873535
+      ]
+    },
+    {
+      "index": 15,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -4.695652173913043,
+      "gearRetraction": 0,
+      "mainGear": [
+        548.9527587890625,
+        454.2454147338867
+      ],
+      "noseGear": [
+        832.58203125,
+        423.3787155151367
+      ]
+    },
+    {
+      "index": 16,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -4.173913043478261,
+      "gearRetraction": 0,
+      "mainGear": [
+        549.7218017578125,
+        454.1677474975586
+      ],
+      "noseGear": [
+        832.1087646484375,
+        422.7124214172363
+      ]
+    },
+    {
+      "index": 17,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -3.6521739130434785,
+      "gearRetraction": 0,
+      "mainGear": [
+        550.4877319335938,
+        454.08851623535156
+      ],
+      "noseGear": [
+        831.6089477539062,
+        422.04715728759766
+      ]
+    },
+    {
+      "index": 18,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -3.1304347826086962,
+      "gearRetraction": 0,
+      "mainGear": [
+        551.2504272460938,
+        454.00766372680664
+      ],
+      "noseGear": [
+        831.0826416015625,
+        421.38294219970703
+      ]
+    },
+    {
+      "index": 19,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -2.6086956521739126,
+      "gearRetraction": 0,
+      "mainGear": [
+        552.0099487304688,
+        453.9252281188965
+      ],
+      "noseGear": [
+        830.52978515625,
+        420.71985244750977
+      ]
+    },
+    {
+      "index": 20,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -2.0869565217391304,
+      "gearRetraction": 0,
+      "mainGear": [
+        552.7660522460938,
+        453.8412284851074
+      ],
+      "noseGear": [
+        829.9506225585938,
+        420.05794525146484
+      ]
+    },
+    {
+      "index": 21,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -1.5652173913043481,
+      "gearRetraction": 0,
+      "mainGear": [
+        553.5188598632812,
+        453.75566482543945
+      ],
+      "noseGear": [
+        829.3450317382812,
+        419.39727783203125
+      ]
+    },
+    {
+      "index": 22,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -1.0434782608695659,
+      "gearRetraction": 0,
+      "mainGear": [
+        554.2681884765625,
+        453.6685371398926
+      ],
+      "noseGear": [
+        828.7131958007812,
+        418.7378692626953
+      ]
+    },
+    {
+      "index": 23,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -0.5217391304347823,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.0139770507812,
+        453.57982635498047
+      ],
+      "noseGear": [
+        828.0550537109375,
+        418.079833984375
+      ]
+    },
+    {
+      "index": 24,
+      "phase": "taxi",
+      "pitch": 0,
+      "yaw": -0.0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 25,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 26,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 27,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 28,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 29,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 30,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 31,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 32,
+      "phase": "aligned",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 33,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 34,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 35,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 36,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 37,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 38,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 39,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 40,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 41,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 42,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 43,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 44,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 45,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 46,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 47,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 48,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 49,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 50,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 51,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 52,
+      "phase": "accelerating",
+      "pitch": 0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "index": 53,
+      "phase": "rotate",
+      "pitch": 1.0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        557.3154907226562,
+        452.99304962158203
+      ],
+      "noseGear": [
+        828.8853759765625,
+        411.8112564086914
+      ]
+    },
+    {
+      "index": 54,
+      "phase": "rotate",
+      "pitch": 1.8571428571428572,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        558.6461181640625,
+        452.54608154296875
+      ],
+      "noseGear": [
+        830.1068115234375,
+        406.9848442077637
+      ]
+    },
+    {
+      "index": 55,
+      "phase": "rotate",
+      "pitch": 2.7142857142857144,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        559.9710083007812,
+        452.0795440673828
+      ],
+      "noseGear": [
+        831.257080078125,
+        402.1445846557617
+      ]
+    },
+    {
+      "index": 56,
+      "phase": "rotate",
+      "pitch": 3.571428571428571,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        561.2899169921875,
+        451.59353256225586
+      ],
+      "noseGear": [
+        832.3359375,
+        397.2915840148926
+      ]
+    },
+    {
+      "index": 57,
+      "phase": "rotate",
+      "pitch": 4.428571428571429,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        562.6024780273438,
+        451.08814239501953
+      ],
+      "noseGear": [
+        833.343017578125,
+        392.42692947387695
+      ]
+    },
+    {
+      "index": 58,
+      "phase": "rotate",
+      "pitch": 5.285714285714286,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        563.908447265625,
+        450.5635070800781
+      ],
+      "noseGear": [
+        834.2782592773438,
+        387.5517272949219
+      ]
+    },
+    {
+      "index": 59,
+      "phase": "rotate",
+      "pitch": 6.142857142857142,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        565.20751953125,
+        450.0197219848633
+      ],
+      "noseGear": [
+        835.141357421875,
+        382.6670265197754
+      ]
+    },
+    {
+      "index": 60,
+      "phase": "rotate",
+      "pitch": 7.0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        566.4994506835938,
+        449.4569206237793
+      ],
+      "noseGear": [
+        835.93212890625,
+        377.77393341064453
+      ]
+    },
+    {
+      "index": 61,
+      "phase": "lift-off",
+      "pitch": 7.0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        566.4994506835938,
+        449.4569206237793
+      ],
+      "noseGear": [
+        835.93212890625,
+        377.77393341064453
+      ]
+    },
+    {
+      "index": 62,
+      "phase": "lift-off",
+      "pitch": 7.571428571428571,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        567.3565673828125,
+        449.07121658325195
+      ],
+      "noseGear": [
+        836.4190673828125,
+        374.5077705383301
+      ]
+    },
+    {
+      "index": 63,
+      "phase": "lift-off",
+      "pitch": 8.142857142857142,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        568.2102661132812,
+        448.6771583557129
+      ],
+      "noseGear": [
+        836.8737182617188,
+        371.2386894226074
+      ]
+    },
+    {
+      "index": 64,
+      "phase": "lift-off",
+      "pitch": 8.714285714285714,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        569.0604858398438,
+        448.27476501464844
+      ],
+      "noseGear": [
+        837.2960815429688,
+        367.96703338623047
+      ]
+    },
+    {
+      "index": 65,
+      "phase": "lift-off",
+      "pitch": 9.285714285714285,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        569.9071044921875,
+        447.8641128540039
+      ],
+      "noseGear": [
+        837.68603515625,
+        364.69308853149414
+      ]
+    },
+    {
+      "index": 66,
+      "phase": "lift-off",
+      "pitch": 9.857142857142858,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        570.7501220703125,
+        447.4452209472656
+      ],
+      "noseGear": [
+        838.0436401367188,
+        361.4172172546387
+      ]
+    },
+    {
+      "index": 67,
+      "phase": "lift-off",
+      "pitch": 10.428571428571429,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        571.58935546875,
+        447.0181083679199
+      ],
+      "noseGear": [
+        838.3687744140625,
+        358.13974380493164
+      ]
+    },
+    {
+      "index": 68,
+      "phase": "lift-off",
+      "pitch": 11.0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.4247436523438,
+        446.58287048339844
+      ],
+      "noseGear": [
+        838.6614379882812,
+        354.86095428466797
+      ]
+    },
+    {
+      "index": 69,
+      "phase": "climb",
+      "pitch": 11.0,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.4247436523438,
+        446.58287048339844
+      ],
+      "noseGear": [
+        838.6614379882812,
+        354.86095428466797
+      ]
+    },
+    {
+      "index": 70,
+      "phase": "climb",
+      "pitch": 11.088235294117647,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.5534057617188,
+        446.514949798584
+      ],
+      "noseGear": [
+        838.7037963867188,
+        354.3545913696289
+      ]
+    },
+    {
+      "index": 71,
+      "phase": "climb",
+      "pitch": 11.176470588235293,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.6819458007812,
+        446.4468193054199
+      ],
+      "noseGear": [
+        838.7453002929688,
+        353.8481903076172
+      ]
+    },
+    {
+      "index": 72,
+      "phase": "climb",
+      "pitch": 11.264705882352942,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.8104248046875,
+        446.3784980773926
+      ],
+      "noseGear": [
+        838.7860717773438,
+        353.34178924560547
+      ]
+    },
+    {
+      "index": 73,
+      "phase": "climb",
+      "pitch": 11.352941176470589,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        572.9387817382812,
+        446.30998611450195
+      ],
+      "noseGear": [
+        838.8259887695312,
+        352.83533096313477
+      ]
+    },
+    {
+      "index": 74,
+      "phase": "climb",
+      "pitch": 11.441176470588236,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        573.0670776367188,
+        446.24128341674805
+      ],
+      "noseGear": [
+        838.865234375,
+        352.3288917541504
+      ]
+    },
+    {
+      "index": 75,
+      "phase": "climb",
+      "pitch": 11.529411764705882,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        573.1952514648438,
+        446.17238998413086
+      ],
+      "noseGear": [
+        838.9036254882812,
+        351.82241439819336
+      ]
+    },
+    {
+      "index": 76,
+      "phase": "climb",
+      "pitch": 11.617647058823529,
+      "yaw": 0,
+      "gearRetraction": 0,
+      "mainGear": [
+        573.3233032226562,
+        446.1033058166504
+      ],
+      "noseGear": [
+        838.9413452148438,
+        351.3159370422363
+      ]
+    },
+    {
+      "index": 77,
+      "phase": "climb",
+      "pitch": 11.705882352941176,
+      "yaw": 0,
+      "gearRetraction": 0.023897058823529403,
+      "mainGear": [
+        573.4512939453125,
+        446.03403091430664
+      ],
+      "noseGear": [
+        838.9781494140625,
+        350.80942153930664
+      ]
+    },
+    {
+      "index": 78,
+      "phase": "climb",
+      "pitch": 11.794117647058824,
+      "yaw": 0,
+      "gearRetraction": 0.06985294117647059,
+      "mainGear": [
+        573.5791625976562,
+        445.9645462036133
+      ],
+      "noseGear": [
+        839.0142822265625,
+        350.30290603637695
+      ]
+    },
+    {
+      "index": 79,
+      "phase": "climb",
+      "pitch": 11.882352941176471,
+      "yaw": 0,
+      "gearRetraction": 0.11580882352941177,
+      "mainGear": [
+        573.7069702148438,
+        445.89487075805664
+      ],
+      "noseGear": [
+        839.0496215820312,
+        349.79639053344727
+      ]
+    },
+    {
+      "index": 80,
+      "phase": "climb",
+      "pitch": 11.970588235294118,
+      "yaw": 0,
+      "gearRetraction": 0.16176470588235295,
+      "mainGear": [
+        573.8346557617188,
+        445.82502365112305
+      ],
+      "noseGear": [
+        839.0841674804688,
+        349.28985595703125
+      ]
+    },
+    {
+      "index": 81,
+      "phase": "climb",
+      "pitch": 12.058823529411764,
+      "yaw": 0,
+      "gearRetraction": 0.20772058823529416,
+      "mainGear": [
+        573.9622802734375,
+        445.75496673583984
+      ],
+      "noseGear": [
+        839.117919921875,
+        348.7833023071289
+      ]
+    },
+    {
+      "index": 82,
+      "phase": "climb",
+      "pitch": 12.147058823529411,
+      "yaw": 0,
+      "gearRetraction": 0.2536764705882352,
+      "mainGear": [
+        574.0897827148438,
+        445.684757232666
+      ],
+      "noseGear": [
+        839.1509399414062,
+        348.27674865722656
+      ]
+    },
+    {
+      "index": 83,
+      "phase": "climb",
+      "pitch": 12.235294117647058,
+      "yaw": 0,
+      "gearRetraction": 0.2996323529411764,
+      "mainGear": [
+        574.2172241210938,
+        445.6142997741699
+      ],
+      "noseGear": [
+        839.18310546875,
+        347.7701759338379
+      ]
+    },
+    {
+      "index": 84,
+      "phase": "climb",
+      "pitch": 12.323529411764707,
+      "yaw": 0,
+      "gearRetraction": 0.34558823529411764,
+      "mainGear": [
+        574.3445434570312,
+        445.5436897277832
+      ],
+      "noseGear": [
+        839.214599609375,
+        347.26362228393555
+      ]
+    },
+    {
+      "index": 85,
+      "phase": "climb",
+      "pitch": 12.411764705882353,
+      "yaw": 0,
+      "gearRetraction": 0.3915441176470588,
+      "mainGear": [
+        574.4717407226562,
+        445.4728698730469
+      ],
+      "noseGear": [
+        839.2452392578125,
+        346.7570495605469
+      ]
+    },
+    {
+      "index": 86,
+      "phase": "climb",
+      "pitch": 12.5,
+      "yaw": 0,
+      "gearRetraction": 0.43750000000000006,
+      "mainGear": [
+        574.5988159179688,
+        445.4018783569336
+      ],
+      "noseGear": [
+        839.275146484375,
+        346.2504768371582
+      ]
+    },
+    {
+      "index": 87,
+      "phase": "climb",
+      "pitch": 12.588235294117647,
+      "yaw": 0,
+      "gearRetraction": 0.48345588235294124,
+      "mainGear": [
+        574.7258911132812,
+        445.3306770324707
+      ],
+      "noseGear": [
+        839.3042602539062,
+        345.7438850402832
+      ]
+    },
+    {
+      "index": 88,
+      "phase": "climb",
+      "pitch": 12.676470588235293,
+      "yaw": 0,
+      "gearRetraction": 0.5294117647058824,
+      "mainGear": [
+        574.852783203125,
+        445.25928497314453
+      ],
+      "noseGear": [
+        839.3326416015625,
+        345.23731231689453
+      ]
+    },
+    {
+      "index": 89,
+      "phase": "climb",
+      "pitch": 12.764705882352942,
+      "yaw": 0,
+      "gearRetraction": 0.5753676470588236,
+      "mainGear": [
+        574.9796142578125,
+        445.1877212524414
+      ],
+      "noseGear": [
+        839.3601684570312,
+        344.73072052001953
+      ]
+    },
+    {
+      "index": 90,
+      "phase": "climb",
+      "pitch": 12.852941176470589,
+      "yaw": 0,
+      "gearRetraction": 0.6213235294117648,
+      "mainGear": [
+        575.1063232421875,
+        445.1159477233887
+      ],
+      "noseGear": [
+        839.386962890625,
+        344.22414779663086
+      ]
+    },
+    {
+      "index": 91,
+      "phase": "climb",
+      "pitch": 12.941176470588236,
+      "yaw": 0,
+      "gearRetraction": 0.667279411764706,
+      "mainGear": [
+        575.23291015625,
+        445.044002532959
+      ],
+      "noseGear": [
+        839.4129638671875,
+        343.71755599975586
+      ]
+    },
+    {
+      "index": 92,
+      "phase": "climb",
+      "pitch": 13.029411764705882,
+      "yaw": 0,
+      "gearRetraction": 0.7132352941176472,
+      "mainGear": [
+        575.3594360351562,
+        444.9718475341797
+      ],
+      "noseGear": [
+        839.4381713867188,
+        343.2110023498535
+      ]
+    },
+    {
+      "index": 93,
+      "phase": "climb",
+      "pitch": 13.117647058823529,
+      "yaw": 0,
+      "gearRetraction": 0.7591911764705883,
+      "mainGear": [
+        575.4859008789062,
+        444.89952087402344
+      ],
+      "noseGear": [
+        839.462646484375,
+        342.7044105529785
+      ]
+    },
+    {
+      "index": 94,
+      "phase": "climb",
+      "pitch": 13.205882352941178,
+      "yaw": 0,
+      "gearRetraction": 0.8051470588235295,
+      "mainGear": [
+        575.6121826171875,
+        444.8269844055176
+      ],
+      "noseGear": [
+        839.486328125,
+        342.1978569030762
+      ]
+    },
+    {
+      "index": 95,
+      "phase": "climb",
+      "pitch": 13.294117647058822,
+      "yaw": 0,
+      "gearRetraction": 0.8511029411764706,
+      "mainGear": [
+        575.7384033203125,
+        444.7542953491211
+      ],
+      "noseGear": [
+        839.50927734375,
+        341.6913032531738
+      ]
+    },
+    {
+      "index": 96,
+      "phase": "climb",
+      "pitch": 13.382352941176471,
+      "yaw": 0,
+      "gearRetraction": 0.8970588235294117,
+      "mainGear": [
+        575.8645629882812,
+        444.6813774108887
+      ],
+      "noseGear": [
+        839.5313720703125,
+        341.1847496032715
+      ]
+    },
+    {
+      "index": 97,
+      "phase": "climb",
+      "pitch": 13.470588235294118,
+      "yaw": 0,
+      "gearRetraction": 0.9430147058823529,
+      "mainGear": [
+        575.9905395507812,
+        444.6082878112793
+      ],
+      "noseGear": [
+        839.552734375,
+        340.6782341003418
+      ]
+    },
+    {
+      "index": 98,
+      "phase": "climb",
+      "pitch": 13.558823529411764,
+      "yaw": 0,
+      "gearRetraction": 0.988970588235294,
+      "mainGear": [
+        576.116455078125,
+        444.53500747680664
+      ],
+      "noseGear": [
+        839.5733032226562,
+        340.17168045043945
+      ]
+    },
+    {
+      "index": 99,
+      "phase": "climb",
+      "pitch": 13.647058823529411,
+      "yaw": 0,
+      "gearRetraction": 1,
+      "mainGear": [
+        576.2422485351562,
+        444.4615364074707
+      ],
+      "noseGear": [
+        839.5930786132812,
+        339.6651840209961
+      ]
+    },
+    {
+      "index": 100,
+      "phase": "climb",
+      "pitch": 13.735294117647058,
+      "yaw": 0,
+      "gearRetraction": 1,
+      "mainGear": [
+        576.3679809570312,
+        444.3878936767578
+      ],
+      "noseGear": [
+        839.6121215820312,
+        339.1586685180664
+      ]
+    },
+    {
+      "index": 101,
+      "phase": "climb",
+      "pitch": 13.823529411764707,
+      "yaw": 0,
+      "gearRetraction": 1,
+      "mainGear": [
+        576.4935913085938,
+        444.3140411376953
+      ],
+      "noseGear": [
+        839.63037109375,
+        338.65217208862305
+      ]
+    },
+    {
+      "index": 102,
+      "phase": "climb",
+      "pitch": 13.911764705882353,
+      "yaw": 0,
+      "gearRetraction": 1,
+      "mainGear": [
+        576.6190795898438,
+        444.24001693725586
+      ],
+      "noseGear": [
+        839.6478271484375,
+        338.14571380615234
+      ]
+    },
+    {
+      "index": 103,
+      "phase": "climb",
+      "pitch": 14.0,
+      "yaw": 0,
+      "gearRetraction": 1,
+      "mainGear": [
+        576.7445068359375,
+        444.1657829284668
+      ],
+      "noseGear": [
+        839.6644897460938,
+        337.63925552368164
+      ]
+    }
+  ],
+  "sourceInventory": [
+    {
+      "source": "art-source/aircraft06b/source/Models/Fuselages/A320/res/fuselage.ac",
+      "objects": 57
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Fuselages/A320/res/hstab.ac",
+      "objects": 7
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Fuselages/A320/res/vstab.ac",
+      "objects": 6
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Wings/res/a320.wings.ac",
+      "objects": 76
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Wings/a320.sharklets.ac",
+      "objects": 2
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/a320.nacelle.cfm.ac",
+      "objects": 7
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/a320.pylon.cfm.left.ac",
+      "objects": 2
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/cfm56.ac",
+      "objects": 10
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/a320.nacelle.cfm.ac",
+      "objects": 7
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/a320.pylon.cfm.right.ac",
+      "objects": 2
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/Engines/Models/cfm56.ac",
+      "objects": 10
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.mlg.left.ac",
+      "objects": 9
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.mlg.tires.ac",
+      "objects": 3
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.mlg.right.ac",
+      "objects": 9
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.mlg.tires.ac",
+      "objects": 3
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.nlg.ac",
+      "objects": 10
+    },
+    {
+      "source": "art-source/aircraft06b/source/Models/LandingGears/res/a320.nlg.tires.ac",
+      "objects": 3
+    }
+  ],
+  "logicalScene": [
+    1920,
+    1080
+  ],
+  "baseScale": 0.51,
+  "transparentRGB": "Only alpha-zero RGB normalized to zero; all visible and antialiased RGBA pixels retained exactly.",
+  "routes": {
+    "park": [
+      [
+        1030,
+        580
+      ]
+    ],
+    "taxi": [
+      [
+        1030,
+        580
+      ],
+      [
+        1100,
+        587
+      ],
+      [
+        1160,
+        589
+      ],
+      [
+        1200,
+        603
+      ],
+      [
+        1212,
+        627
+      ],
+      [
+        1200,
+        653
+      ]
+    ],
+    "runway": [
+      [
+        1200,
+        653
+      ],
+      [
+        1280,
+        648.5
+      ],
+      [
+        1360,
+        644
+      ],
+      [
+        1450,
+        639
+      ]
+    ],
+    "air": [
+      [
+        1450,
+        639
+      ],
+      [
+        1550,
+        617
+      ],
+      [
+        1660,
+        582
+      ],
+      [
+        1770,
+        537
+      ],
+      [
+        1900,
+        467
+      ],
+      [
+        2060,
+        404
+      ],
+      [
+        2188.989698486328,
+        355
+      ]
+    ]
+  },
+  "poses": [
+    {
+      "id": "aircraft-cine-000",
+      "renderFileSHA256": "3f405db3bf862bfdd10c3a3e7333df8a330c775a5bfbaf9f01119c80a5c94f29",
+      "pixelSHA256": "ca4ce5bae4dae4e91a90ce7097c621d40199d1bbd55cac73beb763f5fb7bf2b7",
+      "pivot": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "mainGear": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "noseGear": [
+        836.4030151367188,
+        432.78194427490234
+      ]
+    },
+    {
+      "id": "aircraft-cine-001",
+      "renderFileSHA256": "a3d781f4eae487848918970245234560f222e279e498049f3600e6fb9c845283",
+      "pixelSHA256": "2078aa40b07b84a3003fd09e5577fe72ef717466cd03ec4c306fcbf8ee4e2d44",
+      "pivot": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "mainGear": [
+        537.8939208984375,
+        455.16164779663086
+      ],
+      "noseGear": [
+        836.4030151367188,
+        432.78194427490234
+      ]
+    },
+    {
+      "id": "aircraft-cine-002",
+      "renderFileSHA256": "f3d8a62e535fe0e48ef01337fcf74d6257548067aefd3087de0f6743da202405",
+      "pixelSHA256": "bec02d8bbb2a45598b3fb0756c08ef00e7a0fef5859f660f441296994cea9fa6",
+      "pivot": [
+        538.699951171875,
+        455.1069641113281
+      ],
+      "mainGear": [
+        538.699951171875,
+        455.1069641113281
+      ],
+      "noseGear": [
+        836.304443359375,
+        432.10731506347656
+      ]
+    },
+    {
+      "id": "aircraft-cine-003",
+      "renderFileSHA256": "e572f1c9e05b893f9a62c8b1483f9d82f39f291d8dbd2d9cc188a66c5de46eb3",
+      "pixelSHA256": "9d5a5cbf1720278333cc23211fe76ef0d93019b63ad23eda769ee74646e6445a",
+      "pivot": [
+        539.5037841796875,
+        455.0505828857422
+      ],
+      "mainGear": [
+        539.5037841796875,
+        455.0505828857422
+      ],
+      "noseGear": [
+        836.1790161132812,
+        431.43293380737305
+      ]
+    },
+    {
+      "id": "aircraft-cine-004",
+      "renderFileSHA256": "f5e34012ea6eb44ad756c8e73ddf0dadc7e10e5c46aad460ab5d8c6204370395",
+      "pixelSHA256": "92b76232189fecf781bc4e596e9bf71785c5148be5c1480f679624f9f3c4f000",
+      "pivot": [
+        540.3052978515625,
+        454.9925422668457
+      ],
+      "mainGear": [
+        540.3052978515625,
+        454.9925422668457
+      ],
+      "noseGear": [
+        836.0266723632812,
+        430.7588195800781
+      ]
+    },
+    {
+      "id": "aircraft-cine-005",
+      "renderFileSHA256": "660d5abe9bc4dc9ca02b9ac9207a0df01b8dbfb744ca7f55b6393af081f1c1fe",
+      "pixelSHA256": "52a7ee385d2823a89deaef0aad3a315d45a022eaa340c0820def85a88bf5bc60",
+      "pivot": [
+        541.1044921875,
+        454.9328422546387
+      ],
+      "mainGear": [
+        541.1044921875,
+        454.9328422546387
+      ],
+      "noseGear": [
+        835.8474731445312,
+        430.08506774902344
+      ]
+    },
+    {
+      "id": "aircraft-cine-006",
+      "renderFileSHA256": "df3c0a014a821ffe245e2136cd3a5ef3b2e5fc01b15266642e848935df981755",
+      "pixelSHA256": "a6bb7a6f7914d94e3ee99017d5a9a8ab4b8819388e678056181c71ea67319158",
+      "pivot": [
+        541.9012451171875,
+        454.8714828491211
+      ],
+      "mainGear": [
+        541.9012451171875,
+        454.8714828491211
+      ],
+      "noseGear": [
+        835.6414184570312,
+        429.4116973876953
+      ]
+    },
+    {
+      "id": "aircraft-cine-007",
+      "renderFileSHA256": "174baa8e5988849e66e20ef5c846c32a17843c2db6bed241b135718f14d779db",
+      "pixelSHA256": "b12e559580d82bb7a6418404ca400769cb4110cfb2b98d1700da9239a58b2322",
+      "pivot": [
+        542.695556640625,
+        454.80846405029297
+      ],
+      "mainGear": [
+        542.695556640625,
+        454.80846405029297
+      ],
+      "noseGear": [
+        835.4085083007812,
+        428.7388038635254
+      ]
+    },
+    {
+      "id": "aircraft-cine-008",
+      "renderFileSHA256": "fb95bae38ecd0d40e60d0ac272cacdbe40fbde94110bc3f199ad425674e46181",
+      "pixelSHA256": "7f497b6fecdc45cf215b20950245d3209f29539a03a1a783c80bfcbb0995c0c1",
+      "pivot": [
+        543.4873046875,
+        454.7438049316406
+      ],
+      "mainGear": [
+        543.4873046875,
+        454.7438049316406
+      ],
+      "noseGear": [
+        835.1488037109375,
+        428.0664253234863
+      ]
+    },
+    {
+      "id": "aircraft-cine-009",
+      "renderFileSHA256": "f3c43ff5fecb640f01d30eba5a364579afd6bf3436bf0c143e5ea75f7c5974e7",
+      "pixelSHA256": "7c6029b197d3b899d8cc3fc96b5a4927f68ebdba54e3631fa78a8ceb9a7e8656",
+      "pivot": [
+        544.2764282226562,
+        454.67748641967773
+      ],
+      "mainGear": [
+        544.2764282226562,
+        454.67748641967773
+      ],
+      "noseGear": [
+        834.8623046875,
+        427.3945999145508
+      ]
+    },
+    {
+      "id": "aircraft-cine-010",
+      "renderFileSHA256": "7c1cd5e2babecd22defc76a7a042ae441ed78631f596782a90dc3a77c79f5044",
+      "pixelSHA256": "841d884e857a769d08c27a0e91b54390edcb1d877c12a6cd72249cc9ff2de09b",
+      "pivot": [
+        545.0629272460938,
+        454.60954666137695
+      ],
+      "mainGear": [
+        545.0629272460938,
+        454.60954666137695
+      ],
+      "noseGear": [
+        834.5490112304688,
+        426.72340393066406
+      ]
+    },
+    {
+      "id": "aircraft-cine-011",
+      "renderFileSHA256": "534b0db8811b0e97c5c7838a81af8115a67c5849e26860632232b25330c5661b",
+      "pixelSHA256": "fe43a2a62ab2c56c4c748d97336f101533d724118f233e9478c4604c04105537",
+      "pivot": [
+        545.8466186523438,
+        454.53996658325195
+      ],
+      "mainGear": [
+        545.8466186523438,
+        454.53996658325195
+      ],
+      "noseGear": [
+        834.208984375,
+        426.0528755187988
+      ]
+    },
+    {
+      "id": "aircraft-cine-012",
+      "renderFileSHA256": "24452aeb704e63d35deddb61b56c257dd02772a198b6d45894a64c64c8e8e69a",
+      "pixelSHA256": "c7537baf9a221b68c6bb33085c9fccfaff920a523c0a54206217e55787c7dda8",
+      "pivot": [
+        546.6275024414062,
+        454.46874618530273
+      ],
+      "mainGear": [
+        546.6275024414062,
+        454.46874618530273
+      ],
+      "noseGear": [
+        833.84228515625,
+        425.3831100463867
+      ]
+    },
+    {
+      "id": "aircraft-cine-013",
+      "renderFileSHA256": "6d64691186ae68ec137b14c23eb3cb2c67ba9e8e1a3c44c23b7b8ae6dfa21e5a",
+      "pixelSHA256": "f0a25a06d0f97d2f39fb6b3a06554b70c175376c37f0e58d35734494d22da6e4",
+      "pivot": [
+        547.4055786132812,
+        454.3959045410156
+      ],
+      "mainGear": [
+        547.4055786132812,
+        454.3959045410156
+      ],
+      "noseGear": [
+        833.4488525390625,
+        424.71410751342773
+      ]
+    },
+    {
+      "id": "aircraft-cine-014",
+      "renderFileSHA256": "80e6bcf2448a407b529ce2c9d33d0941a18f2c712ad9153139ed55850dee1e22",
+      "pixelSHA256": "74c8a49635aeedfe7e51b572fd7e51aa14a23c45557b57080576d54518b5bf47",
+      "pivot": [
+        548.1806640625,
+        454.32146072387695
+      ],
+      "mainGear": [
+        548.1806640625,
+        454.32146072387695
+      ],
+      "noseGear": [
+        833.0287475585938,
+        424.0459632873535
+      ]
+    },
+    {
+      "id": "aircraft-cine-015",
+      "renderFileSHA256": "90d5a04d8a436c30914b85d51df47dd2b86dec17d221af95c8f8f4c74fe3572c",
+      "pixelSHA256": "1ae5b931af3847f3eb4391ab68a2358592bc79d1a4cca394e95552de3c475f49",
+      "pivot": [
+        548.9527587890625,
+        454.2454147338867
+      ],
+      "mainGear": [
+        548.9527587890625,
+        454.2454147338867
+      ],
+      "noseGear": [
+        832.58203125,
+        423.3787155151367
+      ]
+    },
+    {
+      "id": "aircraft-cine-016",
+      "renderFileSHA256": "9c42f65e0d47ab4ef79ef21e4e2bf8ba9c92d570b59ec8bef7c2068148d0be26",
+      "pixelSHA256": "f2cfb22117240bdac36a59708e48df90895e996dbceffd3f247b2478d9710bc7",
+      "pivot": [
+        549.7218017578125,
+        454.1677474975586
+      ],
+      "mainGear": [
+        549.7218017578125,
+        454.1677474975586
+      ],
+      "noseGear": [
+        832.1087646484375,
+        422.7124214172363
+      ]
+    },
+    {
+      "id": "aircraft-cine-017",
+      "renderFileSHA256": "be1f01be867fe7a246b72f6aa99096124c69c9dd8679157d4b08131a989b7252",
+      "pixelSHA256": "de1b492a8e470b0686a3ce132a96e61d1e40e2f4bd5eb638ca5c5ad8b0a00a34",
+      "pivot": [
+        550.4877319335938,
+        454.08851623535156
+      ],
+      "mainGear": [
+        550.4877319335938,
+        454.08851623535156
+      ],
+      "noseGear": [
+        831.6089477539062,
+        422.04715728759766
+      ]
+    },
+    {
+      "id": "aircraft-cine-018",
+      "renderFileSHA256": "69357b798d3808cb39111c22f449db8fd04374b8e5ecd8cec5d68f2b1be78d97",
+      "pixelSHA256": "ad647f2e80f27864eecf797b19be9e22da1a2ae2e97820ef86282eb3a0792f78",
+      "pivot": [
+        551.2504272460938,
+        454.00766372680664
+      ],
+      "mainGear": [
+        551.2504272460938,
+        454.00766372680664
+      ],
+      "noseGear": [
+        831.0826416015625,
+        421.38294219970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-019",
+      "renderFileSHA256": "be514141a50bf74c7818e6edab6c37a3b3cfcd6db748a953c0a7d0cf9d357684",
+      "pixelSHA256": "431d2490ebcc34bee16e1a2b6c8ae6ecfa62436ca0817402ffdcca89fb9b63b0",
+      "pivot": [
+        552.0099487304688,
+        453.9252281188965
+      ],
+      "mainGear": [
+        552.0099487304688,
+        453.9252281188965
+      ],
+      "noseGear": [
+        830.52978515625,
+        420.71985244750977
+      ]
+    },
+    {
+      "id": "aircraft-cine-020",
+      "renderFileSHA256": "b9006416c9c76f45a111163a35d08d8e695aaf60ae64b1ab203485241cc02686",
+      "pixelSHA256": "565212e6ab5df8f94a967280e3a3307963592b0ce130ea8858fd6fdd9e491eae",
+      "pivot": [
+        552.7660522460938,
+        453.8412284851074
+      ],
+      "mainGear": [
+        552.7660522460938,
+        453.8412284851074
+      ],
+      "noseGear": [
+        829.9506225585938,
+        420.05794525146484
+      ]
+    },
+    {
+      "id": "aircraft-cine-021",
+      "renderFileSHA256": "b4bd9ba899f408386da705a8453c3224d27bf324ea78f94a3b9665164052bccc",
+      "pixelSHA256": "18dd0b698de171db41197d2aae1bfe0556634b420eba305340a1ef34d29c1170",
+      "pivot": [
+        553.5188598632812,
+        453.75566482543945
+      ],
+      "mainGear": [
+        553.5188598632812,
+        453.75566482543945
+      ],
+      "noseGear": [
+        829.3450317382812,
+        419.39727783203125
+      ]
+    },
+    {
+      "id": "aircraft-cine-022",
+      "renderFileSHA256": "208d6a537ce447a7ecac726297db9e12633e40ba3645b4c4780ba250727cae24",
+      "pixelSHA256": "8c7f462e74141f5bd7b0ae70ab00d044b2bb97de4175117e715955c1977d4894",
+      "pivot": [
+        554.2681884765625,
+        453.6685371398926
+      ],
+      "mainGear": [
+        554.2681884765625,
+        453.6685371398926
+      ],
+      "noseGear": [
+        828.7131958007812,
+        418.7378692626953
+      ]
+    },
+    {
+      "id": "aircraft-cine-023",
+      "renderFileSHA256": "e6eb515947563befd6f924777985625cee16b1d69581c72acab19ebb77d7625c",
+      "pixelSHA256": "7cfc9a515f9fce3d7bb83774ccc9b5599362843216a53e52da77f8bbf490b8c2",
+      "pivot": [
+        555.0139770507812,
+        453.57982635498047
+      ],
+      "mainGear": [
+        555.0139770507812,
+        453.57982635498047
+      ],
+      "noseGear": [
+        828.0550537109375,
+        418.079833984375
+      ]
+    },
+    {
+      "id": "aircraft-cine-024",
+      "renderFileSHA256": "8b335c90364f87b8a9a3c835c0f8006224ffcf9967f910d59b82ddfa3a72c631",
+      "pixelSHA256": "2e5a06f807cd2f54892d5d8962a2c0eccebd6d188e539bbeeeb4c4416c393b47",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-025",
+      "renderFileSHA256": "3859a044269a465a2b7c8764cb84d7dd8f2bf7ce6dce0f51925f1582eb836969",
+      "pixelSHA256": "b7e47c4c9d818279cb928c016a1723b36ac791adb6806e92603f004add7ce70e",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-026",
+      "renderFileSHA256": "dd37c64a8f1d377b1cf7bbf8787752866cb21dfda14ae17dbfc0629b8536ffcf",
+      "pixelSHA256": "b73f23e375dc49c2195166a0237f51c62a3355f4327c94885f135fd74883a6e6",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-027",
+      "renderFileSHA256": "75e809f271dedbbcae42e5706b50c8ed62c7c6e62c10dfae2e48e8d84469401f",
+      "pixelSHA256": "00ecdbcb4f68710efef1c3d9439e64934082303fb3310c79722077d379d42379",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-028",
+      "renderFileSHA256": "ae477a667c625f2c86313943553445da2d3ba200664fc0814c518928a6688ec5",
+      "pixelSHA256": "fe5e60b988c809672683967f99f6b8969e871afc316a3fee6d2730b6bad6b0ca",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-029",
+      "renderFileSHA256": "f38281fe326c17a62d43d1f72726e2fbdf159b8b046cdaca424e23bf8a4a24f6",
+      "pixelSHA256": "d5e204f448781536116ea87f52aa24f8752a6885d4462122439524b84c66b831",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-030",
+      "renderFileSHA256": "b4c5026b3da170346b351141644770940afcadbef8001d8d7bddc3d595c14704",
+      "pixelSHA256": "747ecec6ca81959727cca92dafc38b9db9a6b6534139b5f2439b6cdc7217db7c",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-031",
+      "renderFileSHA256": "2b3b625185fc8cd0c2f25abcab30ecac52d8e50bc209d7f2197bd52c66e8aa57",
+      "pixelSHA256": "6d7af51eb9f914f24e3c7b456430a2665832661075cf42dd1bd365c9ee0aa6ec",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-032",
+      "renderFileSHA256": "75a26c55cc688123358857f9c3b535a2ce94a05c1ceab119dffa8542b74841fc",
+      "pixelSHA256": "044ab4c9fafc8466d39b86ce67da0592a1f3a0b9129e36030dee9203f881ccb8",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-033",
+      "renderFileSHA256": "a19478c7c4dc63148f605675774b21d4273ca366cfa936ea726cdaa7e097b5a2",
+      "pixelSHA256": "5d9c98387e2a25caef777f6e5fe1c350e5f0247193992f92fa565a331ac113ce",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-034",
+      "renderFileSHA256": "3462561cd227ccb8914ac8f49865a60907371d6e2fd8e046a4971b1f2de91796",
+      "pixelSHA256": "50350cd3a110251d1745a78fe763ce79958ccf956e257dca7974ccd3704dcee8",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-035",
+      "renderFileSHA256": "8bf0ab31a935e8ee2bdb88a96efed26e30b051e7bab524517da8514a95a11b38",
+      "pixelSHA256": "1a973ed67f40beebe7d6bc60b5d1d3d5b65d731cbd747d203c95a191f61aea06",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-036",
+      "renderFileSHA256": "8a0725064b4cfb39dd8492d9545d9c58c31c6106f8682ceba1d759f057ac26fc",
+      "pixelSHA256": "85c7919978c692628ee1b5f3652d6ea881a8d1b764f55b7a720e7213a63853d0",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-037",
+      "renderFileSHA256": "79256f9c01bbff3c6b2e5aad698987379ec7f1a39fa96d76e1e378df20546ca8",
+      "pixelSHA256": "af826348e27cd2eb86db82f11c8e8c0b95cebc0c47e23ffc25ac2e88000166fc",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-038",
+      "renderFileSHA256": "256091546f91501a67b5bafca3bb1e4a868393383ea564610460079ea2d8412d",
+      "pixelSHA256": "8344ea15bfd4c08488dd9602b2d82fd80f754da899a9615729450464b8557515",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-039",
+      "renderFileSHA256": "3c1c85110d19f6cb0dc8b7ad3783ed9f0074673eb419157097fc578a4d97697e",
+      "pixelSHA256": "9babefdfd02910c12f518a2209eab17af0726b0b7e7310a5bd7994dfdb7765b4",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-040",
+      "renderFileSHA256": "7ced45fa26d4859e52bc2cc42d9cc8367ffe7e9fa728308d4d5ca39925b582c0",
+      "pixelSHA256": "bf3208ef5ecff2d31ea8fec29a704e890b4669e6fd017500755b466fb9afb976",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-041",
+      "renderFileSHA256": "2e3bb3fe174b6bfe052955cd0b8b501de7392b5c22fd7290f308fa540f2ef255",
+      "pixelSHA256": "2207c3d23085ed504d713e3cc6dbdab6b21da32502383db28cf2005127625fad",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-042",
+      "renderFileSHA256": "a254b02046a2443d3774c111f093c5fe8e07bda206ed16ce5c8ddb14f2f061c0",
+      "pixelSHA256": "ec15fe3150fc6dd5480a347327b94e39ae948881d40a4a078542ae964e0cba6e",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-043",
+      "renderFileSHA256": "186aeccd9d350b8322361d6ce85499fb730a79dbaaf88afcba91ad027f467c28",
+      "pixelSHA256": "edbe41a738c868d618a6a361f3f8dab2dcdc2412512cc87b22579fe9f0674692",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-044",
+      "renderFileSHA256": "ac80ca65af4b76008a919fb2d11077011afe3279fe67a4bf7d972368c38327d3",
+      "pixelSHA256": "31fa10043350221cfc119de54bdffd3af2f2b8b02c63e2bfef02eff873a4f66b",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-045",
+      "renderFileSHA256": "090278f89d528a6fe54be5ece0f03c64f2438bad446e6241caad7fe0408c7380",
+      "pixelSHA256": "c35522f04fab40f30b411c6a0adda57d5d7add0340a662de5779772f1358cae8",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-046",
+      "renderFileSHA256": "2ec6f24e0af40be2cec7de6b06003da8552e35ae1ac0d86bb6845912e246937d",
+      "pixelSHA256": "8abe4b0f73eb2cbf63efb28e77f32d19b18caa066a16e396a89426ce16ca09ac",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-047",
+      "renderFileSHA256": "d5c84b85e2338336c4f387c7204566ecf6079bf36b1d5faac222856dfc5ec4a2",
+      "pixelSHA256": "0d8e9fbd945f0550e53ecbb54a9f8ab28584828b658381f3983852f90691329a",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-048",
+      "renderFileSHA256": "5b9a0f53e2e899d86f6596dcc61ac847150e48d594a2dd75f7eb323d8432e1b7",
+      "pixelSHA256": "d59552b65269bc96a7246a94d98a0c4b168a9fb67ad70424d97171376eb67b56",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-049",
+      "renderFileSHA256": "0f137fc24e3502c1c73cbde119fe21ba5046c16f12bb0a4710a7c70d5ee85fde",
+      "pixelSHA256": "1f06eb2c0b4ae20740611733a7c6406f5c4cb9d461a63d79a4e1b457411a3b3b",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-050",
+      "renderFileSHA256": "5623f57c5f12afb3f65bb58c803e153204f522c1dfdfcdabe4d8bf3715230ea5",
+      "pixelSHA256": "2b813949f99c92a5184d2c623385190b3e88f26da37d7e5e2336ac00a416108d",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-051",
+      "renderFileSHA256": "3c96ce0ce8968bf47f2189a0cdfe9d5e62b39c1d1cffd8475bbcf0b8da603f96",
+      "pixelSHA256": "0eee761f130fa4c075055c3be89adf7b57a63b961a45db1a138d39e2d5680a8e",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-052",
+      "renderFileSHA256": "4f34a0541959af98485560dd6cdec9bdfde3ff5d07768f29204833fa96add193",
+      "pixelSHA256": "ee30f2db90386dfa73866b07369bd413f3079f2f4f4b9ac9d875e7616b95126a",
+      "pivot": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "mainGear": [
+        555.7562255859375,
+        453.4895896911621
+      ],
+      "noseGear": [
+        827.3706665039062,
+        417.4231719970703
+      ]
+    },
+    {
+      "id": "aircraft-cine-053",
+      "renderFileSHA256": "a23e0c07f8d7eb3d95c6db093e8b96489776cbf334ee88205d56323fa7a01ea5",
+      "pixelSHA256": "d9cafa8961f69eb5b61c4783ec63a5622d2c9fba61f9d6edba3a318307bbe323",
+      "pivot": [
+        557.3154907226562,
+        452.99304962158203
+      ],
+      "mainGear": [
+        557.3154907226562,
+        452.99304962158203
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-054",
+      "renderFileSHA256": "6fd83550f21cf5ef8471f2af9ff12b9d6f35ecad77c6b8648d3ffd4374eefc8b",
+      "pixelSHA256": "a9cfcccbeebb5ca264ccb363ce814f3f5526c7179ac612b49547fa44ed4f9431",
+      "pivot": [
+        558.6461181640625,
+        452.54608154296875
+      ],
+      "mainGear": [
+        558.6461181640625,
+        452.54608154296875
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-055",
+      "renderFileSHA256": "5f58371c3073362fa1d5bc201f33bfa09650697c2f871da5dd26668f087f64c7",
+      "pixelSHA256": "ab1decc0456bf1f6c171242297a9d1e83ccb674e7a4471e9eacaaa6c4ddc353c",
+      "pivot": [
+        559.9710083007812,
+        452.0795440673828
+      ],
+      "mainGear": [
+        559.9710083007812,
+        452.0795440673828
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-056",
+      "renderFileSHA256": "16f206d195ac80c135bff3fe6bbbabbc3f2f5ca56d65f68b26315e1129b6a5f1",
+      "pixelSHA256": "bb70bf5a46f5f96fe42258239c27986a9b75dcb3ce87dc615466ffd6c7a855d5",
+      "pivot": [
+        561.2899169921875,
+        451.59353256225586
+      ],
+      "mainGear": [
+        561.2899169921875,
+        451.59353256225586
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-057",
+      "renderFileSHA256": "7811f9cae0552c7a34166194bfb1066ebdc7930b0397897a55efcf3c010dad71",
+      "pixelSHA256": "943f4e56b3d4b2a05690eae14761607a40f8408df6b7ead53776ea2f3e36b135",
+      "pivot": [
+        562.6024780273438,
+        451.08814239501953
+      ],
+      "mainGear": [
+        562.6024780273438,
+        451.08814239501953
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-058",
+      "renderFileSHA256": "a96fcc43948cc751b01303c7489560c609be0a7ab815a3c2ddaf6ba74c2c747e",
+      "pixelSHA256": "c94d427f764b681f83899317a6b76485befd90c44e8a1bead5b6b7353b3d42d5",
+      "pivot": [
+        563.908447265625,
+        450.5635070800781
+      ],
+      "mainGear": [
+        563.908447265625,
+        450.5635070800781
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-059",
+      "renderFileSHA256": "a4f1ccf49442a8a1e5a1a2f2354b361e92d4ae553f9a2aa9201879026e6f361f",
+      "pixelSHA256": "8406017cce3b8924a033732e40ddcd47953d853358d0b0a418a572aae99a83b6",
+      "pivot": [
+        565.20751953125,
+        450.0197219848633
+      ],
+      "mainGear": [
+        565.20751953125,
+        450.0197219848633
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-060",
+      "renderFileSHA256": "e33d74b54bce8c0eb5dfb710e46319abedc8226bcea9baffc62e717ad1830a0e",
+      "pixelSHA256": "51af199a3f428655cc14811388a5d28a952cfb3fbbe96032d24795c376877c67",
+      "pivot": [
+        566.4994506835938,
+        449.4569206237793
+      ],
+      "mainGear": [
+        566.4994506835938,
+        449.4569206237793
+      ],
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-061",
+      "renderFileSHA256": "591f7a7bb22c61c48a3e04aa57f7adac1fe6325b625c554ccdc1527f72a9d8f2",
+      "pixelSHA256": "44fa31f78538c884c01a0bc928c4452dafe7f7faab446ac5279aa38122316aae",
+      "pivot": [
+        566.4994506835938,
+        449.4569206237793
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-062",
+      "renderFileSHA256": "0fc2b089b5d199f9d9f52a2fab3108b8459867c64e0841e0ac5e7906b35f05b9",
+      "pixelSHA256": "a788ddacbef302523a21e9bc7c57304e6fe4bde56b668fd4d257f571f02f4f2a",
+      "pivot": [
+        567.3565673828125,
+        449.07121658325195
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-063",
+      "renderFileSHA256": "459624668eea31a6aa00d942cc4e37038c24804955bec6d29e6140e7532ec7f6",
+      "pixelSHA256": "c096fa4c7a9cb39ce064bd14b16aaaf21e1800e0992815652a23f0622e2ccbf3",
+      "pivot": [
+        568.2102661132812,
+        448.6771583557129
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-064",
+      "renderFileSHA256": "62993830399d316b678a08eeed547b63a02ec3c2dc812d9002ec8ce9a54aa5e4",
+      "pixelSHA256": "f06f7f81ade259ee9c42a44b9f27552817f9c74c2d7cc0a67481d91443677909",
+      "pivot": [
+        569.0604858398438,
+        448.27476501464844
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-065",
+      "renderFileSHA256": "8d49265bc74abf14fe0b97cf10072ac565593849529c325eecf0baa46d2f4d62",
+      "pixelSHA256": "4754c8c903f03fb97fdef49e1281f7260abe83ca051d340afae60429f939964c",
+      "pivot": [
+        569.9071044921875,
+        447.8641128540039
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-066",
+      "renderFileSHA256": "258e2d5552a27ea3dba9de7f30da513dab027294695d0da8edcceb64c46d274e",
+      "pixelSHA256": "366cf3bb5c27bfd5bdb8c614e954e6e41447bfb88ecd5b8d1c61d830ce842405",
+      "pivot": [
+        570.7501220703125,
+        447.4452209472656
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-067",
+      "renderFileSHA256": "f609f2dfabd3bf2d5872d64e902f1ac90b64530d25bc4018294f4b5007b486d3",
+      "pixelSHA256": "2177002fd6d8f7a01c98f7f4f4add3f4e411d212afc6ffa634a7f40830f3d33b",
+      "pivot": [
+        571.58935546875,
+        447.0181083679199
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-068",
+      "renderFileSHA256": "ca8f45831c14156b7bb680dd028bb9d25f13818e50f5c428b48153c2a565a703",
+      "pixelSHA256": "828d05fd6116c77271580a5f34c72429cec0ebaa2112e2132009057ffcde2b73",
+      "pivot": [
+        572.4247436523438,
+        446.58287048339844
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-069",
+      "renderFileSHA256": "4ab3437ecd20a4451aea28fe13180b49854e148eb6dc9930a68cced022230bfc",
+      "pixelSHA256": "c0cf703366b7c444f07d7cafbbd4e697faa24a63aff2d570c7409af989675b67",
+      "pivot": [
+        572.4247436523438,
+        446.58287048339844
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-070",
+      "renderFileSHA256": "5e640ae25f8ee80c3c0fc2f2335a98e88dbf48aed0e167acda07d5bc9b383033",
+      "pixelSHA256": "9ac242eb2ee2af05ade9cda7afffb8af1a5174ea310f441e6da33d8a369e0c30",
+      "pivot": [
+        572.5534057617188,
+        446.514949798584
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-071",
+      "renderFileSHA256": "a173f9b301a14780c8dbfa5c7f56820aa63dcb5ef9442353b9645073743364c1",
+      "pixelSHA256": "6eaa860abfa00336b66aa50b48947d3a7e1aea681066c13054e982b2d680e0e9",
+      "pivot": [
+        572.6819458007812,
+        446.4468193054199
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-072",
+      "renderFileSHA256": "ad7ec59da617a12e589b29e28da75619a4989cbb9b5cdd4a762f83b7f3e46b0d",
+      "pixelSHA256": "9ff7e6b02279489474352c0bbbf5db3a88198bccd5d362f877c52f106af7739f",
+      "pivot": [
+        572.8104248046875,
+        446.3784980773926
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-073",
+      "renderFileSHA256": "3d5454e3ace3b9a690475ecabdc4cb59782ae18d0a3794d1cf666e33a5fbe358",
+      "pixelSHA256": "7aa961ab5c8b6cb4fa142c4728e8ed883528fd374a572b0f975c7a0b4f22a4c1",
+      "pivot": [
+        572.9387817382812,
+        446.30998611450195
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-074",
+      "renderFileSHA256": "0ed051591ba1ce5c68dd4240e3f6613e4792196eab7b742f7f61d819e4ae3582",
+      "pixelSHA256": "fd7335f86e95aff63b18ede3e927ad4dca66589d93f0a225469e742bab4baa90",
+      "pivot": [
+        573.0670776367188,
+        446.24128341674805
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-075",
+      "renderFileSHA256": "1e2729747fd90c73fb349694444b4b718fc4d0c7e15eb244f52218bf57f21b81",
+      "pixelSHA256": "fee5f7ae5390eda806238b13160efa9c027f01a8b84953f73e8f5a154ced9c55",
+      "pivot": [
+        573.1952514648438,
+        446.17238998413086
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-076",
+      "renderFileSHA256": "7b676b969c809b72d4e23094ac1d93e76381241cab330c2ef43d633a5f8fb7cc",
+      "pixelSHA256": "2ca4b15e981608b3d28d9b10d04b726841ce4bcce9848eb57ac011219a1bc50c",
+      "pivot": [
+        573.3233032226562,
+        446.1033058166504
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-077",
+      "renderFileSHA256": "9cfb12f853b5e4615e2b70e1412bee0e2e7ef4e99ae3265b0d69b9bf37abfff7",
+      "pixelSHA256": "7c1c32a6d745300aa9d5ce65d002d97427ae141dc67e508a3a063a73754ae71f",
+      "pivot": [
+        573.4512939453125,
+        446.03403091430664
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-078",
+      "renderFileSHA256": "82b1752732393564fa8002801fb3973fdd07e1946bbf78fffc8cec0f06fcd784",
+      "pixelSHA256": "93082add2eb4fa475fcf833f5af0e098bac8fe0d74c07eec9bb80fb54fde4fe6",
+      "pivot": [
+        573.5791625976562,
+        445.9645462036133
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-079",
+      "renderFileSHA256": "9a526a627ff98ff218d21ee3bf7e53bfccc625024020d4f84a9855b5824574c3",
+      "pixelSHA256": "64a9f6aab5632b6ab924a5187f5da019759acd1c7e846ea935cb9ab5e7d9b4fd",
+      "pivot": [
+        573.7069702148438,
+        445.89487075805664
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-080",
+      "renderFileSHA256": "8a7344b811156c3085b6f3db35d9bd1ec4185c77a69e8af860124a2d2ebac35e",
+      "pixelSHA256": "c653992441c607fc592a63cb8e7ad49e28eaff9430b75b4e7dfa402e28c36d2a",
+      "pivot": [
+        573.8346557617188,
+        445.82502365112305
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-081",
+      "renderFileSHA256": "6efeeaa3829e56965a3263ebb7b4a9a78f3ca52df608aa4cc14814fb0ced491b",
+      "pixelSHA256": "0be1234d0d7d6e6ae8eab685ffa0b16eb7419c18620e27fa4d5ab7147e1590f8",
+      "pivot": [
+        573.9622802734375,
+        445.75496673583984
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-082",
+      "renderFileSHA256": "4d8211a82d244ff560052807902f0a3b297ceb6f0fd2c6ad2f38c222f16f3f2f",
+      "pixelSHA256": "d2e8bfbc614c1d74e19e6b193c08ff2f47d1370bbb596e078cd9ef7e32e81764",
+      "pivot": [
+        574.0897827148438,
+        445.684757232666
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-083",
+      "renderFileSHA256": "b6c5d95d04dabe58acc0399bcbc59c8704e87092099c33bee4db31c432ccfb60",
+      "pixelSHA256": "71abf89965302c2b135287f158a657eb348889e7846fe1ea2b0759e42a54d6f5",
+      "pivot": [
+        574.2172241210938,
+        445.6142997741699
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-084",
+      "renderFileSHA256": "01c029a92168538a15fe1817aace5a14554de24c367eef9a9b8ceed4a3f23714",
+      "pixelSHA256": "c064e0dc698197a1a68c4b54a36f506a1d022c9bf177db548cc4778b9bd04e29",
+      "pivot": [
+        574.3445434570312,
+        445.5436897277832
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-085",
+      "renderFileSHA256": "00ab515f8288d36f5b2ce30e6d059a5715688b12258da5db0b855f174ce2645d",
+      "pixelSHA256": "4afa42ff49544176588032a1d7b026d77ec91ed2c37fdceb0b94b753f9f459a5",
+      "pivot": [
+        574.4717407226562,
+        445.4728698730469
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-086",
+      "renderFileSHA256": "2bee907e684dd551f2d4c68af29d158c87440f8ff5b511b0b016952249d72755",
+      "pixelSHA256": "2f21b8ca3c8aba5c41cf6e93290c7ce7b384be6f17af813b64fc37258510ecce",
+      "pivot": [
+        574.5988159179688,
+        445.4018783569336
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-087",
+      "renderFileSHA256": "4b75265b19d33ca97d6a6632133e8fe8210e44608041045510e0ec5c56b7a6ec",
+      "pixelSHA256": "c8f88d766cdcb76fa935c46bcaa1b6ed65c9c45f10e17306b37092dc885ca676",
+      "pivot": [
+        574.7258911132812,
+        445.3306770324707
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-088",
+      "renderFileSHA256": "f2f1029f4dc1db0b3dce712418508934615e66f56a587c1727e8d9e39fbab040",
+      "pixelSHA256": "cdc1aefd167e668c2e96d928f220b6b00faf2fc9b1c30e4a3c848b37bbbf0e4f",
+      "pivot": [
+        574.852783203125,
+        445.25928497314453
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-089",
+      "renderFileSHA256": "873e85db47d19b209a55cbce2a2afcc1dc8d29f2ada35d3e1b4aa1892953e817",
+      "pixelSHA256": "c1944c76bafac72eccf888d88c2bd12e2fad7e6dc235b7a3f7941fc5fa0815dd",
+      "pivot": [
+        574.9796142578125,
+        445.1877212524414
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-090",
+      "renderFileSHA256": "c8f81014227233863d181067b60071b193ec9e9d38e7dbdf6a6b9263c0abcc74",
+      "pixelSHA256": "02ea8676bc9450929608faa370285e468505bcd74f90a1e8fcb5af9f8701221e",
+      "pivot": [
+        575.1063232421875,
+        445.1159477233887
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-091",
+      "renderFileSHA256": "4e1e92c6d850140b6e9f1ab38e87fdc9bca6774d98ffe073fcd233b90b8ebdb8",
+      "pixelSHA256": "0a86895868db680bf7daf2a21ed04892cfbf57aac91e0371040d6652f0247a92",
+      "pivot": [
+        575.23291015625,
+        445.044002532959
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-092",
+      "renderFileSHA256": "b1e73ce0d310144b8b03e27cfc2d77c2b9a4b6ccb17086acf41435a9ee6f07ce",
+      "pixelSHA256": "69affd498596a463a3e19675c973b5921282631483d41888f0c824731cf0df2a",
+      "pivot": [
+        575.3594360351562,
+        444.9718475341797
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-093",
+      "renderFileSHA256": "c3f716d887694ebab374d7c344d9c9fe84bbbe69f866693de213353208af8fad",
+      "pixelSHA256": "8c73a95ac6b2d9c480b82eca939bd35fddb0195678f63ca7e8924fa5b7ec4779",
+      "pivot": [
+        575.4859008789062,
+        444.89952087402344
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-094",
+      "renderFileSHA256": "a2d2215b678acae34df5d77eadf9e39a8fdd45c2e05f52c5c45525e69a043731",
+      "pixelSHA256": "3565a518dc58e39181015357455e3b26385236041113064b621188b2f1fc554d",
+      "pivot": [
+        575.6121826171875,
+        444.8269844055176
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-095",
+      "renderFileSHA256": "77c69f2a17bc4a4f67eefd369a55938c2c8bbc35e63e035a55d95a4fa52ca492",
+      "pixelSHA256": "c80f1f03cb2b1a0bff11a3d7d98ff50728d19c72d5085df12150b2f1aee3e6d3",
+      "pivot": [
+        575.7384033203125,
+        444.7542953491211
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-096",
+      "renderFileSHA256": "a91a0410e7e110e2ef3c272f8404e424f8599a6cf782656d6137727b5d2d3b58",
+      "pixelSHA256": "57da952313db9ce0d21a2b9a4edd26804e3754ba12afb7e65811198e9f9177ad",
+      "pivot": [
+        575.8645629882812,
+        444.6813774108887
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-097",
+      "renderFileSHA256": "e1bec993ecb35f68824bb715fa72a5c87854116a1d67d3acbdd369c6bfebe9cd",
+      "pixelSHA256": "61a11a7a4ab66aef1ee63e5266430fdb724919bd7b8a28d2cf7f47a24afb8e02",
+      "pivot": [
+        575.9905395507812,
+        444.6082878112793
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-098",
+      "renderFileSHA256": "a66191e1b20bcef6f4a5be84c6fe528133be2428699a6efd69beace0f86c11ea",
+      "pixelSHA256": "1f137f6695b089a86562015d4b2c8650e41f2d75f7988ebb11562fab3ebd5e5e",
+      "pivot": [
+        576.116455078125,
+        444.53500747680664
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-099",
+      "renderFileSHA256": "29174a9c43d4ae970294dea664689cd5d87c2bdcf8aa800d7e5f430df9ae9aef",
+      "pixelSHA256": "30e7ac691ff3afffb066f12a44cb9dfface21d8dd5506ec6edab8585226c31ee",
+      "pivot": [
+        576.2422485351562,
+        444.4615364074707
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-100",
+      "renderFileSHA256": "af38638b40fa8745566dda02ec582e3decbacf6f7e8e03ca367472015692ab64",
+      "pixelSHA256": "024c711423e52b6c95ae2290dd8b976092389dea3089bd5a6c3dcf9757a00895",
+      "pivot": [
+        576.3679809570312,
+        444.3878936767578
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-101",
+      "renderFileSHA256": "171fb7eaaefe2de599834cf09a81c642d505be73ec8ce34990550d44b9593900",
+      "pixelSHA256": "a35d3d85aa3013ce499e550a58041e684371fab77e08383b997e721a6eeb4616",
+      "pivot": [
+        576.4935913085938,
+        444.3140411376953
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-102",
+      "renderFileSHA256": "0369c77467d49ceb150443baff176da2ced2d62c89b618dfdc24676fc6b49eaf",
+      "pixelSHA256": "fd6b55bef9d0b149f141edb3930de5efc39142d992bb08dc8684b581dfbe3e58",
+      "pivot": [
+        576.6190795898438,
+        444.24001693725586
+      ],
+      "mainGear": null,
+      "noseGear": null
+    },
+    {
+      "id": "aircraft-cine-103",
+      "renderFileSHA256": "28e481e03cdf644fa46317b8b5d667fd16635fb7c55e6e209a4cdf1007076570",
+      "pixelSHA256": "0d95840dfa4c996937b6997500431f92e760c46c185277c60c546c29b4d3367c",
+      "pivot": [
+        576.7445068359375,
+        444.1657829284668
+      ],
+      "mainGear": null,
+      "noseGear": null
+    }
+  ]
+}

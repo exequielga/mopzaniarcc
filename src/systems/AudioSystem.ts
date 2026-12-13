@@ -51,13 +51,13 @@ export class AudioSystem{
   cue.once('complete',()=>this.releaseCue(cue));if(!playAtLevel(cue,level))this.releaseCue(cue);
  }
  private showCue(name:EffectSound):void{const message=CUE_TEXT[name],now=performance.now();if(!preferences.visualCues||!message||this.worldPaused||document.hidden||now-this.lastCaption<450)return;this.lastCaption=now;this.caption.textContent=message;this.caption.hidden=false;this.captionTimer?.remove(false);this.captionTimer=this.scene.time.delayedCall(1800,()=>{this.caption.hidden=true;});}
- play(name:EffectSound):void{
+ play(name:EffectSound,playbackRate=1):void{
   if(this.disposed)return;this.showCue(name);if(!this.canPlay||!preferences.effectsEnabled)return;
   if(name==='dig'||name==='hoist'){this.playPhysical(name==='dig'?'excavator':'crane');return;}
   if(name==='engine'||name==='water'||name==='wind')return; // Ambiguous legacy events stay silent.
   const now=performance.now();if(now-(this.last.get(name)??-1000)<cueInterval(name))return;this.last.set(name,now);
   const key=comboRewardKey(name)?resolveComboReward(name,k=>this.scene.cache.audio.exists(k)):effectKey(name,name==='acierto'?this.variant++:0);const cue=key?this.addFirst([key]):undefined;if(!cue)return;
-  this.registerCue(cue);
+  this.registerCue(cue);if('setRate' in cue&&typeof cue.setRate==='function')cue.setRate(Math.max(.8,Math.min(1.3,playbackRate)));
  }
  volume(music:number,effects:number):void{preferences.musicVolume=unit(music,preferences.musicVolume);preferences.effectsVolume=unit(effects,preferences.effectsVolume);savePreferences();this.sync();}
  transition(name:MusicPhase,blendMs=0):void{

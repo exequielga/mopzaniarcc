@@ -28,7 +28,7 @@ def publish(image,name):
  if decoded.size!=image.size or decoded.tobytes()!=image.tobytes():raise ValueError('Lossless pixel mismatch: '+name)
  return {'path':'assets/airport43/'+name,'sha256':digest(path.read_bytes()),'bytes':path.stat().st_size}
 
-for source,name in [('key-0.png','terrain.webp'),('master.png','master.webp')]:
+for source,name in [('key-0.png','terrain.webp')]:
  image,_=scene_image(sources/source);publish(image,name)
 medal=Image.open(sources/'medal.png').convert('RGBA')
 if medal.getchannel('A').getextrema()[0]!=0:raise ValueError('Medal needs a transparent outer background')
@@ -44,7 +44,7 @@ for index,f in enumerate(plan):
  source=sources/f['source'];image,native=scene_image(source);pixel_hash=digest(image.tobytes())
  if pixel_hash in pixels:raise ValueError('Duplicate painted scene: '+str(source))
  pixels.add(pixel_hash)
- name='terrain.webp' if f['source']=='key-0.png' else 'master.webp' if f['source']=='master.png' else 'scene-'+pixel_hash[:16]+'.webp'
+ name='terrain.webp' if f['source']=='key-0.png' else 'scene-'+pixel_hash[:16]+'.webp'
  media=publish(image,name)
  frame={key:f[key] for key in ['id','stage','label','holdMs']}
  frame.update({key:media[key] for key in ['path','sha256']});frame['complete']=index==len(plan)-1

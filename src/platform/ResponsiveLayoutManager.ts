@@ -46,7 +46,7 @@ export class ResponsiveLayoutManager {
   document.documentElement.classList.toggle('ux-short-landscape',shortLandscape);
   document.documentElement.style.setProperty('--ux-viewport-height',h+'px');
   document.documentElement.style.setProperty('--ux-viewport-width',w+'px');
-  const panoramic=compact&&!portrait&&gameScreen&&!this.ui.classList.contains('bridge42-cinema');
+  const panoramic=compact&&!portrait&&gameScreen&&!this.ui.classList.contains('bridge42-cinema')&&!this.ui.classList.contains('arcade-transition-active');
   const portraitMenu=portrait&&screen==='menu';
   this.host.dataset.screen=screen;this.host.classList.toggle('portrait-menu',portraitMenu);this.host.classList.toggle('portrait-ui',portrait);this.host.classList.toggle('live-mobile',panoramic);
   this.ui.classList.toggle('compact-ui',compact);

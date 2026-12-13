@@ -21,8 +21,8 @@ for(const [i,site] of ['bridge','airport','road','water'].entries())test(`Living
   while(state.state!=='finished'&&Date.now()<deadline){await controls.collect(state);await page.waitForTimeout(60);state=await qa();}
   await controls.release();expect(state.state).toBe('finished');expect(state.result.complete).toBe(true);const score=state.result.score;
   const end=Date.now()+85000;
-  while(Date.now()<end){state=await qa();expect(state.result.score).toBe(score);if(['CONSTRUCTION','VICTORY','RESULTS'].includes(state.missionState))expect(state.world.worksite.polish.livingWorld.visible).toBe(0);if(state.missionState==='RESULTS')break;await advanceConstruction(page);await page.waitForTimeout(70);}
-  expect(state.missionState).toBe('RESULTS');expect(state.world.worksite.polish.ambientVisible).toBe(0);await page.screenshot({path:info.outputPath('02-results.png')});
+  while(Date.now()<end){state=await qa();expect(state.result.score).toBe(score);if(['CONSTRUCTION','VICTORY','RESULTS'].includes(state.missionState)){const env=state.world.worksite.polish.livingWorld;expect(env.active).toBe(true);expect(env.visible).toBeGreaterThan(0);expect(env.artwork.newTextures).toBe(0);}if(state.missionState==='RESULTS')break;await advanceConstruction(page);await page.waitForTimeout(70);}
+  expect(state.missionState).toBe('RESULTS');const results=await living();expect(results.profile).toBe('results');expect(results.visible).toBeGreaterThan(0);expect((await qa()).livingWorldH2.layout.scale).toBeLessThan(1);await page.waitForTimeout(400);expect((await living()).time).toBeGreaterThan(results.time);await page.screenshot({path:info.outputPath('02-results.png')});
   await page.locator('#finish-home').click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');expect(errors).toEqual([]);
  }finally{await controls.release().catch(()=>{});await context.close();}
 });

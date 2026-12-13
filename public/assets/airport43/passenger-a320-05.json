@@ -1,0 +1,332 @@
+{
+  "frames": {
+    "aircraft-cine-072": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 873,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 873,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-073": {
+      "frame": {
+        "x": 877,
+        "y": 2,
+        "w": 873,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 873,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-074": {
+      "frame": {
+        "x": 2,
+        "y": 247,
+        "w": 873,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 873,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-075": {
+      "frame": {
+        "x": 877,
+        "y": 247,
+        "w": 873,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 873,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-076": {
+      "frame": {
+        "x": 2,
+        "y": 493,
+        "w": 873,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 213,
+        "w": 873,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-077": {
+      "frame": {
+        "x": 877,
+        "y": 493,
+        "w": 873,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 213,
+        "w": 873,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-078": {
+      "frame": {
+        "x": 2,
+        "y": 739,
+        "w": 873,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 213,
+        "w": 873,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-079": {
+      "frame": {
+        "x": 877,
+        "y": 739,
+        "w": 873,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 213,
+        "w": 873,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-080": {
+      "frame": {
+        "x": 2,
+        "y": 987,
+        "w": 873,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 213,
+        "w": 873,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-081": {
+      "frame": {
+        "x": 877,
+        "y": 987,
+        "w": 873,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 873,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-082": {
+      "frame": {
+        "x": 2,
+        "y": 1237,
+        "w": 872,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 212,
+        "w": 872,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-083": {
+      "frame": {
+        "x": 876,
+        "y": 1237,
+        "w": 871,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 211,
+        "w": 871,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-084": {
+      "frame": {
+        "x": 2,
+        "y": 1489,
+        "w": 871,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 211,
+        "w": 871,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-085": {
+      "frame": {
+        "x": 875,
+        "y": 1489,
+        "w": 871,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 211,
+        "w": 871,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-086": {
+      "frame": {
+        "x": 2,
+        "y": 1742,
+        "w": 871,
+        "h": 253
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 210,
+        "w": 871,
+        "h": 253
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-087": {
+      "frame": {
+        "x": 875,
+        "y": 1742,
+        "w": 871,
+        "h": 254
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 210,
+        "w": 871,
+        "h": 254
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "image": "passenger-a320-05.webp",
+    "size": {
+      "w": 2048,
+      "h": 1998
+    },
+    "scale": "1"
+  }
+}

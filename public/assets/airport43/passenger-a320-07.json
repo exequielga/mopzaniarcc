@@ -1,0 +1,52 @@
+{
+  "frames": {
+    "aircraft-cine-102": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 871,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 202,
+        "w": 871,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    },
+    "aircraft-cine-103": {
+      "frame": {
+        "x": 875,
+        "y": 2,
+        "w": 871,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 202,
+        "w": 871,
+        "h": 272
+      },
+      "sourceSize": {
+        "w": 1024,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "image": "passenger-a320-07.webp",
+    "size": {
+      "w": 2048,
+      "h": 276
+    },
+    "scale": "1"
+  }
+}

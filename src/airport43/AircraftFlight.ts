@@ -26,8 +26,8 @@ export class AircraftFlight {
   for(const polygon of this.data.pavedAreas)this.shadowShape.fillPoints(polygon.map(p=>({x:p[0],y:p[1]})),true);
   this.shadowMask=this.shadowShape.createGeometryMask();
   this.shadow=scene.add.image(0,0,'bridge42-environment','environment-11').setDepth(3).setAlpha(0).setVisible(false).setName('airport43-aircraft-shadow').setMask(this.shadowMask);
-  const poses:readonly RenderedAircraftPose[]=this.data.poses.map((p,i)=>({id:p.id,path:this.data.pages.find(page=>page.key===p.page)!.image,sha256:p.pixelSHA256,holdMs:p.holdMs,stage:flightPhaseRank[p.phase],label:p.label,complete:i===this.data.poses.length-1,page:p.page,frame:p.frame,pivot:p.pivot,bounds:p.bounds,flipX:true,sourcePose:p}));
-  this.actor=new WholePoseActor(scene,poses,this.data.scale,'airport43-whole-aircraft',4,(p,progress)=>aircraftPlacement(p.sourcePose,progress,this.curves),p=>{
+  const poses:readonly RenderedAircraftPose[]=this.data.poses.map((p,i)=>({id:p.id,path:this.data.pages.find(page=>page.key===p.page)!.image,sha256:p.pixelSHA256,holdMs:p.holdMs,stage:flightPhaseRank[p.phase],label:p.label,complete:i===this.data.poses.length-1,page:p.page,frame:p.frame,pivot:p.pivot,bounds:p.bounds,flipX:this.data.facing!=='right',sourcePose:p}));
+  this.actor=new WholePoseActor(scene,poses,this.data.scale,'airport43-whole-aircraft',4,(p,progress)=>aircraftPlacement(p.sourcePose,progress,this.curves,this.data.calibration==='06-B'?this.data.scale:1),p=>{
    if(this.lastPhase!==p.sourcePose.phase){this.lastPhase=p.sourcePose.phase;scene.events.emit('cinema-operation',p.sourcePose.phase);}
   });
  }
@@ -49,7 +49,7 @@ export class AircraftFlight {
   }
  }
  diagnostics():Record<string,unknown>{
-  const p=this.pose(),sprite=this.actor.sprite;return{calibration:'05-I.8',active:this.active,complete:this.finished,visible:sprite.visible,type:sprite.type,texture:sprite.texture.key,frame:sprite.frame.name,phase:this.finished?'departed':p.phase,poseIndex:this.actor.displayedIndex,drawnFrames:this.actor.drawnFrames,expectedFrames:this.data.poses.length,drawAcknowledgement:'post-render',playback:this.actor.diagnostics(),rotation:sprite.rotation,scaleX:sprite.scaleX,scaleY:sprite.scaleY,flipX:sprite.flipX,depth:sprite.depth,anchor:[...this.actor.anchor],visibleBounds:this.actor.visibleBounds,onGround:p.onGround,mainGear:p.mainGear?mappedAircraftPoint(this.actor.anchor,p,p.mainGear,this.actor.renderScale):null,noseGear:p.noseGear?mappedAircraftPoint(this.actor.anchor,p,p.noseGear,this.actor.renderScale):null,shadow:{x:this.shadow.x,y:this.shadow.y,width:this.shadow.displayWidth,height:this.shadow.displayHeight,alpha:this.shadow.alpha}};
+  const p=this.pose(),sprite=this.actor.sprite;return{calibration:this.data.calibration??'05-I.8',active:this.active,complete:this.finished,visible:sprite.visible,type:sprite.type,texture:sprite.texture.key,frame:sprite.frame.name,phase:this.finished?'departed':p.phase,poseIndex:this.actor.displayedIndex,drawnFrames:this.actor.drawnFrames,expectedFrames:this.data.poses.length,drawAcknowledgement:'post-render',playback:this.actor.diagnostics(),rotation:sprite.rotation,scaleX:sprite.scaleX,scaleY:sprite.scaleY,flipX:sprite.flipX,depth:sprite.depth,anchor:[...this.actor.anchor],visibleBounds:this.actor.visibleBounds,onGround:p.onGround,mainGear:p.mainGear?mappedAircraftPoint(this.actor.anchor,p,p.mainGear,this.actor.renderScale):null,noseGear:p.noseGear?mappedAircraftPoint(this.actor.anchor,p,p.noseGear,this.actor.renderScale):null,shadow:{x:this.shadow.x,y:this.shadow.y,width:this.shadow.displayWidth,height:this.shadow.displayHeight,alpha:this.shadow.alpha}};
  }
  destroy():void{if(this.disposed)return;this.disposed=true;this.actor.destroy();this.shadow.destroy();this.shadowMask.destroy();this.shadowShape.destroy();this.debug?.destroy();}
 }

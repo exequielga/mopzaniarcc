@@ -44,9 +44,9 @@ export const FLIGHT_ROUTES:Readonly<Record<FlightRoute,readonly VehiclePoint[]>>
  air:[[1450,639],[1550,617],[1660,582],[1770,537],[1870,486],[1990,423],[2120,345]],
 };
 export const FLIGHT_SCALE:Readonly<Record<FlightRoute,readonly[number,number]>>={park:[.95,.95],taxi:[.95,1.02],runway:[1.02,1.08],air:[1.08,1]};
-export function integratedFlight(raw:AircraftManifest):AircraftManifest{return{...raw,scale:FLIGHT_SCALE.air[1],routes:FLIGHT_ROUTES,poses:raw.poses.map(p=>{const w=p.bounds[2],reflect=(q:VehiclePoint):VehiclePoint=>[w-q[0],q[1]];return{...p,pivot:reflect(p.pivot),mainGear:p.mainGear?reflect(p.mainGear):null,noseGear:p.noseGear?reflect(p.noseGear):null};})};}
-export function aircraftPlacement(p:AircraftPose,t:number,curves:Readonly<Record<FlightRoute,VehiclePath>>):WholePosePlacement{
- const progress=routeProgress(p,t),range=FLIGHT_SCALE[p.route];return{anchor:curves[p.route].at(progress),scale:mix(range[0],range[1],progress),depth:4.1};
+export function integratedFlight(raw:AircraftManifest):AircraftManifest{if(raw.calibration==='06-B')return raw;return{...raw,scale:FLIGHT_SCALE.air[1],routes:FLIGHT_ROUTES,poses:raw.poses.map(p=>{const w=p.bounds[2],reflect=(q:VehiclePoint):VehiclePoint=>[w-q[0],q[1]];return{...p,pivot:reflect(p.pivot),mainGear:p.mainGear?reflect(p.mainGear):null,noseGear:p.noseGear?reflect(p.noseGear):null};})};}
+export function aircraftPlacement(p:AircraftPose,t:number,curves:Readonly<Record<FlightRoute,VehiclePath>>,baseScale=1):WholePosePlacement{
+ const progress=routeProgress(p,t),range=FLIGHT_SCALE[p.route];return{anchor:curves[p.route].at(progress),scale:baseScale*mix(range[0],range[1],progress),depth:4.1};
 }
 /** Surveyed crown clusters and trunk, retained for the clearance regression.
  * No foreground patch is needed: the corrected flight avoids this whole tree. */

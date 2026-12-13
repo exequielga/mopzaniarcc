@@ -16,7 +16,8 @@ describe('05-E.2-b: despegue cinematográfico',()=>{
   for(let i=0;i<=100;i++){const p=air.at(i/100);expect(p[1]).toBeLessThanOrEqual(y+.1);y=p[1];}
   const p=m.poses.at(-1)!,a=air.at(routeProgress(p,0)),b=air.at(routeProgress(p,1));
   expect(a[0]+(p.bounds[2]-p.pivot[0])*m.scale).toBeGreaterThan(0);
-  expect(b[0]+(p.bounds[2]-p.pivot[0])*m.scale).toBeLessThan(0);
+  if(m.facing==='right')expect(b[0]+(p.bounds[0]-p.pivot[0])*m.scale).toBeGreaterThan(1920);
+  else expect(b[0]+(p.bounds[2]-p.pivot[0])*m.scale).toBeLessThan(0);
  });
  it('mantiene la sombra sobre la pista y la difumina al subir',()=>{
   const route=m.routes.runway;expect(runwayY(route[0]![0],route)).toBeCloseTo(route[0]![1]);
