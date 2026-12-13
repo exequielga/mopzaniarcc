@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
 import {advanceConstruction} from './helpers/construction';
@@ -62,7 +63,7 @@ test('arrastre táctil no mueve; botones táctiles desplazan sin teletransporte'
   const context=await browser.newContext({storageState:returningPlayerStorage,hasTouch:true,viewport:{width:844,height:390}});
   const page=await context.newPage();
   try{
-    await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).tap();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
+    await page.goto(TEST_BASE_URL+'?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).tap();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
     const box=(await page.locator('#game canvas').boundingBox())!,cdp=await context.newCDPSession(page);
     const x=box.x+box.width*.25,y=box.y+box.height*.72;
     await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
@@ -83,7 +84,7 @@ test('ronda completa REAL de 60 segundos, captura única, categorías, récord y
   const video=page.video()!;
   let result:Snapshot|undefined;
   try{
-    await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
+    await page.goto(TEST_BASE_URL+'?qa=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect.poll(async()=>(await snapshot(page)).state).toBe('playing');
     const start=Date.now();let screenshot=false,lastCount=0;
     while(Date.now()-start<68000){
       const state=await snapshot(page);result=state;samples.push(state.fps);states.add(state.animation);
@@ -124,7 +125,7 @@ test('grabación real del catálogo de animaciones y avance por fotograma',async
   const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:1280,height:720},...(process.env.MOPZANIA_RECORD_LEGACY==='1'?{recordVideo:{dir:'test-results/recordings',size:{width:1280,height:720}}}:{})});
   const page=await context.newPage(),video=page.video()!;
   try{
-    await page.goto('http://127.0.0.1:4173/mopzania/?dev=animations');await expect(page.locator('#ui')).toHaveAttribute('data-screen','animation-lab');
+    await page.goto(TEST_BASE_URL+'?dev=animations');await expect(page.locator('#ui')).toHaveAttribute('data-screen','animation-lab');
     for(const name of ['idle','blink','run-start','run','run-stop','turn','catch','bonus','hit','recover','celebrate','wave','victory','encourage','review-documents','approval-stamp','start-construction','watch-construction','clap','victory-jump','trophy','powerup-activate','magnet-catch','shield-impact','super-combo','star-catch','record-celebration','mission-complete','tired-idle']){
       await page.locator('#animation-select').selectOption(name);await page.waitForTimeout(1500);
     }

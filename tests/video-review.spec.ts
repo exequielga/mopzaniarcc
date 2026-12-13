@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import { test,expect } from '@playwright/test';
 import { mkdir,writeFile,copyFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -11,7 +12,7 @@ test('Chrome decodifica dos clips breves regenerados y extrae muestras de movimi
   // and no new full-round movies in phase5.1. Keep all12 decode/hash assertions.
   for(const name of ['gameplay-short','animation-catalog']){
     const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:640,height:360},recordVideo:{dir:'test-results/short-clips',size:{width:640,height:360}}}),capture=await context.newPage(),video=capture.video()!;
-    await capture.goto('http://127.0.0.1:4173/mopzania/'+(name==='animation-catalog'?'?dev=animations':'?qa=1&seed=42'));
+    await capture.goto(TEST_BASE_URL+(name==='animation-catalog'?'?dev=animations':'?qa=1&seed=42'));
     await capture.locator(name==='animation-catalog'?'#animation-select':'#play').waitFor();
     if(name==='animation-catalog'){await capture.locator('#animation-select').selectOption('run');await capture.waitForTimeout(2000);}
     else{await capture.locator('#play').click();await capture.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');await capture.keyboard.down('ArrowRight');await capture.waitForTimeout(1400);await capture.keyboard.up('ArrowRight');await capture.waitForTimeout(600);}

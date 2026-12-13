@@ -1,3 +1,4 @@
+import {TEST_BASE_URL,TEST_ORIGIN} from './helpers/test-server.mjs';
 import { test, expect } from '@playwright/test';
 
 const progress = {version:2, record:6500, bestCombo:15, completed:['MISSION_BRIDGE','MISSION_AIRPORT'], badges:['bridge','airport','explorer','combo'], records:{'MISSION_BRIDGE.explorador':0,'MISSION_BRIDGE.constructor':5000,'MISSION_BRIDGE.experto':6500}};
@@ -33,10 +34,10 @@ test('Pasaporte: muestra logros guardados, nueve medallas y no modifica el progr
 
 test('Pasaporte: acceso táctil en pantalla pequeña y lanzamiento con dificultad seleccionada', async ({ browser }) => {
   test.setTimeout(120000);
-  const context = await browser.newContext({ hasTouch: true, viewport: {width:667,height:375}, storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]} });
+  const context = await browser.newContext({ hasTouch: true, viewport: {width:667,height:375}, storageState:{cookies:[],origins:[{origin:TEST_ORIGIN,localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]} });
   try {
     const page = await context.newPage();
-    await page.goto('http://127.0.0.1:4173/mopzania/?qa=1');
+    await page.goto(TEST_BASE_URL+'?qa=1');
     await page.locator('#menu-passport').tap();
     const dialog = page.locator('.passport-dialog');
     await expect(dialog).toBeVisible();

@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
 import {advanceConstruction} from './helpers/construction';
@@ -7,7 +8,7 @@ import{mkdir,writeFile,copyFile}from'node:fs/promises';
 const baseline=process.env.MOPZANIA_BASELINE==='1';
 const evidence=`docs/reconstruction/evidence/${baseline?'before':'after'}`;
 const read=async(page:Page)=>{await page.waitForFunction(()=>typeof(window as any).__MOPZANIA_QA__==='function');return page.evaluate(()=>(window as any).__MOPZANIA_QA__());};
-async function start(page:Page){await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect.poll(async()=>(await read(page)).missionState).toBe('PLAYING');}
+async function start(page:Page){await page.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect.poll(async()=>(await read(page)).missionState).toBe('PLAYING');}
 function stable(s:any){return{player:s.player,shadow:s.shadow,remaining:s.remaining,elapsed:s.elapsed,fallElapsed:s.fallElapsed,score:s.score,requirements:s.requirements,streak:s.streak,items:s.items,power:s.power,events:s.roundEvents,worldState:s.worldState,audio:s.audio,constructionElapsed:s.constructionElapsed};}
 test.use({trace:'off'});
 test.beforeAll(async()=>{await mkdir(evidence,{recursive:true});});

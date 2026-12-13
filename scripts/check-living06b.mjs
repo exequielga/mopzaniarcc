@@ -23,6 +23,7 @@ try{for(const site of selected?[selected]:['bridge','road','water','airport']){
  const until=Date.now()+42000;let q;
  while(Date.now()<until){q=await read();samples.push({at:Date.now()-start,fps:q.fps,living:q.world.worksite.polish.livingWorld,phase:q.world.ceremony.phase});await page.waitForTimeout(180);}
  assert(q.world.readyForVictory);assert.equal(q.world.cinema.displayedFrames.length,site==='water'?60:45);assert.equal(q.world.worksite.polish.livingWorld.profile,'celebration');assert(q.world.worksite.polish.livingWorld.visible>0);assert.equal(q.world.worksite.polish.livingWorld.artwork.newTextures,0);
- const video=await recorder.stop();assert(video.durationMs>=74000);await page.screenshot({path:`${root}/${site}-final.png`});assert.deepEqual(errors,[]);
+ await page.screenshot({path:`${root}/${site}-final.png`});await page.waitForTimeout(750);await page.screenshot({path:`${root}/${site}-final-b.png`});
+ const video=await recorder.stop();assert(video.durationMs>=74000);assert.deepEqual(errors,[]);
  await writeFile(`${root}/${site}.json`,JSON.stringify({method:'Visual inspection only; no active round, scores or progression. Real32s collection backdrop, ordinary pause button, then canonical construction and inauguration; no clock injection.',base,site,video,markers,samples,final:q,errors},null,2));console.log(JSON.stringify({site,seconds:video.durationMs/1000,frames:q.world.cinema.displayedFrames.length,regions:q.world.worksite.polish.livingWorld.artwork.regions.length,errors}));await context.close();
 }}finally{await browser.close();}

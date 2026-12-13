@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
 import {advanceConstruction} from './helpers/construction';
@@ -25,7 +26,7 @@ for(const [index,id]of missions.entries())test(`ronda REAL exitosa de 60 segundo
  const page=await context.newPage(),controls=new PlayerControls(page),video=page.video()!,errors:string[]=[],samples:{fps:number;objects:number;active:number;textures:number;bytes:number}[]=[],seen=new Set<string>();let final:State|undefined;
  page.on('pageerror',e=>errors.push(e.message));const slug=id.replace('MISSION_','').toLowerCase();
  try{
-  const load=Date.now();await page.goto(`http://127.0.0.1:4173/mopzania/?qa=1&seed=${42+index}&mission=${id}`);await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');const menuLoadMs=Date.now()-load;
+  const load=Date.now();await page.goto(`${TEST_BASE_URL}?qa=1&seed=${42+index}&mission=${id}`);await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');const menuLoadMs=Date.now()-load;
   const launch=Date.now();await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');const missionLoadMs=Date.now()-launch;
   await expect.poll(async()=>(await snapshot(page)).missionState).toBe('PLAYING');const start=Date.now();let captured=false;
   for(;;){const s=await snapshot(page);final=s;samples.push({fps:s.fps,objects:s.sceneObjects,active:s.activeObjects,textures:s.textureCount,bytes:s.estimatedTextureBytes});

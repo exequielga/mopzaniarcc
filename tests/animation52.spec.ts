@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import{test,expect}from'@playwright/test';
 import{mkdir,writeFile}from'node:fs/promises';
 import{PlayerControls}from'../scripts/player-controls.mjs';
@@ -16,7 +17,7 @@ test('5.2: el aviso vertical anima desde el primer RAF aunque su marca preceda a
  try{
   await context.addInitScript(()=>{const raf=requestAnimationFrame.bind(window);window.requestAnimationFrame=cb=>raf(t=>cb(t-1000));});
   const page=await context.newPage(),errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1');await page.locator('#play').click();await page.locator('.orientation-dialog[open]').waitFor();
+  await page.goto(TEST_BASE_URL+'?qa=1');await page.locator('#play').click();await page.locator('.orientation-dialog[open]').waitFor();
   const canvas=page.locator('.orientation-dialog canvas');
   await expect.poll(()=>canvas.evaluate((c:HTMLCanvasElement)=>c.getContext('2d')!.getImageData(0,0,c.width,c.height).data.some(v=>v!==0))).toBe(true);
   const first=await canvas.evaluate((c:HTMLCanvasElement)=>c.toDataURL());
@@ -29,7 +30,7 @@ test('5.2: decodificación lenta, giro y pausa preservan las60 escenas y117 dibu
  test.setTimeout(180000);await mkdir(out,{recursive:true});const context=await browser.newContext({storageState:returningPlayerStorage,viewport:{width:844,height:390},hasTouch:true});await context.addInitScript(slowBitmap);
  const page=await context.newPage(),controls=new PlayerControls(page),errors:string[]=[],actions:string[]=[];page.on('pageerror',e=>errors.push(e.message));let rotated=false,final:any;
  try{
-  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&seed=42');await page.locator('#choose-work').click();await page.locator('#choose-MISSION_WATER').click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');const began=Date.now();
+  await page.goto(TEST_BASE_URL+'?qa=1&seed=42');await page.locator('#choose-work').click();await page.locator('#choose-MISSION_WATER').click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');const began=Date.now();
   while(Date.now()-began<150000){const s=await qa(page);await controls.collect(s);
    if(!rotated&&s.missionState==='CONSTRUCTION'&&s.world.cinema.timing.resourceWaitMs>30){
     await controls.release();rotated=true;await page.setViewportSize({width:390,height:844});await page.locator('.orientation-dialog[open]').waitFor();const held=await qa(page);await page.waitForTimeout(550);expect((await qa(page)).world.cinema).toEqual(held.world.cinema);expect((await qa(page)).score).toBe(held.score);

@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {test,expect} from '@playwright/test';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
@@ -10,7 +11,7 @@ for(const reduced of [false,true])test(`05-G: real round, ${reduced?'reduced mot
  page.on('pageerror',e=>errors.push(e.message));
  try{
   await page.addInitScript((r)=>{const key='mopzania.visual.v1';const data=JSON.parse(localStorage.getItem(key)??'{}');localStorage.setItem(key,JSON.stringify({...data,reducedMotion:r}));},reduced);
-  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');
+  await page.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');
   await page.locator('#control-settings').click();await page.locator(`input[value="${reduced?'touch':'keyboard'}"]`).check();await page.locator('#control-done').click();
   await page.locator('#choose-work').click();await page.locator(reduced?'#choose-MISSION_AIRPORT':'#choose-MISSION_BRIDGE').click();
   await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');

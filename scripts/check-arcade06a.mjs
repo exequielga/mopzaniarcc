@@ -24,7 +24,7 @@ if(record)await captureBrowserAudio(context);
 const page=await context.newPage(),recorder=record?await captureBrowserVideo(context,page,out+'/partida-completa-video.webm'):undefined,errors=[],stages=[],actions=[[],[],[],[]],seen=new Set(),samples=[],loads=[],markers=[],phaseLog=[];
 page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>loads.push({at:Date.now(),path:new URL(r.url()).pathname}));
 page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
-let final,passed=false,lastMission,lastPhase,audio,videoReport,grandPresentation;const started=Date.now();
+let final,passed=false,lastMission,lastPhase,audio,videoReport,grandPresentation,follower;const controls=new PlayerControls(page),started=Date.now();
 const preservation=()=>page.evaluate(()=>Object.fromEntries(['mopzania.progress.v2','mopzania.progress.qa.v2','mopzania.record.v1','mopzania.visual.v1','mopzania.controls.v1'].map(k=>[k,localStorage.getItem(k)])));
 try{
  await page.goto(base+'?qa=1&audit=1&seed=42');await page.locator('#play').waitFor();
@@ -34,9 +34,10 @@ try{
  if(touch){await page.locator('#control-settings').click();await page.locator('input[value="touch"]').check();await page.locator('#control-done').click();}
  if(exhibition){await page.locator('#settings-open').click();await page.locator('#exhibition-open').click();await page.locator('[name="enabled"]').check();await page.locator('[name="idleSeconds"]').fill('15');if(reduced)await page.locator('[name="reducedMotion"]').check();await page.locator('#organizer-save').click();}
  const before=await preservation();await page.screenshot({path:out+'/menu.png'});await page.locator('#mopzania-mode').click();await page.locator('#arcade-start').waitFor();await page.screenshot({path:out+'/presentacion.png'});await page.locator('#arcade-start').click();
- const controls=new PlayerControls(page);
+ follower=controls.follow({requirementsOnly:true});
  while(Date.now()-started<420000){
   const {s,r,screen}=await page.evaluate(()=>({s:window.__MOPZANIA_QA__?.(),r:window.__MOPZANIA_RUN_QA__?.(),screen:document.querySelector('#ui').dataset.screen}));
+  if(follower.error)throw follower.error;
   if(record)await page.evaluate(()=>window.__BRIDGE_CAPTURE__.sample());
   const phase=screen+'/'+s?.missionState+'/'+r?.state;if(phase!==lastPhase){phaseLog.push({at:Date.now(),phase,stage:r?.stage});console.log(JSON.stringify({phase,stage:r?.stage,errors}));lastPhase=phase;}
   if(screen==='error'||errors.length){await page.screenshot({path:out+'/error.png'});throw Error(await page.locator('#ui').innerText());}
@@ -46,11 +47,7 @@ try{
   if(r.state==='collecting'&&s?.state==='playing'){
    if(lastMission!==s.missionId){lastMission=s.missionId;assert.equal(r.lives,3);assert.equal(s.score,0);assert.equal(await page.locator('.arcade-current-combo b').innerText(),'0 · ×1');markers.push({label:'recoleccion-'+r.stage,wallAt:Date.now()});await page.screenshot({path:`${out}/hud-${r.stage}.png`});console.log(JSON.stringify({stage:r.stage,mission:s.missionId,lives:r.lives,total:r.total}));}
    samples.push({stage:r.stage,at:Date.now()-started,elapsed:s.elapsed,fps:s.fps,textures:s.textureCount,textureBytes:s.estimatedTextureBytes,objects:s.sceneObjects,lives:r.lives,score:r.total});
-   // A visitor can prioritize unfinished categories instead of chasing every
-   // optional star/power across the screen. Decisions use read-only snapshots.
-   const needed=s.items.filter(i=>Object.hasOwn(s.requirements,i.kind)&&s.requirements[i.kind]<3&&i.y+42<s.basket.y-3).sort((a,b)=>a.arrivalAt-b.arrivalAt)[0];
-   if(needed)await controls.steer(s,needed.x-(s.basket.x-s.x));else await controls.hold(0,s.input.mode);
-  }else await controls.release();
+  }
   const button=page.locator('.interactive-build:visible button');if(await button.isVisible()){
    const label=await page.locator('.interactive-build:visible').getAttribute('aria-label');await button.click();actions[r.stage].push(label);
   }
@@ -93,6 +90,7 @@ try{
  }
  assert(passed,'El desafío no terminó en el límite de tiempo');
 }finally{
+ if(follower){await follower.stop();if(follower.error){errors.push(follower.error.message);passed=false;}}
  if(record){audio=await page.evaluate(()=>window.__BRIDGE_CAPTURE__.finish());await writeFile(out+'/audio.webm',Buffer.from(audio.base64,'base64'));delete audio.base64;videoReport=await recorder.stop();}
  const browserEvents=await page.evaluate(()=>window.__ARCADE_CAPTURE_EVENTS__??[]);
  await writeFile(out+'/validation.json',JSON.stringify({method:'Ordinary player controls and all12 real construction buttons; read-only diagnostics; no score, state, position or clock injection.',base,touch,exhibition,reduced,started,durationMs:Date.now()-started,passed,actions,stages,transitionReviews,final,grandPresentation,samples,loads,phaseLog,markers,audio,video:videoReport,browserEvents,errors},null,2));

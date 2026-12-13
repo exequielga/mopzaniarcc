@@ -1,3 +1,4 @@
+import {TEST_BASE_URL,TEST_ORIGIN} from './helpers/test-server.mjs';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {test,expect,type Page} from '@playwright/test';
 import {advanceConstruction} from './helpers/construction';
@@ -7,12 +8,13 @@ test.beforeAll(async()=>{await mkdir(dir,{recursive:true});});
 const qa=(page:Page)=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());
 const choose=async(page:Page,id:string)=>{await page.locator('#choose-work').click();await page.locator('#choose-'+id).click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');};
 async function collectRound(page:Page){
- const deadline=Date.now()+70000, controls=new PlayerControls(page);
+ const deadline=Date.now()+70000, controls=new PlayerControls(page),follower=controls.follow();
+ try{
  while(Date.now()<deadline){const s=await qa(page);if(s.state==='finished'){await controls.release();expect(s.elapsed).toBe(60000);expect(s.result.complete).toBe(true);return;}
-  const item=s.items.filter((i:any)=>!['banana','calcetin','lata','pez'].includes(i.kind)&&i.y+42<s.basket.y-3).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];
-  await controls.collect(s);
+  if(follower.error)throw follower.error;
   await page.waitForTimeout(65);
  }throw Error('La ronda no terminó dentro del límite real');
+ }finally{await follower.stop();if(follower.error)throw follower.error;}
 }
 async function win(page:Page){
  await collectRound(page);const deadline=Date.now()+55000,actions:string[]=[],operations=new Set<string>();
@@ -29,10 +31,10 @@ async function win(page:Page){
 }
 
 test('cuatro obras, teclado y táctil: ocho victorias reales, tres botones, medallas y caché estable',async({browser})=>{
- const context=await browser.newContext({hasTouch:true,viewport:{width:1280,height:720},storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}}),page=await context.newPage();
+ const context=await browser.newContext({hasTouch:true,viewport:{width:1280,height:720},storageState:{cookies:[],origins:[{origin:TEST_ORIGIN,localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}}),page=await context.newPage();
  test.setTimeout(1200000);const errors:string[]=[],rounds:any[]=[],requests:string[]=[];
  page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(new URL(r.url()).pathname));
- await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await expect(page.locator('#play')).toBeVisible();
+ await page.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');await expect(page.locator('#play')).toBeVisible();
  expect(requests.some(p=>p.includes('/airport43/manifest.json')||p.includes('/airport43/flight.json')||p.includes('/airport43/scene-'))).toBe(false);
  expect(requests.some(p=>p.includes('/road44/manifest.json')||p.includes('/road44/traffic.json')||p.includes('/road44/scene-'))).toBe(false);
  expect(requests.some(p=>p.includes('/water45/manifest.json')||p.includes('/water45/ceremony.json')||p.includes('/water45/scene-'))).toBe(false);
@@ -84,9 +86,9 @@ for(const failedMission of [{id:'MISSION_AIRPORT',ns:'airport43',badge:'airport'
 
 for(const touchMission of ['MISSION_AIRPORT','MISSION_ROAD','MISSION_WATER'])test(`táctil ${touchMission}: sin arrastre, flechas, pausa, silencio y pantalla completa`,async({browser})=>{
  test.setTimeout(90000);
- const context=await browser.newContext({viewport:{width:844,height:390},hasTouch:true,storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}});const page=await context.newPage();
+ const context=await browser.newContext({viewport:{width:844,height:390},hasTouch:true,storageState:{cookies:[],origins:[{origin:TEST_ORIGIN,localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}});const page=await context.newPage();
  try{
-  await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await choose(page,touchMission);
+  await page.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');await choose(page,touchMission);
   const start=(await qa(page)).x;const left=page.locator('#touch-left');await expect(left).toBeVisible();
   const box=(await left.boundingBox())!,cdp=await context.newCDPSession(page);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:box.x+box.width/2,y:box.y+box.height/2}]});await page.waitForTimeout(450);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const afterLeft=(await qa(page)).x;expect(afterLeft).toBeLessThan(start-100);
   const canvas=(await page.locator('#game canvas').boundingBox())!;
@@ -116,7 +118,9 @@ test('agua: movimiento reducido, doble clic real de inauguración, pausa y medal
  await expect.poll(async()=>(await qa(page)).missionState,{timeout:30000}).toBe('RESULTS');const s=await qa(page);
  expect(s.world.ceremony.actors.map((a:any)=>a.drawnFrames.length)).toEqual([84,21,12]);expect(s.world.ceremony.drawLog).toHaveLength(117);expect(s.world.ceremony.drawLog.every((f:any,i:number,log:any[])=>f.atMs>=0&&(i===0||f.atMs>=log[i-1].atMs))).toBe(true);expect(s.world.ceremony.cues).toHaveLength(6);expect(s.world.ceremony.flowStopped).toBe(true);expect(s.constructionCount).toBe(1);
  const progress=await page.evaluate(()=>JSON.parse(localStorage.getItem('mopzania.progress.qa.v2')!));expect(progress.badges.filter((b:string)=>b==='water')).toHaveLength(1);expect(progress.completed.filter((m:string)=>m==='MISSION_WATER')).toHaveLength(1);
- const frame=s.world.ceremony.actors[0].frame;await page.waitForTimeout(180);expect((await qa(page)).world.ceremony.actors[0].frame).not.toBe(frame);expect((await qa(page)).world.ceremony.cues).toHaveLength(6);expect(errors).toEqual([]);
+ // Observe an actual subsequent drawing instead of sampling one fixed180ms
+ // instant, which can land on the same pose again in the repeating result clip.
+ const frame=s.world.ceremony.actors[0].frame;await expect.poll(async()=>(await qa(page)).world.ceremony.actors[0].frame,{timeout:2000,intervals:[50,75,100]}).not.toBe(frame);expect((await qa(page)).world.ceremony.cues).toHaveLength(6);expect(errors).toEqual([]);
  await writeFile(dir+'/water-reduced-rapid.json',JSON.stringify({method:'Ordinary60s collection and three real actions; double-click third; reducedMotion; no score/state injection',final:s,progress,errors},null,2));
 });
 

@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {test,expect} from '@playwright/test';
 import {PlayerControls} from '../scripts/player-controls.mjs';
 import {returningPlayerStorage} from './helpers/returning-player';
@@ -10,7 +11,7 @@ for(const [index,mission] of missions.entries())test(`05-E: obra real, progreso 
  const qa=()=>page.evaluate(()=>(window as any).__MOPZANIA_QA__());
  const controls=new PlayerControls(page);
  try{
-  await page.goto(`http://127.0.0.1:4173/mopzania/?qa=1&seed=${42+index}&mission=MISSION_${mission}`);
+  await page.goto(`${TEST_BASE_URL}?qa=1&seed=${42+index}&mission=MISSION_${mission}`);
   await page.getByRole('button',{name:'¡JUGAR!',exact:true}).click();
   await expect(page.locator('#ui')).toHaveAttribute('data-worksite',mission.toLowerCase());
   await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING',{},{timeout:90000});

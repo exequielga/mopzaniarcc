@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import {test,expect,type Page} from '@playwright/test';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
@@ -9,7 +10,7 @@ async function launch(page:Page){await page.goto('./?qa=1&audit=1&seed=42');awai
 test.beforeAll(()=>mkdir(root,{recursive:true}));
 for(const touch of [false,true])test(`06-A four real stages,12 buttons, independent progress and grand victory · ${touch?'touch':'keyboard'}`,async()=>{
  test.setTimeout(480000);const out=`${root}/${touch?'touch':'keyboard'}`;
- const result=await exec(process.execPath,['scripts/check-arcade06a.mjs','--base=http://127.0.0.1:4173/mopzania/','--out='+out,'--record',...(touch?['--touch','--transition-checks']:['--exhibition','--reduced'])],{timeout:450000,maxBuffer:1000000,windowsHide:true});console.log(result.stdout);
+ const result=await exec(process.execPath,['scripts/check-arcade06a.mjs','--base='+TEST_BASE_URL,'--out='+out,'--record','--transition-checks',...(touch?['--touch']:['--exhibition','--reduced'])],{timeout:450000,maxBuffer:1000000,windowsHide:true});console.log(result.stdout);
  const r=JSON.parse(await readFile(out+'/validation.json','utf8'));expect(r.passed).toBe(true);expect(r.actions.map((a:string[])=>a.length)).toEqual([3,3,3,3]);expect(r.final.completed.map((s:any)=>s.missionId)).toEqual(['MISSION_BRIDGE','MISSION_ROAD','MISSION_WATER','MISSION_AIRPORT']);expect(r.final.grandPresented).toBe(true);expect(r.errors).toEqual([]);
  expect(r.stages[0].world.crossing.drawnFrames).toHaveLength(64);expect(r.stages[1].world.traffic.vehicles.map((v:any)=>v.drawnFrames.length)).toEqual([12,12]);expect(r.stages[2].world.ceremony.actors.map((a:any)=>a.drawnFrames.length)).toEqual([84,21,12]);expect(r.stages[3].world.aircraft.drawnFrames).toHaveLength(104);
  for(const s of r.stages){expect(s.run.stageActiveMs).toBeLessThan(45000);expect(s.run.stageScore).toBe(s.score);}
@@ -69,10 +70,9 @@ test('06-A five consecutive visitors, stable listeners/textures and automatic re
  const control=new PlayerControls(page),cdp=await page.context().newCDPSession(page),runs:any[]=[],ids=new Set<string>();
  for(let i=0;i<5;i++){
   await page.locator(i?'#arcade-retry':'#arcade-start').click();await expect.poll(async()=>(await observe(page)).run?.state,{timeout:45000}).toBe('collecting');const initial=(await observe(page)).run;expect(initial.stage).toBe(0);expect(initial.lives).toBe(3);expect(initial.total).toBe(0);expect(ids.has(initial.id)).toBe(false);ids.add(initial.id);
-  const until=Date.now()+55000;
-  while(Date.now()<until){const {game:s,run:r,screen}=await observe(page);if(screen==='mopzania'&&r?.state==='lost')break;
-   if(s?.state==='playing'){const bad=s.items.filter((x:any)=>['banana','calcetin','lata','pez'].includes(x.kind)&&x.y+42<s.basket.y-3).sort((a:any,b:any)=>a.arrivalAt-b.arrivalAt)[0];if(bad)await control.steer(s,bad.x-(s.basket.x-s.x));else await control.hold(0,s.input.mode);}else await control.release();await page.waitForTimeout(45);
-  }
+  const follower=control.follow({distractors:true}),until=Date.now()+55000;
+  try{while(Date.now()<until){const {run:r,screen}=await observe(page);if(screen==='mopzania'&&r?.state==='lost')break;if(follower.error)throw follower.error;await page.waitForTimeout(45);}}
+  finally{await follower.stop();if(follower.error)throw follower.error;}
   await control.release();const result=await observe(page);expect(result.run?.reason).toBe('lives');expect(result.run.lives).toBe(0);expect(result.lobby.ranking.filter((r:any)=>r.id===initial.id)).toHaveLength(1);
   await cdp.send('HeapProfiler.collectGarbage');const heap=await cdp.send('Runtime.getHeapUsage'),doc=await cdp.send('Runtime.evaluate',{expression:'document'}),listeners=await cdp.send('DOMDebugger.getEventListeners',{objectId:doc.result.objectId!});
   runs.push({id:initial.id,score:result.run.total,activeMs:result.run.activeMs,textures:result.lobby.textures,heapUsed:heap.usedSize,documentListeners:listeners.listeners.map(l=>l.type).sort(),fps:result.lobby.fps});

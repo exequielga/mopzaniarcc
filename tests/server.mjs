@@ -2,6 +2,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
+import {TEST_PORT,TEST_BASE_URL} from './helpers/test-server.mjs';
 
 const root = resolve('dist');
 const evidenceRoot = resolve('docs/phases/evidence');
@@ -36,4 +37,4 @@ createServer(async (request, response) => {
     response.writeHead(404, { 'Content-Type': 'text/plain' });
     response.end('Recurso local no encontrado');
   }
-}).listen(4173, '127.0.0.1', () => console.log('Production fixture: http://127.0.0.1:4173/mopzania/'));
+}).listen(TEST_PORT, '127.0.0.1', () => console.log('Production fixture: '+TEST_BASE_URL));

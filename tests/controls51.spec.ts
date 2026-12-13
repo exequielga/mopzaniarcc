@@ -1,3 +1,4 @@
+import {TEST_BASE_URL,TEST_ORIGIN} from './helpers/test-server.mjs';
 import {test,expect,type Page} from '@playwright/test';
 import {mkdir,writeFile} from 'node:fs/promises';
 const out='docs/evidencias/controls51';
@@ -46,9 +47,9 @@ for(const id of ['BRIDGE','AIRPORT','ROAD','WATER'])test(`5.1: ${id} teclado exc
 });
 
 for(const mission of ['BRIDGE','AIRPORT','ROAD','WATER'])test(`5.1: ${mission} contacto real, ambos neutros, superviviente, cancelación, captura perdida y orientación`,async({browser})=>{
- test.setTimeout(70000);const context=await browser.newContext({hasTouch:true,viewport:{width:844,height:390},storageState:{cookies:[],origins:[{origin:'http://127.0.0.1:4173',localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}}),page=await context.newPage();
+ test.setTimeout(70000);const context=await browser.newContext({hasTouch:true,viewport:{width:844,height:390},storageState:{cookies:[],origins:[{origin:TEST_ORIGIN,localStorage:[{name:'mopzania.tutorial.v2',value:'seen'}]}]}}),page=await context.newPage();
  try{
- await page.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await page.locator('#choose-work').click();await page.locator('#choose-MISSION_'+mission).click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');
+ await page.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');await page.locator('#choose-work').click();await page.locator('#choose-MISSION_'+mission).click();await page.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');
  const left=(await page.locator('#touch-left').boundingBox())!,right=(await page.locator('#touch-right').boundingBox())!,cdp=await context.newCDPSession(page),l={id:11,x:left.x+left.width/2,y:left.y+left.height/2},r={id:12,x:right.x+right.width/2,y:right.y+right.height/2};
  expect(left.width).toBeGreaterThanOrEqual(64);expect(left.width).toBeLessThanOrEqual(96);
  const touch=async(type:string,touchPoints:any[])=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints});

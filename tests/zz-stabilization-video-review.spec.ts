@@ -1,3 +1,4 @@
+import {TEST_BASE_URL} from './helpers/test-server.mjs';
 import{test,expect}from'@playwright/test';
 import{mkdir,writeFile}from'node:fs/promises';
 import{createHash}from'node:crypto';
@@ -13,7 +14,7 @@ test('decodifica cuatro clips técnicos breves actuales sin depender de vídeos 
  const read=()=>game.evaluate(()=>(window as any).__MOPZANIA_QA__());
  const clip=async(name:string,action?:()=>Promise<void>)=>{const recorder=await captureBrowserVideo(context,game,`${root}/${name}.webm`);if(action)await action();else await game.waitForTimeout(2200);captures.push({name,...await recorder.stop()});};
  try{
-  await game.goto('http://127.0.0.1:4173/mopzania/?qa=1&audit=1&seed=42');await game.locator('#play').click();await game.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');
+  await game.goto(TEST_BASE_URL+'?qa=1&audit=1&seed=42');await game.locator('#play').click();await game.waitForFunction(()=>(window as any).__MOPZANIA_QA__?.().missionState==='PLAYING');
   await clip('short-idle');
   await clip('short-movement',async()=>{await game.keyboard.down('ArrowLeft');await game.waitForTimeout(800);await game.keyboard.up('ArrowLeft');await game.keyboard.down('ArrowRight');await game.waitForTimeout(1400);await game.keyboard.up('ArrowRight');});
   await game.keyboard.press('Escape');const paused=await read();await clip('short-pause');expect((await read()).worldState).toEqual(paused.worldState);expect((await read()).elapsed).toBe(paused.elapsed);await game.keyboard.press('Escape');

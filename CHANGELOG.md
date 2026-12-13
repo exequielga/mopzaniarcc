@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 06-B · Experiencia arcade, escenarios vivos y aeronave · 13 de diciembre de 2026
+
+Las cuatro transiciones arcade conservan la obra y celebración a pantalla lógica completa, con medalla, puntaje acumulado animado, recorrido, siguiente misión y tres vidas. Pausa, foco, orientación y salida funcionan sobre la misma presentación. Combos, requisitos, eventos especiales y pérdida de vidas comparten prioridad, animaciones y mensajes acotados; los puntos y multiplicadores siguen los valores reales del motor.
+
+Los escenarios animan regiones concretas de agua, vegetación y banderas con un solo propietario ambiental. Nuevo avión de pasajeros ilustrado blanco/azul, generado desde un modelo editable con104 poses completas, nuevos contactos, trayectoria, sombras y retracción del tren. Fuente GPL, licencias, calibración y scripts reproducibles incluidos; retirados28 archivos reemplazados tras auditar referencias. Las tarjetas reutilizan una ilustración existente sin el avión antiguo incrustado.
+
+247 pruebas unitarias y164 casos E2E distintos con último resultado aprobado, incluidas las repeticiones documentadas. Cuatro niveles de combo observados con capturas reales, partidas completas con doce botones, ocho victorias tradicionales alternadas y cinco visitantes consecutivos. Desarrollo y preview verificados; cuatro vídeos ambientales finales de más de75 segundos. Evidencias antes/después, rendimiento, almacenamiento y límites en [el informe de06-B](docs/phases/06-B-ARCADE-EXPERIENCE-REMASTER.md). El servidor de pruebas acepta un puerto configurable y conserva la ruta publicada `/mopzania/`.
+
 ## Corrección de victoria · 30 de noviembre de 2026
 
 Se conecta MISSION_BRIDGE con CinemaBridgeWorld y 45 escenas completas locales, sustituyendo la vista provisional que impedía construir al ganar. Construcción nominal de 8940 ms, verificación SHA-256, confirmación de dibujo POST_RENDER y espera del último fotograma antes de celebrar. Caminata corporal de Hormigón y despeje de trabajadores para la grúa, pausa integral y limpieza al reiniciar. Ronda real de 60 segundos, 6450 puntos, 45/45 fotogramas, pausa de 5,1 segundos y vídeo continuo con audio comprobados. Tráfico final y nueva dirección musical siguen pendientes. Véase CORRECCION_VICTORIA.md; el informe parcial siguiente describe la versión anterior y queda superado para D.
