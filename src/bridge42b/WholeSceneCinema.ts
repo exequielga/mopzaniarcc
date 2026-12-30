@@ -5,10 +5,12 @@ import {CinemaClock,validateCinemaManifest,type CinemaFrame,type CinemaManifest}
 import {BitmapWindow,type BitmapWindowOptions} from '../animation/BitmapWindow';
 import {withinSurface} from '../animation/VehicleGeometry';
 
-export const cinemaCacheKey=(f:CinemaFrame):string=>(f.path.startsWith('assets/water45/')?'water':f.path.startsWith('assets/road44/')?'road':f.path.startsWith('assets/airport43/')?'airport':'bridge')+'-cinema-'+f.sha256.slice(0,20);
+import { cinemaCacheKey, prepareCinema } from './PrepareCinema';
+export { cinemaCacheKey };
 export function releaseCinemaCache(scene:Phaser.Scene):void{for(const key of scene.cache.binary.getKeys())if(/^(bridge|airport|road|water)-cinema-/.test(key))scene.cache.binary.remove(key);}
-export function loadCinema(scene:Phaser.Scene,raw:unknown):void{
+export function loadCinema(scene:Phaser.Scene & {readonly deferCinema?: boolean},raw:unknown):void{
  const m=validateCinemaManifest(raw);
+ if(scene.deferCinema)return;
  for(const f of m.frames)if(!scene.cache.binary.exists(cinemaCacheKey(f)))scene.load.binary(cinemaCacheKey(f),f.path);
 }
 
@@ -29,6 +31,9 @@ export class WholeSceneCinema implements ConstructionView {
  private resultsFrame:Phaser.GameObjects.Graphics|undefined;private resultsCaption:Phaser.GameObjects.Text|undefined;
  private readonly foreground:{image:Phaser.GameObjects.Image;shape?:Phaser.GameObjects.Graphics;mask?:Phaser.Display.Masks.GeometryMask;textureKey?:string;debug?:Phaser.GameObjects.Image;pixels?:number}[]=[];
  private readonly surfaceKey:string;
+ private readonly preparation = new AbortController();
+ get readyForConstruction():boolean{return this.ready;}
+ get preparationProgress():string{return this.buffers.size+' / '+this.manifestData.frames.length;}
  private readonly buffers=new Map<number,ArrayBuffer>();
  private readonly window:BitmapWindow<ImageBitmap>;
  private paused=false;private failed=false;private verificationMs=0;
@@ -62,12 +67,8 @@ export class WholeSceneCinema implements ConstructionView {
  }
  private fail(error:unknown):void{if(this.destroyed||this.failed)return;this.failed=true;this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});}
  private async prepare():Promise<void>{
-  await Promise.all(this.manifestData.frames.map(async(f,index)=>{
-   const data:unknown=this.scene.cache.binary.get(cinemaCacheKey(f));if(!(data instanceof ArrayBuffer))throw new Error('Falta el fotograma local: '+f.path);
-   const digest=await crypto.subtle.digest('SHA-256',data),hash=[...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');
-   if(hash!==f.sha256){this.scene.cache.binary.remove(cinemaCacheKey(f));throw new Error('El fotograma no coincide con la versiÃ³n verificada: '+f.path);}
-   if(!this.destroyed)this.buffers.set(index,data);
-  }));
+  await prepareCinema(this.manifestData.frames, this.scene.cache.binary, this.preparation,
+    (index, bytes) => this.buffers.set(index, bytes));
   if(this.destroyed)return;
   this.verificationMs=performance.now()-this.preparationStartedAt;
   await this.window.setWindow(0);
@@ -147,8 +148,8 @@ export class WholeSceneCinema implements ConstructionView {
    }else{this.clock.wait(0,'resource');if(this.missingIndex!==index){this.decodeMisses++;this.missingIndex=index;}void this.window.ensure(index).catch(error=>this.fail(error));}
   }
  }
- diagnostics():unknown{return{ready:this.ready,preparationMs:this.preparationMs,verificationMs:this.verificationMs,decodeMisses:this.decodeMisses,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0,timing:this.clock.diagnostics(),decode:this.pausedWindow??this.window.diagnostics(),canvasUpdates:[...this.uploads],compressedBytes:[...this.buffers.values()].reduce((n,b)=>n+b.byteLength,0)};}
+ diagnostics():unknown{return{ready:this.ready,verifiedFrames:this.buffers.size,preparationMs:this.preparationMs,verificationMs:this.verificationMs,decodeMisses:this.decodeMisses,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0,timing:this.clock.diagnostics(),decode:this.pausedWindow??this.window.diagnostics(),canvasUpdates:[...this.uploads],compressedBytes:[...this.buffers.values()].reduce((n,b)=>n+b.byteLength,0)};}
  destroy():void{
-  if(this.destroyed)return;this.destroyed=true;this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);this.window.destroy();this.buffers.clear();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
+  if(this.destroyed)return;this.destroyed=true;this.preparation.abort();this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);this.window.destroy();this.buffers.clear();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
  }
 }

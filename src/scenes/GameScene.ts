@@ -340,6 +340,10 @@ export class GameScene extends Phaser.Scene {
         if(this.phaseElapsed>=2000)this.enter('REGISTRATION_APPROVED',this.missionCopy?.registered[0]??'¡Tu empresa está inscrita!',this.missionCopy?.registered[1]??'El Registro revisó tus requisitos. ¡Ya puedes participar en obras públicas!');break;
       case 'REGISTRATION_APPROVED':if(this.phaseElapsed>=(this.illustrated?1200:800))this.enter('SIMULATED_AWARD','¡Tu equipo ganó el desafío!',this.missionCopy?.selected[1]??'Tu empresa ganó el concurso para construir la obra. ¡Manos a la obra!');break;
       case 'SIMULATED_AWARD':if(this.phaseElapsed>=(this.illustrated?1200:900)){
+        if(this.world.view instanceof WholeSceneCinema && !this.world.view.readyForConstruction){
+          phaseBanner('Preparando la construcción', 'Verificando las escenas de la obra · '+this.world.view.preparationProgress, this.mission.name);
+          break;
+        }
         if(this.world.view.availability==='pending'){
           this.enter('CONSTRUCTION_UNAVAILABLE','¡Requisitos reunidos!','La construcción de esta obra sigue en preparación. Puedes volver a jugar.','encourage');
           break;

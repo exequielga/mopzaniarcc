@@ -21,6 +21,8 @@ export class MissionLoader extends Phaser.Scene{
  private mission!:MissionConfig;private difficulty:DifficultyId='constructor';private failures:string[]=[];private previewMode=false;
  private mode:ArcadeLaunch|undefined;
  private attract=false;private attractIndex=0;
+ // Showcase and attract mode play immediately and retain blocking preloading.
+ get deferCinema():boolean{return !this.previewMode;}
  constructor(){super('MissionLoader');}
  init(data:GameLaunch&{preview?:boolean;attract?:boolean;attractIndex?:number}):void{
   const params=new URLSearchParams(window.location.search);this.difficulty=difficultyId(data.difficulty);this.failures=[];
