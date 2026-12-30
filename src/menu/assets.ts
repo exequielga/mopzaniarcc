@@ -1,3 +1,5 @@
+import { bindMenuAudio, queueMenuAudio } from '../audio/MenuAudioCache';
+import { gameAudioAvailable } from '../platform/audioCapabilities';
 import Phaser from 'phaser';
 import source from './manifest.generated.json?raw';
 
@@ -31,15 +33,20 @@ export function loadMenu(scene: Phaser.Scene): void {
   scene.load.setBaseURL(import.meta.env.BASE_URL);
   for (const page of menuManifest.pages) if (!scene.textures.exists(page.key)) scene.load.atlas(page.key, page.image, page.data);
   for (const [key, image] of Object.entries(menuManifest.images)) if (!scene.textures.exists(`menu42-${key}`)) scene.load.image(`menu42-${key}`, image.path);
-  scene.load.once('filecomplete-json-menu42-audio', (_key: string, _type: string, value:unknown) => {
-    const config=menuAudioConfig(value);
-    if (config.music) scene.load.audio('menu42-music', config.music.path);
-    for (const [key, effect] of Object.entries(config.effects)) scene.load.audio(`menu42-sfx-${key}`, effect.path);
-  });
+  if (scene.cache.json.exists('menu42-audio')) {
+    if (gameAudioAvailable) queueMenuAudio(scene, menuAudioConfig(scene.cache.json.get('menu42-audio')));
+    return;
+  }
+  const onConfig = (_key: string, _type: string, value: unknown): void => {
+    if (gameAudioAvailable) queueMenuAudio(scene, menuAudioConfig(value));
+  };
+  scene.load.once('filecomplete-json-menu42-audio', onConfig);
+  scene.events.once('shutdown', () => scene.load.off('filecomplete-json-menu42-audio', onConfig));
   scene.load.json('menu42-audio', 'assets/menu42a/audio.json');
 }
 
 export function registerMenuAnimations(scene: Phaser.Scene): void {
+  bindMenuAudio(scene, menuAudioConfig(scene.cache.json.get('menu42-audio')));
   for (const [name, clip] of Object.entries(menuManifest.clips)) if (!scene.anims.exists(menuAnimation(name))) {
     scene.anims.create({ key: menuAnimation(name), frames: clip.frames.map(frame => ({ key: clip.page, frame })), frameRate: clip.fps, repeat: clip.repeat });
   }
@@ -52,5 +59,5 @@ export function releaseMenu(scene: Phaser.Scene): void {
   const audio = scene.cache.json.get('menu42-audio') as MenuAudioConfig | undefined;
   scene.cache.audio.remove('menu42-music');
   for (const key of Object.keys(audio?.effects ?? {})) scene.cache.audio.remove(`menu42-sfx-${key}`);
-  scene.cache.json.remove('menu42-audio');
+  // Keep the validated manifest and shared buffers for subsequent visits.
 }

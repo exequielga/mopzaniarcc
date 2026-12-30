@@ -20,6 +20,8 @@ export function matchesPreservedMenuContent(path:string,expected:unknown,actual:
  // Exact accepted 05-F content from commit 8f6664a, predating 05-I. Keep
  // archived snapshots intact; never accept an arbitrary current-file digest.
  const accepted:Record<string,{historical:string;hashes:readonly string[]}>= {
+  // P01.07 changes audio loading only. Keep the archived menu and every other asset pinned.
+  'src/menu/assets.ts':{historical:'a7e5da11e75a1c8d5d49d1eff418699237d9f87ce76b77ff6617ba9034c77458',hashes:['eb41e1407949dacb22113ca47463b4f0bea85452d21668558359ec3c97dd5cb0']},
   //06-A explicitly authorizes the new mode route and exhibition entry. Keep
   // the historic digests and reject every other unreviewed current revision.
   'src/scenes/Menu.ts':{historical:'16db724d938a0ce64b6e1aaa820e681c92b1ca40bfc66e28774771b83a6f3dcf',hashes:['cf3bf85657396bed80c1174e85bc9e588195fb7d16cc42a92169f6b7ba11e6df','4b8203d793c289f364884bcccbbb7e69865d05468f0c5ab5f8ecc7d73ce3dfda','c364d1e1c7800915fceb0708dedffd4552eb9950812c6562f089015c5033512a']},

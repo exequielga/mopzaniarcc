@@ -51,7 +51,7 @@ export function queueGameplay(scene: Phaser.Scene, environment?: Environment, mi
   image('pause-panel', 'assets/bridge42b1/pause-panel.webp');
   for (const page of animationManifest(scene.cache.json.get('animations')).pages) image(page.key, page.path);
 
-  for (const key of SOUNDS) audio(scene, key, `assets/audio/${key}.wav`);
+
   if (!environment) return; // Diagnostics enqueue the full sound catalog separately.
   queueSelectorMusic(scene);
   audio(scene, 'pro-victory-r5', 'assets/audio/phase05f-victory/victory.mp3');
@@ -92,6 +92,7 @@ export class Preload extends Phaser.Scene {
       worldAudio(this, ['excavator', 'diesel-start']);
     }
     if (DEV_ASSETS) {
+      for (const key of SOUNDS) audio(this, key, `assets/audio/${key}.wav`);
       loadBridge(this);
       audio(this, 'music-theme', 'assets/audio/music/mopzania-loop.wav');
       for (const name of ['construction','victory','results']) audio(this, `music-${name}`, `assets/audio/music/${name}.wav`);
