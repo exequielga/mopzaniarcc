@@ -1,5 +1,6 @@
 import Phaser from'phaser';
-import{ART,addAtlasFrames}from'../art';
+import{ART}from'../art';
+import {queueGameplay, prepareGameplay} from './Preload';
 import{MissionSystem}from'../missions/MissionSystem';
 import type{MissionConfig}from'../missions/MissionSystem';
 import{difficultyId}from'../gameplay/DifficultySystem';
@@ -35,10 +36,12 @@ export class MissionLoader extends Phaser.Scene{
   const previous=this.registry.get('illustrated-mission-cache') as string|undefined;
   if(previous!==this.mission.id){releaseCinemaCache(this);releaseAirport(this);releaseRoad(this);releaseWater(this);}
   this.registry.set('illustrated-mission-cache',this.mission.id);
+  this.load.setBaseURL(import.meta.env.BASE_URL);
+  queueGameplay(this, this.mission.environment, this.mission.assets);
   const missing=ART.filter(a=>this.mission.assets.includes(a.key)&&!this.textures.exists(a.key));
   const missingMusic=!this.previewMode&&!['bridge','airport','road','water'].includes(this.mission.environment)&&!this.cache.audio.exists(`music-game-${this.mission.environment}`);
   if(missing.length||missingMusic)screen(`<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">${this.mission.name}</h1><p>Preparando el paisaje de tu próxima gran obra…</p></section>`,'loading-mission');
-  this.load.setBaseURL(import.meta.env.BASE_URL);this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});
+  this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});
   if(['MISSION_BRIDGE','MISSION_AIRPORT','MISSION_ROAD'].includes(this.mission.id))loadMissionCeremony(this);
   if(this.mission.id==='MISSION_BRIDGE')loadBridge(this);
   if(this.mission.id==='MISSION_AIRPORT')loadAirport(this,message=>this.failures.push(message));
@@ -53,7 +56,7 @@ export class MissionLoader extends Phaser.Scene{
   // Keep the bridge menu cache; discard other mission-specific textures after their scenes stop.
   for(const asset of ART)if(asset.path.includes('/fase4/')&&!['secondary','powerups','recognitions4'].includes(asset.key)&&!this.mission.assets.includes(asset.key)&&this.textures.exists(asset.key))this.textures.remove(asset.key);
   for(const environment of ['bridge','road','water','airport'])if(environment!==this.mission.environment)this.cache.audio.remove(`music-game-${environment}`);
-  addAtlasFrames(this);
+  prepareGameplay(this);
   const start=():void=>{if(!this.previewMode&&!this.mode)MissionSystem.lastPlayed=this.mission.id;this.scene.start(this.previewMode?'Showcase':'Game',{missionId:this.mission.id,difficulty:this.difficulty,...(this.mode?{mode:this.mode}:{}),...(this.attract?{attract:true,attractIndex:this.attractIndex}:{})});};
   if(!this.previewMode&&!this.mode&&!tutorialSeen())openTutorial(ui,this,{gate:true,play:start,cancel:()=>this.scene.start('Menu')});else start();
  }

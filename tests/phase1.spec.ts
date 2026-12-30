@@ -16,8 +16,18 @@ for(const viewport of [{width:360,height:640},{width:844,height:390},{width:1280
 for(const missing of ['assets/environments/common/sky.webp','assets/characters/hormigon/atlas/hormigon-0.webp','data/object-catalog.json','data/gameplay.json','data/animations.json']){
   test(`error y recuperación: ${missing}`,async({page})=>{
     const pattern=`**/mopzania/${missing}`;await page.route(pattern,route=>route.fulfill({status:404,body:'Fixture missing'}));
-    await page.goto('./');await expect(page.locator('#ui')).toHaveAttribute('data-screen','error');await expect(page.locator('#failures')).toContainText(missing);
+    const deferred=missing.startsWith('assets/');
+    await page.goto('./');
+    if(deferred){
+      await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');
+      await page.locator('#play').click();
+    }
+    await expect(page.locator('#ui')).toHaveAttribute('data-screen','error');await expect(page.locator('#failures')).toContainText(missing);
     await page.unroute(pattern);await page.getByRole('button',{name:/Reintentar carga/}).click();await expect(page.locator('#ui')).toHaveAttribute('data-screen','menu');
+    if(deferred){
+      await page.locator('#play').click();
+      await expect(page.locator('#ui')).toHaveAttribute('data-screen','game');
+    }
   });
 }
 test('configuración inválida muestra error, no inicia el motor',async({page})=>{

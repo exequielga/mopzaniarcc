@@ -1,6 +1,5 @@
 import Phaser from 'phaser';
 import { CONFIG_PATH, localUrl } from '../assets';
-import { ART, SOUNDS, addAtlasFrames } from '../art';
 import { preferences } from '../settings';
 import { animationManifest } from '../animation/manifest';
 import { gameplayConfig } from '../gameplay/config';
@@ -24,8 +23,6 @@ export class Boot extends Phaser.Scene {
     this.load.json('gameplay','data/gameplay.json');
     this.load.json('object-catalog','data/object-catalog.json');
     this.load.json('animations','data/animations.json');
-    for (const asset of ART)if(!asset.path.includes('/airport43/')&&!asset.path.includes('/road44/')&&!asset.path.includes('/water45/')&&(!asset.path.includes('/fase4/')||['powerups','recognitions4','secondary'].includes(asset.key)))this.load.image(asset.key, asset.path);
-    for (const key of SOUNDS) this.load.audio(key, `assets/audio/${key}.wav`);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.load.off('loaderror');
       this.load.off('progress');
@@ -40,7 +37,6 @@ export class Boot extends Phaser.Scene {
     try { initializeObjectCatalog(this.cache.json.get('object-catalog')); } catch { this.failures.push(localUrl('data/object-catalog.json')); }
     if (this.failures.length) this.scene.start('Error', { failures: [...new Set(this.failures)] });
     else {
-      addAtlasFrames(this);
       this.sound.mute = !preferences.sound;
       this.scene.start('Preload');
     }

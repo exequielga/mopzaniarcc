@@ -9,6 +9,7 @@ import {buttonSound} from '../settings';
 import {bindControls,brand,button,controls,screen,ui} from '../ui';
 import './mission-selection.css';
 import {menuUrl} from '../menu/assets';
+import {queueSelectorMusic} from './Preload';
 import {MenuAudio} from '../menu/MenuAudio';
 import {passportGlyph} from '../passport/PassportView';
 import {openArcadePassport,workMedal,bindMedalImages} from '../passport/ArcadePassport';
@@ -18,6 +19,10 @@ const format=(n:number)=>n.toLocaleString('es-CL');
 export class MissionSelection extends Phaser.Scene {
  private difficulty:DifficultyId='constructor';
  constructor(){super('MissionSelection');}
+ preload():void{
+  this.load.setBaseURL(import.meta.env.BASE_URL);
+  queueSelectorMusic(this);
+ }
  create():void{
   this.cameras.main.setBackgroundColor('#10234d');
   const missions=MissionSystem.available(),progress=progression();
