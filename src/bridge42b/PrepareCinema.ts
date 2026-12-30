@@ -28,6 +28,14 @@ async function download(path: string, signal: AbortSignal): Promise<ArrayBuffer>
   }
 }
 
+async function yieldToBrowser(): Promise<void> {
+  const scheduler = (globalThis as typeof globalThis & {
+    scheduler?: { yield?: () => Promise<void> }
+  }).scheduler;
+  if (scheduler?.yield) await scheduler.yield();
+  else await new Promise<void>(resume => setTimeout(resume, 0));
+}
+
 /** Fetch and verify in a bounded pool. Only the current scene may publish data.
  * Check the final frame early but always store frames in their original slots. */
 export async function prepareCinema(
@@ -36,6 +44,26 @@ export async function prepareCinema(
   read: typeof download = download,
 ): Promise<void> {
   const { signal } = owner;
+  // Four network workers share two verification lanes. Each lane yields
+  // before re-use, including when every source is already in the cache.
+  const lanes: Promise<void>[] = [];
+  let nextLane = 0;
+  function verify(bytes: ArrayBuffer) {
+    const lane = nextLane++ % 2;
+    const previous = lanes[lane];
+    const result = (async () => {
+      if (previous) {
+        await previous;
+        if (signal.aborted) return;
+        await yieldToBrowser();
+      }
+      if (!signal.aborted) return crypto.subtle.digest('SHA-256', bytes);
+      return undefined;
+    })();
+    // The worker handles errors. Keep the lane tail free of buffers.
+    lanes[lane] = result.then(() => {}, () => {});
+    return result;
+  }
   let cursor = 0;
   async function worker(): Promise<void> {
     while (!signal.aborted && cursor < frames.length) {
@@ -46,8 +74,8 @@ export async function prepareCinema(
       const cached = cache.get(key);
       const bytes = cached instanceof ArrayBuffer ? cached : await read(frame.path, signal);
       if (signal.aborted) return;
-      const digest = await crypto.subtle.digest('SHA-256', bytes);
-      if (signal.aborted) return;
+      const digest = await verify(bytes);
+      if (!digest || signal.aborted) return;
       const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, '0')).join('');
       if (hash !== frame.sha256) {
         if (cached === bytes) cache.remove(key);
@@ -64,3 +92,4 @@ export async function prepareCinema(
     throw error;
   }
 }
+

@@ -1,6 +1,6 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it, vi} from 'vitest';
 import {createHash} from 'node:crypto';
-import {prepareCinema} from '../../src/bridge42b/PrepareCinema';
+import {prepareCinema, cinemaCacheKey} from '../../src/bridge42b/PrepareCinema';
 
 const data = (index:number) => new Uint8Array([index]).buffer;
 const frames = Array.from({length:12}, (_, i) => ({
@@ -36,5 +36,46 @@ describe('P01.02 preparación de la obra',()=>{
     expect(owner.signal.aborted).toBe(true);expect(cache.values.size).toBe(0);
     await prepareCinema(frames,cache,new AbortController(),()=>{},async path=>data(+path));
     expect(cache.values.size).toBe(frames.length);
+  });
+});
+
+
+describe('P01.06 verificación escalonada', () => {
+  it('limita SHA-256 a dos operaciones y cede el turno entre verificaciones', async () => {
+    const original = crypto.subtle.digest.bind(crypto.subtle);
+    let active = 0, peak = 0;
+    const digest = vi.spyOn(crypto.subtle, 'digest').mockImplementation(async (algorithm, bytes) => {
+      peak = Math.max(peak, ++active);
+      try { return await original(algorithm, bytes); }
+      finally { active--; }
+    });
+    const pause = vi.fn(async () => {});
+    vi.stubGlobal('scheduler', {yield: pause});
+    try {
+      await prepareCinema(frames, makeCache(), new AbortController(), () => {}, async path => data(+path));
+      expect(peak).toBe(2);
+      expect(digest).toHaveBeenCalledTimes(frames.length);
+      expect(pause).toHaveBeenCalledTimes(frames.length - 2);
+    } finally { digest.mockRestore(); vi.unstubAllGlobals(); }
+  });
+
+  it('interrumpe la cola si se abandona la misión durante una pausa', async () => {
+    const owner = new AbortController(), published: number[] = [];
+    vi.stubGlobal('scheduler', {yield: async () => owner.abort()});
+    try {
+      await prepareCinema(frames, makeCache(), owner, i => published.push(i), async path => data(+path));
+      expect(owner.signal.aborted).toBe(true);
+      expect(published.length).toBeLessThanOrEqual(2);
+    } finally { vi.unstubAllGlobals(); }
+  });
+
+  it('detecta y retira un fotograma corrupto de caché en una tanda posterior', async () => {
+    const cache = makeCache(), published: number[] = [];
+    const key = cinemaCacheKey(frames[7]!);
+    cache.add(key, data(255));
+    await expect(prepareCinema(frames, cache, new AbortController(), i => published.push(i),
+      async path => data(+path))).rejects.toThrow('verificada');
+    expect(cache.get(key)).toBeUndefined();
+    expect(published).not.toContain(7);
   });
 });
