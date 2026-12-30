@@ -1,3 +1,4 @@
+import { retainCinema } from './CinemaMemory';
 import Phaser from 'phaser';
 import type {ConstructionView} from '../world/MissionWorld';
 import type {InstalledPart} from '../world/BridgeView';
@@ -34,6 +35,7 @@ export class WholeSceneCinema implements ConstructionView {
  private readonly preparation = new AbortController();
  get readyForConstruction():boolean{return this.ready;}
  get preparationProgress():string{return this.buffers.size+' / '+this.manifestData.frames.length;}
+ private readonly releaseBuffers:()=>void;
  private readonly buffers=new Map<number,ArrayBuffer>();
  private readonly window:BitmapWindow<ImageBitmap>;
  private paused=false;private failed=false;private verificationMs=0;
@@ -63,6 +65,7 @@ export class WholeSceneCinema implements ConstructionView {
   if(!surface)throw new Error('No se pudo crear la superficie cinematogrÃ¡fica');this.surface=surface;
   this.image=scene.add.image(960,540,this.surfaceKey).setDisplaySize(1920,1080).setDepth(1).setVisible(false).setName(namespace+'-whole-scene-cinema');
   scene.game.events.on(Phaser.Core.Events.POST_RENDER,this.afterRender);
+  this.releaseBuffers=retainCinema(scene.cache.binary,this.manifestData.frames.map(cinemaCacheKey));
   void this.prepare().catch(error=>this.fail(error));
  }
  private fail(error:unknown):void{if(this.destroyed||this.failed)return;this.failed=true;this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});}
@@ -150,6 +153,7 @@ export class WholeSceneCinema implements ConstructionView {
  }
  diagnostics():unknown{return{ready:this.ready,verifiedFrames:this.buffers.size,preparationMs:this.preparationMs,verificationMs:this.verificationMs,decodeMisses:this.decodeMisses,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0,timing:this.clock.diagnostics(),decode:this.pausedWindow??this.window.diagnostics(),canvasUpdates:[...this.uploads],compressedBytes:[...this.buffers.values()].reduce((n,b)=>n+b.byteLength,0)};}
  destroy():void{
-  if(this.destroyed)return;this.destroyed=true;this.preparation.abort();this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);this.window.destroy();this.buffers.clear();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
+  if(this.destroyed)return;this.destroyed=true;this.preparation.abort();this.scene.game.events.off(Phaser.Core.Events.POST_RENDER,this.afterRender);this.window.destroy();this.buffers.clear();this.releaseBuffers();this.clearForeground();this.resultsFrame?.destroy();this.resultsCaption?.destroy();this.resultsBackdrop?.destroy();this.image.destroy();this.scene.textures.remove(this.surfaceKey);
  }
 }
+
