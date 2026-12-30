@@ -1,3 +1,4 @@
+import {HudValues} from '../components/HudValues';
 import {controlHint} from '../input/InputManager';
 import { hud } from './Hud';
 import { bindControls, button, controls, screen, spriteIcon, ui } from '../ui';
@@ -16,31 +17,36 @@ export function storeRecord(score: number): number {
 }
 export class GameHUD {
   private previousScore=0;
+  private readonly values: HudValues<typeof CATEGORIES[number]>;
+ private lastCombo?: number;
+  private lastGoal?: boolean;
   constructor(private readonly scene: Phaser.Scene, pause: ()=>void){
     screen(`${hud()}${controls()}<div class="game-brand"><b>MOPZANIA</b><span>REGISTRO DE CONTRATISTAS Y CONSULTORES<small>MINISTERIO DE OBRAS PÚBLICAS</small></span></div><div id="countdown" class="countdown"><b>3</b><span>¡ATRAPA LOS REQUISITOS!</span><small>${controlHint()}</small><div>${[0,1,2,3].map(i=>spriteIcon(i)).join('')}</div></div><div id="game-overlay"></div>`, 'game');
     ui.querySelector('#pause-preview')?.setAttribute('aria-label','Pausar partida');
     ui.querySelector('.requirement-hud')?.setAttribute('aria-label','Requisitos para participar en obras públicas');
-    button('pause-preview',pause);bindControls(scene);
+    this.values = new HudValues(ui, CATEGORIES, true);
+  button('pause-preview',pause);bindControls(scene);
     ui.querySelector('.hud-score small')!.textContent=`RÉCORD ${readRecord()}`;
   }
   countdown(value: string): void {const node=ui.querySelector('#countdown b');if(node)node.textContent=value;}
   start(): void {ui.querySelector('#countdown')?.remove();}
   update(score: ScoreSystem, remaining: number, config: GameplayConfig): void {
-    const scoreValue=ui.querySelector<HTMLElement>('.hud-score b')!;
-    scoreValue.textContent=String(score.score).padStart(5,'0');
-    if(score.score!==this.previousScore){scoreValue.classList.remove('hud-pop');void scoreValue.offsetWidth;scoreValue.classList.add('hud-pop');this.previousScore=score.score;}
-    ui.dataset.score=String(score.score);
-    ui.querySelector('.hud-combo b')!.textContent=`×${score.multiplier}`;
-    const seconds=Math.ceil(remaining/1000);
-    ui.querySelector('.hud-clock b')!.textContent=`${Math.floor(seconds/60).toString().padStart(2,'0')}:${(seconds%60).toString().padStart(2,'0')}`;
-    ui.querySelector('.hud-clock')?.classList.toggle('urgent',seconds<=10);
-    ui.querySelector('.hud-goal b')!.textContent=score.complete?'¡EQUIPO COMPLETO!':'¡REÚNE LOS 4 REQUISITOS!';
-    CATEGORIES.forEach((key,i)=>{
-      const element=ui.querySelectorAll('.requirement-hud > div')[i]!;
-      element.querySelector('b')!.textContent=`${score.requirements[key]} / ${config.targets[key]}`;
-      (element.querySelector('i') as HTMLElement).style.setProperty('--progress',`${score.requirements[key]/config.targets[key]*100}%`);
-      element.classList.toggle('complete',score.requirements[key]>=config.targets[key]);
-    });
+    this.values.update(score.score, score.score, remaining, score.requirements, config.targets);
+    if (score.score !== this.previousScore) {
+      const points = ui.querySelector<HTMLElement>('.hud-score b')!;
+      points.classList.remove('hud-pop');
+      void points.offsetWidth;
+      points.classList.add('hud-pop');
+      this.previousScore = score.score;
+    }
+    if (this.lastCombo !== score.multiplier) {
+      this.lastCombo = score.multiplier;
+      ui.querySelector('.hud-combo b')!.textContent = `×${score.multiplier}`;
+    }
+    if (this.lastGoal !== score.complete) {
+      this.lastGoal = score.complete;
+      ui.querySelector('.hud-goal b')!.textContent = score.complete ? '¡EQUIPO COMPLETO!' : '¡REÚNE LOS 4 REQUISITOS!';
+    }
   }
   paused(resume: ()=>void, home: ()=>void, _volume: (music:number,effects:number)=>void): void {pausePanel(ui,this.scene,resume,home);}
   clearOverlay(): void {ui.querySelector('#game-overlay')!.innerHTML='';}
@@ -50,3 +56,4 @@ export class GameHUD {
     button('retry-round',retry);button('finish-home',home);ui.querySelector<HTMLButtonElement>('#retry-round')?.focus();
   }
 }
+
