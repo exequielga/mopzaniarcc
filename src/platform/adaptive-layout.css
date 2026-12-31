@@ -1,0 +1,84 @@
+/* P02.10. Native touch surfaces are separate from the scaled Phaser canvas. */
+#app.touch-layout>.direction-controls{
+ padding-inline:max(var(--safe-left),2vw) max(var(--safe-right),2vw);
+ bottom:max(var(--safe-bottom),2dvh);
+}
+#app.touch-layout>.direction-controls button{
+ --pad-size:clamp(62px,min(14vw,21dvh),132px);
+ width:var(--pad-size);height:var(--pad-size);
+}
+#app.touch-layout #ui:not(.compact-ui) :is(.arcade-pause-actions,.result-navigation,.difficulty-picker,.utility-controls) button{
+ min-width:60px;min-height:60px
+}
+/* Keep the main controls reachable on narrow phones and short windows. */
+#app #ui.compact-ui .mopzania-lobby{
+ padding:var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+ grid-template-rows:auto minmax(0,1fr) auto;
+}
+#app #ui.compact-ui .mopzania-lobby :is(.arcade-result,.arcade-lobby-content,.arcade-route){
+ min-height:0;overflow:auto;overscroll-behavior:contain;scroll-padding-block:8px
+}
+#app #ui.compact-ui .mopzania-lobby :is(header,footer) button{
+ min-height:44px;white-space:normal;min-width:0
+}
+#app #ui.compact-ui #game-overlay .arcade-pause-panel{
+ left:calc((100% + var(--safe-left) - var(--safe-right))/2);
+ top:calc((100% + var(--safe-top) - var(--safe-bottom))/2);
+ scroll-padding:10px
+}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"]{
+ padding-inline:var(--safe-left) var(--safe-right);padding-bottom:calc(var(--safe-bottom) + 12px);
+ scroll-padding-block:12px;overflow-x:hidden
+}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] :is(.home-hub.adventure-hub,.arcade-menu-credit),
+#app.portrait-menu #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick{
+ max-width:680px;margin-inline:auto
+}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour{
+ scroll-padding-block:12px;overflow-x:hidden;min-height:0
+}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .difficulty-picker button{
+ min-width:0;min-height:44px
+}
+@media(max-width:600px){
+ #app #ui.compact-ui .arcade-lobby-top>span{display:none}
+ #app #ui.compact-ui .mopzania-lobby .arcade-lobby-top button{font-size:12px;padding:4px 7px}
+ #app #ui.compact-ui .mopzania-lobby .arcade-result-stats{gap:5px}
+ #app #ui.compact-ui .mopzania-lobby .arcade-result-stats>span{min-width:0;overflow-wrap:anywhere}
+}
+@media(orientation:landscape) and (max-height:370px){
+ #app #ui.compact-ui .mopzania-lobby{gap:3px}
+ #app #ui.compact-ui .mopzania-lobby .arcade-result{scroll-padding-bottom:6px}
+ #app #ui.compact-ui .mopzania-lobby .arcade-result .arcade-intro-actions button{font-size:12px;padding:3px}
+ #app.short-landscape #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub{
+  overflow-y:auto;overscroll-behavior:contain;justify-content:flex-start
+ }
+}
+@media(min-width:700px) and (orientation:portrait){
+ #app.portrait-menu #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button{min-height:54px}
+ #app.portrait-menu #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button span{font-size:14px}
+ #app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .works-grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(220px,auto);flex:none
+ }
+}
+@media(min-width:800px) and (min-height:600px) and (orientation:landscape){
+ #app #ui.compact-ui.showing-results .mission-results.victory-panel{
+  width:min(65%,680px);right:var(--safe-right);top:50%;translate:0 -50%;
+  max-height:calc(100% - var(--safe-top) - var(--safe-bottom));overflow:auto
+ }
+ #app #ui.compact-ui.showing-results .victory-panel .result-requirements{
+  grid-template-columns:repeat(2,minmax(0,1fr))
+ }
+ #app #ui.compact-ui.showing-results .victory-panel .result-requirements span{font-size:14px}
+ #app #ui.compact-ui.showing-results .victory-panel .result-requirements .atlas-icon{width:38px;height:38px}
+ #app #ui.compact-ui.showing-results .victory-panel .result-requirements em{float:right;font-size:12px}
+}
+html body dialog:is(.control-dialog,.sound-settings-dialog,.passport-dialog,.hub-settings,.orientation-dialog,#ui.compact-ui .learning-dialog)[open]{
+ max-width:calc(var(--ux-viewport-width,100vw) - max(16px,env(safe-area-inset-left,0px) * 2,env(safe-area-inset-right,0px) * 2));
+ max-height:calc(var(--ux-viewport-height,100dvh) - max(16px,env(safe-area-inset-top,0px) * 2,env(safe-area-inset-bottom,0px) * 2));
+ scroll-padding:8px
+}
+/* Size painted artwork against its button, not the implicit grid tracks. */
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions :is(#play,#how-to,#choose-work):not(.art-missing) .cover-action-art{
+ position:absolute;inset:0;margin:auto;width:100%;height:100%;min-height:0;object-fit:contain
+}
