@@ -1,0 +1,118 @@
+/* The original artwork occupies a 1920 × 1080 stage. Stay between the
+   character and the workers, and keep the logo and skyline unobstructed. */
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions {
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:14px 10px;
+ align-items:center;
+}
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #play {
+ grid-column:1/-1; grid-row:1; width:560px;
+}
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #mopzania-mode {
+ grid-column:1/-1; grid-row:2; width:94%; margin:0;
+ min-height:104px; padding:8px 20px; border:4px solid #10315e;
+ border-radius:32px; color:#ffdf71;
+ background:linear-gradient(180deg,#3199e8,#1268bd 45%,#094991 53%,#093e82);
+ box-shadow:0 5px #06234c,0 9px 8px #07234666,inset 0 0 0 3px #ffcc43,inset 0 7px #fff7;
+}
+#app #ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-text {
+ flex:1; min-width:0; text-align:center; gap:2px;
+}
+#app #ui[data-screen="menu"] .home-hub #mopzania-mode strong {
+ font:normal 42px/1 Lilita,sans-serif; color:#ffdf58;
+ -webkit-text-stroke:4px #092751; paint-order:stroke fill; text-shadow:0 4px #092751;
+}
+#app #ui[data-screen="menu"] .home-hub #mopzania-mode small {
+ font:900 21px/1.1 Nunito,sans-serif; color:white; margin:3px 0 0;
+}
+#app #ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-arrow {width:36px;height:36px;margin:0 10px}
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #how-to {grid-column:1;grid-row:3;width:100%}
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #choose-work {grid-column:2;grid-row:3;width:100%}
+#app #ui[data-screen="menu"]:not(.compact-ui) .home-hub {
+ inset:425px auto auto 435px;width:680px;gap:20px;
+}
+#app #ui[data-screen="menu"]:not(.compact-ui) .home-hub #menu-passport {
+ border-radius:26px;padding:12px 16px 16px;gap:10px;
+}
+#app #ui[data-screen="menu"] .home-hub .medal-shelf-heading strong {font-weight:400}
+#app #ui[data-screen="menu"] .home-hub .medal-count {font-variant-numeric:tabular-nums}
+#app #ui[data-screen="menu"]>.home-tools.hub-quick {
+ background:linear-gradient(#164e88ed,#082951ed);
+ box-shadow:0 4px 0 #051e40, inset 0 2px #93dcff;
+ border:3px solid #09264b;border-radius:28px;padding:8px;
+}
+#app #ui[data-screen="menu"]:not(.compact-ui)>.home-tools.hub-quick {grid-template-columns:repeat(6,88px);gap:4px}
+#app #ui[data-screen="menu"]>.home-tools.hub-quick button {
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ width:100%;gap:5px; height:78px; border-radius:18px;
+ border:1px solid #c5ebff65;box-shadow:inset 0 2px #b2ecff55;
+}
+#app #ui[data-screen="menu"]>.home-tools.hub-quick button span {font-size:14px}
+#app #ui[data-screen="menu"]>.home-tools.hub-quick button[aria-pressed=true] {background:var(--arc-gold);color:#102e53}
+#app #ui[data-screen="menu"] .home-hub button:focus-visible,
+#app #ui[data-screen="menu"]>.home-tools button:focus-visible {
+ outline:4px solid #fff6bc;outline-offset:2px;filter:drop-shadow(0 0 4px #082144)
+}
+#app #ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions .menu42-button.art-missing {
+ background:var(--arc-gold);border:3px solid #123263;border-radius:24px;color:#102e53;
+ min-height:44px;
+}
+#app #ui[data-screen="menu"] .home-hub .art-missing .cover-action-fallback{font-size:clamp(14px,2.6vw,32px)}
+#app #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick {padding:4px;border:2px solid #09264b;border-radius:17px}
+#app #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button {height:44px;min-height:44px;gap:2px;border-radius:12px}
+#app #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button span {font-size:8px}
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions {gap:4px 6px}
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #mopzania-mode {
+ width:98%;height:clamp(44px,8vh,68px);min-height:44px;padding:2px 6px;
+ border-width:2px;border-radius:15px;gap:3px;box-shadow:0 2px #06234c,inset 0 0 0 1px #ffd44d;
+}
+#app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode strong {font-size:clamp(15px,2.25vw,24px);-webkit-text-stroke:2px #092751;text-shadow:0 2px #092751}
+#app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode small {font-size:clamp(9px,1.2vw,14px);margin:0}
+#app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-arrow{width:16px;height:16px;margin:0 3px}
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #play {width:85%;height:clamp(44px,calc(var(--game-height)*.16),92px)}
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions :is(#how-to,#choose-work) {height:44px;min-height:44px}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #play {height:clamp(72px,12vh,116px)}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode strong {font-size:21px}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode small {font-size:11px}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-tools.hub-quick {grid-template-columns:repeat(3,1fr)}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-tools.hub-quick button {flex-direction:row;gap:4px}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-tools.hub-quick button span {font-size:11px}
+@media(max-width:720px) and (orientation:landscape){
+ #app #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick {grid-template-columns:repeat(3,44px);gap:2px}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-arrow {display:none}
+}
+#app #ui[data-screen="menu"] .home-hub #challenge-rules .record-invite {display:inline}
+#app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-text {display:block}
+#app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode small {display:block;margin-top:2px}
+#app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions :is(#play,#how-to,#choose-work):not(.art-missing) {
+ box-shadow:none; background:none; border:0;
+}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub {gap:14px}
+#app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions {gap:10px 6px}
+@media(orientation:landscape) and (max-height:540px) {
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #challenge-rules .record-invite,
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode .challenge-arrow {display:none}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode strong {font-size:clamp(14px,4vh,19px);white-space:nowrap}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #mopzania-mode small {font-size:11px}
+}
+@media(orientation:landscape) and (max-height:365px) {
+ #app.short-landscape #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub {bottom:max(7px,var(--safe-bottom));gap:0}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions {row-gap:2px}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions #play {height:44px;min-height:44px}
+ #app #ui.compact-ui[data-screen="menu"] .home-hub #menu-passport.hub-passport {padding:2px 5px 4px;gap:1px}
+}
+@media(orientation:portrait) and (max-width:360px) {
+ #app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub {gap:5px}
+ #app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub .hub-actions {gap:4px}
+ #app.portrait-menu #ui.compact-ui[data-screen="menu"] .home-tools.hub-quick button span {font-size:10px}
+}
+#app #ui[data-screen="menu"]:not(.compact-ui) .arcade-menu-credit {
+ bottom:16px;padding:6px 20px;background:#092e57eb;color:#fff8df;
+ border-radius:20px;font-size:17px;letter-spacing:.3px;
+}
+@media (orientation:landscape) and (max-height:405px) {
+ #app.short-landscape #ui.compact-ui[data-screen="menu"] .home-hub.adventure-hub {
+  bottom:max(6px,var(--safe-bottom)); gap:1px;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="menu"] .home-hub .hub-actions #play {height:clamp(44px,calc(var(--game-height)*.145),58px)}
+}
