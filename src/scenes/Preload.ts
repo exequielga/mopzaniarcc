@@ -1,8 +1,9 @@
+import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import { animationManifest, registerAnimations } from '../animation/manifest';
 import { DEV_ASSETS } from '../config';
-import { screen, ui } from '../ui';
+import { ui } from '../ui';
 import { ART, SOUNDS, addAtlasFrames } from '../art';
 import type { Environment, WorldAudioId } from '../audio/WorldAudioPolicy';
 import { AUDIO_EFFECTS } from '../systems/AudioSystem';
@@ -81,11 +82,10 @@ export class Preload extends Phaser.Scene {
   constructor() { super('Preload'); }
   preload(): void {
     this.failures=[];
-    screen('<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">¡HORMIGÓN SE PREPARA!</h1><progress max="1" value="0" aria-label="Carga de recursos"></progress><p>Preparando la aventura…</p></section>', 'loading');
     enableResourceRetry(this);
+    loadingPanel(this,ui,'Preload');
     this.load.setBaseURL(import.meta.env.BASE_URL);
     this.load.on('loaderror',(file: Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});
-    this.load.on('progress',(value: number)=>{const progress=ui.querySelector('progress');if(progress)progress.value=value;});
     if (diagnostics) {
       queueGameplay(this);
       this.loadDiagnosticAudio();
@@ -100,7 +100,7 @@ export class Preload extends Phaser.Scene {
       for (const name of ['construction','victory','results']) audio(this, `music-${name}`, `assets/audio/music/${name}.wav`);
       for (const name of AUDIO_EFFECTS) audio(this, `sfx-${name}`, `assets/audio/sfx/${name}.wav`);
     }
-    this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>{this.load.off('loaderror');this.load.off('progress');});
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>{this.load.off('loaderror');});
   }
   // Keep the complete diagnostic catalog and the audio installers' verified declarations.
   private loadDiagnosticAudio(): void {

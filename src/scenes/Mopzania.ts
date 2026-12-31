@@ -1,3 +1,4 @@
+import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import {screen,ui} from '../ui';
@@ -23,6 +24,7 @@ export class Mopzania extends Phaser.Scene {
  constructor(){super('Mopzania');}
  preload():void{
   enableResourceRetry(this);
+  loadingPanel(this,ui,'Mopzania');
   this.failures=[];this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});loadMenu(this);
  }
  create(data:{result?:boolean}={}):void{

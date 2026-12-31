@@ -1,3 +1,4 @@
+import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import {ART} from '../art';
@@ -22,6 +23,7 @@ export class MissionSelection extends Phaser.Scene {
  constructor(){super('MissionSelection');}
  preload():void{
   enableResourceRetry(this);
+  loadingPanel(this,ui,'MissionSelection');
   this.load.setBaseURL(import.meta.env.BASE_URL);
   queueSelectorMusic(this);
  }

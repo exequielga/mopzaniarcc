@@ -1,10 +1,11 @@
+import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import { CONFIG_PATH, localUrl } from '../assets';
 import { preferences } from '../settings';
 import { animationManifest } from '../animation/manifest';
 import { gameplayConfig } from '../gameplay/config';
-import { screen, ui } from '../ui';
+import { ui } from '../ui';
 import {initializeObjectCatalog} from '../education/ObjectCatalog';
 
 export class Boot extends Phaser.Scene {
@@ -13,21 +14,17 @@ export class Boot extends Phaser.Scene {
 
   preload(): void {
     this.failures = [];
-    screen('<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">¡PREPARANDO LA MISIÓN!</h1><progress max="1" value="0" aria-label="Carga de recursos"></progress><p>Cargando el mundo de Hormigón…</p></section>', 'loading');
     enableResourceRetry(this);
+    loadingPanel(this,ui,'Boot');
     this.load.setBaseURL(import.meta.env.BASE_URL);
     this.load.on('loaderror', (file: Phaser.Loader.File) => { if(file.type!=='audio')this.failures.push(String(file.url)); });
-    this.load.on('progress', (value: number) => {
-      const progress = ui.querySelector('progress');
-      if (progress) progress.value = value;
-    });
     if (!this.cache.json.exists('game-config')) this.load.json('game-config', CONFIG_PATH);
     if (!this.cache.json.exists('gameplay')) this.load.json('gameplay','data/gameplay.json');
     if (!this.cache.json.exists('object-catalog')) this.load.json('object-catalog','data/object-catalog.json');
     if (!this.cache.json.exists('animations')) this.load.json('animations','data/animations.json');
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.load.off('loaderror');
-      this.load.off('progress');
+
     });
   }
 

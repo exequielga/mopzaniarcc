@@ -49,7 +49,9 @@ export function enableResourceRetry(scene: Phaser.Scene): void {
     file.onError = function(xhr, event) {
       if (stopped) return;
       if (!(xhr instanceof XMLHttpRequest) || this.retryAttempts <= 0) return failed.call(this,xhr,event);
+      loader.emit('resource-retry',1);
       const timer = setTimeout(() => {
+        if (!stopped) loader.emit('resource-retry',-1);
         timers.delete(timer);
         if (!stopped) failed.call(this,xhr,event);
       }, this.retryAttempts === initial ? 350 : 1000);

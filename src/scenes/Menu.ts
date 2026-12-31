@@ -1,6 +1,7 @@
+import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
-import { screen, ui } from '../ui';
+import { ui } from '../ui';
 import { preferences,restorePreferences } from '../settings';
 import {restoreControls} from '../input/InputManager';
 import {exhibitionSettings} from '../mopzania/Exhibition';
@@ -19,17 +20,16 @@ export class Menu extends Phaser.Scene {
   constructor() { super('Menu'); }
   preload():void {
     enableResourceRetry(this);
+    loadingPanel(this,ui,'Menu');
     this.failures=[];
-    screen('<section class="loading"><span>HORMIGÓN</span><h1 tabindex="-1">¡LA AVENTURA NOS ESPERA!</h1><progress max="1" value="0" aria-label="Carga del menú"></progress><p>Preparando el paisaje…</p></section>','loading');
     this.load.on('loaderror',(file:Phaser.Loader.File)=>{
       if(file.key==='menu42-audio'||file.key==='menu42-music'||file.key.startsWith('menu42-sfx-'))return;
       this.failures.push(String(file.url));
     });
-    this.load.on('progress',(value:number)=>{const progress=ui.querySelector('progress');if(progress)progress.value=value;});
     loadMenu(this);
   }
   create(data:{traditional?:boolean}={}):void {
-    this.load.off('loaderror');this.load.off('progress');this.leaving=false;
+    this.load.off('loaderror');this.leaving=false;
     restorePreferences();restoreControls();
     if(this.failures.length){this.scene.start('Error',{retryScene:'Menu',failures:this.failures,retryData:data});return;}
     if(exhibitionSettings().enabled&&!data.traditional){this.scene.start('Mopzania');return;}
