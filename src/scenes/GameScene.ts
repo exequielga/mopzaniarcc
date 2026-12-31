@@ -162,7 +162,7 @@ export class GameScene extends Phaser.Scene {
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
     this.arcade=new ArcadeFeedback(ui,record);
-    this.learning=new CollectionLearning(this,ui);
+    this.learning=new CollectionLearning(this,ui,this.mission.environment);
     if(this.illustrated)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
     this.pool=Array.from({length:28},()=>new FallingItem(this,this.illustrated));
     this.inputSystem=new InputSystem(this,()=>this.movement.x,value=>this.setPaused(value));
@@ -235,10 +235,11 @@ export class GameScene extends Phaser.Scene {
         const priorRequirement=isRequirement(event.kind)?this.score.requirements[event.kind]:0;
         const points=this.score.collect(event.kind,this.powers.multiplier,protectedHit);
         if(isRequirement(event.kind)){
-          this.learning.collected(event.kind);
+          this.learning.collected(event.kind,this.score.requirements[event.kind]===this.config.targets[event.kind]&&priorRequirement<this.config.targets[event.kind]);
           flyRequirement(CATEGORIES.indexOf(event.kind),contactX,basket.y,this.illustrated?bridgeUrl(event.kind):undefined);
           if(playCaptureStamp(priorRequirement<this.config.targets[event.kind]&&this.score.requirements[event.kind]===this.config.targets[event.kind],this.config.comboThresholds.includes(this.score.streak)))this.audioSystem.play('stamp');
         }
+        if(bad&&!protectedHit)this.learning.mistake(event.kind);
         this.collectionLog.push({id:event.id,kind:event.kind,points,score:this.score.score});
         if(this.run){
           this.run.observe(this.score.score,this.score.maxCombo,this.clock.elapsed);this.run.capture(event.id,objectDefinition(event.kind).category);
@@ -266,6 +267,7 @@ export class GameScene extends Phaser.Scene {
         if(this.score.complete&&!this.requirementsEmitted){this.requirementsEmitted=true;this.requirementsCompletedAt=this.clock.elapsed;this.events.emit('requirements-complete',{...this.score.requirements});}
       }else if(item.physicalY>1080){this.score.miss(item.event.kind);item.release();}
     }
+    this.learning.update(this.clock.elapsed,this.clock.remaining,this.score.requirements,this.config.targets,this.pool);
     const second=Math.ceil(this.clock.remaining/1000);
     this.lastBasket=basket;
     if(second!==this.lastSecond){this.lastSecond=second;if(second<=10&&second>0)this.audioSystem.play('tick',1+(10-second)*.025);this.audioSystem.tension(second<=10);}

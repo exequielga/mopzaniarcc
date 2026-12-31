@@ -1,0 +1,22 @@
+#app #ui .capture-meaning.hormigon-guide{
+ position:absolute;inset:300px auto auto 12px;width:170px;max-width:none;
+ display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 8px;
+ border:3px solid #ffda68;border-radius:20px;background:linear-gradient(#185797,#082652);
+ text-align:center;color:#fff9df;box-shadow:0 4px #05234b;pointer-events:none;z-index:7;
+}
+#app #ui .hormigon-guide[hidden],#app #ui .hormigon-guide canvas[hidden]{display:none!important}
+#app #ui .hormigon-guide.guide-covered,#app #ui:has(#game-overlay .arcade-pause-panel) .hormigon-guide{visibility:hidden}
+#app #ui .hormigon-guide canvas{width:88px;height:88px;background:#9bddfa;border:2px solid #fff5c5;border-radius:50%}
+#app #ui .hormigon-guide strong{color:#ffdf74;font:21px/1.05 Lilita,sans-serif}
+#app #ui .hormigon-guide p{font:900 19px/1.2 Nunito,sans-serif;margin:0;overflow-wrap:anywhere}
+#app #ui .hormigon-guide[data-mood=happy]{border-color:#83fabe;background:linear-gradient(#126468,#063950)}
+#app #ui.compact-ui aside.capture-meaning.hormigon-guide{
+ left:50%;top:calc(var(--safe-top,8px) + 56px);transform:translateX(-50%);width:min(39%,360px);
+ display:grid;grid-template-columns:auto minmax(0,1fr);text-align:left;
+ padding:4px 7px;gap:2px 6px;border-radius:13px;border-width:2px
+}
+#app #ui.compact-ui.mopzania-playing .capture-meaning.hormigon-guide{top:calc(var(--safe-top,8px) + 91px)}
+#app #ui.compact-ui .hormigon-guide canvas{width:clamp(34px,5vw,54px);height:auto;grid-row:1/3}
+#app #ui.compact-ui .hormigon-guide :is(strong,p){grid-column:2}
+#app #ui.compact-ui .hormigon-guide strong{font-size:clamp(12px,1.65vw,17px)}
+#app #ui.compact-ui .hormigon-guide p{font-size:clamp(11px,1.48vw,15px)}

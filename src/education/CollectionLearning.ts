@@ -1,19 +1,158 @@
 import type Phaser from 'phaser';
-import type {Category} from '../gameplay/types';
-import {objectDefinition,objectUrl} from './ObjectCatalog';
+import {CATEGORIES,type Category,type ItemKind} from '../gameplay/types';
+import {objectDefinition} from './ObjectCatalog';
+import {controlMode} from '../input/InputManager';
+import './hormigon-guide.css';
 
-/** A short, non-modal explanation on the first real capture of each category. */
+const benefits={
+ bridge:'Con este puente, las familias cruzan el río.',
+ road:'Esta carretera conecta a las comunidades.',
+ water:'Esta obra lleva agua potable a las familias.',
+ airport:'El aeropuerto acerca a las familias que viven lejos.'
+};
+const lessons:Record<Category,string>={
+ profesionales:'Los profesionales saben cómo hacer la obra.',
+ experiencia:'Las obras anteriores muestran lo que sabe hacer tu equipo.',
+ recursos:'Con los recursos se compran materiales y herramientas.',
+ documentos:'El Registro revisa estos papeles para conocer a tu empresa.'
+};
+type Counts=Readonly<Record<Category,number>>;
+type Item={readonly active:boolean;readonly x:number;readonly physicalY:number;readonly radius:number};
+type Tip={id:string;title:string;body:string;happy?:boolean;expires?:number};
+
+/** One reusable, non-modal guide driven only by active gameplay time. */
 export class CollectionLearning {
- private readonly seen=new Set<Category>();
- private readonly queue:Category[]=[];
  private readonly node=document.createElement('aside');
- private active=false;
- constructor(private readonly scene:Phaser.Scene,root:HTMLElement){this.node.className='capture-meaning';this.node.hidden=true;this.node.setAttribute('role','status');root.append(this.node);}
- collected(id:Category):void {if(this.seen.has(id))return;this.seen.add(id);this.queue.push(id);this.next();}
- private next():void {
-  if(this.active)return;const id=this.queue.shift();if(!id)return;this.active=true;const d=objectDefinition(id);
-  this.node.innerHTML=`<img src="${objectUrl(id)}" alt=""><b>${d.childName}</b><span>${d.description}</span>`;this.node.hidden=false;this.node.dataset.kind=id;
-  this.scene.time.delayedCall(3800,()=>{this.active=false;this.node.hidden=true;this.next();});
+ private readonly portrait=document.createElement('canvas');
+ private readonly title=document.createElement('strong');
+ private readonly body=document.createElement('p');
+ private readonly seen=new Set<Category>();
+ private readonly completed=new Set<Category>();
+ private readonly queue:Tip[]=[];
+ private readonly observer:ResizeObserver|undefined;
+ private readonly world:HTMLCanvasElement|null;
+ private area:{left:number;right:number;top:number;bottom:number}|undefined;
+ private current:Tip|undefined;
+ private now=0;
+ private since=0;
+ private visibleMs=0;
+ private nextAt=850;
+ private lastError=-15000;
+ private reminder=false;
+ private introduced=false;
+ private finished=false;
+ private closed=false;
+
+ constructor(private readonly scene:Phaser.Scene,root:HTMLElement,private readonly work:keyof typeof benefits='bridge'){
+  this.node.className='capture-meaning hormigon-guide';
+  this.node.hidden=true;
+  this.node.setAttribute('role','status');
+  this.node.setAttribute('aria-atomic','true');
+  this.portrait.width=this.portrait.height=144;
+  this.portrait.setAttribute('aria-hidden','true');
+  this.node.append(this.portrait,this.title,this.body);
+  root.append(this.node);
+  this.world=document.querySelector<HTMLCanvasElement>('#game canvas');
+  this.observer=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(()=>this.measure());
+  this.observer?.observe(this.node);
+  this.observer?.observe(root);
+  if(this.world)this.observer?.observe(this.world);
  }
- clear():void {this.queue.length=0;this.node.remove();}
+ private measure():void{
+  if(!this.world||this.node.hidden||this.closed)return;
+  const w=this.world.getBoundingClientRect(),r=this.node.getBoundingClientRect();
+  if(w.width&&w.height)this.area={left:(r.left-w.left)*1920/w.width,right:(r.right-w.left)*1920/w.width,
+   top:(r.top-w.top)*1080/w.height,bottom:(r.bottom-w.top)*1080/w.height};
+ }
+ private draw(happy:boolean):void{
+  const pose=happy?'celebrate':'idle',key='bridge42-hero-'+pose;
+  const frame=this.scene.textures.exists(key)?this.scene.textures.getFrame(key,'hero-'+pose+'-00'):null;
+  const ctx=this.portrait.getContext('2d');
+  this.portrait.hidden=!frame||!ctx;
+  if(!frame||!ctx)return;
+  const size=frame.cutWidth*.5;
+  ctx.clearRect(0,0,144,144);
+  ctx.drawImage(frame.source.image as CanvasImageSource,frame.cutX+frame.cutWidth*.24,
+   frame.cutY+frame.cutHeight*(happy ? .35 : .29),size,size,0,0,144,144);
+ }
+ private show(tip:Tip):void{
+  this.current=tip;this.since=this.now;this.visibleMs=0;
+  this.node.dataset.kind=tip.id;
+  this.node.dataset.mood=tip.happy?'happy':'help';
+  this.draw(!!tip.happy);
+  this.title.textContent='Hormigón · '+tip.title;
+  this.body.textContent=tip.body;
+  this.node.hidden=false;
+  this.measure();
+ }
+ private hide():void{
+  this.node.hidden=true;this.current=undefined;this.nextAt=this.now+1250;
+ }
+ collected(id:Category,done=false):void{
+  if(this.closed||this.finished)return;
+  const label=objectDefinition(id).childName;
+  if(!this.seen.has(id)){
+   this.seen.add(id);
+   this.queue.push({id,title:label,body:lessons[id]});
+  }
+  if(done&&!this.completed.has(id)){
+   this.completed.add(id);
+   if(this.completed.size===1)this.queue.unshift({id:'ready',title:'¡Muy bien!',body:'¡Completaste '+label.toLowerCase()+'! Busca los otros requisitos.',happy:true,expires:this.now+6500});
+  }
+ }
+ mistake(kind:ItemKind):void{
+  if(this.closed||this.finished||this.now-this.lastError<13000)return;
+  this.lastError=this.now;
+  this.queue.unshift({id:'avoid',title:'¡Tú puedes!',body:objectDefinition(kind).childName+': deja pasar ese objeto. Busca el símbolo ✓.',expires:this.now+6500});
+  if(this.current&&this.now-this.since>1800)this.hide();
+ }
+ update(now:number,remaining:number,counts:Counts,targets:Counts,items:readonly Item[]):void{
+  if(this.closed)return;
+  const delta=Math.max(0,now-this.now);
+  this.now=now;
+  if(remaining<=2200){if(this.current)this.hide();return;}
+  if(!this.introduced&&now>=850){
+   this.introduced=true;
+   this.queue.unshift({id:'move',title:'¡Vamos!',body:controlMode()==='TOUCH'?'Mantén pulsada una flecha para mover el canasto.':'Mueve el canasto con ← y → o con A y D.'},
+    {id:'registry',title:'Registro MOP',body:'El Registro revisa si tu empresa cumple los requisitos para participar.'},
+    {id:'roles',title:'El equipo',body:'Los consultores diseñan la obra. Los contratistas la construyen.'});
+  }
+  if(!this.finished&&this.completed.size===CATEGORIES.length){
+   this.finished=true;this.queue.length=0;
+   this.show({id:'benefit',title:'¡Equipo listo!',body:benefits[this.work],happy:true});
+  }else if(!this.finished&&(!this.reminder||this.current?.id==="goal")&&remaining<=15000){
+   this.reminder=true;
+   const key=CATEGORIES.find(k=>counts[k]<targets[k]);
+   if(key){
+    const left=targets[key]-counts[key];
+    this.queue.length=0;
+    const message=objectDefinition(key).childName+': '+(left===1?'falta 1 objeto.':'faltan '+left+' objetos.');
+    if(message!==this.current?.body){
+     this.show({id:'goal',title:'¡Vamos!',body:message});
+    }
+   }else if(this.current?.id==='goal')this.hide();
+  }
+  if(!this.current&&now>=this.nextAt){
+   while(this.queue.length){
+    const tip=this.queue.shift()!;
+    if(tip.expires!==undefined&&tip.expires<now)continue;
+    this.show(tip);break;
+   }
+  }
+  if(!this.current)return;
+  // Yield to falling objects. The cached rectangle is in Phaser world units.
+  const a=this.area;
+  let covered=false;
+  if(a)for(const item of items){
+   if(!item.active)continue;
+   const pad=item.radius+8;
+   if(item.x+pad>=a.left&&item.x-pad<=a.right&&item.physicalY+pad>=a.top&&item.physicalY-pad<=a.bottom){covered=true;break;}
+  }
+  this.node.classList.toggle('guide-covered',covered);
+  if(!covered&&this.since!==now)this.visibleMs+=delta;
+  if(this.visibleMs>=4400||now-this.since>=7600)this.hide();
+ }
+ clear():void{
+  this.closed=true;this.observer?.disconnect();this.queue.length=0;this.node.remove();
+ }
 }
