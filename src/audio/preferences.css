@@ -1,0 +1,71 @@
+/* P02.08 */
+#hub-settings,#control-dialog,#sound-settings-dialog{
+ background:linear-gradient(145deg,#1b619f,#103f79 42%,#071f48);
+ border:3px solid #ffda66;color:#fff7de;border-radius:24px;
+ box-shadow:0 5px #052044,inset 0 2px #ffffff38,0 14px 48px #03172d91;
+ overscroll-behavior:contain
+}
+#hub-settings .settings-list button,#control-dialog label,#sound-settings-dialog [data-toggle],#control-fullscreen{
+ background:linear-gradient(#216eb0,#0d437e);color:#fff9df;border:2px solid #519ad6;
+ border-radius:13px;box-shadow:0 3px #051d42,inset 0 2px #b5e8ff50
+}
+#hub-settings .settings-list :is(small,em){color:#daefff}
+#hub-settings .settings-list [aria-pressed=true] em,#sound-settings-dialog [aria-pressed=true] b{
+ color:#102e54;background:#ffdc68;box-shadow:inset 0 2px #ffefa4
+}
+#sound-settings-dialog [data-toggle] b,#hub-settings .settings-list [aria-pressed] em{
+ padding:5px 9px;min-width:36px;border-radius:99px;font:15px/1 Lilita,sans-serif;text-align:center
+}
+#sound-settings-dialog [aria-pressed=false] b,#hub-settings .settings-list [aria-pressed=false] em{background:#061e43;color:#d1eaff}
+#sound-settings-dialog .sound-settings-grid section{background:#061f46;border-color:#437caf}
+#sound-settings-dialog .mix-slider{padding:4px 9px 0;border-radius:10px;background:#0f3665}
+#sound-settings-dialog .mix-slider output{color:#ffdf73;font:17px/1 Lilita,sans-serif}
+#sound-settings-dialog .mix-slider input{
+ min-width:0;appearance:none;cursor:pointer;--fill:#ffcf47;
+ background:linear-gradient(to right,var(--fill) var(--volume),#041937 var(--volume)) center/100% 8px no-repeat
+}
+#sound-settings-dialog .mix-muted input{--fill:#9fc6e3}
+#sound-settings-dialog .mix-slider input::-webkit-slider-thumb{appearance:none;background:#ffdb62;width:24px;height:24px;border:3px solid #fff9d1;border-radius:50%;box-shadow:0 2px 3px #031637}
+#sound-settings-dialog .mix-slider input::-moz-range-thumb{background:#ffdb62;width:19px;height:19px;border:3px solid #fff9d1;border-radius:50%}
+#sound-settings-dialog #mix-state{grid-column:1/-1;margin:0;color:#ffdf7b;font-size:13px}
+#sound-settings-dialog #effects-hint{font-weight:800;color:#cdeaff;margin:0}
+#control-dialog label:has(:checked){background:#0b3059;color:#fff7cb;border-color:#ffda68;box-shadow:inset 5px 0 #ffda68}
+#control-dialog label:has(:checked) b,#control-status{color:#ffdf79}
+#control-dialog label small{color:#dceeff}
+#control-dialog label:focus-within,#control-dialog button:focus-visible,#sound-settings-dialog :focus-visible,#hub-settings button:focus-visible{outline:3px solid white;outline-offset:2px}
+#control-dialog .control-actions{display:grid;grid-template-columns:1.2fr 1fr;gap:9px}
+#control-dialog .control-actions button{width:100%;min-width:0;margin:0;padding:6px;min-height:44px;cursor:pointer;font:18px Lilita,sans-serif}
+#control-dialog #control-done,#sound-settings-dialog #sound-settings-done{background:linear-gradient(#ffe781,#ffaf25);color:#102e54;border:2px solid #fff1b1;border-radius:14px;box-shadow:0 3px #a45d18}
+#control-dialog #display-status:empty{display:none}
+#control-dialog #display-status{font-size:13px;margin-bottom:0}
+#control-dialog button:disabled{opacity:.65}
+html.a11y-contrast :is(#sound-settings-dialog,#control-dialog,#hub-settings) :is(button,label,section){border-color:#fff}
+@media(max-width:620px) and (orientation:portrait){
+ #sound-settings-dialog .sound-settings-grid{grid-template-columns:minmax(0,1fr)}
+ #sound-settings-dialog h2{font-size:24px}
+ #sound-settings-dialog footer{position:sticky;bottom:0;padding:5px;background:#0a2a54;border-radius:16px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #sound-settings-dialog{padding:6px 10px}
+ #sound-settings-dialog header span{display:none}
+ #sound-settings-dialog h2{font-size:22px}
+ #sound-settings-dialog .sound-settings-grid{grid-template-columns:1fr 1fr;gap:6px;margin:4px 0}
+ #sound-settings-dialog .sound-settings-grid section{padding:5px;gap:4px}
+ #sound-settings-dialog [data-toggle]{padding:3px 5px;font-size:12px}
+ #sound-settings-dialog [data-toggle] b{font-size:12px;min-width:26px;padding:4px}
+ #sound-settings-dialog .effects-profile{font-size:12px;gap:2px}
+ #sound-settings-dialog .mix-slider{padding:2px 4px 0}
+ #sound-settings-dialog #mix-state{font-size:11px}
+ #sound-settings-dialog .effects-profile select{padding:3px}
+}
+#control-dialog .control-actions #control-done.arcade-button{background:linear-gradient(#ffe781,#ffaf25);color:#102e54;text-shadow:none}
+@media(max-height:340px) and (orientation:landscape){
+ #sound-settings-dialog{padding:2px 8px}
+ #sound-settings-dialog .sound-settings-grid{margin:2px 0;gap:4px}
+ #sound-settings-dialog .sound-settings-grid section{gap:3px;padding:4px}
+}
+@media(max-width:620px) and (orientation:portrait){
+ #sound-settings-dialog{padding:9px}
+ #sound-settings-dialog .sound-settings-grid{margin:4px 0;gap:8px}
+ #sound-settings-dialog .sound-settings-grid section{gap:5px}
+}
