@@ -1,15 +1,10 @@
 import type Phaser from 'phaser';
 import {CATEGORIES,type Category,type ItemKind} from '../gameplay/types';
-import {objectDefinition} from './ObjectCatalog';
+import {objectDefinition,objectUrl} from './ObjectCatalog';
 import {controlMode} from '../input/InputManager';
 import './hormigon-guide.css';
 
-const benefits={
- bridge:'Con este puente, las familias cruzan el río.',
- road:'Esta carretera conecta a las comunidades.',
- water:'Esta obra lleva agua potable a las familias.',
- airport:'El aeropuerto acerca a las familias que viven lejos.'
-};
+import {benefits} from './WorkBenefits';
 const lessons:Record<Category,string>={
  profesionales:'Los profesionales saben cómo hacer la obra.',
  experiencia:'Las obras anteriores muestran lo que sabe hacer tu equipo.',
@@ -24,6 +19,9 @@ type Tip={id:string;title:string;body:string;happy?:boolean;expires?:number};
 export class CollectionLearning {
  private readonly node=document.createElement('aside');
  private readonly portrait=document.createElement('canvas');
+ private readonly icon=document.createElement('img');
+ private avoid=false;
+ private duration=0;
  private readonly title=document.createElement('strong');
  private readonly body=document.createElement('p');
  private readonly seen=new Set<Category>();
@@ -43,14 +41,16 @@ export class CollectionLearning {
  private finished=false;
  private closed=false;
 
- constructor(private readonly scene:Phaser.Scene,root:HTMLElement,private readonly work:keyof typeof benefits='bridge'){
+ constructor(private readonly scene:Phaser.Scene,root:HTMLElement,work:keyof typeof benefits='bridge'){
   this.node.className='capture-meaning hormigon-guide';
   this.node.hidden=true;
+  this.node.dataset.benefit=benefits[work];
   this.node.setAttribute('role','status');
   this.node.setAttribute('aria-atomic','true');
   this.portrait.width=this.portrait.height=144;
   this.portrait.setAttribute('aria-hidden','true');
-  this.node.append(this.portrait,this.title,this.body);
+  this.icon.alt='';this.icon.hidden=true;
+  this.node.append(this.portrait,this.icon,this.title,this.body);
   root.append(this.node);
   this.world=document.querySelector<HTMLCanvasElement>('#game canvas');
   this.observer=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(()=>this.measure());
@@ -79,7 +79,15 @@ export class CollectionLearning {
   this.current=tip;this.since=this.now;this.visibleMs=0;
   this.node.dataset.kind=tip.id;
   this.node.dataset.mood=tip.happy?'happy':'help';
+  this.icon.hidden=true;
   this.draw(!!tip.happy);
+  this.duration=Math.min(8500,Math.max(4400,tip.body.split(/\s+/).length*650));
+  if(tip.id==='avoid')this.node.dataset.lastAdvice=tip.body;
+  if(tip.id!=='goal'&&tip.id!=='avoid'){
+   const memory=document.createElement('span');
+   memory.hidden=true;memory.className='guide-memory';memory.textContent=tip.body;
+   this.node.append(memory);
+  }
   this.title.textContent='Hormigón · '+tip.title;
   this.body.textContent=tip.body;
   this.node.hidden=false;
@@ -97,14 +105,15 @@ export class CollectionLearning {
   }
   if(done&&!this.completed.has(id)){
    this.completed.add(id);
-   if(this.completed.size===1)this.queue.unshift({id:'ready',title:'¡Muy bien!',body:'¡Completaste '+label.toLowerCase()+'! Busca los otros requisitos.',happy:true,expires:this.now+6500});
+   if(this.completed.size===1)this.queue.unshift({id:'ready',title:'¡Muy bien!',body:'¡Completaste '+label.toLowerCase()+'!',happy:true,expires:this.now+6500});
   }
  }
  mistake(kind:ItemKind):void{
   if(this.closed||this.finished||this.now-this.lastError<13000)return;
   this.lastError=this.now;
-  this.queue.unshift({id:'avoid',title:'¡Tú puedes!',body:objectDefinition(kind).childName+': deja pasar ese objeto. Busca el símbolo ✓.',expires:this.now+6500});
-  if(this.current&&this.now-this.since>1800)this.hide();
+  this.avoid=true;
+  this.node.dataset.lastAdvice='Deja pasar '+objectDefinition(kind).childName.toLowerCase()+'. Busca un requisito pendiente.';
+
  }
  update(now:number,remaining:number,counts:Counts,targets:Counts,items:readonly Item[]):void{
   if(this.closed)return;
@@ -113,24 +122,31 @@ export class CollectionLearning {
   if(remaining<=2200){if(this.current)this.hide();return;}
   if(!this.introduced&&now>=850){
    this.introduced=true;
-   this.queue.unshift({id:'move',title:'¡Vamos!',body:controlMode()==='TOUCH'?'Mantén pulsada una flecha para mover el canasto.':'Mueve el canasto con ← y → o con A y D.'},
-    {id:'registry',title:'Registro MOP',body:'El Registro revisa si tu empresa cumple los requisitos para participar.'},
+   this.queue.unshift({id:'move',title:'¡Vamos!',body:controlMode()==='TOUCH'?'Mantén una flecha pulsada para moverte.':'Usa las flechas ← → o A y D.'},
+    {id:'registry',title:'Registro MOP',body:'El Registro del MOP revisa los requisitos de tu empresa.'},
     {id:'roles',title:'El equipo',body:'Los consultores diseñan la obra. Los contratistas la construyen.'});
   }
   if(!this.finished&&this.completed.size===CATEGORIES.length){
    this.finished=true;this.queue.length=0;
-   this.show({id:'benefit',title:'¡Equipo listo!',body:benefits[this.work],happy:true});
-  }else if(!this.finished&&(!this.reminder||this.current?.id==="goal")&&remaining<=15000){
-   this.reminder=true;
-   const key=CATEGORIES.find(k=>counts[k]<targets[k]);
-   if(key){
-    const left=targets[key]-counts[key];
-    this.queue.length=0;
-    const message=objectDefinition(key).childName+': '+(left===1?'falta 1 objeto.':'faltan '+left+' objetos.');
-    if(message!==this.current?.body){
-     this.show({id:'goal',title:'¡Vamos!',body:message});
+   this.show({id:'benefit',title:'¡Equipo listo!',body:'¡Reuniste los cuatro requisitos!',happy:true});
+  }else if(!this.finished){
+   const correcting=this.avoid||this.current?.id==='avoid';
+   const pending=correcting||this.current?.id==='goal'||(!this.reminder&&remaining<=15000);
+   if(pending){
+    this.avoid=false;
+    const key=CATEGORIES.find(k=>counts[k]<targets[k]);
+    if(key){
+     const left=targets[key]-counts[key],label=objectDefinition(key).childName;
+     const body=correcting?'Deja pasar ese objeto. Busca '+label.toLowerCase()+'.':
+      label+' · '+(left===1?'falta 1 objeto.':'faltan '+left+' objetos.');
+     if(!correcting){this.reminder=true;this.queue.length=0;}
+     if(body!==this.current?.body){
+      this.show({id:correcting?'avoid':'goal',title:correcting?'¡Tú puedes!':'¡Vamos!',body});
+      this.portrait.hidden=true;
+      this.icon.src=objectUrl(key);this.icon.hidden=false;
+     }
     }
-   }else if(this.current?.id==='goal')this.hide();
+   }
   }
   if(!this.current&&now>=this.nextAt){
    while(this.queue.length){
@@ -150,7 +166,7 @@ export class CollectionLearning {
   }
   this.node.classList.toggle('guide-covered',covered);
   if(!covered&&this.since!==now)this.visibleMs+=delta;
-  if(this.visibleMs>=4400||now-this.since>=7600)this.hide();
+  if(this.visibleMs>=this.duration||(this.current.id!=='avoid'&&now-this.since>=this.duration+3500))this.hide();
  }
  clear():void{
   this.closed=true;this.observer?.disconnect();this.queue.length=0;this.node.remove();

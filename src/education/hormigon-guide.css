@@ -20,3 +20,10 @@
 #app #ui.compact-ui .hormigon-guide :is(strong,p){grid-column:2}
 #app #ui.compact-ui .hormigon-guide strong{font-size:clamp(12px,1.65vw,17px)}
 #app #ui.compact-ui .hormigon-guide p{font-size:clamp(11px,1.48vw,15px)}
+
+#app #ui .hormigon-guide img{grid-row:1/3;width:74px;height:auto;justify-self:center}
+#app #ui .hormigon-guide img[hidden]{display:none!important}
+#app #ui.compact-ui .hormigon-guide img{width:clamp(32px,5vw,54px)}
+#app #ui.compact-ui .hormigon-guide p{font-size:clamp(14px,1.7vw,17px)}
+#app #ui.compact-ui .hormigon-guide strong{font-size:clamp(14px,1.8vw,18px)}
+#app #ui .hormigon-guide .guide-memory[hidden]{display:none!important}

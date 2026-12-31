@@ -10,6 +10,7 @@ import {openGrandVictory} from '../grand-victory/GrandVictoryView';
 
 export interface PassportOptions {
   readonly difficulty?: DifficultyId;
+  readonly onDifficultyChange?: (difficulty: DifficultyId) => void;
   readonly play: (missionId: string, difficulty: DifficultyId) => void;
 }
 const number = (value: number | undefined) => value === undefined ? '—' : value.toLocaleString('es-CL');
@@ -81,6 +82,7 @@ export function openPassport(scene: Phaser.Scene, root: HTMLElement, options: Pa
   const difficulty = dialog.querySelector<HTMLSelectElement>('#passport-difficulty')!;
   difficulty.addEventListener('change', () => {
     level = difficultyId(difficulty.value);
+    options.onDifficultyChange?.(level);
     for (const row of dialog.querySelectorAll<HTMLElement>('[data-level]')) row.classList.toggle('selected-level', row.dataset.level === level);
   });
   for (const launch of dialog.querySelectorAll<HTMLButtonElement>('[data-play]')) {
@@ -106,4 +108,5 @@ export function openPassport(scene: Phaser.Scene, root: HTMLElement, options: Pa
   try { dialog.showModal(); }
   catch (error) { finish(true); throw error; }
 }
+
 
