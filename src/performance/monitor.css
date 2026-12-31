@@ -1,0 +1,17 @@
+#mop-perf {
+  position:fixed; z-index:9000; left:max(8px,env(safe-area-inset-left));
+  bottom:max(8px,env(safe-area-inset-bottom)); pointer-events:none; user-select:none;
+  box-sizing:border-box; width:min(25em,94vw); padding:.8em 1em;
+  color:#b7d3eb; background:#061d36f2; border:1px solid #6299be;
+  border-radius:12px; font:500 clamp(11px,1vw,15px)/1.5 system-ui,sans-serif;
+  font-variant-numeric:tabular-nums; text-align:left;
+}
+#mop-perf[hidden] {display:none}
+#mop-perf header,#mop-perf div {display:flex;align-items:center;justify-content:space-between;gap:.5em}
+#mop-perf header {letter-spacing:.08em;font-weight:800;color:#fff;margin-bottom:.35em}
+#mop-perf strong {color:#80f9dc;font-size:1.2em;letter-spacing:0}
+#mop-perf b {color:white;font-weight:650;text-align:right}
+#mop-perf div:last-of-type {border-top:1px solid #45627a;padding-top:.25em;margin-top:.25em}
+#mop-perf div:last-of-type b {color:#ffdd7c}
+#mop-perf footer {font-size:.88em;margin-top:.45em;color:#9ec4df}
+@media(max-height:450px){#mop-perf{line-height:1.2;padding:.5em .8em}#mop-perf footer{display:none}}

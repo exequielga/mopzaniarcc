@@ -1,3 +1,4 @@
+import {installMonitor} from './performance/Monitor';
 import {ResponsiveLayoutManager,registerLayout} from './platform/ResponsiveLayoutManager';
 import {initializeInput,activeInput,deviceCapabilities,bindInputGesture} from './input/InputManager';
 import {preferences} from './settings';
@@ -40,9 +41,11 @@ const game = new Phaser.Game({
   audio: { disableWebAudio: false, noAudio:!gameAudioAvailable },
   input:{touch:{capture:false}},
 });
+installMonitor(game);
 layout.bind(game);
 bindInputGesture(()=>{if(preferences.sound&&game.sound instanceof Phaser.Sound.WebAudioSoundManager&&game.sound.context.state!=='running'&&game.sound.context.state!=='closed')void game.sound.context.resume().catch(()=>{});});
 if (import.meta.hot) import.meta.hot.dispose(() => {
   layout.destroy();disposeInput();game.destroy(true);
 });
 if(new URLSearchParams(location.search).get('qa')==='1')Object.assign(window,{__MOPZANIA_INPUT_QA__:()=>({session:activeInput()?.diagnostics()??null,capabilities:deviceCapabilities.snapshot(),keyboardControllers:1})});
+

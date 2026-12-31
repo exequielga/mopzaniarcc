@@ -22,6 +22,7 @@ export function loadingPanel(scene: Phaser.Scene, root: HTMLElement, stage: keyo
   const loader = scene.load;
   const start = () => {
     if (!loader.totalToLoad) return;
+    scene.game.events.emit('mop-load-start',stage,loader.totalToLoad);
     const panel = document.createElement('section');
     panel.className = 'work-loading';
     panel.innerHTML = `
@@ -83,17 +84,20 @@ export function loadingPanel(scene: Phaser.Scene, root: HTMLElement, stage: keyo
       index = (index + 1) % tips.length;
       tip.textContent = tips[index]!;
     }, 6500);
-    const dispose = () => {
+    const complete = () => dispose(false);
+    const shutdown = () => dispose(true);
+    const dispose = (cancelled:boolean) => {
+      scene.game.events.emit('mop-load-end',loader.totalFailed,cancelled);
       window.clearInterval(timer);
       loader.off('progress', render);
       loader.off('resource-retry', retry);
-      loader.off('complete', dispose);
-      scene.events.off('shutdown', dispose);
+      loader.off('complete', complete);
+      scene.events.off('shutdown', shutdown);
     };
     loader.on('progress', render);
     loader.on('resource-retry', retry);
-    loader.once('complete', dispose);
-    scene.events.once('shutdown', dispose);
+    loader.once('complete', complete);
+    scene.events.once('shutdown', shutdown);
     render(0);
   };
   loader.once('start',start);
