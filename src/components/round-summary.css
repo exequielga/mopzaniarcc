@@ -1,0 +1,77 @@
+/* P02.06 */
+#ui.showing-results .mission-results.victory-panel{
+ background:linear-gradient(155deg,#175fa4,#103e78 28%,#08214c 83%);
+ border-color:#ffda64;overscroll-behavior:contain
+}
+#ui.showing-results .victory-panel .victory-medal-row{
+ background:radial-gradient(circle at 12% 50%,#ffdc5c44,transparent 24%),linear-gradient(110deg,#06224b,#0e4178);
+ border-color:#598fc4
+}
+#ui.showing-results .victory-panel .result-numbers>div{background:#051e43;border-color:#3879ac}
+#ui.showing-results .victory-panel .result-numbers>div:first-child b{color:#ffda57}
+#ui.showing-results .victory-panel .result-numbers .victory-record{background:#61401c;border-color:#ffd655;color:#ffed9d}
+#ui.showing-results .victory-panel .result-requirements .pending{border-color:#ffcf54;background:#3d3426}
+#ui.showing-results .victory-panel .result-requirements .complete{background:#07534d;border-color:#74deb3}
+#ui.showing-results .result-requirements .complete b{color:#acffbf}
+#ui.showing-results .result-requirements em{float:right;font-style:normal}
+#ui.showing-results .victory-requirement-title span{color:#ffe087}
+#ui:not(.compact-ui).showing-results .mission-results.victory-panel{
+ top:50%;translate:0 -50%;left:950px;width:910px;max-height:1010px;overflow:auto;padding:24px 32px
+}
+#ui:not(.compact-ui).showing-results .victory-header h2{font-size:52px;margin:6px 0}
+#ui:not(.compact-ui).showing-results .victory-header p{margin:6px 0 12px}
+#ui:not(.compact-ui).showing-results .victory-medal-stage,
+#ui:not(.compact-ui).showing-results .result-award{width:132px;height:132px}
+#ui:not(.compact-ui).showing-results .result-numbers{margin:14px 0}
+#ui:not(.compact-ui).showing-results .result-requirements .atlas-icon{width:62px;height:62px;object-fit:contain}
+#ui:not(.compact-ui).showing-results .result-message{margin:12px 0;font-size:21px}
+#ui:not(.compact-ui).showing-results .result-actions{display:flex}
+#ui.compact-ui.showing-results .result-requirements em{display:block;float:none;font-size:10px}
+#app #ui.compact-ui.showing-results .mission-results.victory-panel{overflow:auto}
+#app.short-landscape #ui.compact-ui.showing-results .mission-results.victory-panel{
+ width:min(72%,640px);grid-template-rows:auto minmax(min-content,1fr) auto auto auto auto
+}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements b{white-space:nowrap}
+#app.short-landscape #ui.compact-ui.showing-results .result-requirements .atlas-icon{object-fit:contain}
+#ui .arcade-result .stage-breakdown{
+ list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+ padding:0;margin:22px auto;max-width:1220px;font:25px/1.15 Lilita,sans-serif
+}
+.stage-breakdown li{display:grid;gap:.25em;align-content:center;border:2px solid #5485ad;border-radius:.7em;padding:.5em .2em;background:#09244a;color:#d7eeff}
+.stage-breakdown li.built{background:#07544f;border-color:#80deb2}
+.stage-breakdown li.attempted{background:#493920;border-color:#ffd45a}
+.stage-breakdown b{font:1.2em Lilita,sans-serif;color:#ffda68}
+.stage-breakdown small{font:800 .78em Nunito,sans-serif}
+#ui .arcade-result .arcade-final-score{color:#ffde69;text-shadow:0 .06em #08224d}
+#ui.compact-ui .arcade-result .stage-breakdown{font-size:15px;gap:5px;margin:12px auto}
+@media(max-width:580px){#ui.compact-ui .arcade-result .stage-breakdown{grid-template-columns:1fr 1fr}}
+@media(orientation:portrait){
+ #app #ui.compact-ui.showing-results .victory-panel .result-requirements{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #app #ui.compact-ui.showing-results .result-requirements>div{gap:4px;padding:4px;min-width:0}
+ #app #ui.compact-ui.showing-results .result-requirements span{font-size:12px}
+ #app #ui.compact-ui.showing-results .result-requirements .atlas-icon{width:25px;height:25px}
+}
+#ui .arcade-result h1{margin:4px auto}
+#ui .arcade-result>p{margin:.35em 0}
+#ui .arcade-result .arcade-final-score{margin:.1em auto}
+#ui .arcade-result .arcade-result-stats span{border-color:#4b89c3}
+#ui.compact-ui .arcade-result .arcade-intro-actions button{white-space:normal;min-height:44px;font-size:14px;padding:4px 6px;min-width:0;flex:1;margin:0}
+@media(orientation:landscape) and (max-height:550px){
+ #app #ui.compact-ui .arcade-result{padding:4px 8px;display:grid;grid-template-columns:1fr auto;align-content:start;align-items:center;gap:5px 10px}
+ #app #ui.compact-ui .arcade-result>*{grid-column:1/-1;margin:0}
+ #app #ui.compact-ui .arcade-result h1{grid-column:1;grid-row:1;font-size:clamp(17px,2.7vw,25px)}
+ #app #ui.compact-ui .arcade-result .arcade-kicker,#app #ui.compact-ui .arcade-result h1+p{display:none}
+ #app #ui.compact-ui .arcade-result .arcade-final-score{grid-column:2;grid-row:1/3;font-size:30px}
+ #app #ui.compact-ui .arcade-result .arcade-final-score small{font-size:10px;letter-spacing:1px;margin:0}
+ #app #ui.compact-ui #arcade-end-reason{grid-column:1;grid-row:2;font-size:14px}
+ #app #ui.compact-ui .arcade-result-stats{display:grid;grid-template-columns:1fr 1.5fr repeat(3,1fr);gap:4px}
+ #app #ui.compact-ui .arcade-result-stats span{padding:3px 1px;border-radius:8px;font-size:10px}
+ #app #ui.compact-ui .arcade-result-stats b{font-size:14px}
+ #app #ui.compact-ui .arcade-result .stage-breakdown{grid-template-columns:repeat(4,1fr);font-size:13px}
+ #app #ui.compact-ui .arcade-result .stage-breakdown li{padding:3px 0;gap:1px}
+ #app #ui.compact-ui #arcade-alias-form{gap:3px}
+ #app #ui.compact-ui #arcade-alias-form button{font-size:13px;padding:5px 10px;min-height:44px}
+}
+@media(orientation:portrait){
+ #app #ui.compact-ui.showing-results .mission-results.victory-panel{left:var(--safe-left,10px);right:var(--safe-right,10px);width:auto}
+}
