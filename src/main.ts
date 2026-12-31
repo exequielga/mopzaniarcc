@@ -24,6 +24,7 @@ import './platform/landscape-polish.css';
 import './platform/arcade-menus.css';
 import './platform/illustrated-ui-r5.css';
 import './mopzania/arcade.css';
+import './platform/interface.css';
 
 const host = document.querySelector<HTMLElement>('#app');
 if (!host) throw new Error('Falta el contenedor principal');

@@ -1,0 +1,86 @@
+/* P02.09. Shared interface finishes, loaded after scene styles.
+   Layout, illustrated controls, gameplay targets and touch arrows stay local. */
+:root{
+ --ui-display:Lilita,sans-serif;
+ --ui-copy:Nunito,sans-serif;
+ --ui-blue:linear-gradient(#388ed2,#1666ad 46%,#0b4784);
+ --ui-gold:linear-gradient(var(--cover-gold-top),var(--cover-gold-base) 48%,var(--cover-gold-bottom));
+ --ui-depth:clamp(2px,.17em,5px);
+ --ui-focus:#fff;
+}
+:is(.learning-dialog,.passport-dialog,.hub-settings,.control-dialog,.sound-settings-dialog,
+ .arcade-pause-panel,.mission-results,.mopzania-lobby,.arcade-ranking-dialog,.arcade-organizer) :is(h1,h2,h3,h4){
+ font-family:var(--ui-display);font-weight:400
+}
+:is(.learning-dialog,.passport-dialog,.hub-settings,.control-dialog,.sound-settings-dialog,
+ .mission-results,.arcade-organizer) :where(p,legend,select,output){
+ font-family:var(--ui-copy)
+}
+/* Keep the local sizes for compact screens. State changes never alter the box. */
+html:not(.a11y-contrast) :is(
+ #app #ui #game-overlay .arcade-pause-actions button,
+ #app #ui .result-navigation button,
+ #app #ui .mopzania-lobby button:is(.arcade-button,.secondary-arcade),
+ #app #ui .difficulty-picker button,
+ .learning-dialog :is(.tutorial-skip,.tutorial-primary,.tutorial-back,.lesson-shield),
+ .passport-dialog :is(.passport-launch,.passport-close,.arcade-passport-tabs button),
+ #control-dialog .control-actions button,#sound-settings-done,#sound-settings-close,
+ .arcade-ranking-dialog .secondary-arcade,.arcade-organizer .secondary-arcade
+){
+ --face:var(--ui-blue);--ink:var(--cover-cream);--rim:#7ac4ff;--base:#052344;
+ color:var(--ink);background:var(--face);border-color:var(--rim);
+ font-family:var(--ui-display);font-weight:400;letter-spacing:.015em;
+ border-radius:clamp(10px,.72em,22px);
+ text-shadow:0 .075em #082c5488;
+ box-shadow:0 var(--ui-depth) var(--base),inset 0 2px #ffffff50;
+ transition:filter .12s ease,box-shadow .12s ease;
+}
+html:not(.a11y-contrast) :is(#app #ui #game-overlay,.passport-dialog,.learning-dialog,
+ #control-dialog,#sound-settings-dialog,#app #ui .mopzania-lobby,#app #ui .difficulty-picker)
+ button:is(.pause-primary,.arcade-button,.tutorial-primary,.passport-launch,#sound-settings-done,[aria-pressed=true]){
+ --face:var(--ui-gold);--ink:var(--cover-navy);--rim:#fff1b6;--base:#a35815;
+ text-shadow:0 1px #fff7c099
+}
+:is(#app #ui,dialog) button:focus-visible{
+ outline:3px solid var(--ui-focus);outline-offset:2px
+}
+:is(#app #ui,dialog) button:is(.arcade-button,.secondary-arcade,.passport-launch,.tutorial-primary,.pause-primary):disabled{
+ opacity:.64;filter:grayscale(.85);cursor:not-allowed;transform:none;translate:none
+}
+:is(#app #ui,dialog) :is(.result-navigation,.arcade-pause-actions,.arcade-intro-actions,
+ .arcade-passport-tabs,.control-actions,.difficulty-picker,.learning-dialog footer) button:is(:hover,:active){
+ transform:none;translate:none
+}
+@media(hover:hover){
+ :is(#app #ui,dialog) :is(.result-navigation,.arcade-pause-actions,.arcade-intro-actions,
+ .arcade-passport-tabs,.control-actions,.difficulty-picker,.learning-dialog footer) button:enabled:hover{filter:brightness(1.1)}
+}
+html:not(.a11y-contrast) :is(#app #ui #game-overlay,.arcade-intro-actions,.arcade-passport-tabs,
+ .control-actions,.difficulty-picker,.learning-dialog footer) button:enabled:active{
+ --ui-depth:1px;filter:brightness(.94)
+}
+@media(prefers-reduced-motion:reduce){
+ :is(#app #ui,dialog) button{transition:none!important}
+}
+html.a11y-reduced :is(#app #ui,dialog) button{transition:none!important}
+:is(.home-tools,.settings-list,.utility-controls) button svg{
+ flex:none;vertical-align:middle;stroke-linecap:round;stroke-linejoin:round;pointer-events:none
+}
+/* Monochrome masks follow the button foreground. Text is the accessible name. */
+:is(#pause-music){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9%2018V6l11-3v12%20M9%2018a3%203%200%201%201-3-3h3%20M20%2015a3%203%200%201%201-3-3h3' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#pause-effects){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%2010h4l5-5v14l-5-5H3z%20M16%209q3%203%200%206%20M19%205q6%207%200%2014' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#pause-av){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%206h18M3%2012h18M3%2018h18M7%203v6m9%200v6m-7%200v6' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#bridge-fullscreen, #control-fullscreen){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%209V3h6m6%200h6v6m0%206v6h-6m-6%200H3v-6' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#pause-controls){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%205h18v14H3z%20M7%209h.1M12%209h.1M17%209h.1M7%2013h.1M12%2013h.1M17%2013h.1M9%2016h6' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#pause-home, #finish-home, #arcade-lobby){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2%2011L12%203l10%208M5%209v12h5v-7h4v7h5V9' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#retry-round, #arcade-retry){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4%2010a8%208%200%201%201%201%207M4%204v6h6' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#other-work){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%203h7v7H3zM14%203h7v7h-7zM3%2014h7v7H3zM14%2014h7v7h-7z' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+:is(#arcade-ranking){--action-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3%2021V11h6v10M9%2021V4h6v17M15%2021V8h6v13M2%2021h20' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")}
+@supports (mask-image:linear-gradient(black,black)) or (-webkit-mask-image:linear-gradient(black,black)){
+ button:is(#pause-music, #pause-effects, #pause-av, #bridge-fullscreen, #control-fullscreen, #pause-controls, #pause-home, #finish-home, #arcade-lobby, #retry-round, #arcade-retry, #other-work, #arcade-ranking)::before{
+  content:"";display:inline-block;width:1.03em;height:1.03em;vertical-align:-.14em;
+  margin-inline-end:.34em;background:currentColor;
+  -webkit-mask:var(--action-symbol) center/contain no-repeat;
+  mask:var(--action-symbol) center/contain no-repeat;
+ }
+}
