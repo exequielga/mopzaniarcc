@@ -1,0 +1,109 @@
+/* P02.02 — Keep the painted cover and all four original work illustrations. */
+#app #ui[data-screen="mission-selection"] .works-backdrop.illustrated-selector-backdrop {
+ background-image:linear-gradient(#06275426,#0a3c7452 36%,#072852ba),var(--selector-art);
+}
+#app #ui[data-screen="mission-selection"] .works-tour.adventure-selector {
+ --ink:#082955; --sun:#ffdc52;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .works-kicker {display:none}
+#app #ui[data-screen="mission-selection"] .works-tour .works-heading #works-title {
+ font:normal 88px/1.08 Lilita,sans-serif;color:var(--sun);
+ -webkit-text-stroke:.10em var(--ink);paint-order:stroke fill;
+ text-shadow:0 .065em var(--ink),0 .09em .12em #06214da6; margin:0;
+}
+#app #ui[data-screen="mission-selection"] .works-tour #selection-home,
+#app #ui[data-screen="mission-selection"] .works-tour #selection-passport {
+ background:linear-gradient(#2d91e2,#115faf 48%,#09418b);
+ border:4px solid var(--ink);border-radius:24px;color:#fff8da;
+ box-shadow:0 4px #061e43,inset 0 3px #9ce2ff;
+}
+#app #ui[data-screen="mission-selection"] .works-tour #selection-passport {
+ display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 10px;
+ padding:12px 15px;min-width:0;justify-self:stretch;
+}
+#app #ui[data-screen="mission-selection"] .works-tour #selection-passport strong {
+ color:var(--sun);white-space:nowrap;font:normal 28px/1 Lilita,sans-serif;
+}
+.works-tour #selection-passport .passport-selector-label {white-space:nowrap;font:normal 20px/1 Lilita,sans-serif}
+.works-tour #selection-passport .tour-caption {grid-column:1/-1;font-size:17px;text-align:center}
+.works-tour #selection-passport progress {grid-column:1/-1;display:block;height:10px}
+#app #ui[data-screen="mission-selection"] .works-tour .selector-level {
+ background:linear-gradient(#154c83ef,#072e64f5);border:3px solid var(--ink);
+ border-radius:30px;box-shadow:0 4px #051e40,inset 0 2px #99e1ff99;
+ padding:10px;align-self:center;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .selector-level .works-level-label {
+ background:none;border:0;color:#fff2bc;letter-spacing:1px;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .selector-level .difficulty-picker button {
+ border:2px solid #619bce;background:#082d61;color:white;box-shadow:none;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .difficulty-picker button b,
+#app #ui[data-screen="mission-selection"] .works-tour .difficulty-picker button small {color:inherit;text-shadow:none}
+#app #ui[data-screen="mission-selection"] .works-tour .selector-level .difficulty-picker button[aria-pressed=true] {
+ background:var(--arc-gold);color:var(--ink);border-color:#fff3a8;box-shadow:0 3px #bd6519;
+}
+.works-tour .tour-stars {font:900 .8em/1 system-ui,sans-serif;color:#ffdc55;margin-right:.45em}
+.works-tour [aria-pressed=true] .tour-stars {color:#14365e}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card {
+ border-radius:30px; border-color:var(--ink);box-shadow:0 7px #051f45,0 14px 16px #03173b5c;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-status {
+ background:var(--sun);color:#0b2c52;border:2px solid var(--ink);border-radius:999px;
+ font-weight:1000;text-shadow:none;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-status.is-complete {background:#abf395}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card .works-body {
+ background:linear-gradient(var(--work-accent) 0 5px,transparent 5px),linear-gradient(#1a64ab,#0b356e 70%,#082852);
+}
+.works-tour .tour-best {display:inline-flex;align-items:center;gap:.4em}
+.works-tour .tour-best svg {width:1.32em;height:1.32em;color:#ffda58}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card .works-record {
+ background:#061f47;border-radius:999px;justify-content:center;gap:1em;
+}
+#app #ui[data-screen="mission-selection"] .works-tour.adventure-selector button:focus-visible {
+ outline:4px solid #fff9ce;outline-offset:2px;
+}
+#app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card:focus-visible {border-color:#ffca39}
+@media (hover:hover) and (pointer:fine) {
+ #app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card:hover {border-color:#ffca39}
+}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour .works-heading #works-title {font-size:clamp(25px,4.6vw,44px)}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour :is(#selection-home,#selection-passport) {
+ border-width:2px;border-radius:14px;min-height:44px;padding:4px 9px;gap:4px;
+}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport strong {font-size:16px}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport .passport-selector-label {font-size:12px}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport .tour-caption {display:none}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour .selector-level {padding:4px;border-radius:16px;border-width:2px;box-shadow:none}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour .works-grid .works-card {border-radius:16px;box-shadow:0 3px #061c40}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour .works-grid .works-card .works-record {gap:.5em}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour .tour-stars {display:none}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .works-tour .selector-level {background:none;padding:0;border:0;width:100%}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .selector-level {width:100%;display:block}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .works-level-label {display:none}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .difficulty-picker b {font-size:clamp(10px,3vw,16px)}
+#app.portrait-ui #ui.compact-ui[data-screen="mission-selection"] .works-tour .difficulty-picker small {white-space:normal}
+html.a11y-contrast #app #ui[data-screen="mission-selection"] .works-tour .works-grid .works-card :is(.works-body,.works-record) {
+ background:white;color:black;
+}
+html.a11y-contrast .works-tour .tour-best svg {color:black}
+.works-tour .tour-unit {display:none}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport strong {
+ display:flex;align-items:baseline;gap:4px;
+}
+#app #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport .tour-unit {
+ display:inline;font:900 11px/1 Nunito,sans-serif;color:#fff;
+}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .works-tour .difficulty-picker button {align-content:center}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport {
+ grid-template-columns:1fr;justify-items:center;gap:0;padding:2px 8px;
+}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport .passport-selector-label {font-size:10px}
+#app.short-landscape #ui.compact-ui[data-screen="mission-selection"] .works-tour #selection-passport strong {font-size:13px}
+#app #ui.compact-ui[data-screen="mission-selection"] .brand-bar {padding:5px 9px}
+@media(max-width:380px) {
+ #app #ui.compact-ui[data-screen="mission-selection"] .brand-bar {left:5px;padding:6px}
+ #app #ui.compact-ui[data-screen="mission-selection"] .mop-mark b {font-size:16px}
+ #app #ui.compact-ui[data-screen="mission-selection"] .mop-mark small {font-size:5px;letter-spacing:0}
+}
