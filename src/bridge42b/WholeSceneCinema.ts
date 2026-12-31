@@ -54,7 +54,7 @@ export class WholeSceneCinema implements ConstructionView {
   this.missingIndex=undefined;
   this.lastRenderedId=this.manifestData.frames[index]!.id;
   this.onFrame(this.manifestData.frames[index]!,index);
-  void this.window.setWindow(index).catch(error=>this.fail(error));
+  if(index>0)void this.window.setWindow(index).catch(error=>this.fail(error));
  };
  constructor(private readonly scene:Phaser.Scene,raw:unknown,private readonly onFrame:(frame:CinemaFrame,index:number)=>void,private readonly onPrepareFrame?:(frame:CinemaFrame,index:number)=>void,options:BitmapWindowOptions={}){
   this.manifestData=validateCinemaManifest(raw);this.clock=new CinemaClock(this.manifestData.frames,this.manifestData.finalFrameId);
@@ -70,12 +70,28 @@ export class WholeSceneCinema implements ConstructionView {
  }
  private fail(error:unknown):void{if(this.destroyed||this.failed)return;this.failed=true;this.scene.scene.start('Error',{failures:[String(error instanceof Error?error.message:error)]});}
  private async prepare():Promise<void>{
-  await prepareCinema(this.manifestData.frames, this.scene.cache.binary, this.preparation,
-    (index, bytes) => this.buffers.set(index, bytes));
-  if(this.destroyed)return;
-  this.verificationMs=performance.now()-this.preparationStartedAt;
-  await this.window.setWindow(0);
-  if(!this.destroyed){this.preparationMs=performance.now()-this.preparationStartedAt;this.ready=true;}
+  const frames = this.manifestData.frames;
+  // BitmapWindow needs the first drawing, its look-ahead and the final drawing.
+  const needed = new Set([frames.length - 1]);
+  for (let i = 0; i <= this.window.ahead && i < frames.length; i++) needed.add(i);
+  let warmup: Promise<void> | undefined;
+  await prepareCinema(frames, this.scene.cache.binary, this.preparation, (index, bytes) => {
+   this.buffers.set(index, bytes);
+   if (needed.delete(index) && needed.size === 0) {
+    // Decode only verified bytes, within the existing memory budget.
+    warmup = this.window.setWindow(0).catch(error => {
+     this.preparation.abort();
+     this.fail(error);
+    });
+   }
+  });
+  if (this.destroyed || this.failed || !warmup) return;
+  this.verificationMs = performance.now() - this.preparationStartedAt;
+  await warmup;
+  if (!this.destroyed && !this.failed) {
+   this.preparationMs = performance.now() - this.preparationStartedAt;
+   this.ready = true;
+  }
  }
  private async decode(index:number):Promise<ImageBitmap>{
   const data=this.buffers.get(index);if(!data)throw new Error('Fotograma sin verificar');
@@ -136,7 +152,8 @@ export class WholeSceneCinema implements ConstructionView {
   if(!this.ready){this.clock.wait(delta,'resource');return;}
   if(this.pendingDrawIndex!==undefined){this.clock.wait(delta,'presentation');return;}
   if(this.clock.requestedIndex!==this.clock.displayedIndex&&!this.window.get(this.clock.requestedIndex)){
-   this.clock.wait(delta,'resource');void this.window.ensure(this.clock.requestedIndex).catch(error=>this.fail(error));return;
+   // setWindow already owns the pending decode and its error handler.
+   this.clock.wait(delta,'resource');return;
   }
   if(this.missingIndex===this.clock.requestedIndex)this.clock.wait(delta,'resource');
   else this.clock.update(delta,this.allowedStage);
@@ -145,10 +162,16 @@ export class WholeSceneCinema implements ConstructionView {
    const bitmap=this.window.get(index);
    if(bitmap){
     this.onPrepareFrame?.(this.manifestData.frames[index]!,index);const began=performance.now();
-    this.surface.context.clearRect(0,0,this.manifestData.width,this.manifestData.height);
-    this.surface.context.drawImage(bitmap,0,0);this.surface.refresh();this.image.setVisible(true);
+    // Every decoded bitmap covers the entire canvas, including transparent pixels.
+    const ctx = this.surface.context;
+    const prior = ctx.globalCompositeOperation;
+    ctx.globalCompositeOperation = 'copy';
+    try { ctx.drawImage(bitmap,0,0); }
+    finally { ctx.globalCompositeOperation = prior; }
+    this.surface.refresh();
+    if (!this.image.visible) this.image.setVisible(true);
     this.uploads.push({index,cpuMs:performance.now()-began});this.pendingDrawIndex=index;
-   }else{this.clock.wait(0,'resource');if(this.missingIndex!==index){this.decodeMisses++;this.missingIndex=index;}void this.window.ensure(index).catch(error=>this.fail(error));}
+   }else{this.clock.wait(0,'resource');if(this.missingIndex!==index){this.decodeMisses++;this.missingIndex=index;}}
   }
  }
  diagnostics():unknown{return{ready:this.ready,verifiedFrames:this.buffers.size,preparationMs:this.preparationMs,verificationMs:this.verificationMs,decodeMisses:this.decodeMisses,active:this.active,expectedFrames:this.manifestData.frames.length,frameIndex:this.clock.displayedIndex,frameId:this.lastRenderedId??null,requestedIndex:this.clock.requestedIndex,visualStage:this.visualStage,label:this.label,complete:this.complete,displayedFrames:this.clock.displayedFrames,finalFrameId:this.manifestData.finalFrameId,finalGeometryVerified:this.manifestData.finalGeometryVerified,renderer:'complete-scene-canvas',drawAcknowledgement:'post-render',assembledBridgeParts:0,timing:this.clock.diagnostics(),decode:this.pausedWindow??this.window.diagnostics(),canvasUpdates:[...this.uploads],compressedBytes:[...this.buffers.values()].reduce((n,b)=>n+b.byteLength,0)};}
