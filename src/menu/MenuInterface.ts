@@ -1,3 +1,4 @@
+import {mountRegistry} from './RegistryBuilding';
 import './home.css';
 import catalogText from '../audio/licensed-catalog.json?raw';
 import {openSoundSettings} from '../audio/SoundSettings';
@@ -41,6 +42,8 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
   img.addEventListener('error',missing,{once:true});if(img.complete&&!img.naturalWidth)missing();
  }
  bindMedalImages(ui);
+ const removeRegistry=mountRegistry(ui,()=>{audio.effect('confirm');world.react('wave');});
+ scene.events.once('shutdown',removeRegistry);
  const count=ui.querySelector<HTMLElement>('.medal-count');
  if(count){
   count.id='home-medal-count';
@@ -107,4 +110,5 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
  const actions=Array.from(ui.querySelectorAll<HTMLButtonElement>('.hub-actions button'));
  for(const[index,b]of actions.entries()){const react=()=>{audio.effect('hover');world.react(index===0?'invite':index===1?'wave':'celebrate');};b.addEventListener('pointerenter',react);b.addEventListener('focus',react);b.addEventListener('keydown',event=>{if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const target=event.key==='Home'?0:event.key==='End'?actions.length-1:(index+(['ArrowDown','ArrowRight'].includes(event.key)?1:-1)+actions.length)%actions.length;actions[target]!.focus();});}
 }
+
 
