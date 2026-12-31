@@ -34,7 +34,10 @@ export function workMedal(id:string,earned?:boolean):string{
 /** Existing modal retains its own events, progression, focus management and launch callbacks.
  * Pages change only presentation; no progress is created or written. */
 export function openArcadePassport(scene:Phaser.Scene,root:HTMLElement,options:PassportOptions):void{
- openPassport(scene,root,options);
+ openPassport(scene,root,options,difficulty=>{
+  openArcadePassport(scene,root,{...options,difficulty});
+  root.querySelector<HTMLButtonElement>('.arcade-passport [data-medal-page="guardian"]')?.click();
+ });
  const dialog=root.querySelector<HTMLDialogElement>('.passport-dialog[open]');
  if(!dialog||dialog.classList.contains('arcade-passport'))return;
  const content=dialog.querySelector<HTMLElement>('.passport-content');
@@ -54,7 +57,7 @@ export function openArcadePassport(scene:Phaser.Scene,root:HTMLElement,options:P
  replaceArt(dialog.querySelector('.passport-guardian-art .passport-medal'),p.guardianMedal);
  bindMedalImages(dialog);
  const tabs=document.createElement('nav');tabs.className='arcade-passport-tabs';tabs.setAttribute('aria-label','Colección de medallas');
- tabs.innerHTML=`<button type="button" data-medal-page="works" aria-pressed="true">Obras ${p.count}/${p.total}</button><button type="button" data-medal-page="extras" aria-pressed="false">Otros logros</button><button type="button" data-medal-page="guardian" aria-pressed="false">Gran medalla</button>`;
+ tabs.innerHTML=`<button type="button" data-medal-page="works" aria-pressed="true">Obras ${p.count}/${p.total}</button><button type="button" data-medal-page="extras" aria-pressed="false">Otros logros ${p.extras.filter(e=>e.unlocked).length}/${p.extras.length}</button><button type="button" data-medal-page="guardian" aria-pressed="false">Gran medalla${p.guardian?' ✓':''}</button>`;
  tabs.append(level);header.after(tabs);dialog.append(footer);
  const summary=content.querySelector<HTMLElement>('.passport-summary');
  const works=content.querySelector<HTMLElement>('.passport-works');
@@ -69,5 +72,16 @@ export function openArcadePassport(scene:Phaser.Scene,root:HTMLElement,options:P
   content.scrollTop=0;
  };
  tabs.addEventListener('click',event=>{const b=(event.target as Element).closest<HTMLButtonElement>('button[data-medal-page]');if(b?.dataset.medalPage)show(b.dataset.medalPage);});
+ tabs.addEventListener('keydown',event=>{
+  if(!(event.target instanceof HTMLButtonElement))return;
+  const buttons=Array.from(tabs.querySelectorAll<HTMLButtonElement>('[data-medal-page]'));
+  const index=buttons.indexOf(event.target);
+  if(index<0||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+  event.preventDefault();event.stopPropagation();
+  const next=event.key==='Home'?0:event.key==='End'?buttons.length-1:
+   (index+(event.key==='ArrowLeft'?-1:1)+buttons.length)%buttons.length;
+  buttons[next]?.focus();buttons[next]?.click();
+ });
  show('works');
 }
+
