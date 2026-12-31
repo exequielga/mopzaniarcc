@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from'phaser';
 import{ART}from'../art';
 import {queueGameplay, prepareGameplay} from './Preload';
@@ -18,6 +19,8 @@ import{resolveArcade}from'../mopzania/Exhibition';
 import{exhibitionSettings}from'../mopzania/Exhibition';
 import{bindAttractWake}from'../mopzania/AttractCinema';
 export class MissionLoader extends Phaser.Scene{
+ private retryData: object = {};
+ private canRetry = false;
  private mission!:MissionConfig;private difficulty:DifficultyId='constructor';private failures:string[]=[];private previewMode=false;
  private mode:ArcadeLaunch|undefined;
  private attract=false;private attractIndex=0;
@@ -25,6 +28,7 @@ export class MissionLoader extends Phaser.Scene{
  get deferCinema():boolean{return !this.previewMode;}
  constructor(){super('MissionLoader');}
  init(data:GameLaunch&{preview?:boolean;attract?:boolean;attractIndex?:number}):void{
+  this.retryData={...data};this.canRetry=false;
   const params=new URLSearchParams(window.location.search);this.difficulty=difficultyId(data.difficulty);this.failures=[];
   this.mode=data.mode;
   let id=data.missionId??MissionSystem.next(MissionSystem.lastPlayed).id;
@@ -35,10 +39,12 @@ export class MissionLoader extends Phaser.Scene{
  }
  preload():void{
   if(this.failures.length)return;
+  this.canRetry=true;
   const previous=this.registry.get('illustrated-mission-cache') as string|undefined;
   if(previous!==this.mission.id){releaseCinemaCache(this);releaseAirport(this);releaseRoad(this);releaseWater(this);}
   this.registry.set('illustrated-mission-cache',this.mission.id);
-  this.load.setBaseURL(import.meta.env.BASE_URL);
+  enableResourceRetry(this);
+    this.load.setBaseURL(import.meta.env.BASE_URL);
   queueGameplay(this, this.mission.environment, this.mission.assets);
   const missing=ART.filter(a=>this.mission.assets.includes(a.key)&&!this.textures.exists(a.key));
   const missingMusic=!this.previewMode&&!['bridge','airport','road','water'].includes(this.mission.environment)&&!this.cache.audio.exists(`music-game-${this.mission.environment}`);
@@ -54,7 +60,7 @@ export class MissionLoader extends Phaser.Scene{
   this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.load.off('loaderror'));
  }
  create():void{
-  if(this.failures.length){this.scene.start('Error',{failures:this.failures});return;}
+  if(this.failures.length){this.scene.start('Error',{failures:this.failures,...(this.canRetry?{retryScene:'MissionLoader',retryData:this.retryData}:{})});return;}
   // Keep the bridge menu cache; discard other mission-specific textures after their scenes stop.
   for(const asset of ART)if(asset.path.includes('/fase4/')&&!['secondary','powerups','recognitions4'].includes(asset.key)&&!this.mission.assets.includes(asset.key)&&this.textures.exists(asset.key))this.textures.remove(asset.key);
   for(const environment of ['bridge','road','water','airport'])if(environment!==this.mission.environment)this.cache.audio.remove(`music-game-${environment}`);
@@ -63,3 +69,4 @@ export class MissionLoader extends Phaser.Scene{
   if(!this.previewMode&&!this.mode&&!tutorialSeen())openTutorial(ui,this,{gate:true,play:start,cancel:()=>this.scene.start('Menu')});else start();
  }
 }
+

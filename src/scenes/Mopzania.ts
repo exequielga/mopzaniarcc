@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import {screen,ui} from '../ui';
 import {MenuWorld} from '../menu/MenuWorld';
@@ -21,12 +22,13 @@ export class Mopzania extends Phaser.Scene {
  private settings=exhibitionSettings();private leaving=false;private result=false;private attracting=false;private attractElapsed=0;private failures:string[]=[];
  constructor(){super('Mopzania');}
  preload():void{
+  enableResourceRetry(this);
   this.failures=[];this.load.on('loaderror',(file:Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});loadMenu(this);
  }
  create(data:{result?:boolean}={}):void{
   this.registry.remove('exhibition-demo-active');
   this.load.off('loaderror');this.settings=exhibitionSettings();this.leaving=false;this.attracting=false;this.attractElapsed=0;
-  if(this.failures.length){this.scene.start('Error',{failures:this.failures});return;}
+  if(this.failures.length){this.scene.start('Error',{retryScene:'Mopzania',failures:this.failures});return;}
   temporaryPreferences(this.settings.enabled?{sound:this.settings.musicVolume>0||this.settings.effectsVolume>0,musicVolume:this.settings.musicVolume,effectsVolume:this.settings.effectsVolume,reducedMotion:this.settings.reducedMotion}:{});
   temporaryControls(this.settings.enabled?this.settings.controls:controlSelection());
   registerMenuAnimations(this);this.cameras.main.resetFX();this.world=new MenuWorld(this);
@@ -92,3 +94,4 @@ export class Mopzania extends Phaser.Scene {
   if(this.attracting){this.attractElapsed+=Math.min(100,delta);const messages=['TRES VIDAS. CUATRO OBRAS. UN GRAN DESAFÍO.','¡SUPERA EL RÉCORD!','¡PRESIONA PARA JUGAR!'];ui.querySelector('#attract-message')!.textContent=messages[Math.floor(this.attractElapsed/3000)%messages.length]!;if(this.attractElapsed>=8000&&!document.hidden&&!document.querySelector('dialog[open]')){this.leaving=true;loadAttractCinema(this,0);}}
  }
 }
+

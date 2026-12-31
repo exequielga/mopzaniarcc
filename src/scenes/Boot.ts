@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import { CONFIG_PATH, localUrl } from '../assets';
 import { preferences } from '../settings';
@@ -13,16 +14,17 @@ export class Boot extends Phaser.Scene {
   preload(): void {
     this.failures = [];
     screen('<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">¡PREPARANDO LA MISIÓN!</h1><progress max="1" value="0" aria-label="Carga de recursos"></progress><p>Cargando el mundo de Hormigón…</p></section>', 'loading');
+    enableResourceRetry(this);
     this.load.setBaseURL(import.meta.env.BASE_URL);
     this.load.on('loaderror', (file: Phaser.Loader.File) => { if(file.type!=='audio')this.failures.push(String(file.url)); });
     this.load.on('progress', (value: number) => {
       const progress = ui.querySelector('progress');
       if (progress) progress.value = value;
     });
-    this.load.json('game-config', CONFIG_PATH);
-    this.load.json('gameplay','data/gameplay.json');
-    this.load.json('object-catalog','data/object-catalog.json');
-    this.load.json('animations','data/animations.json');
+    if (!this.cache.json.exists('game-config')) this.load.json('game-config', CONFIG_PATH);
+    if (!this.cache.json.exists('gameplay')) this.load.json('gameplay','data/gameplay.json');
+    if (!this.cache.json.exists('object-catalog')) this.load.json('object-catalog','data/object-catalog.json');
+    if (!this.cache.json.exists('animations')) this.load.json('animations','data/animations.json');
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       this.load.off('loaderror');
       this.load.off('progress');
@@ -31,11 +33,11 @@ export class Boot extends Phaser.Scene {
 
   create(): void {
     const config: unknown = this.cache.json.get('game-config');
-    if (!validConfig(config)) this.failures.push(localUrl(CONFIG_PATH));
-    try { animationManifest(this.cache.json.get('animations')); } catch { this.failures.push(localUrl('data/animations.json')); }
-    try { gameplayConfig(this.cache.json.get('gameplay')); } catch { this.failures.push(localUrl('data/gameplay.json')); }
-    try { initializeObjectCatalog(this.cache.json.get('object-catalog')); } catch { this.failures.push(localUrl('data/object-catalog.json')); }
-    if (this.failures.length) this.scene.start('Error', { failures: [...new Set(this.failures)] });
+    if (!validConfig(config)) { this.cache.json.remove('game-config'); this.failures.push(localUrl(CONFIG_PATH)); }
+    try { animationManifest(this.cache.json.get('animations')); } catch { this.cache.json.remove('animations'); this.failures.push(localUrl('data/animations.json')); }
+    try { gameplayConfig(this.cache.json.get('gameplay')); } catch { this.cache.json.remove('gameplay'); this.failures.push(localUrl('data/gameplay.json')); }
+    try { initializeObjectCatalog(this.cache.json.get('object-catalog')); } catch { this.cache.json.remove('object-catalog'); this.failures.push(localUrl('data/object-catalog.json')); }
+    if (this.failures.length) this.scene.start('Error', { retryScene: 'Boot', failures: [...new Set(this.failures)] });
     else {
       this.sound.mute = !preferences.sound;
       this.scene.start('Preload');
@@ -56,3 +58,4 @@ function validConfig(value: unknown): boolean {
     return typeof target === 'number' && Number.isInteger(target) && target > 0;
   });
 }
+

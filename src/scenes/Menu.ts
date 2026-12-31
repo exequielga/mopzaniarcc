@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import { screen, ui } from '../ui';
 import { preferences,restorePreferences } from '../settings';
@@ -17,6 +18,7 @@ export class Menu extends Phaser.Scene {
   private leaving = false;
   constructor() { super('Menu'); }
   preload():void {
+    enableResourceRetry(this);
     this.failures=[];
     screen('<section class="loading"><span>HORMIGÓN</span><h1 tabindex="-1">¡LA AVENTURA NOS ESPERA!</h1><progress max="1" value="0" aria-label="Carga del menú"></progress><p>Preparando el paisaje…</p></section>','loading');
     this.load.on('loaderror',(file:Phaser.Loader.File)=>{
@@ -29,7 +31,7 @@ export class Menu extends Phaser.Scene {
   create(data:{traditional?:boolean}={}):void {
     this.load.off('loaderror');this.load.off('progress');this.leaving=false;
     restorePreferences();restoreControls();
-    if(this.failures.length){this.scene.start('Error',{failures:this.failures});return;}
+    if(this.failures.length){this.scene.start('Error',{retryScene:'Menu',failures:this.failures,retryData:data});return;}
     if(exhibitionSettings().enabled&&!data.traditional){this.scene.start('Mopzania');return;}
     registerMenuAnimations(this);
     this.cameras.main.resetFX();
@@ -66,3 +68,4 @@ export class Menu extends Phaser.Scene {
   }
   update(_time:number,delta:number):void { this.world?.update(delta); }
 }
+

@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import { animationManifest, registerAnimations } from '../animation/manifest';
 import { DEV_ASSETS } from '../config';
@@ -81,6 +82,7 @@ export class Preload extends Phaser.Scene {
   preload(): void {
     this.failures=[];
     screen('<section class="loading"><span>MOPZANIA</span><h1 tabindex="-1">¡HORMIGÓN SE PREPARA!</h1><progress max="1" value="0" aria-label="Carga de recursos"></progress><p>Preparando la aventura…</p></section>', 'loading');
+    enableResourceRetry(this);
     this.load.setBaseURL(import.meta.env.BASE_URL);
     this.load.on('loaderror',(file: Phaser.Loader.File)=>{if(file.type!=='audio')this.failures.push(String(file.url));});
     this.load.on('progress',(value: number)=>{const progress=ui.querySelector('progress');if(progress)progress.value=value;});
@@ -113,7 +115,7 @@ export class Preload extends Phaser.Scene {
   }
 
   create(): void {
-    if(this.failures.length)this.scene.start('Error',{failures:this.failures});
+    if(this.failures.length)this.scene.start('Error',{retryScene:'Preload',failures:this.failures});
     else {
       if (diagnostics) prepareGameplay(this);
       const params=new URLSearchParams(window.location.search);
@@ -122,3 +124,4 @@ export class Preload extends Phaser.Scene {
     }
   }
 }
+

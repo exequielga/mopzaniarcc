@@ -1,3 +1,4 @@
+import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from 'phaser';
 import {ART} from '../art';
 import {cinemaManifest} from '../bridge42b/CinemaAssets';
@@ -20,6 +21,7 @@ export class MissionSelection extends Phaser.Scene {
  private difficulty:DifficultyId='constructor';
  constructor(){super('MissionSelection');}
  preload():void{
+  enableResourceRetry(this);
   this.load.setBaseURL(import.meta.env.BASE_URL);
   queueSelectorMusic(this);
  }
@@ -48,3 +50,4 @@ export class MissionSelection extends Phaser.Scene {
   button('selection-home',()=>{if(!leaving){leaving=true;buttonSound(this);this.scene.start('Menu');}});bindControls(this);
  }
 }
+

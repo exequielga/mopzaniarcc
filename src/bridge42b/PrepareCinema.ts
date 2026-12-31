@@ -1,3 +1,4 @@
+import {DownloadError, retryResource} from '../loading/ResourceRetry';
 import type { CinemaFrame } from './CinemaClock';
 
 interface FrameCache {
@@ -17,11 +18,11 @@ async function download(path: string, signal: AbortSignal): Promise<ArrayBuffer>
   const timeout = setTimeout(cancel, 45000);
   try {
     const response = await fetch(import.meta.env.BASE_URL + path, { signal: request.signal });
-    if (!response.ok) throw new Error('HTTP ' + response.status);
+    if (!response.ok) throw new DownloadError(path, response.status);
     return await response.arrayBuffer();
   } catch (error) {
-    if (signal.aborted) throw error;
-    throw new Error('No se pudo cargar el fotograma: ' + path);
+    if (signal.aborted || error instanceof DownloadError) throw error;
+    throw new DownloadError(path);
   } finally {
     clearTimeout(timeout);
     signal.removeEventListener('abort', cancel);
@@ -72,7 +73,7 @@ export async function prepareCinema(
       const frame = frames[index]!;
       const key = cinemaCacheKey(frame);
       const cached = cache.get(key);
-      const bytes = cached instanceof ArrayBuffer ? cached : await read(frame.path, signal);
+      const bytes = cached instanceof ArrayBuffer ? cached : await retryResource(signal, () => read(frame.path, signal));
       if (signal.aborted) return;
       const digest = await verify(bytes);
       if (!digest || signal.aborted) return;
@@ -92,4 +93,5 @@ export async function prepareCinema(
     throw error;
   }
 }
+
 
