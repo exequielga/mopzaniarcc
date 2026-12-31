@@ -10,3 +10,18 @@ html.a11y-contrast #ui:not(.bridge42-cinema):not(.showing-results) .bridge-hud,h
 @media (orientation:landscape) and (max-height:550px){.sound-settings-dialog .sound-settings-grid section:first-child{grid-template-columns:minmax(0,1fr) minmax(88px,.65fr)}.sound-settings-dialog .sound-settings-grid section:first-child h3{grid-column:1}.sound-settings-dialog .sound-settings-grid section:first-child [data-toggle=sound]{grid-column:2;grid-row:1}.sound-settings-dialog .sound-settings-grid section:first-child .mix-slider{min-height:58px}.sound-settings-dialog .mix-slider input{height:44px}.sound-settings-dialog .sound-settings-grid section:nth-child(2)>p:not(.sound-unavailable){display:none}.sound-settings-dialog .sound-settings-grid section:nth-child(2){grid-template-rows:auto repeat(3,44px)}.sound-settings-dialog .sound-settings-grid section:nth-child(2) .sound-unavailable{font-size:10px;grid-column:1/-1}.sound-settings-dialog .sound-settings-grid section:first-child h3{align-self:center}}
 
 #ui.bridge42-cinema .audio-visual-cue{top:8%;bottom:auto}
+
+
+.sound-settings-dialog .effects-profile {
+ display:flex; align-items:center; justify-content:space-between;
+ flex-wrap:wrap; gap:6px; color:#ffe49b;
+}
+.sound-settings-dialog .effects-profile select {
+ min-height:44px; max-width:100%; padding:5px 8px;
+ border:2px solid #9ce3fa; border-radius:10px;
+ background:#e2f7ff; color:#103555; font:inherit;
+}
+.sound-settings-dialog .effects-profile select:focus-visible {
+ outline:3px solid #ffdf75; outline-offset:2px;
+}
+.sound-settings-dialog #effects-hint { display:block; }

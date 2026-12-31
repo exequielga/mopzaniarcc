@@ -38,7 +38,7 @@ export class EffectsSystem {
   }
   /** Existing construction/ceremony API. No change in mission or victory logic. */
   collect(x:number,y:number,label:string,bad=false,emphasis=false):void{
-    if(!preferences.reducedMotion&&!this.paused){if(bad)this.dust.explode(3,x,y);else this.stars.explode(emphasis?12:8,x,y);}
+    if(!preferences.reducedMotion&&!this.paused){if(bad)this.dust.explode(this.juice.economical?2:3,x,y);else this.stars.explode(this.juice.economical?(emphasis?6:4):(emphasis?12:8),x,y);}
     this.label(x,y,label,bad?'#ffdbb7':emphasis?'#fff4a8':'#ffd52e',emphasis?3:2,false,emphasis);
   }
   /** Game capture only: one semantic effect, no duplicate audio or score logic. */
@@ -55,7 +55,8 @@ export class EffectsSystem {
   diagnostics(){return{...this.juice.diagnostics(),activeLabels:this.labels.filter(s=>s.text.active).length,gameplayLabels:this.labels.filter(s=>s.gameplay&&s.text.active).length};}
   clearGameplay():void{this.juice.clear();for(const s of this.labels)if(s.gameplay)this.hide(s);}
   pause(paused:boolean):void{this.paused=paused;this.juice.pause(paused);this.stars.timeScale=paused?0:1;this.dust.timeScale=paused?0:1;this.confetti.timeScale=paused?0:1;}
-  construct(x:number,y:number):void{if(!preferences.reducedMotion)this.dust.explode(9,x,y);}
-  inaugurate():void{if(!preferences.reducedMotion){this.confetti.explode(30,840,730);this.confetti.explode(30,1510,730);}}
+  construct(x:number,y:number):void{if(!preferences.reducedMotion)this.dust.explode(this.juice.economical?5:9,x,y);}
+  inaugurate():void{if(!preferences.reducedMotion){const count=this.juice.economical?15:30;this.confetti.explode(count,840,730);this.confetti.explode(count,1510,730);}}
   destroy():void{if(this.disposed)return;this.disposed=true;this.scene.events.off('hormigon-footstep',this.footstep,this);this.juice.destroy();this.stars.destroy();this.dust.destroy();this.confetti.destroy();this.labels.forEach(s=>s.text.destroy());}
 }
+

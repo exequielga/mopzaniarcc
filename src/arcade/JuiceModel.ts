@@ -21,9 +21,22 @@ export function captureStyle(c:CaptureCue):JuiceStyle{
 export const VISUAL_LIMITS=Object.freeze({bursts:6,reducedBursts:3,particlesPerBurst:16,reducedParticlesPerBurst:7,labels:12});
 export function visualDelta(delta:number):number{return Number.isFinite(delta)?Math.max(0,Math.min(100,delta)):0;}
 /** Hysteresis prevents quality flicker; never changes gameplay or HUD. */
+export type EffectsProfile = 'auto' | 'standard' | 'high';
+export function effectsProfile(value: unknown): EffectsProfile {
+ return value === 'standard' || value === 'high' ? value : 'auto';
+}
 export class VisualBudget {
+ private profile: EffectsProfile = 'auto';
+ get mode(): EffectsProfile { return this.profile; }
+ setProfile(mode: EffectsProfile): void {
+  if (mode === this.profile) return;
+  this.profile = mode;
+  this.lowMs = this.goodMs = 0;
+  this.economical = mode === 'standard';
+ }
  private lowMs=0;private goodMs=0;private economical=false;
  update(fps:number,delta:number):void{
+  if (this.profile !== 'auto') return;
   const ms=visualDelta(delta);if(!Number.isFinite(fps)||fps<=0)return;
   if(!this.economical){this.lowMs=fps<42?this.lowMs+ms:0;if(this.lowMs>=1400){this.economical=true;this.lowMs=0;this.goodMs=0;}}
   else{this.goodMs=fps>=55?this.goodMs+ms:0;if(this.goodMs>=3000){this.economical=false;this.goodMs=0;this.lowMs=0;}}
@@ -34,3 +47,4 @@ export class VisualBudget {
 }
 export const finalTier=(remaining:number):'none'|'final'|'critical'=>remaining<=0||remaining>10000?'none':remaining<=3000?'critical':'final';
 export const powerWarning=(remaining:number):boolean=>remaining>0&&remaining<=2000;
+

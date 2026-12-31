@@ -12,6 +12,9 @@ export class JuiceRenderer {
  private readonly rear:Phaser.GameObjects.Graphics;
  private readonly slots:Burst[];
  private readonly budget=new VisualBudget();
+ private syncProfile():void {
+  this.budget.setProfile(preferences.effectsProfile ?? 'auto');
+ }
  private serial=0;private clock=0;private captures=0;private lastTone:JuiceStyle['tone']|null=null;private disposed=false;private paused=false;
  private power:PowerKind|undefined;private powerX=0;private powerY=0;private powerLeft=0;
  constructor(private readonly scene:Phaser.Scene){
@@ -23,6 +26,7 @@ export class JuiceRenderer {
  capture(x:number,y:number,cue:CaptureCue):JuiceStyle{
   const style=captureStyle(cue);
   if(!this.disposed&&!this.paused){this.captures++;this.lastTone=style.tone;}
+  this.syncProfile();
   if(this.disposed||this.paused||preferences.reducedMotion||!Number.isFinite(x)||!Number.isFinite(y))return style;
   const active=this.slots.filter(b=>b.active);
   let slot=active.length<this.budget.maxBursts?this.slots.find(b=>!b.active):undefined;
@@ -37,7 +41,7 @@ export class JuiceRenderer {
  }
  update(delta:number):void{
   if(this.disposed||this.paused)return;
-  const dt=visualDelta(delta);this.clock=(this.clock+dt)%60000;this.budget.update(this.scene.game.loop.actualFps,delta);
+  const dt=visualDelta(delta);this.clock=(this.clock+dt)%60000;this.syncProfile();this.budget.update(this.scene.game.loop.actualFps,delta);
   if(preferences.reducedMotion){for(const b of this.slots)b.active=false;}
   else for(const b of this.slots){if(!b.active)continue;b.age+=dt;if(b.age>=b.style.duration)b.active=false;}
   // Drop only the weakest/oldest effects if sustained low FPS shrinks the budget.
@@ -75,9 +79,10 @@ export class JuiceRenderer {
   if(this.power==='power-double'){g.lineStyle(2,color,.65);g.strokeEllipse(x,y,width-24,14);}
   if(this.power==='power-shield'){g.lineStyle(2,color,.55);g.strokeEllipse(x,y,width+16,33);}
  }
- get economical():boolean{return this.budget.reduced;}
- diagnostics(){const active=this.slots.filter(b=>b.active);return{captures:this.captures,lastTone:this.lastTone,activeBursts:active.length,maxBursts:this.budget.maxBursts,particleCount:active.reduce((n,b)=>n+this.budget.count(b.style.count),0),economical:this.budget.reduced,power:this.power??null,powerRemaining:this.powerLeft,ages:active.map(b=>Math.round(b.age))};}
+ get economical():boolean{this.syncProfile();return this.budget.reduced;}
+ diagnostics(){this.syncProfile();const active=this.slots.filter(b=>b.active);return{effectsProfile:this.budget.mode,captures:this.captures,lastTone:this.lastTone,activeBursts:active.length,maxBursts:this.budget.maxBursts,particleCount:active.reduce((n,b)=>n+this.budget.count(b.style.count),0),economical:this.budget.reduced,power:this.power??null,powerRemaining:this.powerLeft,ages:active.map(b=>Math.round(b.age))};}
  pause(value:boolean):void{this.paused=value;}
  clear():void{for(const b of this.slots)b.active=false;this.power=undefined;this.powerLeft=0;this.front.clear().setVisible(false);this.rear.clear().setVisible(false);}
  destroy():void{if(this.disposed)return;this.disposed=true;this.front.destroy();this.rear.destroy();}
 }
+

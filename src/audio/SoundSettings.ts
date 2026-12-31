@@ -1,3 +1,4 @@
+import {effectsProfile} from '../arcade/JuiceModel';
 import type Phaser from 'phaser';
 import {preferences,savePreferences} from '../settings';
 import {gameAudioAvailable} from '../platform/audioCapabilities';
@@ -7,9 +8,29 @@ export function openSoundSettings(scene:Phaser.Scene,options:{motion?:()=>void;c
  if(document.querySelector('#sound-settings-dialog'))return;
  const previous=document.activeElement;
  const dialog=document.createElement('dialog');dialog.id='sound-settings-dialog';dialog.className='sound-settings-dialog';dialog.setAttribute('aria-labelledby','sound-settings-title');
- dialog.innerHTML=`<header><div><span>HORMIGÓN · TUS PREFERENCIAS</span><h2 id="sound-settings-title">¡A tu manera!</h2></div><button id="sound-settings-close" aria-label="Cerrar preferencias">✕</button></header><div class="sound-settings-grid"><section><h3>Sonido</h3><button type="button" data-toggle="sound">Sonido general <b></b></button><label class="mix-slider"><span>Música <output id="music-percent"></output></span><input id="music-volume" aria-label="Volumen de música" type="range" min="0" max="100" step="5"></label><button type="button" data-toggle="musicEnabled">Música <b></b></button><label class="mix-slider"><span>Efectos <output id="effects-percent"></output></span><input id="effects-volume" aria-label="Volumen de efectos" type="range" min="0" max="100" step="5"></label><button type="button" data-toggle="effectsEnabled">Efectos <b></b></button></section><section><h3>Accesibilidad</h3><button type="button" data-toggle="highContrast">Contraste reforzado <b></b></button><button type="button" data-toggle="visualCues">Avisos visuales <b></b></button><button type="button" data-toggle="reducedMotion">Movimiento reducido <b></b></button><p>Los avisos muestran acciones importantes incluso sin sonido. El movimiento reducido conserva la jugabilidad.</p><p class="sound-unavailable" role="status" ${gameAudioAvailable?'hidden':''}>El sonido no está disponible en este navegador.</p></section></div><footer><button id="sound-settings-done">¡LISTO!</button></footer>`;
+ dialog.innerHTML=`<header><div><span>HORMIGÓN · TUS PREFERENCIAS</span><h2 id="sound-settings-title">¡A tu manera!</h2></div><button id="sound-settings-close" aria-label="Cerrar preferencias">✕</button></header><div class="sound-settings-grid"><section><h3>Sonido</h3><button type="button" data-toggle="sound">Sonido general <b></b></button><label class="mix-slider"><span>Música <output id="music-percent"></output></span><input id="music-volume" aria-label="Volumen de música" type="range" min="0" max="100" step="5"></label><button type="button" data-toggle="musicEnabled">Música <b></b></button><label class="mix-slider"><span>Efectos <output id="effects-percent"></output></span><input id="effects-volume" aria-label="Volumen de efectos" type="range" min="0" max="100" step="5"></label><button type="button" data-toggle="effectsEnabled">Efectos <b></b></button></section><section><h3>Accesibilidad</h3><button type="button" data-toggle="highContrast">Contraste reforzado <b></b></button><button type="button" data-toggle="visualCues">Avisos visuales <b></b></button><button type="button" data-toggle="reducedMotion">Movimiento reducido <b></b></button><label class="effects-profile">Calidad de efectos
+ <select id="effects-profile" aria-describedby="effects-hint">
+ <option value="auto">Automática</option><option value="standard">Estándar</option><option value="high">Alta</option>
+ </select></label><p id="effects-hint" aria-live="polite"></p><p>Los avisos muestran acciones importantes incluso sin sonido. El movimiento reducido conserva la jugabilidad.</p><p class="sound-unavailable" role="status" ${gameAudioAvailable?'hidden':''}>El sonido no está disponible en este navegador.</p></section></div><footer><button id="sound-settings-done">¡LISTO!</button></footer>`;
+ const profile=dialog.querySelector<HTMLSelectElement>('#effects-profile')!;
+ const hint=dialog.querySelector<HTMLElement>('#effects-hint')!;
+ const descriptions={
+  auto:'Ajusta las partículas según el rendimiento del dispositivo.',
+  standard:'Usa menos partículas, polvo y confeti.',
+  high:'Mantiene todos los efectos secundarios a máxima calidad.'
+ };
+ const syncProfile=()=>{
+  const mode=effectsProfile(preferences.effectsProfile);
+  profile.value=mode;
+  hint.textContent=preferences.reducedMotion?'El movimiento reducido tiene prioridad.':descriptions[mode];
+ };
+ profile.addEventListener('change',()=>{
+  preferences.effectsProfile=effectsProfile(profile.value);
+  savePreferences();
+  syncProfile();
+ });
  const keys=['sound','musicEnabled','effectsEnabled','highContrast','visualCues','reducedMotion'] as const;
- const sync=()=>{for(const key of keys){const button=dialog.querySelector<HTMLButtonElement>(`[data-toggle="${key}"]`)!;button.setAttribute('aria-pressed',String(preferences[key]));button.querySelector('b')!.textContent=preferences[key]?'SÍ':'NO';button.disabled=!gameAudioAvailable&&['sound','musicEnabled','effectsEnabled'].includes(key);}for(const [id,key,out] of [['music-volume','musicVolume','music-percent'],['effects-volume','effectsVolume','effects-percent']] as const){const input=dialog.querySelector<HTMLInputElement>('#'+id)!;input.value=String(Math.round(preferences[key]*100));input.disabled=!gameAudioAvailable;dialog.querySelector('#'+out)!.textContent=input.value+'%';}};
+ const sync=()=>{syncProfile();for(const key of keys){const button=dialog.querySelector<HTMLButtonElement>(`[data-toggle="${key}"]`)!;button.setAttribute('aria-pressed',String(preferences[key]));button.querySelector('b')!.textContent=preferences[key]?'SÍ':'NO';button.disabled=!gameAudioAvailable&&['sound','musicEnabled','effectsEnabled'].includes(key);}for(const [id,key,out] of [['music-volume','musicVolume','music-percent'],['effects-volume','effectsVolume','effects-percent']] as const){const input=dialog.querySelector<HTMLInputElement>('#'+id)!;input.value=String(Math.round(preferences[key]*100));input.disabled=!gameAudioAvailable;dialog.querySelector('#'+out)!.textContent=input.value+'%';}};
  const changed=()=>{savePreferences();scene.events.emit('audio-preference');options.changed?.();sync();};
  for(const key of keys)dialog.querySelector(`[data-toggle="${key}"]`)!.addEventListener('click',()=>{if(key==='reducedMotion'&&options.motion){options.motion();}else preferences[key]=!preferences[key];changed();});
  for(const [id,key]of [['music-volume','musicVolume'],['effects-volume','effectsVolume']] as const)dialog.querySelector<HTMLInputElement>('#'+id)!.addEventListener('input',event=>{preferences[key]=unit(Number((event.target as HTMLInputElement).value)/100,preferences[key]);changed();});
@@ -18,3 +39,4 @@ export function openSoundSettings(scene:Phaser.Scene,options:{motion?:()=>void;c
  dialog.addEventListener('close',()=>{scene.events.off('shutdown',shutdown);dialog.remove();options.closed?.();if(previous instanceof HTMLElement&&previous.isConnected&&previous.getClientRects().length)previous.focus({preventScroll:true});else document.querySelector<HTMLElement>('#pause-av,#settings-open')?.focus({preventScroll:true});},{once:true});
  document.body.append(dialog);sync();dialog.showModal();
 }
+
