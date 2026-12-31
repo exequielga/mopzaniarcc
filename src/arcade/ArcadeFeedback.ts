@@ -1,6 +1,7 @@
 import { ArcadeFeedbackModel, powerFraction, type CaptureFeedback } from './ArcadeFeedbackModel';
 import { POWERS, type PowerKind } from '../gameplay/PowerUpSystem';
 import './arcade-feedback.css';
+import './capture-feedback.css';
 import {comboTier,finalTier,powerWarning} from './JuiceModel';
 import './juice05g.css';
 import type {RoundEvent} from '../gameplay/RoundEventSystem';
@@ -20,6 +21,11 @@ export class ArcadeFeedback {
  private readonly comboDetail = document.createElement('small');
  private readonly score: HTMLElement | null;
  private readonly clock: HTMLElement | null;
+ private readonly scoreLabel: HTMLElement | null;
+ private readonly originalLabel: string;
+ private readonly cards: NodeListOf<HTMLElement>;
+ private highlighted: HTMLElement | undefined;
+ private cueUntil = 0;
  private shownKey = '';
  private disposed = false;
  private outroBase=0;private outroElapsed=0;private outroDuration=0;private ending=false;
@@ -36,12 +42,50 @@ export class ArcadeFeedback {
   this.comboDetail.className='arcade-combo-detail';
   this.combo?.append(this.comboDetail);
   this.score=root.querySelector('.hud-score');this.clock=root.querySelector('.hud-clock');
+  this.scoreLabel=this.score?.querySelector<HTMLElement>(':scope > span')??null;
+  this.originalLabel=this.scoreLabel?.textContent??'';
+  this.cards=root.querySelectorAll<HTMLElement>('.requirement-hud > div');
  }
- capture(now: number, feedback: CaptureFeedback): void { if (!this.disposed&&!this.ending){this.model.capture(now, feedback);if(feedback.categoryCompleted&&feedback.categoryIndex!==undefined)this.root.querySelectorAll('.requirement-hud>div')[feedback.categoryIndex]?.classList.add('requirement-completed06b');this.paintNotice(now);} }
+ /** Reuse the score caption and the existing category cards. Use game time so
+  * cues freeze on pause, and never cover the basket or priority notices. */
+ private clearCue():void {
+  if(!this.cueUntil)return;
+  this.cueUntil=0;
+  this.highlighted?.removeAttribute('data-capture');
+  this.highlighted=undefined;
+  if(this.scoreLabel){
+   this.scoreLabel.textContent=this.originalLabel;
+   this.scoreLabel.removeAttribute('data-capture');
+  }
+ }
+ private showCue(now:number,c:CaptureFeedback):void {
+  const tone=c.protectedHit?'shield':c.bad?'error':c.powerLabel?'power':
+   c.bonus||!c.requirement?'extra':c.categoryCompleted?'complete':'hit';
+  const delta=c.points>0?'+'+c.points:String(c.points);
+  const message=tone==='shield'?'◆ ESCUDO':tone==='error'?
+   (c.points<0?'× '+delta:'× ERROR'):tone==='power'?'◆ PODER':
+   tone==='extra'?'★ '+delta:tone==='complete'?'✓ LISTO':'✓ '+delta;
+  const card=c.requirement&&c.categoryIndex!==undefined?this.cards[c.categoryIndex]:undefined;
+  if(this.highlighted!==card)this.highlighted?.removeAttribute('data-capture');
+  this.highlighted=card;
+  if(card)card.dataset.capture=tone;
+  if(this.scoreLabel){
+   this.scoreLabel.dataset.capture=tone;
+   this.scoreLabel.textContent=message;
+  }
+  this.cueUntil=now+(preferences.visualCues?1450:950);
+ }
+ capture(now: number, feedback: CaptureFeedback): void {
+  if(this.disposed||this.ending)return;
+  this.model.capture(now,feedback);
+  this.showCue(now,feedback);
+  if(feedback.categoryCompleted)this.highlighted?.classList.add('requirement-completed06b');
+  this.paintNotice(now);
+ }
  event(now:number,event:RoundEvent,missingNames:readonly string[]):boolean{if(this.disposed||this.ending)return false;const accepted=this.model.event(now,event,missingNames);this.paintNotice(now);return accepted;}
  life(now:number,lives:number):void{if(!this.disposed&&!this.ending){this.model.life(now,lives);this.paintNotice(now);}}
  finish(now:number,reason?:'lives'|'timeout'):void{
-  if(this.disposed)return;this.ending=true;this.outroBase=now;this.outroElapsed=0;this.root.classList.remove('arcade04-active');
+  if(this.disposed)return;this.clearCue();this.ending=true;this.outroBase=now;this.outroElapsed=0;this.root.classList.remove('arcade04-active');
   if(reason)this.model.end(now,reason);
   if(this.combo)this.combo.hidden=true;
   const notice=this.model.notice(now);if(notice?.id==='team-complete'||notice?.id==='game-over'){this.outroDuration=notice.until-now;this.root.classList.add('arcade06b-outro');this.paintNotice(now);}else this.destroy();
@@ -58,6 +102,7 @@ export class ArcadeFeedback {
  }
  update(f: Frame): void {
   if (this.disposed||this.ending) return;
+  if(this.cueUntil&&f.now>=this.cueUntil)this.clearCue();
   if(!this.root.classList.contains('arcade04-active'))this.root.classList.add('arcade04-active');
   this.model.update(f.now,f.remaining,f.score);
   this.paintNotice(f.now);
@@ -69,7 +114,7 @@ export class ArcadeFeedback {
  }
  diagnostics(){return{ending:this.ending,disposed:this.disposed,history:[...this.history]};}
  destroy(): void {
-  if(this.disposed)return;this.disposed=true;
+  if(this.disposed)return;this.clearCue();this.disposed=true;
   this.notice.getAnimations({subtree:true}).forEach(a=>a.cancel());this.root.classList.remove('arcade04-active','arcade04-ready','arcade06b-ready','arcade06b-outro');this.notice.remove();this.comboDetail.remove();
   if(this.combo){this.combo.hidden=true;delete this.combo.dataset.juiceTier;}
   if(this.score)delete this.score.dataset.arcadeTone;
@@ -77,3 +122,4 @@ export class ArcadeFeedback {
   const power=this.root.querySelector<HTMLElement>('#power-up');if(power){power.style.removeProperty('--arcade-power-left');delete power.dataset.juicePower;delete power.dataset.juiceWarning;}
  }
 }
+

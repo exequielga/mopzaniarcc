@@ -1,0 +1,27 @@
+/* P02.08 — Feedback stays inside existing HUD cells. */
+#ui [data-capture]{--cue-bg:#075344;--cue-ink:#bfffc9;--cue-edge:#7affbc}
+#ui [data-capture=error]{--cue-bg:#8a222b;--cue-ink:#fff4de;--cue-edge:#ffac86}
+#ui [data-capture=extra]{--cue-bg:#59370c;--cue-ink:#fff2bd;--cue-edge:#ffd85a}
+#ui [data-capture=shield],#ui [data-capture=power]{--cue-bg:#104881;--cue-ink:#e5fbff;--cue-edge:#81eaff}
+#app #ui.arcade04-active .hud-score > span[data-capture]{
+ background:var(--cue-bg);color:var(--cue-ink);border-radius:20px;
+ box-shadow:0 0 0 2px var(--cue-edge);text-shadow:none;white-space:nowrap;
+ justify-self:center;text-align:center;min-width:7em;font-variant-numeric:tabular-nums
+}
+#app #ui.arcade04-active .bridge-hud.work-hud .hud-score > span[data-capture]{
+ color:var(--cue-ink);font:normal 19px/1 Lilita,sans-serif;letter-spacing:0
+}
+#app #ui.compact-ui.arcade04-active.bridge42-playing .bridge-hud.work-hud .hud-score > span[data-capture]{
+ min-width:0;width:94%;font-size:clamp(10px,1.48vw,13px);line-height:1.12;
+ box-shadow:0 0 0 1px var(--cue-edge)
+}
+#app #ui.arcade04-active.bridge42-playing .bridge-hud.work-hud .requirement-hud > div[data-capture],
+#app #ui.arcade04-active .mission-hud ~ .requirement-hud > div[data-capture]{
+ background:var(--cue-bg);border-color:var(--cue-edge);
+ box-shadow:inset 0 0 0 2px var(--cue-edge),0 0 9px var(--cue-edge)
+}
+#app #ui.arcade04-active .requirement-hud > div[data-capture] b{color:var(--cue-ink)}
+#app #ui.compact-ui.arcade04-active .requirement-hud > div[data-capture]{
+ box-shadow:inset 0 0 0 1px var(--cue-edge)
+}
+html.a11y-contrast #app #ui.arcade04-active .hud-score > span[data-capture]{background:#000;color:#fff;outline:2px solid white}
