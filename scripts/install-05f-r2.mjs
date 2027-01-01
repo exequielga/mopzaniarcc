@@ -148,7 +148,7 @@ async function verify(){
  const absent=new Set(omitted.map(e=>e.id));const expected=[...catalog.tracks.map(t=>t.id+'.mp3'),...catalog.effects.filter(e=>!absent.has(e.id)).map(e=>e.id+'.wav')];
  if(manifest.files.length!==expected.length)throw Error('Catálogo incompleto');for(const name of expected){const item=manifest.files.find(r=>r.file===name);const b=await readFile(join(output,name));if(!item||!isAudio(b,name)||sha(b)!==item.sha256)throw Error('Archivo faltante o alterado: '+name);}
  for(const e of omitted)if(await readOptional(join(output,e.id+'.wav')))throw Error('Efecto omitido todavía existe: '+e.id);
- await stat(join(output,'CREDITS.txt'));if(await readFile(availabilityPath,'utf8')!==availability(omitted))throw Error('Lista de efectos no coincide');
+ await stat(join(output,'CREDITS.txt'));if((await readFile(availabilityPath,'utf8')).replace(/\r\n/g,'\n')!==availability(omitted))throw Error('Lista de efectos no coincide');
  const config=JSON.parse(await readFile(menuPath,'utf8'));if(JSON.stringify(config.effects)!==JSON.stringify(menuConfig(config,omitted).effects))throw Error('Configuración de audio del menú no coincide');
  for(const e of await prepareEdits())if(e.original!==e.updated)throw Error('Falta aplicar el cambio puntual: '+e.file);console.log('OK: '+expected.length+' audios verificados y arranque corregido.');if(omitted.length)console.warn('Aviso: efectos opcionales no instalados: '+omitted.map(e=>e.id).join(', '));
 }

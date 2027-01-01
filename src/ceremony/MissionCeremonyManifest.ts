@@ -1,7 +1,7 @@
 import type Phaser from 'phaser';
 import {animationManifest} from '../animation/manifest';
 import {menuManifest} from '../menu/assets';
-import communitySource from '../../public/assets/water45/ceremony.json?raw';
+import communitySource from 'virtual:water45-ceremony?raw';
 import {validateWaterCeremony} from '../water45/CeremonyModel';
 import type {CeremonyPhase,CeremonyPose} from './MissionCeremonyModel';
 
