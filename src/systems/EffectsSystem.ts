@@ -13,9 +13,9 @@ export class EffectsSystem {
   private readonly juice:JuiceRenderer;
   private paused=false;private disposed=false;
   constructor(private readonly scene: Phaser.Scene,private readonly bridge=false){
-    this.confetti=scene.add.particles(0,0,'effects',{frame:'confetti',emitting:false,lifespan:2300,speed:{min:120,max:310},angle:{min:205,max:335},gravityY:160,rotate:{start:0,end:150},scale:{start:.07,end:.035},alpha:{start:.9,end:0},maxParticles:60}).setDepth(30);
-    this.stars=scene.add.particles(0,0,'collectibles',{frame:'estrella',emitting:false,lifespan:440,speed:{min:65,max:210},gravityY:100,scale:{start:.065,end:.005},alpha:{start:1,end:0},maxParticles:70}).setDepth(35);
-    this.dust=scene.add.particles(0,0,'effects',{frame:'dust-1',emitting:false,lifespan:420,speed:{min:12,max:45},angle:{min:220,max:320},scale:{start:.13,end:.25},alpha:{start:.65,end:0},maxParticles:28}).setDepth(21);
+    this.confetti=scene.add.particles(0,0,'effects',{frame:'confetti',emitting:false,lifespan:2300,speed:{min:120,max:310},angle:{min:213,max:327},gravityY:235,rotate:{start:0,end:360},scale:{start:.07,end:.035},alpha:{start:.9,end:0},maxParticles:60}).setDepth(30);
+    this.stars=scene.add.particles(0,0,'collectibles',{frame:'estrella',emitting:false,lifespan:{min:390,max:560},speed:{min:80,max:205},gravityY:100,scale:{start:.065,end:.005},alpha:{start:1,end:0},maxParticles:70}).setDepth(35);
+    this.dust=scene.add.particles(0,0,'effects',{frame:'dust-1',emitting:false,lifespan:{min:320,max:510},speed:{min:16,max:55},angle:{min:220,max:320},scale:{start:.13,end:.25},alpha:{start:.65,end:0},maxParticles:28}).setDepth(21);
     if(bridge){this.stars.setTexture('bridge42-objects','objects-14').setParticleScale(.1,.02);this.dust.setTexture('bridge42-objects','objects-15').setParticleScale(.12,.2);}
     this.labels=Array.from({length:VISUAL_LIMITS.labels},()=>({text:scene.add.text(0,0,'',{fontFamily:'Lilita',fontSize:'32px',color:'#ffd52e',stroke:'#073b82',strokeThickness:7}).setOrigin(.5).setActive(false).setVisible(false).setDepth(40),age:0,duration:0,startY:0,priority:0,gameplay:false,reduced:false}));
     this.juice=new JuiceRenderer(scene);
@@ -50,7 +50,18 @@ export class EffectsSystem {
   update(delta:number):void{
     if(this.disposed||this.paused)return;
     this.juice.update(delta);const dt=visualDelta(delta);
-    for(const s of this.labels){if(!s.text.active)continue;s.age+=dt;if(s.age>=s.duration){this.hide(s);continue;}const p=s.age/s.duration;if(!s.reduced&&!preferences.reducedMotion){s.text.y=s.startY-88*(1-(1-p)*(1-p));s.text.setScale(p<.17?.82+p/.17*.25:1.07-Math.min(1,(p-.17)/.2)*.07).setAlpha(p<.5?1:1-(p-.5)/.5);}else{s.text.y=s.startY;s.text.setScale(1).setAlpha(1);}}
+    for(const s of this.labels){
+      if(!s.text.active)continue;
+      s.age+=dt;
+      if(s.age>=s.duration){this.hide(s);continue;}
+      if(s.reduced||preferences.reducedMotion){s.text.y=s.startY;s.text.setScale(1).setAlpha(1);continue;}
+      const p=s.age/s.duration;
+      const smooth=(n:number)=>n*n*(3-2*n);
+      const zoom=p<.18?.82+.23*smooth(p/.18):1+.05*(1-smooth(Math.min(1,(p-.18)/.22)));
+      const fade=smooth(Math.max(0,(p-.58)/.42));
+      s.text.y=s.startY-74*(1-(1-p)**3)-12*p;
+      s.text.setScale(zoom).setAlpha(1-fade);
+    }
   }
   diagnostics(){return{...this.juice.diagnostics(),activeLabels:this.labels.filter(s=>s.text.active).length,gameplayLabels:this.labels.filter(s=>s.gameplay&&s.text.active).length};}
   clearGameplay():void{this.juice.clear();for(const s of this.labels)if(s.gameplay)this.hide(s);}

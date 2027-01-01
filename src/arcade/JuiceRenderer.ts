@@ -52,15 +52,15 @@ export class JuiceRenderer {
   this.drawPower();
  }
  private drawBurst(b:Burst):void{
-  const g=this.front,s=b.style,t=Math.min(1,b.age/s.duration),p=ease(t),alpha=(1-t)*(1-t),warn=s.tone==='warning';
+  const g=this.front,s=b.style,t=Math.min(1,b.age/s.duration),p=ease(t),alpha=(1-t)*(1-t)*(1+1.45*t),warn=s.tone==='warning';
   const color=preferences.highContrast?(warn?0xffad91:0xffff92):s.color;
   // Small contact ring, away from the requirement receipt and object lanes.
   if(!warn){g.lineStyle(s.tier>=3?4:3,color,alpha*.72);g.strokeEllipse(b.x,b.y,20+s.radius*p*1.65,8+s.radius*p*.65);}
   const count=this.budget.count(s.count);
   for(let i=0;i<count;i++){
-   const angle=b.seed+i*TAU/count,dist=(18+s.radius*p)*(.74+.26*((i%3)/2));
-   const x=b.x+Math.cos(angle)*dist,y=b.y+Math.sin(angle)*dist*.67-12*p;
-   const r=(warn?3:4+(i%3===0?2:0))*(1-.48*t),a=alpha*(i%2===0?1:.72);
+   const angle=b.seed+i*TAU/count+(warn?0:(i%2?1:-1)*t*.21),dist=(18+s.radius*p)*(.74+.26*((i%3)/2));
+   const x=b.x+Math.cos(angle)*dist,y=b.y+Math.sin(angle)*dist*.67-26*p+30*t*t;
+   const r=(warn?3:4+(i%3===0?2:0))*(1-.58*t)*(1+.14*Math.sin(6.28*t+i)),a=alpha*(i%2===0?1:.72);
    if(warn){g.lineStyle(2,color,a);g.lineBetween(x-r,y,x+r,y+2);}
    else if(i%3===0){g.fillStyle(s.accent,a);g.fillTriangle(x,y-r*1.8,x+r*.6,y,x-r*.6,y);g.fillTriangle(x,y+r*1.8,x+r*.6,y,x-r*.6,y);g.fillTriangle(x-r*1.7,y,x,y-r*.5,x,y+r*.5);g.fillTriangle(x+r*1.7,y,x,y-r*.5,x,y+r*.5);}
    else{g.fillStyle(color,a);g.fillCircle(x,y,r);}
@@ -70,7 +70,7 @@ export class JuiceRenderer {
   const g=this.rear;if(!this.power||this.powerLeft<=0){if(g.visible){g.clear();g.setVisible(false);}return;}
   const reduced=preferences.reducedMotion, color=preferences.highContrast?0xffff92:POWER_COLORS[this.power];
   const t=reduced?0:this.clock/1000,opacity=this.powerLeft<=2000?.65:.85;
-  const x=this.powerX,y=this.powerY,width=this.power==='power-shield'?216:182;
+  const x=this.powerX,y=this.powerY,width=(this.power==='power-shield'?216:182)+(reduced?0:4*Math.sin(t*4));
   g.clear();g.setVisible(true);
   g.lineStyle(5,0x102f50,.56);g.strokeEllipse(x,y,width,23);
   g.lineStyle(3,color,opacity);g.strokeEllipse(x,y,width,23);

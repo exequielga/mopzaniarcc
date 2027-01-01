@@ -7,7 +7,7 @@ export function officeSounds(toggle:HTMLButtonElement,dialog:HTMLDialogElement){
  const level=preferences.effectsVolume||0.4;
  const render=()=>{
   toggle.setAttribute('aria-pressed',String(enabled));
-  toggle.setAttribute('aria-label',enabled?'Silenciar la oficina':'Activar sonidos de la oficina');
+  toggle.setAttribute('aria-label',enabled?'Silenciar efectos':'Activar efectos');
   toggle.title=toggle.getAttribute('aria-label')!;
   toggle.innerHTML='<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M2 9h4l6-5v16l-6-5H2z"/><path stroke="currentColor" stroke-linecap="round" stroke-width="2" fill="none" d="'+(enabled?'M15 8q5 4 0 8M18 4q8 8 0 16':'M16 9l6 6m0-6-6 6')+'"/></svg>';
  };

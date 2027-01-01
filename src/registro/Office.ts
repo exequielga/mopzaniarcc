@@ -38,9 +38,9 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
  const find=<T extends HTMLElement=HTMLElement>(s:string)=>dialog.querySelector<T>(s)!;
  const cue=officeSounds(find('.office-audio'),dialog);
  const speak=relato(dialog,find('.office-voice'));
- const read=(text:string,index=4)=>{
+ const read=(text:string,index=4,line?:number)=>{
   dialog.dataset.role=String(index);
-  speak(text,index);
+  speak(text,index,line);
  };
  const file=find<HTMLButtonElement>('.office-file');
  const speech=find('.office-speech'),options=find('.office-options'),speaker=find('.office-speaker');
@@ -57,7 +57,10 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
 
   });
  }
+ const animated=()=>!preferences.reducedMotion&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let disposePanel=()=>{};
  function panel(mode:string,title:string,text:string,i=-1){
+  disposePanel();disposePanel=()=>{};
   dialog.querySelectorAll('.confetti,.dragged').forEach(el=>el.remove());
   dialog.dataset.mode=mode;paint(i);
   speaker.hidden=i<0;speaker.style.left=(positions[i]??50)+'%';speaker.textContent=personas[i]??'';
@@ -65,6 +68,9 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
   find('.office-speech strong').textContent=title;
   find('.office-speech p').textContent=text;
   options.replaceChildren();options.classList.remove('authorize');dialog.scrollTop=0;
+  if(animated()){
+   speech.animate([{opacity:.25,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:210,easing:'ease-out'});
+  }
   if(dialog.open)speech.focus({preventScroll:true});
   return find('.feedback');
  }
@@ -77,7 +83,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
    const count=areas.filter((_,j)=>saved('mopzania.taller.v1.'+current()[0]+'.'+i)&(1<<j)).length;
    button((level?'Desafío · 9+ años':'Explora · 5 a 8 años')+(count?'  ('+count+'/4)':''),()=>{
     advanced=level;mask=saved(key());rounds=taller(work,advanced);
-    if(mask===15)folder();else next();
+    if(mask===15)folder();else introduce(areas.findIndex((_,j)=>!has(j)));
    });
   });
   read('¡Hola! Soy Hormigón. '+msg+' Explora, de cinco a ocho años. Desafío, desde nueve años.');
@@ -85,6 +91,51 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
  function next(){
   const i=areas.findIndex((_,j)=>!has(j));
   if(i<0)party();else play(i);
+ }
+ function introduce(i:number){
+  const msg=['Vamos a ordenar la carpeta.','¿Me ayudas con los planos?','¡Contemos las monedas!','Revisemos juntos el permiso.'][i]!;
+  const row=panel('meet','¡Hola! Soy '+personas[i],msg,i);
+  row.textContent='Toca una respuesta. Si te equivocas, Hormigón te dará una pista.';
+  button('¡Estoy listo! ›',()=>play(i));
+  read('¡Hola! Soy '+personas[i]+'. '+msg,i,0);
+ }
+ function fieldGuide(){
+  const row=panel('collect','¡Ganaste un sello!','Atrapa estos cuatro objetos. Deja pasar los demás.');
+  const icons=['profesionales','experiencia','recursos','documentos'];
+  const labels=['Cascos','Carpetas','Monedas','Papeles'];
+  row.innerHTML=icons.map((id,i)=>'<span><img alt="" src="'+base+'assets/bridge42b1/items/'+id+'.webp">'+labels[i]+'</span>').join('');
+  button('¿Cómo me muevo? ›',steer);button('Ir a la obra ›',()=>dialog.close('play'));
+  read('¡Ganaste un sello! Atrapa los cascos, las carpetas, las monedas y los documentos. Deja pasar los demás objetos.',4,14);
+ }
+ function steer(){
+  const row=panel('move','¡Prueba las flechas!','Usa el teclado o toca una flecha para mover a Hormigón hasta el casco.');
+  row.innerHTML='<span class="guide-lane"><img alt="Hormigón" class="guide-runner" src="'+base+'assets/menu42a1/hormigon-idle.webp"><img class="guide-target" alt="Casco" src="'+base+'assets/bridge42b1/items/profesionales.webp"></span>';
+  const lane=find('.guide-lane');
+  let pos=1,done=false;
+  function move(direction:number){
+   if(done)return;
+   pos=Math.min(2,Math.max(0,pos+direction));lane.style.setProperty('--pos',String(pos));
+   if(pos!==2)return;
+   done=true;cue('yes');
+   lane.classList.add('caught');
+   find('.office-speech strong').textContent='¡Ya sabes jugar!';
+   find('.office-speech p').textContent='Mantén pulsada una flecha para correr. El reloj empezará después de la cuenta atrás.';
+   read('¡Ya sabes cómo jugar! Cuando estés listo, toca el botón para comenzar.',4,16);
+   options.replaceChildren();button('¡Comenzar la obra! ›',()=>dialog.close('play')).focus({preventScroll:true});
+  }
+  const controls=document.createElement('div');controls.className='guide-controls';options.append(controls);
+  for(const dir of [-1,1]){
+   const key=button(dir===1?'→':'←',()=>move(dir),controls);
+   key.setAttribute('aria-label',dir===1?'Derecha':'Izquierda');
+  }
+  const keys=(e:KeyboardEvent)=>{
+   if(e.repeat||dialog.querySelector('dialog[open]'))return;
+   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1);}
+  };
+  dialog.addEventListener('keydown',keys);
+  disposePanel=()=>dialog.removeEventListener('keydown',keys);
+  button('Ir a la obra ›',()=>dialog.close('play'));
+  read('Mueve a Hormigón con las flechas. Si usas una pantalla táctil, mantén pulsada una flecha.',4,15);
  }
  function play(i:number,j=0,practice=false){
   const group=rounds[i]!,step=group[j]!,last=j===group.length-1;
@@ -109,7 +160,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
    const b=button(card.label,()=>{
     if(won||b.disabled||!b.isConnected)return;
     if(!card.ok){
-     b.disabled=true;b.classList.add('miss');cue('retry');
+     b.disabled=true;b.classList.add('miss');if(animated())b.animate([{translate:'0'},{translate:'-5px'},{translate:'4px'},{translate:'-2px'},{translate:'0'}],{duration:250});cue('retry');
      speaker.hidden=true;
      clue.textContent='Hormigón · '+step.hint;
      read('¡Otra vez! '+step.hint);
@@ -128,6 +179,10 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
      try{localStorage.setItem(key(),String(mask));}catch{/* Keep this visit in memory. */}}
      paint(i);
     }
+    if(animated()&&last){
+     desks[i]?.animate([{scale:'1'},{scale:'1.12',offset:.36},{scale:'1'}],{duration:430,easing:'ease-out'});
+     file.animate([{filter:'brightness(1)'},{filter:'brightness(1.4)'},{filter:'brightness(1)'}],{duration:480});
+    }
     cue('yes');clue.remove();
     const praise=earned?'¡Sello de '+areas[i]+'!':i===0?'¡Papel guardado!':step.wallet?'¡Buena compra!':card.icon==='pen'&&last?'¡Firmado!':'¡Correcto!';
     find('.office-speech strong').textContent=praise;
@@ -141,9 +196,9 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
     if(i===0&&!last){note.innerHTML=ficha('folder');note.classList.add('stamp');}
     if(last&&!card.cost){note.innerHTML=ficha(marks[i]!);note.classList.add('stamp');}
     const finish=last&&mask===15&&(!practice||i===3);
-    const go=button(story&&last?'¡Vamos a la obra! ›':finish?'Ver celebración ›':last?'Siguiente puesto ›':'Continuar ›',()=>{
+    const go=button(story&&last?(story.stage===0?'¿Qué recojo? ›':'¡Vamos a la obra! ›'):finish?'Ver celebración ›':last?'Siguiente puesto ›':'Continuar ›',()=>{
      if(!last)play(i,j+1,practice);
-     else if(story)dialog.close('play');
+     else if(story){if(story.stage===0)fieldGuide();else dialog.close('play');}
      else if(practice&&i<3)play(i+1,0,true);
      else next();
     },note);
@@ -211,7 +266,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
  select.onchange=()=>{work=select.selectedIndex;rounds=taller(work,advanced);mask=saved(key());choose();};
  find('.office-exit').onclick=()=>dialog.close();
  dialog.addEventListener('keydown',e=>e.stopPropagation());
- dialog.onclose=()=>{dialog.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true});};
+ dialog.onclose=()=>{disposePanel();dialog.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true});};
  if(story){
   const chapter=story.stage;
   dialog.dataset.chapter=String(chapter+1);
@@ -233,16 +288,48 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
    '¡El camino llegó al pueblo! Las familias necesitan agua potable. Ayuda a Sofía a comprar los tubos.',
    '¡Ya hay agua en las casas! Para conectar ciudades lejanas falta el aeropuerto. Revisa con Tomás quién puede firmar.'
   ][chapter]!;
+  function chapterIntro(practiced=true){
   const title='Capítulo '+(chapter+1)+' de 4 · '+current()[1];
-  const row=panel('chapter',title,msg,chapter);speaker.hidden=true;
+  const row=panel('chapter',chapter===0?'Elige tu nivel':title,chapter===0?'Explora con dos opciones o acepta el desafío con tres.':msg,chapter);speaker.hidden=true;
   row.textContent='Sin reloj ni pérdida de vidas';
   const begin=(level:boolean)=>{
-   advanced=level;story.setLevel(level);rounds=taller(work,level);play(chapter);
+   advanced=level;story!.setLevel(level);rounds=taller(work,level);
+   if(chapter===0){
+    panel('chapter','Capítulo 1 de 4 · Puente',msg);
+    button('Visitar a Camila ›',()=>introduce(0));read(msg,4,1);
+   }else introduce(chapter);
   };
   if(chapter===0){
    button('Explora · 5 a 8 años',()=>begin(false));button('Desafío · 9+ años',()=>begin(true));
   }else button('Visitar a '+personas[chapter]+' ›',()=>begin(advanced));
-  read(title+'. '+msg+(chapter===0?' Elige Explora o Desafío.':''));
+  read(chapter===0?'Elige tu nivel. Camila te ayudará con tu primer sello.':title+'. '+msg,4,chapter===0?(practiced?13:0):chapter+1);
+  }
+  if(chapter===0)welcome();else chapterIntro();
+  function welcome(){
+   const row=panel('roadmap','¡Hola! Soy Hormigón','Primero visita el Registro y gana un sello. Después, recoge los objetos para construir un puente.');
+   row.innerHTML='<span>1 · Registro</span><span>2 · Recoge</span><span>3 · Construye</span>';
+   button('Practicar conmigo ›',practice);
+   button('Ya sé jugar',()=>chapterIntro(false));
+   read('¡Hola! Soy Hormigón. Primero visita el Registro. Gana un sello y después construimos juntos.',4,11);
+  }
+  function practice(){
+   const row=panel('try','Tu primera carpeta','Toca la hoja para guardarla. Puedes practicar sin perder vidas.');
+   row.innerHTML=ficha('folder')+'<span>Carpeta de Camila</span>';
+   const paper=button('',()=>{
+    paper.disabled=true;cue('yes');
+    const svg=paper.querySelector('svg')!;
+    const a=svg.getBoundingClientRect(),b=row.querySelector('svg')!.getBoundingClientRect();
+    const done=()=>{
+     if(!row.isConnected||!dialog.open)return;
+     chapterIntro();
+    };
+    if(!animated()){done();return;}
+    const dx=b.x+b.width/2-a.x-a.width/2,dy=b.y+b.height/2-a.y-a.height/2;
+    svg.animate([{transform:'none'},{transform:'translate('+dx*.5+'px,'+(dy*.5-36)+'px) rotate(-14deg)'},{transform:'translate('+dx+'px,'+dy+'px) scale(.4)',opacity:0}],{duration:600,easing:'ease-in-out',fill:'forwards'}).onfinish=done;
+   });
+   paper.innerHTML=ficha('paper')+'<span>Guardar la hoja</span>';
+   read('Vamos a practicar. Toca la hoja y mira cómo llega a la carpeta.',4,12);
+  }
  }else choose();
  dialog.showModal();return dialog;
 }

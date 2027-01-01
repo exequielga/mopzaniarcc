@@ -1,3 +1,4 @@
+import {preferences} from '../settings';
 import {cuePath,spokenLine} from './Doblaje';
 import {personas} from './Taller';
 
@@ -40,30 +41,29 @@ function voicePlan(list:SpeechSynthesisVoice[],preferences:string[]){
  }
  return plan;
 }
+let voiceMuted=false;
 export function relato(root:HTMLDialogElement,button:HTMLButtonElement){
  const synth=window.speechSynthesis;
  const player=new Audio();
  player.preload='none';
  let device=false;
  try{device=localStorage.getItem('mopzania.fullReader')==='on'&&!!synth;}catch{/* Use the included cast. */}
- let enabled=false,phrase='',speaker=4,serial=0,owns=false;
+ let enabled=preferences.sound&&!voiceMuted,explicit:number|undefined,blocked=false,phrase='',speaker=4,serial=0,owns=false;
  const host=root.querySelector<HTMLImageElement>('.office-guide img')!;
  const config=root.querySelector<HTMLButtonElement>('.office-cast')!;
  
  const roles=[...personas,'Hormigón'];
- const narratorPref=()=>{try{return sessionStorage.getItem('mopzania.read')==='on';}catch{return false;}};
- const remember=()=>{try{sessionStorage.setItem('mopzania.read',enabled?'on':'off');}catch{/* No storage. */}};
  const available=()=>(synth?.getVoices()??[]).filter(v=>/^es([-_]|$)/i.test(v.lang));
  const custom=roles.map((_,i)=>{try{return localStorage.getItem('mopzania.voice.'+i)??'';}catch{return '';}});
  let highlight:HTMLElement|undefined;
  const clearWord=()=>{if(highlight?.isConnected){const p=highlight.parentElement!;highlight.replaceWith(highlight.textContent??'');p.normalize();}highlight=undefined;};
- const stop=()=>{clearWord();serial++;player.onended=null;player.onplaying=null;player.pause();if(owns)synth.cancel();owns=false;root.classList.remove('speaking');delete root.dataset.reader;};
+ const stop=()=>{blocked=false;clearWord();serial++;player.onended=null;player.onplaying=null;player.pause();if(owns)synth.cancel();owns=false;root.classList.remove('speaking');delete root.dataset.reader;};
  const render=()=>{
   button.textContent=enabled?'■ Silenciar voz':'▶ Escuchar';
   button.setAttribute('aria-pressed',String(enabled));
  };
  function unavailable(){
-  stop();enabled=false;remember();render();button.textContent='Sin voz · Reintentar';
+  stop();blocked=true;render();button.textContent='▶ Oír de nuevo';
  }
  function play(text:string,index:number,test?:SpeechSynthesisVoice){
   stop();
@@ -121,36 +121,42 @@ export function relato(root:HTMLDialogElement,button:HTMLButtonElement){
     root.dataset.reader=String(index);root.classList.add('speaking');
    };
    player.onended=()=>{if(token===serial)stop();};
-   void player.play().catch(()=>{if(token===serial)unavailable();});
+   void player.play().catch(error=>{
+    if(token!==serial)return;
+    if(error?.name==='NotAllowedError'){blocked=true;button.textContent='▶ Toca para oír';}
+    else unavailable();
+   });
   };
   if(index===4&&(!host.complete||!host.naturalWidth)){
    host.decode().then(begin,()=>{if(token===serial)unavailable();});
   }else begin();
  }
- function read(text:string,index=4){
-  phrase=text;speaker=index;
-  if(!enabled||!text){stop();return;}
+ function read(text:string,index=4,line?:number){
+  phrase=text;speaker=index;explicit=line;
+  stop();render();
+  if(!enabled||!text)return;
+  // A dialog is mounted before the scene calls showModal().
+  if(!root.open){
+   const epoch=serial;
+   queueMicrotask(()=>{if(epoch===serial&&root.open)repeat();});
+   return;
+  }
   if(device)play(text,index);
-  else recorded(index,spokenLine(index,text));
+  else recorded(index,line??spokenLine(index,text));
  }
- button.onclick=()=>{stop();enabled=!enabled;remember();render();if(enabled&&phrase)read(phrase,speaker);};
-
+ function repeat(){if(phrase)read(phrase,speaker,explicit);}
+ button.onclick=()=>{
+  if(blocked&&enabled){repeat();return;}
+  stop();enabled=!enabled;voiceMuted=!enabled;render();if(enabled)repeat();
+ };
+ function unlock(event:Event){
+  if(!blocked||!enabled||settings.open||!root.open||document.hidden)return;
+  if(event.target instanceof Element&&event.target.closest('button,select,input'))return;
+  repeat();
+ }
+ root.addEventListener('click',unlock);
+ root.addEventListener('keydown',unlock);
  render();
- // Restore the guide across chapters when the user allowed playback.
- if(narratorPref()){
-  enabled=true;render();
-  queueMicrotask(()=>{if(enabled&&root.open&&phrase&&!owns&&player.paused&&!settings.open)read(phrase,speaker);});
- }
- // A fresh browser gesture is required on some mobile devices. Reuse the
- // preference at the first action, without speaking over the loading screen.
- if(narratorPref()){
-  const restore=(e:Event)=>{
-   if(!(e.target instanceof Element)||!e.target.closest('.office-options button'))return;
-   if(!enabled&&narratorPref()){enabled=true;render();}
-   root.removeEventListener('click',restore,true);
-  };
-  root.addEventListener('click',restore,true);
- }
  const settings=document.createElement('dialog');settings.className='voice-settings';
  settings.setAttribute('aria-label','Voces de la oficina');root.append(settings);
  function fill(){
@@ -209,7 +215,7 @@ export function relato(root:HTMLDialogElement,button:HTMLButtonElement){
  const pauseAudio=()=>{if(document.hidden)stop();};
  document.addEventListener('visibilitychange',pauseAudio);
  config.onclick=()=>{stop();fill();settings.showModal();};
- settings.onclose=()=>{stop();if(enabled&&root.open&&phrase)read(phrase,speaker);};
+ settings.onclose=()=>{stop();if(enabled&&root.open&&phrase)repeat();};
  const dispose=()=>{stop();player.removeAttribute('src');player.load();synth?.removeEventListener?.('voiceschanged',refresh);observer.disconnect();document.removeEventListener('visibilitychange',pauseAudio);};
  const observer=new MutationObserver(()=>{if(!root.isConnected)dispose();});
  observer.observe(document.body,{subtree:true,childList:true});

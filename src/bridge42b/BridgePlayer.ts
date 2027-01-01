@@ -16,6 +16,7 @@ export class BridgePlayer {
  private readonly frames=new Map(bridgeManifest.frames.map(f=>[f.key,f]));
  private prepared=false;private anticipation=0;
  private clip='idle';
+ private stride=1;
  private resultMode=false;
  private resultMascot:ResultMascot|undefined;
  constructor(private readonly scene:Phaser.Scene,x:number){
@@ -61,10 +62,10 @@ export class BridgePlayer {
  }
  update(delta:number,velocity:number):void{
   if(this.resultMode){this.resultMascot?.update(delta);return;}
-  const moving=Math.abs(velocity)>45,dir=moving?Math.sign(velocity):this.direction;
+  const moving=Math.abs(velocity)>(this.moving?34:45),dir=moving?Math.sign(velocity):this.direction;
   if(this.prepared){
    this.anticipation+=delta;
-   if(this.anticipation>=90){this.sprite.anims.setCurrentFrame(this.sprite.anims.currentAnim!.frames[3]!);this.sprite.anims.pause();}
+   if(this.anticipation>=90&&!this.sprite.anims.isPaused){this.sprite.anims.setCurrentFrame(this.sprite.anims.currentAnim!.frames[3]!);this.sprite.anims.pause();}
    if(this.anticipation>650){this.prepared=false;this.machine.request(moving?'run':'idle',true);this.play(moving?`run-${dir<0?'left':'right'}`:'idle');}
   }else if(moving){
    if(dir!==this.direction){this.direction=dir;this.request('turn');}
@@ -76,7 +77,12 @@ export class BridgePlayer {
    if(this.idleTime>3800&&this.machine.state==='idle'){this.request('blink');this.idleTime=0;}
   }
   this.direction=dir;this.moving=moving;
-  this.sprite.anims.timeScale=this.machine.state==='run'?Phaser.Math.Clamp(Math.abs(velocity)/300,.3,3):1;
+  // Smooth the cadence, keeping movement, contact frames and collision rules independent.
+  const running=this.machine.state==='run';
+  const target=Phaser.Math.Clamp(Math.abs(velocity)/300,.3,3);
+  const blend=1-Math.exp(-Math.min(80,Math.max(0,delta))/52);
+  this.stride=running?this.stride+(target-this.stride)*blend:1;
+  this.sprite.anims.timeScale=this.stride;
  }
  get basket():Basket{
   const f=this.frames.get(String(this.sprite.frame.name))!,b=f.basket!;
@@ -87,3 +93,4 @@ export class BridgePlayer {
  diagnostics():unknown{const f=this.frames.get(String(this.sprite.frame.name))!;return{x:this.sprite.x,y:this.sprite.y,scaleX:this.sprite.scaleX,scaleY:this.sprite.scaleY,rotation:this.sprite.rotation,originX:.5,originY:1,displayWidth:this.sprite.displayWidth,displayHeight:this.sprite.displayHeight,frameWidth:384,frameHeight:384,frame:f.key,animation:this.machine.state,clip:this.clip,resultMode:this.resultMode,resultMascot:this.resultMascot?.diagnostics()??null,starts:this.starts,basket:this.basket,visibleBounds:f.visibleBounds,prepared:this.prepared,geometry:HERO_GEOMETRY,art:'bridge42b-whole-entity'};}
  destroy():void{this.resultMascot?.destroy();this.resultMascot=undefined;this.sprite.removeAllListeners();this.sprite.destroy();}
 }
+
