@@ -86,7 +86,12 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
  });
  bind('menu-credits',()=>{
   audio.effect('confirm');const dialog=document.createElement('dialog');dialog.className='game-dialog menu42-credits';
-  const heading=document.createElement('h2');heading.textContent='Arte y música de nuestra aventura';dialog.append(heading);
+  const heading=document.createElement('h2');heading.textContent='Créditos de Hormigón';dialog.append(heading);
+  const developer=document.createElement('div');
+  developer.className='office-author';
+  developer.innerHTML='<span>Desarrollo del juego</span><strong>Exequiel Gallardo Avila</strong>';
+  dialog.append(developer);
+  const section=document.createElement('h3');section.textContent='Arte, música y sonidos';dialog.append(section);
   const music=audio.config.music;const text=document.createElement('p');text.textContent=music?music.attribution:'Música pendiente de incorporación.';dialog.append(text);
   if(music&&!audio.musicAvailable){const note=document.createElement('p');note.textContent='La pista no está disponible en esta sesión. Puedes seguir jugando con los efectos.';dialog.append(note);}
   for(const [label,url] of music?[['Fuente de la música',music.source],[music.license,music.licenseUrl]]:[]){const p=document.createElement('p');p.className='menu42-credit-source';if(url&&/^https:\/\//.test(url)){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label??url;p.append(a);}dialog.append(p);}
@@ -110,5 +115,6 @@ export function menuInterface(scene:Phaser.Scene,world:MenuWorld,audio:MenuAudio
  const actions=Array.from(ui.querySelectorAll<HTMLButtonElement>('.hub-actions button'));
  for(const[index,b]of actions.entries()){const react=()=>{audio.effect('hover');world.react(index===0?'invite':index===1?'wave':'celebrate');};b.addEventListener('pointerenter',react);b.addEventListener('focus',react);b.addEventListener('keydown',event=>{if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const target=event.key==='Home'?0:event.key==='End'?actions.length-1:(index+(['ArrowDown','ArrowRight'].includes(event.key)?1:-1)+actions.length)%actions.length;actions[target]!.focus();});}
 }
+
 
 

@@ -1,0 +1,159 @@
+#app dialog.rcc-office{
+ position:fixed;inset:0;margin:auto;padding:0;max-width:none;max-height:none;border:0;
+ width:100vw;height:100vh;height:100dvh;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;
+ background:radial-gradient(ellipse at top,#348cc4,#082448 78%);color:white;
+ font:900 clamp(15px,1.4vw,24px)/1.24 Nunito,sans-serif;pointer-events:auto;
+}
+.rcc-office::backdrop{background:#061b34}
+.rcc-office[open]{display:flex}
+.rcc-office *{box-sizing:border-box}
+.office-room{width:min(100%,calc((100dvh - clamp(150px,11.5vw,215px))*2.15));min-width:min(100%,530px);margin:auto;box-shadow:0 18px 70px #001329aa}
+.office-art{position:relative;aspect-ratio:2.15;overflow:hidden;background:#205681}
+.office-bg{position:absolute;top:0;left:0;width:100%;display:block;user-select:none}
+.rcc-office :is(button,select,input){min-height:44px;cursor:pointer;font:clamp(15px,1.45vw,24px)/1.06 Lilita,sans-serif;
+ border:2px solid #a3e6ff;border-radius:15px;color:white;padding:8px 15px;touch-action:manipulation;
+ background:linear-gradient(#2786ce,#064387);box-shadow:0 3px #031f42, inset 0 2px #ffffff54}
+.rcc-office :is(input,select) {color:#072e56;background:#fff7d9;border-color:#efac29}
+.rcc-office input{width:min(100%,270px);margin-top:6px;cursor:text;font-family:Nunito,sans-serif}
+.rcc-office button:hover{filter:brightness(1.14)}
+.rcc-office button:active{translate:0 2px}
+.rcc-office :focus-visible{outline:3px solid white;outline-offset:2px}
+.office-tools{position:absolute;inset:2% 1.5% auto;display:flex;align-items:center;gap:8px;z-index:2}
+.office-tools select:disabled{opacity:1}
+.office-tools button:last-child{margin-left:auto}
+.office-desks button{position:absolute;left:var(--desk);top:86.4%;width:19%;height:29%;transform:translate(-50%,-58%);background:none;
+ border:0;box-shadow:none;padding:0;display:flex;align-items:center;justify-content:center}
+.office-desks button span{position:absolute;top:58%;transform:translateY(-50%);color:#ffea9d;
+ font-size:clamp(14px,2.12vw,38px);text-shadow:0 3px #002044;white-space:nowrap}
+.office-desks button[aria-pressed=true] span{color:white;text-decoration:underline;text-underline-offset:5px}
+.office-desks .sealed span{color:#a4ffd3}
+.office-desks .sealed:before{content:'✓';position:absolute;right:0;top:0;color:#fff;
+ background:#008a60;border:2px solid #ffee94;border-radius:50%;padding:3px 6px}
+.office-talk{position:relative;display:flex;min-height:clamp(133px,11vw,210px);padding:14px 2% 14px 17%;align-items:center;
+ border-top:5px solid #f7be4b;background:linear-gradient(#105795,#062750)}
+.office-hero{position:absolute;bottom:4%;left:-3%;width:20%;aspect-ratio:1;pointer-events:none;
+ background:var(--host-frames) left top/400% 300% no-repeat}
+.office-content{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+.office-speech{flex:1;outline:none!important}
+.office-speech strong{display:inline-block;color:#ffda62;font:clamp(19px,2vw,34px)/1.1 Lilita,sans-serif}
+.office-speech p{margin:5px 0}
+.office-options{display:grid;gap:8px;max-width:41%;min-width:21%}
+.office-options button:first-child,.office-tools .office-file{color:#07284f;border-color:#fff0a6;background:linear-gradient(#ffed7c,#ffa919)}
+.office-checks{display:flex;gap:6px;flex-wrap:wrap;font-size:.85em;color:#d7ebff}
+.office-checks .ok{color:#90ffc1}
+.office-light{position:absolute;top:5%;left:19%;width:6%;aspect-ratio:1;background:radial-gradient(#fffed6,#ffed8661,transparent 69%);pointer-events:none}
+.office-light.second{left:74%}
+@keyframes officeFrames{0%{background-position:0 0}8.33%{background-position:33.333% 0}16.66%{background-position:66.667% 0}25%{background-position:100% 0}33.33%{background-position:0 50%}41.66%{background-position:33.333% 50%}50%{background-position:66.667% 50%}58.33%{background-position:100% 50%}66.66%{background-position:0 100%}75%{background-position:33.333% 100%}83.33%{background-position:66.667% 100%}91.66%{background-position:100% 100%}}
+@keyframes deskStamp{from{opacity:.85;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes deskGlow{50%{opacity:.3}}
+@media(prefers-reduced-motion:no-preference){
+ .rcc-office:not(.still) .office-hero{animation:officeFrames 1.715s steps(1,end) infinite}
+ .rcc-office:not(.still) .office-light{animation:deskGlow 4s ease-in-out infinite}
+ .rcc-office:not(.still) .office-stamp,#ui:not(.reduced-motion) .office-approved h2{animation:deskStamp .32s ease-out}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .office-room{min-width:0;width:min(100%,calc((100dvh - 120px)*2.15))}
+ .office-talk{min-height:115px;padding:6px 8px 6px 15%}
+ .office-content{gap:6px}
+ .office-options{gap:5px}
+ .rcc-office :is(button,select,input){font-size:14px;padding:4px 7px}
+ .office-desks button span{font-size:clamp(12px,1.85vw,16px)}
+ .office-speech strong{font-size:16px}
+ .office-checks{display:none}
+ .office-speech p{font-size:14px;line-height:1.12}
+ .office-tools{gap:4px;top:2px}
+ .office-tools select{max-width:26%}
+}
+@media(orientation:portrait),(max-width:490px){
+ .office-room{width:100%;min-width:0}
+ .office-art{overflow:visible;margin-top:60px}
+ .office-tools{top:-56px;gap:4px}
+ .office-tools :is(button,select){padding:4px 6px;font-size:14px}
+ .office-tools select{max-width:35%}
+ .office-talk{min-height:285px;padding:18px 14px}
+ .office-content{display:block}
+ .office-hero{width:min(37%,180px);left:-6px;bottom:auto;top:8px}
+ .office-speech{padding-left:min(32%,155px);min-height:min(38vw,190px)}
+ .office-options{margin-top:12px;max-width:none}
+ .office-options button{min-height:49px}
+}
+@media(max-width:610px) and (orientation:portrait),(max-width:490px){
+ .office-desks button span{font-size:clamp(10px,2.65vw,15px)}
+ .office-desks .sealed:before{font-size:12px;top:-2%;padding:0 3px}
+}
+#app #ui.compact-ui .arcade-pause-panel header .visit-office{color:white;background:#1164ac}
+@media(max-width:700px){#app #ui .arcade-pause-panel header:has(.visit-office) .pause-stage{display:none}}
+#ui .mission-banner .registry-badge{width:1.8em;height:1.8em;object-fit:contain;vertical-align:middle;margin-right:.45em}
+#app .rcc-office .office-desks button:focus-visible{outline-offset:-4px}
+@media(orientation:portrait) and (max-width:490px){
+ .office-room{margin:auto 0}
+ .office-speech p{line-height:1.3}
+ .office-options{gap:10px}
+}
+/* P03 · Turnos de preguntas */
+#app .menu42-credits .office-author{display:grid;gap:4px;text-align:center;padding:16px;border:2px solid #ffd05a;border-radius:18px;background:#073867;color:white}
+.office-author span{font:800 16px Nunito,sans-serif}
+.office-author strong{font:clamp(22px,3vw,36px) Lilita,sans-serif;color:#ffe476}
+.office-tools .office-audio{margin-left:auto;display:grid;place-items:center;min-width:44px;padding:5px}
+.office-tools .office-file:last-child{margin-left:0}
+.office-tools .office-audio[aria-pressed=true]{background:#08715e}
+.office-speaker{position:absolute;top:32%;transform:translate(-50%,-100%);z-index:1;
+ background:#fff7cf;color:#083466;font:clamp(14px,1.8vw,31px) Lilita,sans-serif;
+ padding:.2em .7em;border:2px solid #12345f;border-radius:2em;box-shadow:0 3px #10315583;white-space:nowrap}
+.office-speaker::after{content:"";position:absolute;top:95%;left:46%;width:.65em;height:.55em;background:#fff7cf;clip-path:polygon(0 0,100% 0,50% 100%)}
+.office-desks button[aria-pressed=true] span{background:#ffdb64;color:#102e53;text-decoration:none;border-radius:10px;text-shadow:none;padding:.13em .44em}
+.asking .office-options{width:40%;display:grid;gap:9px}
+.asking .office-options button,.asking .office-options button:first-child{
+ display:flex;align-items:center;gap:10px;text-align:left;background:linear-gradient(#fff,#daedff);
+ border:2px solid #96d9ff;color:#092e55;font:900 clamp(16px,1.36vw,25px)/1.1 Nunito,sans-serif;
+ padding:7px 11px;min-height:50px;opacity:1;filter:none}
+.asking .office-options button b{background:#10539a;border-radius:50%;width:1.78em;height:1.78em;display:grid;place-items:center;color:white;flex:none;font:1.05em Lilita,sans-serif}
+.asking .office-options button:enabled:hover{box-shadow:0 0 0 3px #fff,0 6px #003462}
+.asking .office-options button.miss:disabled{background:#ffe1be;border-color:#ff9c5f;color:#763619}
+.asking .office-options button.miss b{background:#ac4217}
+.asking .office-options button.hit:disabled{background:#cbffe1;border-color:#6dffac;color:#005839}
+.asking .office-options button.hit b{background:#007446}
+.reward .office-options button:not(.hit){opacity:.65}
+.office-feedback{color:#bee8ff;font-size:.92em}
+.retry .office-feedback{color:#ffe096}
+.reward .office-feedback button{background:linear-gradient(#ffef99,#ffb526);color:#082c56;border-color:#ffeaa2}
+.reward .office-speaker{background:#d0ffdf;color:#004734}
+.reward .office-speaker:after{background:#d0ffdf}
+.reward .office-speech strong{color:#99ffc2}
+.asking .office-speech p{font-size:1.12em}
+@media(orientation:landscape) and (min-height:501px){
+ .office-room{width:min(100%,calc((100dvh - clamp(185px,15vw,265px))*2.15))}
+ .office-talk{min-height:clamp(171px,14vw,245px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .office-room{width:min(100%,calc((100dvh - 138px)*2.15));min-width:0}
+ .office-talk{padding:6px 7px 6px 13%;min-height:136px}
+ .office-tools .office-file{font-size:12px}
+ .office-tools select{max-width:25%}
+ .office-speaker{top:34%;font-size:12px}
+ .asking .office-options button,.asking .office-options button:first-child{font-size:14px;padding:4px;gap:4px;min-height:46px}
+ .asking .office-speech p,.office-feedback{font-size:13px}
+ .office-feedback button{min-height:40px}
+ .office-hero{bottom:18%}
+}
+@media(orientation:portrait),(max-width:490px){
+ .asking .office-options{width:100%;max-width:none}
+ .office-speaker{font-size:clamp(12px,3vw,20px)}
+ .office-tools select{max-width:29%}
+ .office-tools .office-audio{min-width:40px}
+ .office-tools .office-file{font-size:13px}
+ .asking .office-speech p{font-size:16px}
+}
+@media(max-width:360px){
+ .office-tools select{max-width:23%}
+ .office-tools .office-file{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:500px) and (min-width:491px){
+ .office-room{width:100%}
+ .office-art{width:min(100%,calc((100dvh - 148px)*2.15));margin:auto}
+ .office-hero{width:min(16%,110px);bottom:6%;left:-1.5%}
+ .office-talk{min-height:148px;padding-left:15%}
+ .office-tools :is(button,select){padding:3px 6px;min-height:38px}
+ .office-desks button span{font-size:clamp(10px,3.6vh,16px)}
+ .asking .office-options{width:42%}
+}

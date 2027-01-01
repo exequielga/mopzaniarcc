@@ -162,6 +162,7 @@ export class GameScene extends Phaser.Scene {
     this.pauseSystem=new WorldPauseSystem(this,this.audioSystem,ui);
     this.effects=new EffectsSystem(this,this.illustrated);
     this.arcade=new ArcadeFeedback(ui,record);
+    ui.dataset.registryWork=this.mission.environment;
     this.learning=new CollectionLearning(this,ui,this.mission.environment);
     if(this.illustrated)this.receipts=new ReceiptSystem(this,()=>this.player.basket);
     this.pool=Array.from({length:28},()=>new FallingItem(this,this.illustrated));
@@ -326,7 +327,17 @@ export class GameScene extends Phaser.Scene {
     }else{this.tweens.add({targets:this.player.sprite,x:430,duration:preferences.reducedMotion?0:240});this.player.request('tired-idle',true);}
   }
   private enter(state:MissionState,title:string,message:string,animation?:Parameters<HormigonAnimationController['request']>[0]):void{
-    if(!this.flow.advance(state))return;this.phaseElapsed=0;phaseBanner(title,message,this.mission.name);
+    if(!this.flow.advance(state))return;this.phaseElapsed=0;
+    const registry=state==='REQUIREMENT_VALIDATION'||state==='REGISTRATION_APPROVED';
+    phaseBanner(title,message,registry?'Registro MOP · '+this.mission.name:this.mission.name);
+    const banner=ui.querySelector<HTMLElement>('#mission-banner');
+    banner?.classList.toggle('office-approved',state==='REGISTRATION_APPROVED');
+    if(registry&&banner){
+      const icon=document.createElement('img');
+      icon.src=import.meta.env.BASE_URL+'assets/registro/edificio.webp';
+      icon.className='registry-badge';icon.alt='';
+      banner.querySelector('span')?.prepend(icon);
+    }
     if(this.illustrated)ui.classList.toggle('bridge42-cinema',state==='CONSTRUCTION'||state==='VICTORY');
     emitMission(this,{type:'transition',state});
     if(animation)this.player.request(animation,true);
@@ -416,6 +427,7 @@ export class GameScene extends Phaser.Scene {
     this.events.off('water-flow-stopped',this.onWaterStopped);
     this.events.off('mission-ceremony-cue',this.onCeremonyCue);
     this.flow.cancel();this.build?.cancel();this.tweens.killAll();ui.querySelectorAll('.requirement-flight').forEach(node=>{node.getAnimations().forEach(animation=>animation.cancel());node.remove();});
+    delete ui.dataset.registryWork;
     this.learning.clear();this.pauseSystem.destroy();this.inputSystem.destroy();this.audioSystem.destroy();this.effects.destroy();this.player.destroy();this.powerHUD.destroy();this.powers.clear();this.roundEvents.clear();
     delete (window as unknown as {__MOPZANIA_QA__?:()=>unknown}).__MOPZANIA_QA__;
   }

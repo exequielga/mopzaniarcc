@@ -1,3 +1,4 @@
+import {openOffice} from '../registro/Office';
 import {openControlSettings,toggleFullscreen} from '../input/ControlSettings';
 import type Phaser from 'phaser';
 import {preferences,savePreferences} from '../settings';
@@ -38,7 +39,7 @@ function showProgress(root:HTMLElement, panel:HTMLElement):void {
 export function pausePanel(root:HTMLElement,scene:Phaser.Scene,resume:()=>void,home:()=>void):void {
  const overlay=root.querySelector<HTMLElement>('#game-overlay')!;
  overlay.innerHTML=`<div class="arcade-pause-backdrop"></div><section class="arcade-pause-panel" role="dialog" aria-modal="true" aria-label="Partida en pausa" tabindex="-1">
- <header><h2>¡PAUSA!</h2><button type="button" class="pause-tips" aria-haspopup="dialog">Consejos</button><span class="pause-stage"></span></header>
+ <header><h2>¡PAUSA!</h2><button type="button" class="pause-tips" aria-haspopup="dialog">Consejos</button><button type="button" class="pause-tips visit-office" aria-haspopup="dialog">Registro</button><span class="pause-stage"></span></header>
  <div class="pause-progress">
   <div class="pause-stats"><span>TIEMPO <b class="pause-time"></b></span><span>PUNTOS <b class="pause-score"></b></span></div>
   <strong class="pause-goal"></strong><div class="pause-items"></div>
@@ -46,6 +47,8 @@ export function pausePanel(root:HTMLElement,scene:Phaser.Scene,resume:()=>void,h
  <div class="arcade-pause-actions"><button id="resume" class="pause-primary">SEGUIR JUGANDO</button><button id="pause-music"></button><button id="pause-effects"></button><button id="pause-av" aria-haspopup="dialog">AUDIO Y ACCESIBILIDAD</button><button id="bridge-fullscreen">PANTALLA COMPLETA</button><button id="pause-controls">CONTROLES</button><button id="pause-home">VOLVER AL INICIO</button></div><span id="pause-status" class="sr-only" role="status"></span></section>`;
  const panel=overlay.querySelector<HTMLElement>('.arcade-pause-panel')!;showProgress(root,panel);
  const tips=panel.querySelector<HTMLButtonElement>('.pause-tips')!;
+ const registry=panel.querySelector<HTMLButtonElement>('.visit-office')!;
+ registry.onclick=()=>openOffice(overlay,registry,root.dataset.registryWork);
  tips.addEventListener('click',()=>{
   const guide=root.querySelector<HTMLElement>('.hormigon-guide');
   const dialog=document.createElement('dialog');
