@@ -23,7 +23,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
  const dialog=document.createElement('dialog');
  dialog.className='rcc-office'+(preferences.reducedMotion?' still':'');
  dialog.setAttribute('aria-label','Oficina del Registro MOP');
- dialog.style.setProperty('--host-frames','url("'+base+'assets/menu42a1/hormigon-idle.webp")');
+ const heroURL=new URL(base+'assets/menu42a1/hormigon-idle.webp',document.baseURI).href;
  dialog.innerHTML=`<main class="office-room">
  <nav class="office-tools" aria-label="Controles de la oficina">
  <button class="office-exit" autofocus>‹ ${mission?'Pausa':'Menú'}</button>
@@ -32,12 +32,16 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
  <div class="office-art"><img class="office-bg" alt="Camila, Diego, Sofía y Tomás en la oficina del Registro" draggable="false" src="${base}assets/registro/oficina.webp">
  <div class="office-speaker" aria-hidden="true" hidden></div>
  <div class="office-desks">${areas.map((s,i)=>'<button style="left:'+[18,39.45,60.8,82][i]+'%">'+s+'</button>').join('')}</div></div>
- <section class="office-talk"><div class="office-hero"></div><div class="office-speech" tabindex="-1"></div><div class="office-options"></div></section>
+ <section class="office-talk"><div class="office-guide"><div class="office-hero"><img alt="Hormigón" draggable="false" src="${heroURL}" decoding="sync" fetchpriority="high"></div><b>Hormigón</b></div><div class="office-speech" tabindex="-1"></div><div class="office-options"></div></section>
  </main>`;
  parent.append(dialog);
  const find=<T extends HTMLElement=HTMLElement>(s:string)=>dialog.querySelector<T>(s)!;
  const cue=officeSounds(find('.office-audio'),dialog);
- const read=relato(dialog,find('.office-voice'));
+ const speak=relato(dialog,find('.office-voice'));
+ const read=(text:string,index=4)=>{
+  dialog.dataset.role=String(index);
+  speak(text,index);
+ };
  const file=find<HTMLButtonElement>('.office-file');
  const speech=find('.office-speech'),options=find('.office-options'),speaker=find('.office-speaker');
  const desks=[...dialog.querySelectorAll<HTMLButtonElement>('.office-desks button')];
@@ -106,13 +110,13 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
     if(won||b.disabled||!b.isConnected)return;
     if(!card.ok){
      b.disabled=true;b.classList.add('miss');cue('retry');
-     speaker.textContent='¡Tú puedes!';
+     speaker.hidden=true;
      clue.textContent='Hormigón · '+step.hint;
      read('¡Otra vez! '+step.hint);
      options.querySelector<HTMLButtonElement>('button:enabled')?.focus({preventScroll:true});return;
     }
     won=true;b.classList.add('hit');options.querySelectorAll('button').forEach(x=>x.disabled=true);
-    dialog.dataset.mode='win';speaker.textContent='¡Muy bien!';
+    dialog.dataset.mode='win';speaker.hidden=false;speaker.textContent='¡Muy bien!';
     if(b.classList.contains('signature')){
      b.querySelector('span')!.textContent='Firmado por '+card.label.slice(12);
      b.insertAdjacentHTML('beforeend','<svg viewBox="0 0 110 42" class="ink" aria-hidden="true"><path d="M3 33Q44 -24 26 23T46 16Q60 3 49 25T66 18Q62 38 87 11M9 37L106 26" stroke="#114b98" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>');
@@ -199,7 +203,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
    find('.office-art').append(bit);bit.onanimationend=()=>bit.remove();
   }
   cue('finish');read('¡Cuatro sellos, equipo! '+msg);
-  button('Crear mi diploma',()=>{read('Escribe el nombre de tu equipo.');diploma(dialog,current()[1]);});button('Mi carpeta',folder);
+  button('Crear mi diploma',()=>{read('');diploma(dialog,current()[1]);});button('Mi carpeta',folder);
  }
  desks.forEach((b,i)=>b.onclick=()=>play(i));
  file.onclick=folder;
@@ -214,6 +218,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
   const exit=find<HTMLButtonElement>('.office-exit');
   exit.textContent='‹ Salir';
   const leave=()=>{
+   read('');
    const ask=document.createElement('dialog');ask.className='voice-settings';
    ask.innerHTML='<h2>¿Salir de la aventura?</h2><p>Si sales, volverás al inicio del desafío.</p>';
    button('Seguir jugando',()=>ask.close(),ask);
@@ -229,7 +234,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mis
    '¡Ya hay agua en las casas! Para conectar ciudades lejanas falta el aeropuerto. Revisa con Tomás quién puede firmar.'
   ][chapter]!;
   const title='Capítulo '+(chapter+1)+' de 4 · '+current()[1];
-  const row=panel('chapter',title,msg,chapter);
+  const row=panel('chapter',title,msg,chapter);speaker.hidden=true;
   row.textContent='Sin reloj ni pérdida de vidas';
   const begin=(level:boolean)=>{
    advanced=level;story.setLevel(level);rounds=taller(work,level);play(chapter);

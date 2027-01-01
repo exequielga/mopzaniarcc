@@ -21,7 +21,6 @@
 .office-tools{position:absolute;inset:2% 1.5% auto;display:flex;align-items:center;gap:8px;z-index:2}
 .office-tools select:disabled{opacity:1}
 .office-tools button:last-child{margin-left:auto}
-@keyframes officeFrames{0%{background-position:0 0}8.33%{background-position:33.333% 0}16.66%{background-position:66.667% 0}25%{background-position:100% 0}33.33%{background-position:0 50%}41.66%{background-position:33.333% 50%}50%{background-position:66.667% 50%}58.33%{background-position:100% 50%}66.66%{background-position:0 100%}75%{background-position:33.333% 100%}83.33%{background-position:66.667% 100%}91.66%{background-position:100% 100%}}
 @keyframes deskStamp{from{opacity:.85;transform:scale(.94)}to{opacity:1;transform:none}}
 #app #ui.compact-ui .arcade-pause-panel header .visit-office{color:white;background:#1164ac}
 @media(max-width:700px){#app #ui .arcade-pause-panel header:has(.visit-office) .pause-stage{display:none}}
@@ -44,7 +43,6 @@
 .office-tools button:last-child,.office-options button:not([data-option]):first-child,.feedback button{margin:0;background:linear-gradient(#fff4a8,#ffb017);border-color:#fff0af;color:#062a53}
 .office-tools .office-audio{display:grid;place-items:center;padding:8px;min-width:44px}
 .office-talk{position:relative;display:grid;align-items:center;grid-template-columns:14% minmax(0,1fr) 39%;gap:1.4%;min-height:var(--panel);padding:12px 2% 14px 0;border-top:5px solid #ffcf52;background:linear-gradient(#115999,#06254c)}
-.office-hero{width:120%;aspect-ratio:1;margin-left:-10%;pointer-events:none;background:var(--host-frames) 0 0/400% 300% no-repeat}
 .office-speech{outline:none!important}
 .office-speech strong{color:#ffde6a;font:clamp(21px,2.08vw,38px)/1.08 Lilita,sans-serif}
 .office-speech p{margin:.33em 0;font-size:1.1em}
@@ -74,7 +72,6 @@
 @keyframes rccFall{to{transform:translateY(3700%) rotate(590deg)}}
 @keyframes rccSeal{from{transform:scale(1.55) rotate(-19deg)}to{transform:scale(1)}}
 @media(prefers-reduced-motion:no-preference){
- .rcc-office:not(.still) .office-hero{animation:officeFrames 1.715s steps(1,end) infinite}
  .rcc-office:not(.still) .confetti{display:block;animation:rccFall 2.1s ease-in forwards}
  .rcc-office:not(.still) :is(.stamp svg,.stamped,[data-mode=party] .feedback span,.hit,.sealed:before){animation:rccSeal .32s ease-out}
  #ui:not(.reduced-motion) .office-approved h2{animation:deskStamp .3s ease-out}
@@ -119,7 +116,6 @@
  .office-options button{min-height:51px}
  .office-options svg{width:40px}
  .office-speech p{font-size:16px}
- .office-hero{align-self:center}
  .office-speech input{max-width:100%;min-width:0}
 }
 @media(max-width:500px){
@@ -198,3 +194,37 @@
 @media(max-height:490px) and (orientation:landscape){
  .rcc-office .office-tools :is(button,select){font-size:12px;padding:3px 5px}
 }
+/* The menu artwork is a 4 × 3 sheet. Clip the sheet, never stretch a pose. */
+.rcc-office .office-guide{position:relative;min-width:0;pointer-events:none;align-self:center}
+.rcc-office .office-hero{position:relative;width:120%;aspect-ratio:1;margin:-7% -10% 0;overflow:hidden}
+.rcc-office .office-hero img{display:block;position:absolute;left:0;top:0;width:400%;height:300%;max-width:none;max-height:none;object-fit:fill;user-select:none}
+.office-guide b{position:absolute;left:50%;transform:translateX(-50%);bottom:-.48em;white-space:nowrap;font:clamp(13px,1.35vw,23px)/1.1 Lilita,sans-serif;color:#fff;border:2px solid #73b9ec;background:#073360;box-shadow:0 3px #001c37;padding:.12em .45em;border-radius:1em}
+.rcc-office:is([data-role="4"],[data-reader="narrator"]) .office-guide b{color:#082c54;background:linear-gradient(#fff693,#ffad18);border-color:#fff5ba}
+.rcc-office:is([data-role="4"],[data-reader="narrator"]) .office-hero{filter:drop-shadow(0 1px 5px #ffc33b88)}
+.rcc-office[data-reader=narrator] .office-speaker{visibility:hidden}
+.rcc-office.speaking[data-reader=narrator] .office-speech strong:before{content:"Hormigón lee · "}
+.rcc-office .office-guide b:before{content:"";display:none}
+.rcc-office.speaking:is([data-role="4"],[data-reader="narrator"]) .office-guide b:before{display:inline-block;vertical-align:middle;margin-right:.35em;width:3px;height:.7em;background:#093469;box-shadow:-4px 0 #093469,4px 0 #093469;border-radius:3px}
+@keyframes rccGuide{
+ 0%{transform:translate(0,0)}8.333%{transform:translate(-25%,0)}16.666%{transform:translate(-50%,0)}25%{transform:translate(-75%,0)}
+ 33.333%{transform:translate(0,-33.3333%)}41.666%{transform:translate(-25%,-33.3333%)}50%{transform:translate(-50%,-33.3333%)}58.333%{transform:translate(-75%,-33.3333%)}
+ 66.666%{transform:translate(0,-66.6667%)}75%{transform:translate(-25%,-66.6667%)}83.333%{transform:translate(-50%,-66.6667%)}91.666%{transform:translate(-75%,-66.6667%)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .rcc-office:not(.still) .office-hero img{animation:rccGuide 1.715s steps(1,end) infinite}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .rcc-office .office-talk{grid-template-columns:14% minmax(0,1fr) 37%}
+ .office-guide b{font-size:11px}
+}
+@media(max-width:560px){
+ .rcc-office .office-talk{grid-template-columns:24% minmax(0,1fr)}
+ .office-guide b{font-size:12px}
+}
+.rcc-office .voice-settings .voice-guide{width:82px;aspect-ratio:1;overflow:hidden;margin:-8px auto 0}
+.rcc-office .voice-guide img{display:block;width:400%;max-width:none;height:300%;max-height:none}
+.rcc-office .voice-settings .voice-guide + h2{margin-top:0}
+.rcc-office .voice-samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px auto 20px}
+.rcc-office .voice-samples button{font-size:clamp(16px,2.2vw,22px)}
+.rcc-office .voice-samples button:last-child{grid-column:1/-1}
+.rcc-office .voice-samples button.chosen,.rcc-office .voice-settings>button:last-child{background:linear-gradient(#fff395,#ffad1a);border-color:#ffe691;color:#082747}
