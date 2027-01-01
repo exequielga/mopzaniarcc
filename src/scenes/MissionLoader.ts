@@ -1,3 +1,4 @@
+import {openOffice} from '../registro/Office';
 import {loadingPanel} from '../loading/LoadingPanel';
 import {enableResourceRetry} from '../loading/ResourceRetry';
 import Phaser from'phaser';
@@ -67,6 +68,22 @@ export class MissionLoader extends Phaser.Scene{
   for(const environment of ['bridge','road','water','airport'])if(environment!==this.mission.environment)this.cache.audio.remove(`music-game-${environment}`);
   prepareGameplay(this);
   const start=():void=>{if(!this.previewMode&&!this.mode)MissionSystem.lastPlayed=this.mission.id;this.scene.start(this.previewMode?'Showcase':'Game',{missionId:this.mission.id,difficulty:this.difficulty,...(this.mode?{mode:this.mode}:{}),...(this.attract?{attract:true,attractIndex:this.attractIndex}:{})});};
+  // A chapter is completed before starting the game clock or capturing input.
+  if(this.mode&&!this.previewMode){
+   const run=resolveArcade(this,this.mode)!;
+   const office=openOffice(ui,null,this.mission.environment,{
+    stage:run.stage,advanced:run.registryAdvanced,setLevel:value=>{run.registryAdvanced=value;}
+   });
+   let active=true;
+   this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>{active=false;office.remove();});
+   office.addEventListener('close',()=>{
+    if(!active)return;
+    active=false;
+    if(office.returnValue==='play'){start();return;}
+    run.end('abandoned');this.scene.start('Mopzania');
+   },{once:true});
+   return;
+  }
   if(!this.previewMode&&!this.mode&&!tutorialSeen())openTutorial(ui,this,{gate:true,play:start,cancel:()=>this.scene.start('Menu')});else start();
  }
 }

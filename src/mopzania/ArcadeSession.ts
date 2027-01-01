@@ -6,6 +6,7 @@ export interface ArcadeLaunch {kind:'mopzania';runId:string;stage:number;}
 export interface GameLaunch {missionId?:string;difficulty?:string;mode?:ArcadeLaunch;}
 export class ArcadeSession {
  readonly configuration=ARCADE_COMPETITION;readonly seed=ARCADE_RULES.seed;
+ registryAdvanced=false;
  readonly completed:ArcadeStageResult[]=[];
  stage=0;lives:number=ARCADE_RULES.lives;stageScore=0;stageCombo=0;stageActiveMs=0;mistakes=0;
  state:ArcadeState='loading';reason:ArcadeEnd|undefined;private readonly captures=new Set<number>();private grandPresented=false;
@@ -42,3 +43,4 @@ export class ArcadeSession {
  claimGrandVictory():boolean{if(this.state!=='won'||this.grandPresented)return false;this.grandPresented=true;return true;}
  snapshot(){return{id:this.id,configuration:this.configuration,seed:this.seed,stage:this.stage,missionId:this.missionId,state:this.state,reason:this.reason??null,lives:this.lives,mistakes:this.mistakes,captured:this.captures.size,total:this.total,stageScore:this.stageScore,stageActiveMs:this.stageActiveMs,bestCombo:this.bestCombo,activeMs:this.activeMs,completed:this.completed.map(s=>({...s})),grandPresented:this.grandPresented};}
 }
+

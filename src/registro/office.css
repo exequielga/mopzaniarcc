@@ -35,8 +35,6 @@
 .office-desks button{position:absolute;top:86%;transform:translate(-50%,-50%);width:18.6%;height:15%;padding:0;min-height:36px;border:none;background:none;box-shadow:none;font-size:clamp(15px,min(2.1vw,3.5vh),39px);color:#fff0a0;text-shadow:1px 3px #052245}
 .office-desks button[aria-pressed=true]{color:white;box-shadow:inset 0 0 0 3px gold,inset 0 0 19px #ffb70099}
 .office-desks button.sealed:before{content:"✓";position:absolute;right:-3%;top:-26%;background:#007250;border:2px solid #fffbc4;border-radius:50%;padding:.06em .24em;color:white;font-size:.84em}
-.faces{width:100%;position:absolute;inset:0;pointer-events:none}
-.faces .blink,.faces .mouth{opacity:0}
 .office-speaker{position:absolute;top:35%;transform:translate(-50%,-100%);padding:.22em .78em;border:3px solid #122f56;color:#0b3866;background:#fffbce;box-shadow:0 4px #05366b50;border-radius:30px;font:clamp(15px,1.75vw,30px) Lilita,sans-serif;white-space:nowrap}
 .office-speaker:after{content:"";position:absolute;top:96%;left:44%;width:.8em;height:.56em;background:inherit;clip-path:polygon(0 0,100% 0,50% 100%)}
 .office-tools{z-index:3;position:absolute;top:2%;left:1.5%;right:1.5%}
@@ -74,13 +72,9 @@
 [data-mode=folder] .feedback svg{width:1.7em}
 .confetti{position:absolute;top:-4%;width:1%;height:3%;pointer-events:none;display:none}
 @keyframes rccFall{to{transform:translateY(3700%) rotate(590deg)}}
-@keyframes rccBlink{0%,94%,100%{opacity:0}95%,98%{opacity:1}}
-@keyframes rccTalk{0%,100%{opacity:0}45%{opacity:1}}
 @keyframes rccSeal{from{transform:scale(1.55) rotate(-19deg)}to{transform:scale(1)}}
 @media(prefers-reduced-motion:no-preference){
  .rcc-office:not(.still) .office-hero{animation:officeFrames 1.715s steps(1,end) infinite}
- .rcc-office:not(.still) .blink{animation:rccBlink 3.9s infinite}
- .rcc-office.speaking:not(.still) .active .mouth{animation:rccTalk .32s infinite}
  .rcc-office:not(.still) .confetti{display:block;animation:rccFall 2.1s ease-in forwards}
  .rcc-office:not(.still) :is(.stamp svg,.stamped,[data-mode=party] .feedback span,.hit,.sealed:before){animation:rccSeal .32s ease-out}
  #ui:not(.reduced-motion) .office-approved h2{animation:deskStamp .3s ease-out}
@@ -155,4 +149,52 @@
  .office-speech p{font-size:15px}
  .feedback,.office-speech .clue{font-size:13px}
  .office-tools :is(button,select),.office-tools .office-audio{min-height:37px;padding:4px}
+}
+/* Keep the original painted faces untouched. */
+.rcc-office .office-tools :disabled,.rcc-office .office-desks :disabled{opacity:1;cursor:default;filter:none}
+.rcc-office[data-chapter] .office-desks button[aria-pressed=false]:not(.sealed){color:#d3e5f5}
+.rcc-office .office-cast{font-size:clamp(14px,1.16vw,21px)}
+.rcc-office.speaking:not([data-reader="4"],[data-reader="narrator"]) .office-speaker{
+ background:#fff7a3;box-shadow:0 0 0 4px #fbb418,0 3px 18px 6px #fff9bc}
+.rcc-office.speaking:is([data-reader="4"],[data-reader="narrator"]) .office-hero{filter:drop-shadow(0 0 5px #ffd244)}
+.rcc-office.speaking .office-voice{background:#05664d}
+.rcc-office.speaking[data-reader="narrator"] .office-speech strong:before{content:"Narración · ";font-size:.74em;color:#fff}
+.rcc-office.speaking .office-speech p{color:#fffbd5}
+.rcc-office .office-speech .reading{background:#ffe48c;color:#123966;border-radius:5px;box-decoration-break:clone}
+#app dialog.voice-settings,#app dialog.medal-diploma{
+ box-sizing:border-box;max-height:95dvh;position:fixed;inset:0;margin:auto;
+ width:min(94vw,590px);max-width:none;padding:clamp(10px,2vw,22px);border:3px solid #ffcf58;border-radius:22px;
+ background:linear-gradient(#125493,#062650);color:white;box-shadow:0 10px 34px #00132d99;
+ font:900 clamp(14px,1.3vw,20px)/1.25 Nunito,sans-serif;text-align:center;pointer-events:auto;overflow:auto
+}
+.voice-settings::backdrop,.medal-diploma::backdrop{background:#001731cd}
+.voice-settings h2{margin:4px;color:#ffe482;font:30px Lilita,sans-serif}
+.voice-settings div{display:grid;grid-template-columns:1fr 2fr auto;align-items:center;gap:5px;margin-bottom:9px;text-align:left}
+.voice-settings div select{min-width:0;width:100%;font:800 14px Nunito,sans-serif}
+.voice-settings button{font-size:16px;padding:4px 8px;margin:3px}
+#app dialog.medal-diploma{width:min(96vw,1120px,calc((100dvh - 155px)*1.5));min-width:min(94vw,470px);padding:10px}
+.medal-diploma canvas{display:block;width:100%;border-radius:12px}
+.medal-diploma section{display:flex;align-items:end;justify-content:center;flex-wrap:wrap;gap:9px;padding:10px 0 3px}
+.medal-diploma label{display:grid;text-align:left;font-size:15px;gap:4px;color:white}
+#app .medal-diploma :is(input,button){box-sizing:border-box;min-height:44px;margin:0;border:2px solid #abdcff;border-radius:13px;color:#fff;background:linear-gradient(#2181cb,#084486);padding:6px 14px;font:19px Lilita,sans-serif;cursor:pointer}
+#app .medal-diploma input{width:min(290px,76vw);background:white;color:#103761;font:900 17px Nunito,sans-serif;cursor:text}
+#app .medal-diploma button:first-of-type{color:#0a305b;border-color:#ffe88d;background:linear-gradient(#fff18d,#ffa821)}
+@media(max-width:650px){
+ .rcc-office .office-tools{gap:4px}
+ .rcc-office .office-tools :is(button,select){font-size:13px;padding:4px 5px}
+ .office-tools .office-cast{order:3}
+ .office-tools .office-audio{order:4}
+}
+@media(max-height:470px) and (orientation:landscape){
+ #app dialog.medal-diploma[open]{display:grid;width:95vw;grid-template-columns:minmax(0,1fr) 185px;align-items:center;gap:7px}
+ .medal-diploma canvas{max-height:82vh;object-fit:contain}
+ #app .medal-diploma input{width:160px}
+}
+.rcc-office .office-desks button:disabled{transform:translate(-50%,-50%);translate:none}
+.rcc-office .office-options button.hit:disabled{opacity:1;filter:none}
+.rcc-office .office-options button.miss:disabled{opacity:1;filter:none}
+.rcc-office[data-mode=win] .office-options button.miss:disabled{opacity:.68}
+.rcc-office .office-desks button:focus-visible{outline-offset:-3px}
+@media(max-height:490px) and (orientation:landscape){
+ .rcc-office .office-tools :is(button,select){font-size:12px;padding:3px 5px}
 }

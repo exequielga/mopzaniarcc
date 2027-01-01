@@ -1,6 +1,6 @@
 import './office.css';
 import {preferences} from '../settings';
-import {certificate} from './certificate';
+import {diploma} from './certificate';
 import {officeSounds} from './OfficeSounds';
 import {areas,personas,obras,taller} from './Taller';
 import {ficha} from './Fichas';
@@ -14,12 +14,12 @@ function saved(key:string){
  try{return (Number(localStorage.getItem(key))|(session.get(key)??0))&15;}
  catch{return session.get(key)??0;}
 }
-export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?:string){
+export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement|null,mission?:string,story?:{stage:number;advanced:boolean;setLevel:(advanced:boolean)=>void}){
  const fixed=obras.findIndex(w=>w[0]===mission);
- let work=Math.max(fixed,0),advanced=false;
+ let work=Math.max(fixed,0),advanced=story?.advanced??false;
  const current=()=>obras[work]!;
  const key=()=> 'mopzania.taller.v1.'+current()[0]+'.'+Number(advanced);
- let mask=saved(key()),rounds=taller(work,advanced);
+ let mask=story?(1<<story.stage)-1:saved(key()),rounds=taller(work,advanced);
  const dialog=document.createElement('dialog');
  dialog.className='rcc-office'+(preferences.reducedMotion?' still':'');
  dialog.setAttribute('aria-label','Oficina del Registro MOP');
@@ -28,9 +28,8 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
  <nav class="office-tools" aria-label="Controles de la oficina">
  <button class="office-exit" autofocus>‹ ${mission?'Pausa':'Menú'}</button>
  <select aria-label="Obra" ${fixed>=0?'disabled':''}>${obras.map((w,i)=>'<option '+(i===work?'selected':'')+'>'+w[1]+'</option>').join('')}</select>
- <button class="office-voice"></button><button class="office-audio"></button><button class="office-file"></button></nav>
+ <button class="office-voice"></button><button class="office-cast" title="Configurar voces" aria-label="Configurar voces">Voces</button><button class="office-audio"></button><button class="office-file"></button></nav>
  <div class="office-art"><img class="office-bg" alt="Camila, Diego, Sofía y Tomás en la oficina del Registro" draggable="false" src="${base}assets/registro/oficina.webp">
- <svg class="faces" viewBox="0 0 1200 558.14" aria-hidden="true">${[[182,276,208,269,201,295],[420,265,443,260,436,283],[742,277,767,279,754,299],[1018,269,1042,264,1035,292]].map(([x,y,a,b,m,n],i)=>`<g class="face f${i}"><g class="blink" style="animation-delay:${i*.86}s">${[[x,y],[a,b]].map(([cx,cy])=>`<g transform="translate(${cx} ${cy})"><ellipse rx="7.5" ry="6.5" fill="#ffbd85"/><path d="M-6 1Q0 5 6 0" fill="none" stroke="#3a190d" stroke-width="2.4"/></g>`).join('')}</g><ellipse class="mouth" cx="${m}" cy="${n}" rx="7" ry="3.4" fill="#651d1d"/></g>`).join('')}</svg>
  <div class="office-speaker" aria-hidden="true" hidden></div>
  <div class="office-desks">${areas.map((s,i)=>'<button style="left:'+[18,39.45,60.8,82][i]+'%">'+s+'</button>').join('')}</div></div>
  <section class="office-talk"><div class="office-hero"></div><div class="office-speech" tabindex="-1"></div><div class="office-options"></div></section>
@@ -39,7 +38,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
  const find=<T extends HTMLElement=HTMLElement>(s:string)=>dialog.querySelector<T>(s)!;
  const cue=officeSounds(find('.office-audio'),dialog);
  const read=relato(dialog,find('.office-voice'));
- const file=find<HTMLButtonElement>('.office-file'),art=find<HTMLImageElement>('.office-bg');
+ const file=find<HTMLButtonElement>('.office-file');
  const speech=find('.office-speech'),options=find('.office-options'),speaker=find('.office-speaker');
  const desks=[...dialog.querySelectorAll<HTMLButtonElement>('.office-desks button')];
  const has=(i:number)=>!!(mask&(1<<i));
@@ -47,11 +46,11 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
   const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=click;host.append(b);return b;
  }
  function paint(active=-1){
-  file.textContent='Carpeta · '+desks.filter((_,i)=>has(i)).length+'/4';
+  file.textContent=(story?'Sellos · ':'Carpeta · ')+desks.filter((_,i)=>has(i)).length+'/4';
   desks.forEach((b,i)=>{
    b.classList.toggle('sealed',has(i));b.setAttribute('aria-pressed',String(active===i));
    b.setAttribute('aria-label',areas[i]+(has(i)?', sello obtenido':''));
-   find('.f'+i).classList.toggle('active',active===i);
+
   });
  }
  function panel(mode:string,title:string,text:string,i=-1){
@@ -120,8 +119,9 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
     }
     const earned=last&&!has(i);
     if(last){
-     mask|=1<<i;session.set(key(),mask);
-     try{localStorage.setItem(key(),String(mask));}catch{/* Keep this visit in memory. */}
+     mask|=1<<i;
+     if(!story){session.set(key(),mask);
+     try{localStorage.setItem(key(),String(mask));}catch{/* Keep this visit in memory. */}}
      paint(i);
     }
     cue('yes');clue.remove();
@@ -137,8 +137,9 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
     if(i===0&&!last){note.innerHTML=ficha('folder');note.classList.add('stamp');}
     if(last&&!card.cost){note.innerHTML=ficha(marks[i]!);note.classList.add('stamp');}
     const finish=last&&mask===15&&(!practice||i===3);
-    const go=button(finish?'Ver celebración ›':last?'Siguiente puesto ›':'Continuar ›',()=>{
+    const go=button(story&&last?'¡Vamos a la obra! ›':finish?'Ver celebración ›':last?'Siguiente puesto ›':'Continuar ›',()=>{
      if(!last)play(i,j+1,practice);
+     else if(story)dialog.close('play');
      else if(practice&&i<3)play(i+1,0,true);
      else next();
     },note);
@@ -198,15 +199,7 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
    find('.office-art').append(bit);bit.onanimationend=()=>bit.remove();
   }
   cue('finish');read('¡Cuatro sellos, equipo! '+msg);
-  button('Crear mi diploma',diploma);button('Mi carpeta',folder);
- }
- function diploma(){
-  const msg='Inventa un nombre para tu equipo y guarda tu diploma.';
-  const row=panel('diploma','¡Misión cumplida!',msg);
-  const name=document.createElement('input');name.placeholder='Equipo Hormigón';name.maxLength=22;name.autocomplete='off';name.setAttribute('aria-label','Nombre de fantasía del equipo');row.append(name);
-  const save=button('Descargar diploma',()=>certificate(name.value.trim()||'Equipo Hormigón',current()[1],art));
-  if(!art.naturalWidth){save.disabled=true;art.onload=()=>save.disabled=false;art.onerror=()=>save.disabled=false;if(art.complete)save.disabled=false;}
-  button('Volver',folder);read(msg);
+  button('Crear mi diploma',()=>{read('Escribe el nombre de tu equipo.');diploma(dialog,current()[1]);});button('Mi carpeta',folder);
  }
  desks.forEach((b,i)=>b.onclick=()=>play(i));
  file.onclick=folder;
@@ -214,6 +207,37 @@ export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?
  select.onchange=()=>{work=select.selectedIndex;rounds=taller(work,advanced);mask=saved(key());choose();};
  find('.office-exit').onclick=()=>dialog.close();
  dialog.addEventListener('keydown',e=>e.stopPropagation());
- dialog.onclose=()=>{dialog.remove();if(trigger.isConnected)trigger.focus({preventScroll:true});};
- choose();dialog.showModal();return dialog;
+ dialog.onclose=()=>{dialog.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true});};
+ if(story){
+  const chapter=story.stage;
+  dialog.dataset.chapter=String(chapter+1);
+  const exit=find<HTMLButtonElement>('.office-exit');
+  exit.textContent='‹ Salir';
+  const leave=()=>{
+   const ask=document.createElement('dialog');ask.className='voice-settings';
+   ask.innerHTML='<h2>¿Salir de la aventura?</h2><p>Si sales, volverás al inicio del desafío.</p>';
+   button('Seguir jugando',()=>ask.close(),ask);
+   button('Salir',()=>{ask.close();dialog.close('quit');},ask);
+   ask.onclose=()=>ask.remove();dialog.append(ask);ask.showModal();
+  };
+  exit.onclick=leave;dialog.oncancel=e=>{e.preventDefault();leave();};
+  file.disabled=true;desks.forEach(b=>b.disabled=true);
+  const msg=[
+   'El río separa a dos pueblos. Ayuda a Camila a preparar la carpeta para construir un puente.',
+   '¡Ya cruzamos el río! Ahora falta un camino hasta la escuela. Elige con Diego quién puede diseñarlo.',
+   '¡El camino llegó al pueblo! Las familias necesitan agua potable. Ayuda a Sofía a comprar los tubos.',
+   '¡Ya hay agua en las casas! Para conectar ciudades lejanas falta el aeropuerto. Revisa con Tomás quién puede firmar.'
+  ][chapter]!;
+  const title='Capítulo '+(chapter+1)+' de 4 · '+current()[1];
+  const row=panel('chapter',title,msg,chapter);
+  row.textContent='Sin reloj ni pérdida de vidas';
+  const begin=(level:boolean)=>{
+   advanced=level;story.setLevel(level);rounds=taller(work,level);play(chapter);
+  };
+  if(chapter===0){
+   button('Explora · 5 a 8 años',()=>begin(false));button('Desafío · 9+ años',()=>begin(true));
+  }else button('Visitar a '+personas[chapter]+' ›',()=>begin(advanced));
+  read(title+'. '+msg+(chapter===0?' Elige Explora o Desafío.':''));
+ }else choose();
+ dialog.showModal();return dialog;
 }

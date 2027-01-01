@@ -1,21 +1,56 @@
-// The nickname only exists in the current input and the downloaded image.
-export function certificate(team:string,work:string,art:HTMLImageElement){
- const page=document.createElement('canvas');page.width=1600;page.height=1100;
- const c=page.getContext('2d')!;
- const box=(color:string,x:number,y:number,w:number,h:number)=>{c.fillStyle=color;c.fillRect(x,y,w,h);};
- const ink='#0a3563',gold='#ffcc53';
- function line(text:string,y:number,size:number,color=ink){
-  c.font='900 '+size+'px Nunito, sans-serif';c.fillStyle=color;c.textAlign='center';c.fillText(text,800,y,1450);
+// All personalization stays in the current dialog and the downloaded PNG.
+export function diploma(host:HTMLElement,work:string,score?:number){
+ const final=score!==undefined;
+ const dialog=document.createElement('dialog');
+ dialog.className='medal-diploma';dialog.setAttribute('aria-label','Mi diploma de MOPzania');
+ dialog.innerHTML='<canvas width="1536" height="1024" role="img" aria-label="Vista previa del diploma"></canvas><p role="status">Preparando tu diploma…</p><section><label>Nombre de tu equipo<input maxlength="24" autocomplete="off" placeholder="Equipo Hormigón"></label><button disabled>Guardar PNG</button><button>Volver</button></section>';
+ host.append(dialog);dialog.showModal();
+ const name=dialog.querySelector('input')!,canvas=dialog.querySelector('canvas')!,c=canvas.getContext('2d')!;
+ const status=dialog.querySelector('p')!,save=dialog.querySelector('button')!;
+ const art=new Image();
+ function paint(){
+  const team=name.value.trim()||'Equipo Hormigón';
+  c.drawImage(art,0,0,1536,1024);
+  c.textAlign='center';c.lineJoin='round';
+  function line(text:string,y:number,size:number,color:string,width=1150,big=false){
+   do{c.font=big?size+'px Lilita, sans-serif':'900 '+size+'px Nunito, sans-serif';size--;}
+   while(c.measureText(text).width>width&&size>22);
+   if(big){
+    c.lineWidth=10;c.strokeStyle='#fff7cc';c.strokeText(text,768,y,width);
+    c.fillStyle='#dda348';c.fillText(text,768,y+4,width);
+   }
+   c.fillStyle=color;c.fillText(text,768,y,width);
+  }
+  line('MOPZANIA    •    HORMIGÓN EN ACCIÓN',264,30,'#ad470e');
+  line(final?'¡Maestros de las obras!':'¡Estrellas del Registro!',357,89,'#053772',1160,true);
+  line('Este diploma es para',412,34,'#3f5779');
+  line(team,500,80,'#006397',1110,true);
+  line(final?'¡Construyeron las cuatro obras de Chile!':'¡Ganaron los cuatro sellos del Registro!',559,39,'#123965',1070);
+  c.fillStyle='#08376f';c.beginPath();c.roundRect(360,585,816,78,39);c.fill();
+  c.lineWidth=5;c.strokeStyle='#eca420';c.stroke();
+  line(final?'4 obras   •   '+score.toLocaleString('es-CL')+' puntos':'Misión   •   '+work,638,43,'#ffde67',755);
+  line('Registro de Contratistas y Consultores · MOP   •   '+new Date().toLocaleDateString('es-CL'),709,25,'#1d4264',836);
+  canvas.setAttribute('aria-label',team+'. '+(final?'Cuatro obras completadas.':'Cuatro sellos. '+work));
  }
- box(ink,0,0,1600,1100);box(gold,24,24,1552,1052);box('#fff9e5',32,32,1536,1036);
- if(art.naturalWidth)c.drawImage(art,0,0,art.naturalWidth,art.naturalHeight*.62,48,48,1504,395);
- box(ink,48,438,1504,76);line('HORMIGÓN   •   REGISTRO EN ACCIÓN',490,38,gold);
- line('¡Equipo constructor de MOPzania!',600,62);
- line(team,715,83,'#116ca2');
- line('Reunió los cuatro sellos del Registro para esta obra',790,36);
- line(work,864,53);
- line('✓  Documental       ✓  Técnica       ✓  Contable       ✓  Legal',942,36,'#087456');
- line('¡Gracias por ayudar a construir Chile!   ·   MOPzania   ·   '+new Date().toLocaleDateString('es-CL'),1020,28);
- const link=document.createElement('a');link.download='MOPzania-'+work.replaceAll(' ','-')+'.png';
- link.href=page.toDataURL('image/png');link.click();
+ const load=async()=>{
+  save.disabled=true;status.hidden=false;status.textContent='Preparando tu diploma…';
+  try{
+   art.src=import.meta.env.BASE_URL+'assets/registro/diploma.webp';
+   await Promise.all([art.decode(),document.fonts.load('64px Lilita'),document.fonts.load('900 34px Nunito')]);
+   if(!dialog.open)return;
+   paint();name.oninput=paint;status.hidden=true;save.disabled=false;
+   save.onclick=()=>{
+    const link=document.createElement('a');
+    link.download='MOPzania-'+(final?'Gran-aventura':work.replaceAll(' ','-'))+'.png';
+    link.href=canvas.toDataURL('image/png');link.click();
+   };
+  }catch{
+   status.textContent='No se pudo cargar el diploma. Revisa la conexión.';
+   save.textContent='Reintentar';save.disabled=false;save.onclick=()=>{save.textContent='Guardar PNG';void load();};
+  }
+ };
+ dialog.querySelector('button:last-child')!.addEventListener('click',()=>dialog.close());
+ dialog.onclose=()=>dialog.remove();
+ dialog.addEventListener('keydown',e=>e.stopPropagation());
+ void load();return dialog;
 }
