@@ -6,10 +6,10 @@ import './hormigon-guide.css';
 
 import {benefits} from './WorkBenefits';
 const lessons:Record<Category,string>={
- profesionales:'Los profesionales saben cómo hacer la obra.',
- experiencia:'Las obras anteriores muestran lo que sabe hacer tu equipo.',
- recursos:'Con los recursos se compran materiales y herramientas.',
- documentos:'El Registro revisa estos papeles para conocer a tu empresa.'
+ profesionales:'Diego revisa qué estudió cada profesional.',
+ experiencia:'Diego busca obras que tu equipo ya hizo.',
+ recursos:'Sofía revisa si hay dinero para los materiales.',
+ documentos:'Camila revisa la carpeta y Tomás mira quién firma.'
 };
 type Counts=Readonly<Record<Category,number>>;
 type Item={readonly active:boolean;readonly x:number;readonly physicalY:number;readonly radius:number};

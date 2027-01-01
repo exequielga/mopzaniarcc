@@ -373,7 +373,7 @@ export class GameScene extends Phaser.Scene {
         else this.audioSystem.constructionSound(this.mission.environment,1);
       }break;
       case 'CONSTRUCTION':
-        this.build!.update(delta);this.world.construction(this.illustrated?this.phaseElapsed:this.build!.elapsed);this.interactive?.update(delta);phaseBanner(this.illustrated?(this.world.constructionLabel??this.world.view.label??'Preparando la obra'):this.build!.label,this.world.inaugurationMessage??this.missionCopy?.construction??(this.illustrated?'¡Mira cómo avanza tu puente!':'¡Mira cómo avanza tu obra!'),this.mission.name);
+        this.build!.update(delta);this.world.construction(this.illustrated?this.phaseElapsed:this.build!.elapsed);this.interactive?.update(delta);phaseBanner(this.illustrated?(this.world.constructionLabel??this.world.view.label??'Preparando la obra'):this.build!.label,this.world.inaugurationMessage??this.missionCopy?.construction??(this.illustrated?'¡Mira cómo avanza tu puente!':'¡Mira cómo avanza tu obra!'),this.phaseElapsed<4800?'Registro · Diego revisó la experiencia':this.phaseElapsed<9600?'Registro · Sofía revisó los recursos':this.mission.name);
         if(this.interactive?.done&&this.world.view.complete===true)this.world.startInauguration?.(this.player.sprite);
         if(!this.illustrated){
           if(this.build!.elapsed>1000&&this.build!.elapsed<this.mission.timeline.at(-1)!.at)this.player.request('watch-construction',true);

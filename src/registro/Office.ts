@@ -1,179 +1,219 @@
-import {officeSounds} from './OfficeSounds';
 import './office.css';
 import {preferences} from '../settings';
 import {certificate} from './certificate';
+import {officeSounds} from './OfficeSounds';
+import {areas,personas,obras,taller} from './Taller';
+import {ficha} from './Fichas';
+import {relato} from './Relato';
 
-const works=[
- ['bridge','Puente','el puente','cruzar el río','los pilares del puente','el acero'],
- ['road','Carretera','la carretera','conectar dos pueblos','el trazado de la carretera','el asfalto'],
- ['water','Agua potable','la red de agua','llevar agua a las familias','las tuberías de la red','las cañerías'],
- ['airport','Aeropuerto','el aeropuerto','unir ciudades lejanas','la pista de aterrizaje','el pavimento']
-] as const;
-const desks=['Documental','Técnica','Contable','Legal'];
-const staff=['Camila','Diego','Sofía','Tomás'];
 const base=import.meta.env.BASE_URL;
-const memory=new Map<string,number>();
-type Challenge=[string,string,string,number,string,string];
-function tasks(i:number):Challenge[]{
- const [,,work,,design,material]=works[i]!;
- return [
-  ['¿Qué ponemos en la carpeta para '+work+'?','Los documentos que nos piden','Una foto del paisaje',0,'Hormigón te ayuda. Busca los papeles que pide Camila.','Camila revisa que la carpeta tenga todos los documentos.'],
-  ['¿Cómo sabemos si el equipo puede diseñar '+design+'?','Por el color del casco','Por sus estudios y trabajos anteriores',1,'Hormigón te da una pista. ¿Qué aprendió el equipo?','Diego revisa los estudios y la experiencia del equipo.'],
-  ['¿Qué miramos para saber si alcanza el dinero para comprar '+material+'?','El nombre de la empresa','El presupuesto de la obra',1,'Pista de Hormigón. Busca dónde anotamos los gastos.','Sofía compara lo que cuesta la obra con el dinero disponible.'],
-  ['¿Quién puede firmar por la empresa?','La persona que tiene permiso','Cualquier persona que llegue',0,'Pista de Hormigón. La empresa debe darle permiso para firmar.','Tomás comprueba que quien firma tenga autorización.']
- ];
+const session=new Map<string,number>();
+const positions=[16.2,35.9,62.9,85.8];
+const marks=['seal','helmet','coins','pen'];
+function saved(key:string){
+ try{return (Number(localStorage.getItem(key))|(session.get(key)??0))&15;}
+ catch{return session.get(key)??0;}
 }
-
 export function openOffice(parent:HTMLElement,trigger:HTMLButtonElement,mission?:string){
+ const fixed=obras.findIndex(w=>w[0]===mission);
+ let work=Math.max(fixed,0),advanced=false;
+ const current=()=>obras[work]!;
+ const key=()=> 'mopzania.taller.v1.'+current()[0]+'.'+Number(advanced);
+ let mask=saved(key()),rounds=taller(work,advanced);
  const dialog=document.createElement('dialog');
- dialog.className='rcc-office';
+ dialog.className='rcc-office'+(preferences.reducedMotion?' still':'');
+ dialog.setAttribute('aria-label','Oficina del Registro MOP');
  dialog.style.setProperty('--host-frames','url("'+base+'assets/menu42a1/hormigon-idle.webp")');
- dialog.setAttribute('aria-label','Registro de Contratistas y Consultores del MOP');
- dialog.classList.toggle('still',preferences.reducedMotion);
- const fixed=works.findIndex(w=>w[0]===mission);
- let work=Math.max(0,fixed);
- let mask=0;
- const key=()=>'mopzania.registro.v1.'+works[work]![0];
- const load=()=>{
-  let value=memory.get(key())??0;
-  try{value=Number(localStorage.getItem(key()))|value;}catch{/* Private browser */}
-  mask=value&15;
- };
- load();
  dialog.innerHTML=`<main class="office-room">
-  <div class="office-art">
-   <img draggable="false" class="office-bg" alt="Cuatro funcionarios del Registro frente a la cordillera" src="${base}assets/registro/oficina.webp">
-   <div class="office-tools"><button class="office-exit" autofocus>‹ ${mission?'Pausa':'Menú'}</button>
-   <select aria-label="Obra del expediente" ${fixed>=0?'disabled':''}>${works.map((w,i)=>`<option value="${i}" ${work===i?'selected':''}>${w[1]}</option>`).join('')}</select>
-   <button type="button" class="office-audio"></button><button class="office-file"></button></div>
-   <div class="office-speaker" hidden aria-hidden="true"></div><div class="office-desks">${desks.map((name,i)=>`<button style="--desk:${[18.1,39.55,60.7,81.8][i]}%" aria-label="${name}"><span>${name}</span></button>`).join('')}</div>
-   <i class="office-light"></i><i class="office-light second"></i>
-  </div>
-  <section class="office-talk"><div class="office-hero" aria-hidden="true"></div><div class="office-content"></div></section>
+ <nav class="office-tools" aria-label="Controles de la oficina">
+ <button class="office-exit" autofocus>‹ ${mission?'Pausa':'Menú'}</button>
+ <select aria-label="Obra" ${fixed>=0?'disabled':''}>${obras.map((w,i)=>'<option '+(i===work?'selected':'')+'>'+w[1]+'</option>').join('')}</select>
+ <button class="office-voice"></button><button class="office-audio"></button><button class="office-file"></button></nav>
+ <div class="office-art"><img class="office-bg" alt="Camila, Diego, Sofía y Tomás en la oficina del Registro" draggable="false" src="${base}assets/registro/oficina.webp">
+ <svg class="faces" viewBox="0 0 1200 558.14" aria-hidden="true">${[[182,276,208,269,201,295],[420,265,443,260,436,283],[742,277,767,279,754,299],[1018,269,1042,264,1035,292]].map(([x,y,a,b,m,n],i)=>`<g class="face f${i}"><g class="blink" style="animation-delay:${i*.86}s">${[[x,y],[a,b]].map(([cx,cy])=>`<g transform="translate(${cx} ${cy})"><ellipse rx="7.5" ry="6.5" fill="#ffbd85"/><path d="M-6 1Q0 5 6 0" fill="none" stroke="#3a190d" stroke-width="2.4"/></g>`).join('')}</g><ellipse class="mouth" cx="${m}" cy="${n}" rx="7" ry="3.4" fill="#651d1d"/></g>`).join('')}</svg>
+ <div class="office-speaker" aria-hidden="true" hidden></div>
+ <div class="office-desks">${areas.map((s,i)=>'<button style="left:'+[18,39.45,60.8,82][i]+'%">'+s+'</button>').join('')}</div></div>
+ <section class="office-talk"><div class="office-hero"></div><div class="office-speech" tabindex="-1"></div><div class="office-options"></div></section>
  </main>`;
  parent.append(dialog);
- const find=<T extends HTMLElement>(sel:string)=>dialog.querySelector<T>(sel)!;
- const cue=officeSounds(find<HTMLButtonElement>('.office-audio'),dialog);
- const speaker=find('.office-speaker');
- const content=find('.office-content'),file=find<HTMLButtonElement>('.office-file');
- const stations=Array.from(dialog.querySelectorAll<HTMLButtonElement>('.office-desks button'));
- const done=(i:number)=>Boolean(mask&(1<<i));
- const current=()=>works[work]!;
+ const find=<T extends HTMLElement=HTMLElement>(s:string)=>dialog.querySelector<T>(s)!;
+ const cue=officeSounds(find('.office-audio'),dialog);
+ const read=relato(dialog,find('.office-voice'));
+ const file=find<HTMLButtonElement>('.office-file'),art=find<HTMLImageElement>('.office-bg');
+ const speech=find('.office-speech'),options=find('.office-options'),speaker=find('.office-speaker');
+ const desks=[...dialog.querySelectorAll<HTMLButtonElement>('.office-desks button')];
+ const has=(i:number)=>!!(mask&(1<<i));
+ function button(label:string,click:()=>void,host=options){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=click;host.append(b);return b;
+ }
  function paint(active=-1){
-  file.textContent='Expediente · '+stations.filter((_,i)=>done(i)).length+'/4';
-  stations.forEach((b,i)=>{
-   b.classList.toggle('sealed',done(i));
-   b.setAttribute('aria-pressed',String(active===i));
-   b.setAttribute('aria-label',desks[i]+(done(i)?', sello obtenido':''));
+  file.textContent='Carpeta · '+desks.filter((_,i)=>has(i)).length+'/4';
+  desks.forEach((b,i)=>{
+   b.classList.toggle('sealed',has(i));b.setAttribute('aria-pressed',String(active===i));
+   b.setAttribute('aria-label',areas[i]+(has(i)?', sello obtenido':''));
+   find('.f'+i).classList.toggle('active',active===i);
   });
  }
- function say(tag:string,body:string,active=-1){
-  paint(active);
-  speaker.hidden=true;
-  dialog.classList.remove('asking','reward','retry');
-  dialog.scrollTop=0;
-  content.innerHTML='<div class="office-speech" tabindex="-1"><strong></strong><p></p></div><div class="office-options"></div>';
-  find('.office-speech strong').textContent=tag;
-  find('.office-speech p').textContent=body;
-  if(dialog.open)find('.office-speech').focus({preventScroll:true});
+ function panel(mode:string,title:string,text:string,i=-1){
+  dialog.querySelectorAll('.confetti,.dragged').forEach(el=>el.remove());
+  dialog.dataset.mode=mode;paint(i);
+  speaker.hidden=i<0;speaker.style.left=(positions[i]??50)+'%';speaker.textContent=personas[i]??'';
+  speech.innerHTML='<strong></strong><p></p><div role="status" class="feedback"></div>';
+  find('.office-speech strong').textContent=title;
+  find('.office-speech p').textContent=text;
+  options.replaceChildren();options.classList.remove('authorize');dialog.scrollTop=0;
+  if(dialog.open)speech.focus({preventScroll:true});
+  return find('.feedback');
  }
- function action(text:string,run:()=>void){
-  const b=document.createElement('button');b.textContent=text;b.onclick=run;
-  find('.office-options').append(b);return b;
- }
- function start(){
-  if(mask===15){folder();return;}
-  say('¡Hola! Soy Hormigón','¡Vamos a '+current()[3]+'! Visita los cuatro puestos. Elige una respuesta en cada uno y gana cuatro sellos.');
-  action(mask?'Continuar':'¡Empezar!',next);
+ function choose(){
+  const msg='¡Vamos a '+current()[3]+'! Elige un nivel y reúne los cuatro sellos.';
+  const note=panel('welcome','¡Hola! Soy Hormigón',msg);
+  const previous=saved('mopzania.registro.v1.'+current()[0]);
+  if(previous)note.textContent='Sellos de tu primera visita · '+areas.filter((_,i)=>previous&(1<<i)).length+'/4';
+  [false,true].forEach((level,i)=>{
+   const count=areas.filter((_,j)=>saved('mopzania.taller.v1.'+current()[0]+'.'+i)&(1<<j)).length;
+   button((level?'Desafío · 9+ años':'Explora · 5 a 8 años')+(count?'  ('+count+'/4)':''),()=>{
+    advanced=level;mask=saved(key());rounds=taller(work,advanced);
+    if(mask===15)folder();else next();
+   });
+  });
+  read('¡Hola! Soy Hormigón. '+msg+' Explora, de cinco a ocho años. Desafío, desde nueve años.');
  }
  function next(){
-  const i=stations.findIndex((_,index)=>!done(index));
-  if(i<0)folder();else ask(i);
+  const i=areas.findIndex((_,j)=>!has(j));
+  if(i<0)party();else play(i);
  }
- function ask(i:number,practice=false){
-  const [question,a,b,answer,hint,why]=tasks(work)[i]!;
-  if(done(i)&&!practice){
-   say('✓ '+desks[i]+' · Sello obtenido',why,i);
-   action(mask===15?'Ver expediente':'Siguiente puesto',next);return;
+ function play(i:number,j=0,practice=false){
+  const group=rounds[i]!,step=group[j]!,last=j===group.length-1;
+  const title=personas[i]+' · '+areas[i]+'  '+(j+1)+'/'+group.length;
+  const note=panel('task',title,step.text,i);
+  options.classList.toggle('authorize',step.cards.length===1);
+  const hint=i===0?'Toca el papel o arrástralo a la carpeta.':step.wallet?'Tienes '+step.wallet+' monedas.':step.cards.length===1?'Toca el lápiz para firmar.':'Elige una opción.';
+  note.textContent=hint;
+  if(i===0||step.wallet){
+   note.innerHTML=ficha(i===0?'folder':'coins')+'<span>'+hint+'</span>';
+   if(i===0)note.classList.add('drop');
+   if(step.wallet){
+    const coins=document.createElement('span');coins.className='purse';
+    coins.setAttribute('aria-hidden','true');coins.innerHTML=ficha('coins').repeat(step.wallet);
+    note.replaceChildren(coins,document.createTextNode(hint));
+   }
   }
-  say(staff[i]+' te pregunta · '+desks[i],question,i);
-  dialog.classList.add('asking');
-  speaker.hidden=false;
-  speaker.style.left=[16.7,35.3,62.5,85.6][i]+'%';
-  speaker.textContent=staff[i]!;
-  const feedback=document.createElement('div');
-  feedback.className='office-feedback';feedback.setAttribute('role','status');
-  feedback.textContent='Elige una respuesta.';
-  find('.office-speech').append(feedback);
-  const order=work%2?[1,0]:[0,1];
-  const options=find('.office-options');
-  let answered=false;
-  for(const [index,k] of order.entries()){
-   const label=k===0?a:b;
-   const choice=action(label,()=>{
-    if(answered)return;
-    const mark=choice.querySelector('b')!;
-    if(k!==answer){
-     cue('retry');
-     dialog.classList.add('retry');
-     choice.classList.add('miss');mark.textContent='×';
-     choice.disabled=true;
-     feedback.textContent='¡Prueba otra vez! '+hint;
-     options.querySelector<HTMLButtonElement>('button:enabled')?.focus({preventScroll:true});
-     return;
+  const clue=document.createElement('div');clue.className='clue';clue.setAttribute('role','status');speech.append(clue);
+  options.classList.toggle('three',step.cards.length===3);
+  let won=false;
+  step.cards.forEach((card,index)=>{
+   const b=button(card.label,()=>{
+    if(won||b.disabled||!b.isConnected)return;
+    if(!card.ok){
+     b.disabled=true;b.classList.add('miss');cue('retry');
+     speaker.textContent='¡Tú puedes!';
+     clue.textContent='Hormigón · '+step.hint;
+     read('¡Otra vez! '+step.hint);
+     options.querySelector<HTMLButtonElement>('button:enabled')?.focus({preventScroll:true});return;
     }
-    answered=true;
-    const earned=!done(i);
-    mask|=1<<i;
-    memory.set(key(),mask);
-    try{localStorage.setItem(key(),String(mask));}catch{/* Session fallback */}
-    cue(mask===15&&earned?'finish':'yes');
-    paint(i);
-    dialog.classList.remove('retry');dialog.classList.add('reward');
-    speaker.textContent='¡Muy bien!';
-    mark.textContent='✓';choice.classList.add('hit');
-    options.querySelectorAll('button').forEach(btn=>btn.disabled=true);
-    find('.office-speech strong').textContent=earned?'¡Correcto! Ganaste un sello':'¡Correcto! Lo recordaste';
-    find('.office-speech strong').classList.add('office-stamp');
-    find('.office-speech p').textContent=why;
-    feedback.replaceChildren();
-    const proceed=document.createElement('button');
-    const more=practice&&i<3;
-    proceed.textContent=more?'Otra pregunta ›':mask===15?'Ver mis cuatro sellos ›':'Siguiente puesto ›';
-    proceed.onclick=()=>more?ask(i+1,true):next();
-    feedback.append(proceed);
-    proceed.focus({preventScroll:true});
+    won=true;b.classList.add('hit');options.querySelectorAll('button').forEach(x=>x.disabled=true);
+    dialog.dataset.mode='win';speaker.textContent='¡Muy bien!';
+    if(b.classList.contains('signature')){
+     b.querySelector('span')!.textContent='Firmado por '+card.label.slice(12);
+     b.insertAdjacentHTML('beforeend','<svg viewBox="0 0 110 42" class="ink" aria-hidden="true"><path d="M3 33Q44 -24 26 23T46 16Q60 3 49 25T66 18Q62 38 87 11M9 37L106 26" stroke="#114b98" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>');
+    }
+    const earned=last&&!has(i);
+    if(last){
+     mask|=1<<i;session.set(key(),mask);
+     try{localStorage.setItem(key(),String(mask));}catch{/* Keep this visit in memory. */}
+     paint(i);
+    }
+    cue('yes');clue.remove();
+    const praise=earned?'¡Sello de '+areas[i]+'!':i===0?'¡Papel guardado!':step.wallet?'¡Buena compra!':card.icon==='pen'&&last?'¡Firmado!':'¡Correcto!';
+    find('.office-speech strong').textContent=praise;
+    find('.office-speech p').textContent=step.why;
+    note.className='feedback';note.replaceChildren();
+    if(card.cost&&step.wallet){
+     const purse=document.createElement('span');purse.className='purse';
+     purse.innerHTML=ficha('coins').repeat(step.wallet-card.cost);
+     note.append(purse);
+    }
+    if(i===0&&!last){note.innerHTML=ficha('folder');note.classList.add('stamp');}
+    if(last&&!card.cost){note.innerHTML=ficha(marks[i]!);note.classList.add('stamp');}
+    const finish=last&&mask===15&&(!practice||i===3);
+    const go=button(finish?'Ver celebración ›':last?'Siguiente puesto ›':'Continuar ›',()=>{
+     if(!last)play(i,j+1,practice);
+     else if(practice&&i<3)play(i+1,0,true);
+     else next();
+    },note);
+    go.focus({preventScroll:true});read(praise+' '+step.why,i);
    });
-   const letter=document.createElement('b');letter.textContent=index===0?'A':'B';
-   choice.prepend(letter);
-  }
+   b.innerHTML=ficha(card.icon)+'<span>'+card.label+'</span>';
+   b.dataset.option=String(index);
+   if(step.cards.length===1)b.classList.add('signature');
+   if(i===0){
+    let origin:PointerEvent|undefined,ghost:SVGElement|undefined;
+    const clear=()=>{ghost?.remove();ghost=undefined;origin=undefined;note.classList.remove('ready');};
+    const inside=(e:PointerEvent)=>{const r=note.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;};
+    b.classList.add('paper');
+    b.onpointerdown=e=>{if(e.isPrimary&&e.button===0&&!b.disabled){origin=e;b.setPointerCapture(e.pointerId);}};
+    b.onpointermove=e=>{
+     if(!origin||origin.pointerId!==e.pointerId)return;
+     if(!ghost&&Math.hypot(origin.clientX-e.clientX,origin.clientY-e.clientY)>7){
+      ghost=b.querySelector('svg')!.cloneNode(true) as SVGElement;ghost.classList.add('dragged');dialog.append(ghost);
+     }
+     if(ghost){ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';note.classList.toggle('ready',inside(e));}
+    };
+    b.onpointerup=e=>{
+     if(ghost){
+      if(inside(e))b.click();
+      else{
+       const prevent=(ev:MouseEvent)=>{ev.preventDefault();ev.stopImmediatePropagation();};
+       b.addEventListener('click',prevent,{once:true,capture:true});
+       window.setTimeout(()=>b.removeEventListener('click',prevent,true),0);
+      }
+     }
+     clear();
+    };
+    b.onlostpointercapture=b.onpointercancel=clear;
+   }
+  });
+  read('Soy '+personas[i]+'. '+step.text+' '+hint+' '+step.cards.map(c=>c.label).join('. '),i);
  }
  function folder(){
-  say('Expediente · '+current()[1],mask===15?'¡Cuatro sellos! Tu empresa ya puede participar en el concurso para construir la obra.':'Elige un área para revisar tu carpeta.');
-  const row=document.createElement('div');row.className='office-checks';
-  desks.forEach((name,i)=>{
-   const mark=document.createElement('span');mark.textContent=(done(i)?'✓ ':'○ ')+name;
-   mark.classList.toggle('ok',done(i));row.append(mark);
+  const full=mask===15;
+  const msg=full?'¡Tienes los cuatro sellos!':'Toca un puesto de la oficina o sigue tu recorrido.';
+  const row=panel('folder','Mi carpeta · '+(advanced?'Desafío':'Explora'),msg);
+  areas.forEach((a,i)=>{
+   const badge=document.createElement('span');badge.innerHTML=ficha(marks[i]!)+(has(i)?'✓ ':'')+a;
+   badge.className=has(i)?'stamped':'empty';row.append(badge);
   });
-  find('.office-speech').append(row);
-  if(mask===15)action('Crear certificado',diploma);else action('Continuar',next);
-  action('Repasar',()=>ask(0,true));
+  button(full?'Ver celebración':'Continuar',next);
+  if(full)button('Jugar otra vez',()=>{rounds=taller(work,advanced);play(0,0,true);});
+  button('Cambiar nivel',choose);
+  read(msg+' '+areas.filter((_,i)=>has(i)).join('. '));
+ }
+ function party(){
+  const msg='¡Tu empresa se inscribió en MOPzania! Ahora puede participar en el concurso para construir '+current()[2]+'.';
+  const row=panel('party','¡Cuatro sellos, equipo!',msg);
+  marks.forEach((icon,i)=>{const stamp=document.createElement('span');stamp.innerHTML=ficha(icon)+'✓';stamp.style.animationDelay=i*.17+'s';row.append(stamp);});
+  for(let i=0;i<24;i++){
+   const bit=document.createElement('i');bit.className='confetti';bit.style.cssText='left:'+((i*37)%100)+'%;animation-delay:'+i*.052+'s;background:'+['#ffd54a','#35ffda','#ff8665','#fff'][i%4];
+   find('.office-art').append(bit);bit.onanimationend=()=>bit.remove();
+  }
+  cue('finish');read('¡Cuatro sellos, equipo! '+msg);
+  button('Crear mi diploma',diploma);button('Mi carpeta',folder);
  }
  function diploma(){
-  say('¡Tu equipo ganó los cuatro sellos!','Inventa un nombre para tu equipo y descarga tu certificado.');
-  const name=document.createElement('input');name.maxLength=22;name.placeholder='Equipo Hormigón';
-  name.setAttribute('aria-label','Apodo del equipo');name.autocomplete='off';
-  find('.office-speech').append(name);
-  action('Descargar PNG',()=>certificate(name.value.trim()||'Equipo Hormigón',current()[1],find<HTMLImageElement>('.office-bg')));
-  action('Volver',folder);
+  const msg='Inventa un nombre para tu equipo y guarda tu diploma.';
+  const row=panel('diploma','¡Misión cumplida!',msg);
+  const name=document.createElement('input');name.placeholder='Equipo Hormigón';name.maxLength=22;name.autocomplete='off';name.setAttribute('aria-label','Nombre de fantasía del equipo');row.append(name);
+  const save=button('Descargar diploma',()=>certificate(name.value.trim()||'Equipo Hormigón',current()[1],art));
+  if(!art.naturalWidth){save.disabled=true;art.onload=()=>save.disabled=false;art.onerror=()=>save.disabled=false;if(art.complete)save.disabled=false;}
+  button('Volver',folder);read(msg);
  }
- stations.forEach((button,i)=>button.onclick=()=>ask(i));
+ desks.forEach((b,i)=>b.onclick=()=>play(i));
  file.onclick=folder;
  const select=find<HTMLSelectElement>('select');
- select.onchange=()=>{work=select.selectedIndex;load();start();};
+ select.onchange=()=>{work=select.selectedIndex;rounds=taller(work,advanced);mask=saved(key());choose();};
  find('.office-exit').onclick=()=>dialog.close();
  dialog.addEventListener('keydown',e=>e.stopPropagation());
  dialog.onclose=()=>{dialog.remove();if(trigger.isConnected)trigger.focus({preventScroll:true});};
- start();dialog.showModal();
- return dialog;
+ choose();dialog.showModal();return dialog;
 }
