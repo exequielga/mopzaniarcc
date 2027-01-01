@@ -28,7 +28,12 @@ export class MenuWorld {
     if(preferences.reducedMotion){this.elapsed=5000;this.truckMotion=truckAt(this.elapsed);}
     const background = scene.add.image(960, 540, 'menu42-background').setName('menu-background');
     background.setScale(Math.max(1920 / background.width, 1080 / background.height));
-    this.clouds = [scene.add.image(1440, 150, 'menu42-environment', 'environment-08').setDisplaySize(190, 100).setAlpha(.65), scene.add.image(1740, 260, 'menu42-environment', 'environment-09').setDisplaySize(140, 75).setAlpha(.5)];
+    // The terrace is part of the far bank. Traffic and the bridge rail pass in front.
+    if(scene.textures.exists('menu42-terrace')){
+      scene.add.image(960+(1162-836)*background.scaleX,540+(81-470.5)*background.scaleY,'menu42-terrace')
+        .setOrigin(0).setScale(background.scaleX).setName('registro-terraza');
+    }
+    this.clouds = [scene.add.image(1440, 90, 'menu42-environment', 'environment-08').setDisplaySize(190, 100).setAlpha(.65), scene.add.image(1740, 85, 'menu42-environment', 'environment-09').setDisplaySize(140, 75).setAlpha(.5)];
     for (const [i, p] of [[260,790,190],[690,700,155],[960,660,90]].entries()) {
       const ripple=scene.add.sprite(p[0]!,p[1]!,'menu42-environment','environment-04').setDisplaySize(p[2]!,p[2]!).setAlpha(.12);
       ripple.play({ key: menuAnimation('river'), startFrame: i % 4 });
@@ -117,3 +122,4 @@ export class MenuWorld {
   private drawWheelContact():void{this.roadDebug?.clear().lineStyle(2,0xff2020).strokeCircle(this.truck.x,this.truck.y,8).lineBetween(this.truck.x-15,this.truck.y,this.truck.x+15,this.truck.y);}
   destroy():void { this.scene.children.removeAll(true); }
 }
+

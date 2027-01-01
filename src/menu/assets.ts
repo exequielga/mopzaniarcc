@@ -31,6 +31,7 @@ export function menuAudioConfig(value:unknown):MenuAudioConfig {
 
 export function loadMenu(scene: Phaser.Scene): void {
   scene.load.setBaseURL(import.meta.env.BASE_URL);
+  if (!scene.textures.exists('menu42-terrace')) scene.load.image('menu42-terrace','assets/registro/terraza.webp');
   for (const page of menuManifest.pages) if (!scene.textures.exists(page.key)) scene.load.atlas(page.key, page.image, page.data);
   for (const [key, image] of Object.entries(menuManifest.images)) if (!scene.textures.exists(`menu42-${key}`)) scene.load.image(`menu42-${key}`, image.path);
   if (scene.cache.json.exists('menu42-audio')) {
@@ -53,6 +54,7 @@ export function registerMenuAnimations(scene: Phaser.Scene): void {
 }
 
 export function releaseMenu(scene: Phaser.Scene): void {
+  if(scene.textures.exists('menu42-terrace'))scene.textures.remove('menu42-terrace');
   for (const name of Object.keys(menuManifest.clips)) scene.anims.remove(menuAnimation(name));
   for (const page of menuManifest.pages) scene.textures.remove(page.key);
   for (const key of Object.keys(menuManifest.images)) scene.textures.remove(`menu42-${key}`);
@@ -61,3 +63,4 @@ export function releaseMenu(scene: Phaser.Scene): void {
   for (const key of Object.keys(audio?.effects ?? {})) scene.cache.audio.remove(`menu42-sfx-${key}`);
   // Keep the validated manifest and shared buffers for subsequent visits.
 }
+

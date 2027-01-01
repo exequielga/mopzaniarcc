@@ -1,41 +1,32 @@
+/* Hit area matches the painted facade in the 1672 × 941 menu background. */
 #app #registry-building{
- --size:.191;--x:.788;--y:.144;
- position:absolute;left:calc(var(--canvas-left) + var(--canvas-width) * var(--x));
- top:calc(var(--canvas-top) + var(--canvas-height) * var(--y));
- width:calc(var(--canvas-width) * var(--size));aspect-ratio:1;height:auto;
- min-width:44px;min-height:44px;z-index:2;display:block;pointer-events:auto;touch-action:manipulation;
- padding:0;border:0;background:none;box-shadow:none;cursor:pointer;isolation:isolate;
+ position:absolute;z-index:2;pointer-events:auto;cursor:pointer;touch-action:manipulation;
+ left:calc(var(--canvas-left) + var(--canvas-width)*.864);
+ top:calc(var(--canvas-top) + var(--canvas-height)*.271);
+ transform:translate(-50%,-50%);width:max(44px,calc(var(--canvas-width)*.137));
+ height:max(44px,calc(var(--canvas-height)*.158));padding:0;background:transparent;
+ border:0;box-shadow:none;border-radius:20%
 }
-#app #registry-building img{display:block;width:100%;filter:drop-shadow(0 4px 2px #0924456b)}
-#registry-building span{position:absolute;left:50%;bottom:-5%;transform:translateX(-50%);padding:.14em .75em;white-space:nowrap;
- font:clamp(13px,1.55vw,28px)/1.12 Lilita,sans-serif;color:#082858;background:linear-gradient(#fff898,#ffb315);
- border:2px solid #092951;box-shadow:inset 0 1px white,0 2px #113257;border-radius:2em}
-#registry-building:is(:focus-visible,:hover) img{filter:drop-shadow(0 0 7px #fff8bd)!important}
-#registry-building:focus-visible,.registry-visit button:focus-visible{outline:3px solid white;outline-offset:2px}
-#registry-building i{position:absolute;left:23%;top:34%;width:10%;aspect-ratio:1;background:#fffdec;opacity:0;
- clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%)}
-#registry-building i+i{left:76%;top:71%;width:8%}
-@keyframes registry-glint{0%,20%,100%{opacity:0;transform:scale(.3)}9%{opacity:1;transform:scale(1.3)}}
-@media(prefers-reduced-motion:no-preference){
- #app #ui:not(.reduced-motion)~#registry-building i{animation:registry-glint 5s infinite}
- #app #ui:not(.reduced-motion)~#registry-building i+i{animation-delay:2.4s}
+#app:not([data-screen="menu"]) #registry-building,#app:has(#ui:not([data-screen="menu"])) #registry-building{display:none}
+#registry-building:focus-visible,.registry-visit button:focus-visible,.registry-link:focus-visible{outline:3px solid white;outline-offset:2px}
+#app #ui .registry-link{color:inherit;background:none;box-shadow:none;border:0;font:inherit;text-shadow:inherit;padding:0;pointer-events:auto}
+.registry-link:hover{text-decoration:underline}
+#registry-building::before,#registry-building::after{
+ content:'';position:absolute;top:64%;left:25%;width:12%;aspect-ratio:1;border-radius:50%;
+ background:radial-gradient(#fff8a9,#ffba427d 34%,transparent 70%);opacity:0
 }
-#app.portrait-menu #registry-building{--size:.27;--x:.683;--y:.007}
-#app.short-landscape #registry-building{--size:.166;--x:.809;--y:.178}
-#app #registry-building.left-bank{--x:.014;--y:.307;--size:.139}
-#registry-building.left-bank span{bottom:-4%;font-size:12px}
-#registry-building::before,#registry-building::after{content:"";position:absolute;z-index:1;
- width:12%;aspect-ratio:1;left:23.5%;top:67%;pointer-events:none;border-radius:50%;
- background:radial-gradient(#fffdd6,#ffc53580 35%,transparent 68%);opacity:0}
-#registry-building::after{left:54.25%}
-@keyframes registry-lights{0%,80%,100%{opacity:0}88%,94%{opacity:.96}}
+#registry-building::after{left:47%}
+@keyframes office-light{0%,78%,100%{opacity:0}85%,94%{opacity:.88}}
 @media(prefers-reduced-motion:no-preference){
  #app #ui:not(.reduced-motion)~#registry-building::before,
- #app #ui:not(.reduced-motion)~#registry-building::after{animation:registry-lights 6s ease-in-out infinite}
+ #app #ui:not(.reduced-motion)~#registry-building::after{animation:office-light 7s ease-in-out infinite}
 }
-#app #registry-building.registry-fallback img{visibility:hidden}
-#registry-building.registry-fallback span:before{content:"Registro MOP · "}
-#app:not([data-screen="menu"]) #registry-building,#app:has(#ui:not([data-screen="menu"])) #registry-building{display:none}
+@media(orientation:landscape) and (max-width:760px){
+ #app.short-landscape #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick{
+  grid-template-columns:repeat(4,44px);gap:3px;right:var(--safe-right,6px);top:4px;transform:none;width:auto;bottom:auto;
+  background:transparent;border:0;box-shadow:none;padding:0
+ }
+}
 #app dialog.registry-visit{box-sizing:border-box;width:min(92vw,780px);max-width:96vw;max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;
  margin:auto;padding:clamp(12px,2.2vw,24px);border:3px solid #ffcf49;border-radius:24px;background:linear-gradient(150deg,#1464aa,#072b59 80%);
  box-shadow:inset 0 0 0 3px #408bd1,0 10px 45px #00183680;color:white;
@@ -67,4 +58,13 @@
  .registry-visit .registry-picture{flex-basis:22%}
  .registry-items img{width:32px;height:32px}
  .registry-visit header{position:sticky;top:0;background:#105595;border-radius:14px;padding-left:9px}
+}
+@media(orientation:landscape) and (max-width:760px){
+ #app.short-landscape #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick{
+  height:44px;overflow:visible;backdrop-filter:none;filter:none
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button:nth-last-child(-n+2){
+  position:absolute;top:calc(var(--viewport-height) - 52px - var(--safe-bottom,0px));right:0;width:44px;
+ }
+ #app.short-landscape #ui.compact-ui[data-screen="menu"]>.home-tools.hub-quick button:nth-last-child(2){right:48px}
 }

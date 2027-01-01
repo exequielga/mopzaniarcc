@@ -15,25 +15,18 @@ export function mountRegistry(ui:HTMLElement,visit:()=>void):()=>void{
  door.type='button';door.id='registry-building';
  door.setAttribute('aria-label','Visitar el Registro de Contratistas y Consultores del MOP');
  door.setAttribute('aria-haspopup','dialog');
- door.innerHTML='<img alt="" draggable="false"><i aria-hidden="true"></i><i aria-hidden="true"></i><span>Visitar ›</span>';
- const art=door.querySelector('img')!;
- art.onerror=()=>door.classList.add('registry-fallback');
- art.src=buildingUrl;
+ door.title='Visitar el Registro del MOP';
  host.append(door);
- const tools=ui.querySelector<HTMLElement>('.home-tools')!;
- const canvas=host.querySelector('canvas');
- const place=()=>{
-  if(!canvas||!door.isConnected)return;
-  const bounds=canvas.getBoundingClientRect();
-  const top=bounds.top+bounds.height*(host.classList.contains('short-landscape')?.178:.144);
-  door.classList.toggle('left-bank',!host.classList.contains('portrait-menu')&&tools.getBoundingClientRect().bottom+2>top);
- };
- const observer=new ResizeObserver(place);
- observer.observe(tools);observer.observe(host);
- if(canvas)observer.observe(canvas);
- place();
+ const credit=ui.querySelector<HTMLElement>('.arcade-menu-credit');
+ const link=document.createElement('button');
+ link.type='button';link.className='registry-link';link.setAttribute('aria-haspopup','dialog');
+ link.textContent='Conoce el Registro de Contratistas y Consultores · MOP ›';
+ credit?.replaceChildren(link);
+ let trigger=door;
+ link.onclick=()=>{trigger=link;openVisit();};
  let panel:HTMLDialogElement|undefined;
- door.addEventListener('click',()=>{
+ door.onclick=()=>{trigger=door;openVisit();};
+ function openVisit(){
   if(panel?.open)return;
   visit();
   const dialog=document.createElement('dialog');
@@ -62,9 +55,10 @@ export function mountRegistry(ui:HTMLElement,visit:()=>void):()=>void{
   dialog.addEventListener('keydown',event=>event.stopPropagation());
   dialog.onclose=()=>{
    dialog.remove();
-   if(panel===dialog){panel=undefined;if(door.isConnected)door.focus({preventScroll:true});}
+   if(panel===dialog){panel=undefined;if(trigger.isConnected)trigger.focus({preventScroll:true});}
   };
   host.append(dialog);dialog.showModal();
- });
- return ()=>{observer.disconnect();panel?.remove();panel=undefined;door.remove();};
+ }
+ return ()=>{link.remove();panel?.remove();panel=undefined;door.remove();};
 }
+
